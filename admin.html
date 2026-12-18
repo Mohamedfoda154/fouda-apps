@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة التحكم — محمد فودة</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#062A20">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23D6B25E'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' font-family='sans-serif' font-weight='bold' fill='%23062A20'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><span class="mark">م</span> محمد فودة</a>
+<nav><a href="index.html">الموقع</a><a href="index.html#apps">التطبيقات</a></nav>
+</div></header>
+<main class="wrap admin">
+<h1>لوحة التحكم</h1>
+<p class="sub">من هنا تعدّل كلام الموقع وتضيف تطبيقات. كل حاجة محفوظة في ملف واحد: apps.json.</p>
+
+<div class="panel" id="importPanel" hidden>
+  <h2>افتح ملف apps.json من جهازك</h2>
+  <p style="font-size:12.5px;color:#A9BDB1;margin:0 0 10px">الصفحة دي محتاجة تقرا ملف apps.json. لو مفتوحة من جهازك مباشرة، اختار الملف بنفسك من هنا.</p>
+  <input type="file" id="fileIn" accept=".json,application/json">
+</div>
+
+<div class="panel">
+  <h2>كلام الموقع</h2>
+  <label class="row"><span>الاسم (العنوان الكبير)</span><input type="text" id="s_title"></label>
+  <label class="row"><span>السطر التاني تحت الاسم</span><input type="text" id="s_subtitle"></label>
+  <label class="row"><span>جملة التعريف</span><textarea id="s_tagline"></textarea></label>
+  <label class="row"><span>كلام «عنّي»</span><textarea id="s_about"></textarea></label>
+  <label class="row"><span>سطر التواصل</span><textarea id="s_contact"></textarea></label>
+  <label class="row"><span>سطر تحت الصفحة</span><input type="text" id="s_footer"></label>
+</div>
+
+<div class="panel">
+  <h2>الدعم بفودافون كاش</h2>
+  <label class="row"><span>عنوان القسم</span><input type="text" id="support_title"></label>
+  <label class="row"><span>وصف القسم</span><textarea id="support_body"></textarea></label>
+  <label class="row"><span>رقم المحفظة (سيظهر أيضًا في قسم التواصل، وسيختفي القسم لو حذفت الرقم)</span><input type="text" inputmode="numeric" dir="ltr" maxlength="11" id="support_number"></label>
+  <label class="row"><span>ملاحظة الدعم</span><input type="text" id="support_note"></label>
+  <label class="row"><span>نص زر النسخ</span><input type="text" id="support_copy"></label>
+</div>
+<div class="panel">
+  <h2>التطبيقات</h2>
+  <div id="appsList"></div>
+  <button class="btn ghost sm" id="addApp" type="button">+ أضف تطبيق</button>
+</div>
+
+<div class="panel">
+  <h2>معاينة</h2>
+  <div class="preview"><div class="lbl">شكل الكروت في الصفحة الرئيسية</div><div id="preview"></div></div>
+</div>
+
+<div class="savebox">
+  <p><b>الحفظ:</b> دوس تحت وهينزل ملف <b>apps.json</b>. الملف ده هو اللي بيحل محل القديم على الاستضافة — ارفعه مكانه (على GitHub: Add file ← Upload files ← Replace) وبعدها الموقع بيتغيّر.</p>
+  <p style="color:#C9B98C">الصفحة دي مش بتعدّل الموقع المنشور لوحدها، لأن الموقع ثابت ومفيش سيرفر بيستقبل التعديل. التعديل المباشر من غير رفع ملف محتاج باكند صغير — بعدين.</p>
+  <a class="btn" id="saveBtn" href="#" download="apps.json">تحميل apps.json</a>
+</div>
+</main>
+<footer>لوحة تحكم خاصة · مش مربوطة بأي حاجة في الموقع العام</footer>
+<script src="admin.js"></script>
+</body></html>
