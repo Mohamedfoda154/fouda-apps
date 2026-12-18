@@ -263,7 +263,8 @@
           (soon(a)
             ? '<span class="dl big soon">قريبًا</span><span class="dl-note">التطبيق لسه في الشغل، مش جاهز للنزول</span>'
             : ready(a)
-              ? '<a class="dl big" download href="' + encodeURIComponent(a.file) + '">تحميل التطبيق (APK)</a>'
+              ? '<a class="dl big" download href="' + encodeURIComponent(a.file) + '">تحميل التطبيق (APK)</a>' +
+                (a.file32 ? '<a class="dl alt" download href="' + encodeURIComponent(a.file32) + '">للأجهزة القديمة 32-bit</a><span class="dl-note">لو النسخة الأساسية مش بتتثبت على تليفونك، نزّل النسخة دي.</span>' : '')
               : '<span class="dl big off">التحميل لسه مش متاح</span><span class="dl-note">ملف الـAPK لسه بيتحط هنا قبل النشر</span>') +
           '<p style="font-size:12.5px;color:#8FA79A;margin-top:18px">أندرويد فقط · التثبيت من خارج المتجر يحتاج السماح بالتثبيت من مصدر غير معروف.</p>';
       }
