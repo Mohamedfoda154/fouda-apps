@@ -27,13 +27,15 @@
   function fileHref(f) { return /^https?:\/\//.test(f) ? f : encodeURIComponent(f); }
   function dlHref(a) { return ready(a) ? fileHref(a.file) : 'app.html?id=' + encodeURIComponent(a.id); }
   function cardHTML(a) {
-    var btn = soon(a)
-      ? '<span class="dl soon">قريبًا</span>'
-      : '<span class="dl' + (ready(a) ? '' : ' off') + '">' + (ready(a) ? 'تحميل التطبيق' : 'صفحة التطبيق') + '</span>';
     var ver = a.version ? '<span class="ver">' + esc(a.version) + '</span>' : '';
-    var inner = '<div class="card-head"><span class="ico-wrap">' + iconHTML(a) + '</span><div><h3>' + esc(a.name) + '</h3><span class="tag">' + esc(a.tag) + '</span>' + ver + '</div></div>' +
-      '<p>' + esc(a.short) + '</p>' + btn;
-    return soon(a) ? '<div class="card">' + inner + '</div>' : '<a class="card" href="' + dlHref(a) + '"' + (ready(a) ? ' download' : '') + '>' + inner + '</a>';
+    var body = '<div class="card-head"><span class="ico-wrap">' + iconHTML(a) + '</span><div><h3>' + esc(a.name) + '</h3><span class="tag">' + esc(a.tag) + '</span>' + ver + '</div></div>' +
+      '<p>' + esc(a.short) + '</p>';
+    if (soon(a)) return '<div class="card">' + body + '<span class="dl soon">قريبًا</span></div>';
+    var page = 'app.html?id=' + encodeURIComponent(a.id);
+    var btn = ready(a)
+      ? '<a class="dl" download href="' + fileHref(a.file) + '">تحميل التطبيق</a>'
+      : '<a class="dl off" href="' + page + '">صفحة التطبيق</a>';
+    return '<div class="card"><a class="card-link" href="' + page + '">' + body + '</a>' + btn + '</div>';
   }
   function fail(el, e) {
     el.innerHTML = '<div class="warn">مقدرتش أقرا ملف <b>apps.json</b>. لو بتفتح الموقع من جهازك مباشرة، ارفعه على الاستضافة أو شغّله من سيرفر محلي، وبعدها هيفتح عادي. (' + esc(e && e.message ? e.message : e) + ')</div>';
