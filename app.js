@@ -23,7 +23,8 @@
   }
   function ready(a) { return !!(a.ready && a.file); }
   function soon(a) { return !!a.soon; }
-  function dlHref(a) { return ready(a) ? encodeURIComponent(a.file) : 'app.html?id=' + encodeURIComponent(a.id); }
+  function fileHref(f) { return /^https?:\/\//.test(f) ? f : encodeURIComponent(f); }
+  function dlHref(a) { return ready(a) ? fileHref(a.file) : 'app.html?id=' + encodeURIComponent(a.id); }
   function cardHTML(a) {
     var btn = soon(a)
       ? '<span class="dl soon">قريبًا</span>'
@@ -263,8 +264,8 @@
           (soon(a)
             ? '<span class="dl big soon">قريبًا</span><span class="dl-note">التطبيق لسه في الشغل، مش جاهز للنزول</span>'
             : ready(a)
-              ? '<a class="dl big" download href="' + encodeURIComponent(a.file) + '">تحميل التطبيق (APK)</a>' +
-                (a.file32 ? '<a class="dl alt" download href="' + encodeURIComponent(a.file32) + '">للأجهزة القديمة 32-bit</a><span class="dl-note">لو النسخة الأساسية مش بتتثبت على تليفونك، نزّل النسخة دي.</span>' : '')
+              ? '<a class="dl big" download href="' + fileHref(a.file) + '">تحميل التطبيق (APK)</a>' +
+                (a.file32 ? '<a class="dl alt" download href="' + fileHref(a.file32) + '">للأجهزة القديمة 32-bit</a><span class="dl-note">لو النسخة الأساسية مش بتتثبت على تليفونك، نزّل النسخة دي.</span>' : '')
               : '<span class="dl big off">التحميل لسه مش متاح</span><span class="dl-note">ملف الـAPK لسه بيتحط هنا قبل النشر</span>') +
           '<p style="font-size:12.5px;color:#8FA79A;margin-top:18px">أندرويد فقط · التثبيت من خارج المتجر يحتاج السماح بالتثبيت من مصدر غير معروف.</p>';
       }
