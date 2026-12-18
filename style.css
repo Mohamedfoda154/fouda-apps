@@ -86,3 +86,20 @@ input:focus,textarea:focus,select:focus{outline:1px solid var(--gold);border-col
 #support .wallet{justify-content:space-between;background:#05271e;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
 #support .wallet bdi{font-size:clamp(21px,6.1vw,29px);letter-spacing:.04em}
 #support .support-whatsapp{margin:0 0 8px}
+
+/* البحث والأقسام */
+.srch{position:relative;display:block}
+.srch-ico{position:absolute;inset-inline-start:13px;top:50%;transform:translateY(-50%);color:var(--gold);display:inline-flex;pointer-events:none}
+#appSearch{width:100%;background:#04241C;border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:12px 38px 12px 14px;font:inherit;font-size:14px;-webkit-appearance:none;appearance:none}
+#appSearch::placeholder{color:#7E9689}
+#appSearch:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+.searchbar{margin:0 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 10px;margin:0 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;font-family:inherit}
+.chip.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#05241B;border-color:transparent;font-weight:800}
+.cat-sec{margin:0 0 20px}
+.cat-head{font-size:15px;margin:0 0 10px;color:var(--gold2);font-weight:800;display:flex;align-items:center;gap:10px}
+.cat-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.empty{border:1px dashed rgba(214,178,94,.45);border-radius:16px;padding:22px 16px;text-align:center;color:var(--muted);font-size:14px}
+.empty p{margin:0 0 14px}

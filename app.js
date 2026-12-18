@@ -9,6 +9,8 @@
     settings: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3.2v2.2M12 18.6v2.2M4.8 12H2.6M21.4 12h-2.2M6.9 6.9L5.3 5.3M18.7 18.7l-1.6-1.6M17.1 6.9l1.6-1.6M5.3 18.7l1.6-1.6"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>'
   };
+  var CAT_ORDER = ['تواصل', 'تصفح', 'أدوات', 'صلاة وأذكار', 'ذكاء اصطناعي', 'ترفيه'];
+  var CAT_OTHER = 'تطبيقات تانية';
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -38,6 +40,93 @@
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     });
+  }
+  function norm(s) {
+    return String(s == null ? '' : s)
+      .replace(/[\u064B-\u0652\u0670\u0640\u06D6-\u06ED]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/[ىئ]/g, 'ي')
+      .replace(/ؤ/g, 'و')
+      .replace(/ة/g, 'ه')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  function catOf(a) { return String(a.category || '').trim() || CAT_OTHER; }
+  function orderedCats(apps) {
+    var seen = {}, out = [];
+    apps.forEach(function (a) { var c = catOf(a); if (!seen[c]) { seen[c] = 1; out.push(c); } });
+    out.sort(function (x, y) {
+      var ix = CAT_ORDER.indexOf(x), iy = CAT_ORDER.indexOf(y);
+      if (ix < 0) ix = CAT_ORDER.length + 1;
+      if (iy < 0) iy = CAT_ORDER.length + 1;
+      if (ix !== iy) return ix - iy;
+      return out.indexOf(x) - out.indexOf(y);
+    });
+    return out;
+  }
+  function renderCatalog(apps) {
+    var list = document.getElementById('appsGrid');
+    if (!list) return;
+    var search = document.getElementById('appSearch');
+    var chips = document.getElementById('catChips');
+    var empty = document.getElementById('appsEmpty');
+    var reset = document.getElementById('emptyReset');
+    var cats = orderedCats(apps);
+    var active = 'all', q = '';
+    var rows = apps.map(function (a) {
+      return { app: a, cat: catOf(a), hay: norm([a.name, a.tag, a.short, a.long, (a.features || []).join(' ')].join(' ')) };
+    });
+    if (chips) {
+      chips.innerHTML = '<button class="chip on" type="button" data-cat="all" aria-pressed="true">الكل</button>' +
+        cats.map(function (c) { return '<button class="chip" type="button" data-cat="' + esc(c) + '" aria-pressed="false">' + esc(c) + '</button>'; }).join('');
+      chips.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('.chip') : null;
+        if (!b) return;
+        active = b.getAttribute('data-cat');
+        Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function (c) {
+          var on = c === b;
+          c.classList.toggle('on', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        draw();
+      });
+    }
+    function draw() {
+      var words = q ? q.split(' ') : [];
+      var shown = rows.filter(function (r) {
+        if (active !== 'all' && r.cat !== active) return false;
+        if (!words.length) return true;
+        return words.every(function (w) { return r.hay.indexOf(w) !== -1; });
+      });
+      var groups = active === 'all' ? cats : [active];
+      var html = '';
+      groups.forEach(function (c, gi) {
+        var items = shown.filter(function (r) { return r.cat === c; });
+        if (!items.length) return;
+        var hid = 'cat-h-' + gi;
+        html += '<section class="cat-sec"><h3 class="cat-head" id="' + hid + '">' + esc(c) + '</h3>' +
+          '<div class="grid">' + items.map(function (r) { return cardHTML(r.app); }).join('') + '</div></section>';
+      });
+      list.innerHTML = html;
+      list.hidden = !html;
+      if (empty) empty.hidden = !!html;
+    }
+    if (search) {
+      search.addEventListener('input', function () { q = norm(search.value); draw(); });
+    }
+    if (reset) reset.addEventListener('click', function () {
+      if (search) search.value = '';
+      q = ''; active = 'all';
+      if (chips) Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function (c) {
+        var on = c.getAttribute('data-cat') === 'all';
+        c.classList.toggle('on', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      draw();
+    });
+    draw();
   }
   function boot() {
     var grid = document.getElementById('appsGrid');
@@ -86,7 +175,7 @@
           document.getElementById('support').hidden = false;
           document.getElementById('supportNav').hidden = false;
         }
-        grid.innerHTML = apps.map(cardHTML).join('');
+        renderCatalog(apps);
         if (location.hash === '#support' && !document.getElementById('support').hidden) document.getElementById('support').scrollIntoView();
         return;
       }
