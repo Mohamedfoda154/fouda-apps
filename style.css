@@ -80,3 +80,9 @@ input:focus,textarea:focus,select:focus{outline:1px solid var(--gold);border-col
 .wallet{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-block:12px}
 .wallet bdi{font-size:21px;font-weight:800;letter-spacing:.07em;color:var(--gold2);user-select:text}
 .support-card .support-note,#walletStatus{font-size:13px;color:var(--muted);margin:0}
+#support .support-card{margin:0 0 24px;padding:clamp(16px,4vw,26px);background:linear-gradient(135deg,#193f31,#0b3026);border:1px solid var(--gold);box-shadow:0 10px 26px #001a1444}
+#support .support-label{display:inline-block;margin:0 0 4px;color:var(--gold2);font-size:13px;font-weight:800}
+#support h2{margin:0 0 5px;font-size:clamp(21px,5vw,26px);line-height:1.45}
+#support .wallet{justify-content:space-between;background:#05271e;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+#support .wallet bdi{font-size:clamp(21px,6.1vw,29px);letter-spacing:.04em}
+#support .support-whatsapp{margin:0 0 8px}

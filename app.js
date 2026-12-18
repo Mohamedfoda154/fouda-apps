@@ -58,6 +58,7 @@
         if (support && /^01[0-9]{9}$/.test(support.number)) {
           var display = document.getElementById('supportNumber');
           display.textContent = support.number;
+          document.getElementById('supportWhatsApp').href = 'https://wa.me/20' + support.number.slice(1);
           var contactNum = document.createElement('bdi');
           contactNum.dir = 'ltr';
           contactNum.textContent = support.number;
