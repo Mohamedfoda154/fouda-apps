@@ -28,7 +28,8 @@
     var btn = soon(a)
       ? '<span class="dl soon">قريبًا</span>'
       : '<span class="dl' + (ready(a) ? '' : ' off') + '">' + (ready(a) ? 'تحميل التطبيق' : 'صفحة التطبيق') + '</span>';
-    var inner = '<div class="card-head"><span class="ico-wrap">' + iconHTML(a) + '</span><div><h3>' + esc(a.name) + '</h3><span class="tag">' + esc(a.tag) + '</span></div></div>' +
+    var ver = a.version ? '<span class="ver">' + esc(a.version) + '</span>' : '';
+    var inner = '<div class="card-head"><span class="ico-wrap">' + iconHTML(a) + '</span><div><h3>' + esc(a.name) + '</h3><span class="tag">' + esc(a.tag) + '</span>' + ver + '</div></div>' +
       '<p>' + esc(a.short) + '</p>' + btn;
     return soon(a) ? '<div class="card">' + inner + '</div>' : '<a class="card" href="' + dlHref(a) + '"' + (ready(a) ? ' download' : '') + '>' + inner + '</a>';
   }
@@ -256,7 +257,7 @@
         document.title = a.name + ' — ' + (site.title || '');
         var feats = (a.features || []).map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('');
         detail.innerHTML =
-          '<section class="apphero"><span class="ico-wrap">' + iconHTML(a) + '</span><h1>' + esc(a.name) + '</h1><span class="tag">' + esc(a.tag) + '</span></section>' +
+          '<section class="apphero"><span class="ico-wrap">' + iconHTML(a) + '</span><h1>' + esc(a.name) + '</h1><span class="tag">' + esc(a.tag) + '</span>' + (a.version ? '<span class="ver">الإصدار ' + esc(a.version) + '</span>' : '') + '</section>' +
           '<p>' + esc(a.long || a.short) + '</p>' +
           (feats ? '<ul class="feats">' + feats + '</ul>' : '') +
           (soon(a)
