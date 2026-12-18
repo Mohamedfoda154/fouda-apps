@@ -128,6 +128,73 @@
     });
     draw();
   }
+  function waLink(number) { return 'https://wa.me/20' + String(number).slice(1); }
+  function setupIdea(site) {
+    var sec = document.getElementById('idea');
+    if (!sec) return;
+    var num = String((site.support && site.support.number) || '').trim();
+    if (!/^01[0-9]{9}$/.test(num)) return;
+    var idea = site.idea || {};
+    var nameEl = document.getElementById('ideaName');
+    var whatEl = document.getElementById('ideaWhat');
+    var whoEl = document.getElementById('ideaWho');
+    var send = document.getElementById('ideaSend');
+    var copy = document.getElementById('ideaCopy');
+    var note = document.getElementById('ideaNote');
+    var status = document.getElementById('ideaStatus');
+    document.getElementById('ideaTitle').textContent = idea.title || '';
+    document.getElementById('ideaBody').textContent = idea.body || '';
+    if (note) note.textContent = idea.note || '';
+    function message() {
+      var lines = ['فكرة تطبيق من موقع محمد فودة'];
+      var n = nameEl.value.trim(), w = whatEl.value.trim(), t = whoEl.value.trim();
+      if (n) lines.push('الاسم: ' + n);
+      lines.push('التطبيق يعمل إيه: ' + (w || '—'));
+      if (t) lines.push('لمين: ' + t);
+      return lines.join('\n');
+    }
+    function refresh() {
+      var ok = whatEl.value.trim().length > 0;
+      send.href = waLink(num) + '?text=' + encodeURIComponent(message());
+      send.setAttribute('aria-disabled', ok ? 'false' : 'true');
+      send.classList.toggle('off', !ok);
+      return ok;
+    }
+    [nameEl, whatEl, whoEl].forEach(function (el) {
+      el.addEventListener('input', function () { status.textContent = ''; refresh(); });
+    });
+    send.addEventListener('click', function (e) {
+      if (!refresh()) {
+        e.preventDefault();
+        status.textContent = 'اكتب الأول التطبيق يعمل إيه، وبعدها ابعت.';
+        whatEl.focus();
+      }
+    });
+    copy.addEventListener('click', function () {
+      var text = message();
+      function fallback() {
+        var box = document.createElement('textarea');
+        box.className = 'idea-copybox';
+        box.value = text;
+        box.setAttribute('readonly', '');
+        sec.insertBefore(box, status);
+        box.select();
+        var done = false;
+        try { done = document.execCommand('copy'); } catch (_) { done = false; }
+        status.textContent = done ? 'اتنسخ الكلام.' : 'الكلام متحدد تحت، انسخه من قائمة الموبايل.';
+        if (done) setTimeout(function () { if (box.parentNode) box.parentNode.removeChild(box); }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          status.textContent = 'اتنسخ الكلام. ابعته على واتساب أو بأي طريقة.';
+        }).catch(fallback);
+      } else fallback();
+    });
+    refresh();
+    sec.hidden = false;
+    var nav = document.getElementById('ideaNav');
+    if (nav) nav.hidden = false;
+  }
   function boot() {
     var grid = document.getElementById('appsGrid');
     var detail = document.getElementById('appContent');
@@ -175,6 +242,7 @@
           document.getElementById('support').hidden = false;
           document.getElementById('supportNav').hidden = false;
         }
+        setupIdea(site);
         renderCatalog(apps);
         if (location.hash === '#support' && !document.getElementById('support').hidden) document.getElementById('support').scrollIntoView();
         return;
