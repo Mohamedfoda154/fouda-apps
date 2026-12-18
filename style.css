@@ -17,6 +17,7 @@ nav a:hover{color:var(--gold2)}
 h2.sec{font-size:18px;margin:26px 0 14px;font-weight:800;display:flex;align-items:center;gap:10px}
 h2.sec::after{content:"";flex:1;height:1px;background:var(--line)}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
+.card,.card *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;tap-highlight-color:transparent}
 .card{display:block;background:linear-gradient(170deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px}
 .card-head{display:flex;gap:12px;align-items:flex-start}
 .ico-wrap{display:inline-flex}

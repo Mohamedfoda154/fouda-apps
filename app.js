@@ -277,5 +277,12 @@
       if (target) fail(target, e);
     });
   }
+  document.addEventListener('contextmenu', function (e) {
+    var t = e.target;
+    while (t && t !== document) {
+      if (t.classList && t.classList.contains('card')) { e.preventDefault(); return; }
+      t = t.parentNode;
+    }
+  }, false);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
