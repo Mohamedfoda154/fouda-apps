@@ -7,6 +7,7 @@
     ai: '<path d="M12 3.5l1.6 4.2 4.2 1.6-4.2 1.6L12 15.1l-1.6-4.2L6.2 9.3l4.2-1.6L12 3.5z"/><path d="M17.8 15.2l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9.9-2.3z" stroke-width="1.1"/>',
     music: '<circle cx="7.5" cy="17.5" r="2.8"/><circle cx="18" cy="15.5" r="2.5"/><path d="M10.3 17.5V6.2l10.2-2v11.3"/><path d="M10.3 9.6l10.2-2" stroke-width="1.1"/>',
     settings: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3.2v2.2M12 18.6v2.2M4.8 12H2.6M21.4 12h-2.2M6.9 6.9L5.3 5.3M18.7 18.7l-1.6-1.6M17.1 6.9l1.6-1.6M5.3 18.7l1.6-1.6"/>',
+    cash: '<rect x="3" y="5.5" width="18" height="13" rx="2.6"/><path d="M3 9.8h18"/><path d="M16.2 14.2h2.2"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>'
   };
   var CAT_ORDER = ['تواصل', 'تصفح', 'أدوات', 'صلاة وأذكار', 'ذكاء اصطناعي', 'ترفيه'];
