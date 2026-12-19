@@ -249,6 +249,37 @@
       return fresh;
     } catch (e) { return ''; }
   }
+  function deviceLabel() {
+    try {
+      var ua = (navigator && navigator.userAgent) || '';
+      if (/iPhone/i.test(ua)) return 'آيفون';
+      if (/iPad/i.test(ua)) return 'آيباد';
+      if (!/Android/i.test(ua)) return 'كمبيوتر';
+      var m = ua.match(/Android[^;)]*;\s*([^;)]+)/i);
+      var model = m ? m[1] : '';
+      model = model.replace(/\s*Build\/.*$/i, '').replace(/\s*wv\b/i, '').trim();
+      if (!model || model.length < 3 || /^(K|wv|Mobile|Tablet)$/i.test(model)) return 'أندرويد';
+      var words = { samsung: 'سامسونج', realme: 'ريلمي', redmi: 'شاومي', poco: 'شاومي', xiaomi: 'شاومي', mi: 'شاومي', infinix: 'إنفينكس', tecno: 'تكنو', vivo: 'فيفو', oppo: 'أوبو', huawei: 'هواوي', honor: 'هونر', nokia: 'نوكيا', oneplus: 'ون بلس', google: 'جوجل', pixel: 'جوجل بيكسل', motorola: 'موتورولا', moto: 'موتورولا', sony: 'سوني', lenovo: 'لينوفو' };
+      var brand = '';
+      var w = model.match(/^([A-Za-z]+)\b\s*/);
+      if (w) {
+        var key = w[1].toLowerCase();
+        if (words[key]) { brand = words[key]; model = model.slice(w[0].length).trim(); }
+      }
+      if (!brand) {
+        var up = model.toUpperCase();
+        if (/^SM-/.test(up) || /^GT-/.test(up)) brand = 'سامسونج';
+        else if (/^RMX/.test(up)) brand = 'ريلمي';
+        else if (/^M2\d{3}/.test(up) || /^2\d{6,}/.test(up)) brand = 'شاومي';
+        else if (/^CPH/.test(up)) brand = 'أوبو';
+        else if (/^V\d{4}/.test(up)) brand = 'فيفو';
+        else if (/^X\d{3,}/.test(up) && /Infinix/i.test(ua)) brand = 'إنفينكس';
+        else if (/^(ANE|JNY|MAR|ELE|VOG|LIO|ELS)-/.test(up)) brand = 'هواوي';
+      }
+      var label = brand ? (model ? brand + ' ' + model : brand) : model;
+      return label.slice(0, 40);
+    } catch (e) { return ''; }
+  }
   function dayStamp(d) {
     var m = d.getMonth() + 1, day = d.getDate();
     return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
@@ -267,7 +298,7 @@
       var key = did + '_' + day;
       var page = visitPageId();
       return geoCountry().then(function (c) {
-        var body = { p: page, t: now, d: did };
+        var body = { p: page, t: now, d: did, dv: deviceLabel() };
         if (c) body.c = c;
         return fetch(VISITS_DB + '/visits/' + key + '.json', {
           method: 'PUT',
@@ -331,7 +362,7 @@
         var rows = [];
         if (data) Object.keys(data).forEach(function (k) {
           var v = data[k] || {};
-          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || ''), c: v.c ? String(v.c) : '' });
+          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || ''), c: v.c ? String(v.c) : '', dv: v.dv ? String(v.dv) : '' });
         });
         rows.sort(function (a, b) { return b.t - a.t; });
         var startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0);
@@ -342,7 +373,8 @@
         list.innerHTML = rows.map(function (r) {
           return '<div class="admin-row"><span class="admin-time">' + esc(cairoTime(r.t)) + '</span>' +
             '<span class="admin-where"><span class="admin-page">' + esc(r.p || '—') + '</span>' +
-            (r.c ? '<span class="admin-country">' + esc(countryName(r.c)) + '</span>' : '') + '</span></div>';
+            (r.c ? '<span class="admin-country">' + esc(countryName(r.c)) + '</span>' : '') +
+            (r.dv ? '<span class="admin-country">' + esc(r.dv) + '</span>' : '') + '</span></div>';
         }).join('');
       }).catch(function () {
         list.innerHTML = '<p class="admin-empty">مقدرتش أقرا الزيارات دلوقتي. جرّب تحديث.</p>';
