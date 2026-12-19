@@ -209,19 +209,37 @@
     var id = new URLSearchParams(location.search).get('id');
     return id ? page + '?id=' + id : page;
   }
+  function geoCountry() {
+    if (!window.fetch || !window.AbortController) return Promise.resolve('');
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, 1200);
+    return fetch('https://ipwho.is/', { signal: ctrl.signal }).then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) return '';
+      return r.json();
+    }).then(function (d) {
+      var c = d && d.country_code ? String(d.country_code).toUpperCase() : '';
+      return /^[A-Z]{2}$/.test(c) ? c : '';
+    }).catch(function () { clearTimeout(timer); return ''; });
+  }
   function trackVisit() {
     try {
       var last = Number(localStorage.getItem('fouda-visit-ts') || 0);
       var now = Date.now();
-      if (last && now - last < VISIT_GAP_MS) return;
+      if (last && now - last < VISIT_GAP_MS) return Promise.resolve();
       localStorage.setItem('fouda-visit-ts', String(now));
       var key = now.toString(36) + Math.random().toString(36).slice(2, 7);
-      return fetch(VISITS_DB + '/visits/' + key + '.json', {
-        method: 'PUT',
-        body: JSON.stringify({ p: visitPageId(), t: now }),
-        keepalive: true
+      var page = visitPageId();
+      return geoCountry().then(function (c) {
+        var body = { p: page, t: now };
+        if (c) body.c = c;
+        return fetch(VISITS_DB + '/visits/' + key + '.json', {
+          method: 'PUT',
+          body: JSON.stringify(body),
+          keepalive: true
+        });
       }).catch(function () {});
-    } catch (_) {}
+    } catch (_) { return Promise.resolve(); }
   }
   function showVisits() {
     var el = document.getElementById('visitsCount');
@@ -249,6 +267,15 @@
       return new Date(ts).toLocaleString('ar-EG', { timeZone: 'Africa/Cairo', dateStyle: 'medium', timeStyle: 'short' });
     } catch (e) { return new Date(ts).toISOString(); }
   }
+  function countryName(code) {
+    try {
+      if (window.Intl && Intl.DisplayNames) {
+        var n = new Intl.DisplayNames(['ar'], { type: 'region' }).of(code);
+        if (n && n !== code) return n;
+      }
+    } catch (e) {}
+    return code;
+  }
   function renderAdmin(main) {
     var wrap = document.createElement('section');
     wrap.id = 'adminVisits';
@@ -268,7 +295,7 @@
         var rows = [];
         if (data) Object.keys(data).forEach(function (k) {
           var v = data[k] || {};
-          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || '') });
+          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || ''), c: v.c ? String(v.c) : '' });
         });
         rows.sort(function (a, b) { return b.t - a.t; });
         var startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0);
@@ -278,7 +305,8 @@
         if (!rows.length) { list.innerHTML = '<p class="admin-empty">مفيش زيارات لسه.</p>'; return; }
         list.innerHTML = rows.map(function (r) {
           return '<div class="admin-row"><span class="admin-time">' + esc(cairoTime(r.t)) + '</span>' +
-            '<span class="admin-page">' + esc(r.p || '—') + '</span></div>';
+            '<span class="admin-where"><span class="admin-page">' + esc(r.p || '—') + '</span>' +
+            (r.c ? '<span class="admin-country">' + esc(countryName(r.c)) + '</span>' : '') + '</span></div>';
         }).join('');
       }).catch(function () {
         list.innerHTML = '<p class="admin-empty">مقدرتش أقرا الزيارات دلوقتي. جرّب تحديث.</p>';
