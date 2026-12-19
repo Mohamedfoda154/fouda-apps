@@ -211,7 +211,6 @@
     if (nav) nav.hidden = false;
   }
   var VISITS_DB = 'https://fouda-chat-default-rtdb.europe-west1.firebasedatabase.app';
-  var VISIT_GAP_MS = 30 * 60 * 1000;
   function visitPageId() {
     var page = location.pathname.split('/').pop() || 'index.html';
     var id = new URLSearchParams(location.search).get('id');
@@ -239,17 +238,36 @@
     } catch (e) {}
     return false;
   }
+  function deviceId() {
+    try {
+      var id = localStorage.getItem('fouda-device-id');
+      if (id && /^[A-Za-z0-9-]{8,64}$/.test(id)) return id;
+      var fresh = (window.crypto && crypto.randomUUID)
+        ? crypto.randomUUID()
+        : (Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10));
+      localStorage.setItem('fouda-device-id', fresh);
+      return fresh;
+    } catch (e) { return ''; }
+  }
+  function dayStamp(d) {
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
+  }
   function trackVisit() {
     try {
       if (isCheckVisit()) return Promise.resolve();
-      var last = Number(localStorage.getItem('fouda-visit-ts') || 0);
+      var did = deviceId();
+      if (!did) return Promise.resolve();
       var now = Date.now();
-      if (last && now - last < VISIT_GAP_MS) return Promise.resolve();
-      localStorage.setItem('fouda-visit-ts', String(now));
-      var key = now.toString(36) + Math.random().toString(36).slice(2, 7);
+      var day = dayStamp(new Date(now));
+      try {
+        if (localStorage.getItem('fouda-visit-day') === day) return Promise.resolve();
+        localStorage.setItem('fouda-visit-day', day);
+      } catch (e) { return Promise.resolve(); }
+      var key = did + '_' + day;
       var page = visitPageId();
       return geoCountry().then(function (c) {
-        var body = { p: page, t: now };
+        var body = { p: page, t: now, d: did };
         if (c) body.c = c;
         return fetch(VISITS_DB + '/visits/' + key + '.json', {
           method: 'PUT',
@@ -267,7 +285,7 @@
       return r.json();
     }).then(function (data) {
       var n = data ? Object.keys(data).length : 0;
-      el.textContent = 'الزيارات: ' + n.toLocaleString('ar-EG');
+      el.textContent = n.toLocaleString('ar-EG') + ' زيارة';
       el.hidden = false;
     }).catch(function () {});
   }
