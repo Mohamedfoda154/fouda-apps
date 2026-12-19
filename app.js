@@ -258,8 +258,13 @@
         var id = new URLSearchParams(location.search).get('id');
         var a = null;
         for (var i = 0; i < apps.length; i++) if (apps[i].id === id) a = apps[i];
-        if (!a && apps.length) a = apps[0];
-        if (!a) { fail(detail, 'مفيش تطبيقات في الملف'); return; }
+        if (!a) {
+          document.title = 'التطبيق مش موجود — ' + (site.title || '');
+          detail.innerHTML = '<section class="apphero"><h1>التطبيق مش موجود</h1></section>' +
+            '<p>يمكن اللينك قديم أو التطبيق اتشال من الموقع. ارجع لقائمة التطبيقات وشوف الموجود.</p>' +
+            '<a class="back" href="index.html">رجوع للتطبيقات</a>';
+          return;
+        }
         document.title = a.name + ' — ' + (site.title || '');
         var feats = (a.features || []).map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('');
         detail.innerHTML =
