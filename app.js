@@ -235,6 +235,58 @@
       el.hidden = false;
     }).catch(function () {});
   }
+  var ADMIN_KEY_HASH = '9c97f632619e1c01b8f65b6d6595d2dfbd01026f96d35415828914afc8fe3704';
+  function sha256Hex(text) {
+    if (!(window.crypto && crypto.subtle)) return Promise.resolve('');
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return ('0' + b.toString(16)).slice(-2);
+      }).join('');
+    }).catch(function () { return ''; });
+  }
+  function cairoTime(ts) {
+    try {
+      return new Date(ts).toLocaleString('ar-EG', { timeZone: 'Africa/Cairo', dateStyle: 'medium', timeStyle: 'short' });
+    } catch (e) { return new Date(ts).toISOString(); }
+  }
+  function renderAdmin(main) {
+    var wrap = document.createElement('section');
+    wrap.id = 'adminVisits';
+    wrap.className = 'admin-visits';
+    wrap.innerHTML = '<h2 class="sec">الزيارات</h2>' +
+      '<div class="admin-totals"><span>النهارده: <b id="adminToday">—</b></span><span>الإجمالي: <b id="adminTotal">—</b></span>' +
+      '<button class="btn ghost admin-refresh" id="adminRefresh" type="button">تحديث</button></div>' +
+      '<div id="adminList" class="admin-list"></div>';
+    main.insertBefore(wrap, main.firstChild);
+    function load() {
+      var list = document.getElementById('adminList');
+      list.textContent = 'بيحمّل…';
+      fetch(VISITS_DB + '/visits.json').then(function (r) {
+        if (!r.ok) throw new Error('read failed');
+        return r.json();
+      }).then(function (data) {
+        var rows = [];
+        if (data) Object.keys(data).forEach(function (k) {
+          var v = data[k] || {};
+          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || '') });
+        });
+        rows.sort(function (a, b) { return b.t - a.t; });
+        var startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0);
+        var today = rows.filter(function (r) { return r.t >= startOfDay.getTime(); }).length;
+        document.getElementById('adminToday').textContent = today.toLocaleString('ar-EG');
+        document.getElementById('adminTotal').textContent = rows.length.toLocaleString('ar-EG');
+        if (!rows.length) { list.innerHTML = '<p class="admin-empty">مفيش زيارات لسه.</p>'; return; }
+        list.innerHTML = rows.map(function (r) {
+          return '<div class="admin-row"><span class="admin-time">' + esc(cairoTime(r.t)) + '</span>' +
+            '<span class="admin-page">' + esc(r.p || '—') + '</span></div>';
+        }).join('');
+      }).catch(function () {
+        list.innerHTML = '<p class="admin-empty">مقدرتش أقرا الزيارات دلوقتي. جرّب تحديث.</p>';
+      });
+    }
+    document.getElementById('adminRefresh').addEventListener('click', load);
+    load();
+  }
   function mountVisits() {
     var f = document.getElementById('footerText');
     if (!f || document.getElementById('visitsCount')) return;
@@ -335,5 +387,16 @@
       t = t.parentNode;
     }
   }, false);
+  function maybeAdmin() {
+    var key = new URLSearchParams(location.search).get('admin');
+    if (!key) return;
+    sha256Hex(key).then(function (h) {
+      if (h !== ADMIN_KEY_HASH) return;
+      var main = document.querySelector('main.wrap');
+      if (!main) return;
+      renderAdmin(main);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', maybeAdmin); else maybeAdmin();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
