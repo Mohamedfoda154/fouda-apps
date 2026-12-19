@@ -216,7 +216,7 @@
       if (last && now - last < VISIT_GAP_MS) return;
       localStorage.setItem('fouda-visit-ts', String(now));
       var key = now.toString(36) + Math.random().toString(36).slice(2, 7);
-      fetch(VISITS_DB + '/visits/' + key + '.json', {
+      return fetch(VISITS_DB + '/visits/' + key + '.json', {
         method: 'PUT',
         body: JSON.stringify({ p: visitPageId(), t: now }),
         keepalive: true
@@ -243,8 +243,7 @@
     el.hidden = true;
     el.style.cssText = 'display:block;margin-top:6px;color:#8FA79A;font-size:11.5px';
     f.appendChild(el);
-    trackVisit();
-    showVisits();
+    Promise.resolve(trackVisit()).then(showVisits, showVisits);
   }
   function boot() {
     var grid = document.getElementById('appsGrid');
