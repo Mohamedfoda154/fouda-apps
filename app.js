@@ -299,6 +299,8 @@
       var page = visitPageId();
       return geoCountry().then(function (c) {
         var body = { p: page, t: now, d: did, dv: deviceLabel() };
+        if (ownerFlag()) body.me = true;
+        if (selfFlag()) body.s = true;
         if (c) body.c = c;
         return fetch(VISITS_DB + '/visits/' + key + '.json', {
           method: 'PUT',
@@ -321,6 +323,8 @@
     }).catch(function () {});
   }
   var ADMIN_KEY_HASH = '9c97f632619e1c01b8f65b6d6595d2dfbd01026f96d35415828914afc8fe3704';
+  var ME_KEY_HASH = '17699b92fa78fe1e781438027d3f998c04538aa5ac33a065b047ee50a668c193';
+  var US_KEY_HASH = '2a4cea023bbd9885122e2fc10fed423fe772d7701c47ecf4d4b32f2771a6fd1b';
   function sha256Hex(text) {
     if (!(window.crypto && crypto.subtle)) return Promise.resolve('');
     return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function (buf) {
@@ -343,6 +347,11 @@
     } catch (e) {}
     return code;
   }
+  function visitLabel(r) {
+    if (r.me) return 'أنا';
+    if (r.sf) return 'أنت';
+    return r.dv || '';
+  }
   function renderAdmin(main) {
     var wrap = document.createElement('section');
     wrap.id = 'adminVisits';
@@ -362,7 +371,7 @@
         var rows = [];
         if (data) Object.keys(data).forEach(function (k) {
           var v = data[k] || {};
-          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || ''), c: v.c ? String(v.c) : '', dv: v.dv ? String(v.dv) : '' });
+          if (typeof v.t === 'number') rows.push({ t: v.t, p: String(v.p || ''), c: v.c ? String(v.c) : '', dv: v.dv ? String(v.dv) : '', me: !!v.me, sf: !!v.s || !!v.chk });
         });
         rows.sort(function (a, b) { return b.t - a.t; });
         var startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0);
@@ -374,7 +383,7 @@
           return '<div class="admin-row"><span class="admin-time">' + esc(cairoTime(r.t)) + '</span>' +
             '<span class="admin-where"><span class="admin-page">' + esc(r.p || '—') + '</span>' +
             (r.c ? '<span class="admin-country">' + esc(countryName(r.c)) + '</span>' : '') +
-            (r.dv ? '<span class="admin-country">' + esc(r.dv) + '</span>' : '') + '</span></div>';
+            (visitLabel(r) ? '<span class="admin-country">' + esc(visitLabel(r)) + '</span>' : '') + '</span></div>';
         }).join('');
       }).catch(function () {
         list.innerHTML = '<p class="admin-empty">مقدرتش أقرا الزيارات دلوقتي. جرّب تحديث.</p>';
@@ -382,6 +391,52 @@
     }
     document.getElementById('adminRefresh').addEventListener('click', load);
     load();
+  }
+  function ownerFlag() {
+    try { return localStorage.getItem('fouda-owner') === '1'; } catch (e) { return false; }
+  }
+  function selfFlag() {
+    try { return localStorage.getItem('fouda-self') === '1'; } catch (e) { return false; }
+  }
+  function claimFromUrl() {
+    var q;
+    try { q = new URLSearchParams(location.search || ''); } catch (e) { return Promise.resolve(''); }
+    var me = q.get('me'), us = q.get('us');
+    if (!me && !us) return Promise.resolve('');
+    return sha256Hex(me || us).then(function (h) {
+      if (!h) return '';
+      if (me && h === ME_KEY_HASH) {
+        try { localStorage.setItem('fouda-owner', '1'); } catch (e) {}
+        return 'الجهاز ده متسجل باسم «أنا»';
+      }
+      if (us && h === US_KEY_HASH) {
+        try { localStorage.setItem('fouda-self', '1'); } catch (e) {}
+        return 'الجهاز ده متسجل كجهاز الموقع';
+      }
+      return '';
+    }).catch(function () { return ''; });
+  }
+  function markTodayRecord() {
+    try {
+      var did = deviceId();
+      if (!did) return Promise.resolve();
+      var day = dayStamp(new Date());
+      if (localStorage.getItem('fouda-visit-day') !== day) return Promise.resolve();
+      var body = { p: visitPageId(), t: Date.now(), d: did, dv: deviceLabel() };
+      if (ownerFlag()) body.me = true;
+      if (selfFlag()) body.s = true;
+      return fetch(VISITS_DB + '/visits/' + did + '_' + day + '.json', {
+        method: 'PUT', body: JSON.stringify(body), keepalive: true
+      }).catch(function () {});
+    } catch (e) { return Promise.resolve(); }
+  }
+  function showClaimNote(msg) {
+    var f = document.getElementById('footerText');
+    if (!f || !msg) return;
+    var el = document.createElement('span');
+    el.style.cssText = 'display:block;margin-top:6px;color:#C9A227;font-size:11.5px';
+    el.textContent = msg;
+    f.appendChild(el);
   }
   function mountVisits() {
     var f = document.getElementById('footerText');
@@ -399,7 +454,10 @@
     getData().then(function (data) {
       var site = data.site || {}, apps = data.apps || [];
       if (document.getElementById('footerText')) document.getElementById('footerText').textContent = site.footer || '';
-      mountVisits();
+      claimFromUrl().then(function (claimMsg) {
+        if (claimMsg) { markTodayRecord(); showClaimNote(claimMsg); }
+        mountVisits();
+      }, function () { mountVisits(); });
       if (grid) {
         document.title = (site.title || '') + ' — ' + (site.subtitle || '');
         var ht = document.getElementById('heroTitle');
