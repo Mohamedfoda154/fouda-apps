@@ -17,6 +17,7 @@
     bank: '<path d="M4 8.4h16"/><path d="M5.6 8.4V19M9.9 8.4V19M14.1 8.4V19M18.4 8.4V19"/><path d="M3.2 19.4h17.6"/><path d="M12 3.6l8.2 4.4H3.8L12 3.6z"/>',
     english: '<path d="M3.6 6.5h6.2v11H3.6z"/><path d="M13.9 6.5h6.5v11h-6.5z"/><path d="M4.9 9.4h3.6M4.9 12h3.6M4.9 14.6h2.4"/><path d="M15.6 9.6l2.6 4.4M18.2 9.6l-2.6 4.4" stroke-width="1.3"/>',
     sci: '<rect x="4.5" y="2.8" width="15" height="18.4" rx="2.6"/><path d="M7.6 6.6h8.8"/><path d="M7.8 11.2h3.2M7.8 14.4h3.2M7.8 17.4h3.2"/><path d="M13.4 13.2c1.6-2.4 2.2.6 3.4-1.6M13.4 17.4l2.6-2.6M16 17.4l-2.6-2.6" stroke-width="1.2"/>',
+    french: '<path d="M4.5 5.6c2.6-1.2 5.2-1.2 7.5.5 2.3-1.7 4.9-1.7 7.5-.5v12.4c-2.6-1.2-5.2-1.2-7.5.5-2.3-1.7-4.9-1.7-7.5-.5z"/><path d="M12 6.1v12.4"/><path d="M6.8 9.2h2.4M6.8 12h2.4M14.8 9.2h2.4M14.8 12h2.4" stroke-width="1.1"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>'
   };
   var CAT_ORDER = ['تعليم', 'تواصل', 'تصفح', 'أدوات', 'صلاة وأذكار', 'ذكاء اصطناعي', 'ترفيه'];
