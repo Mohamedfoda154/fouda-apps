@@ -203,6 +203,7 @@
     if (nav) nav.hidden = false;
   }
   var VISITS_DB = 'https://fouda-chat-default-rtdb.europe-west1.firebasedatabase.app';
+  var VISIT_GAP_MS = 30 * 60 * 1000;
   function visitPageId() {
     var page = location.pathname.split('/').pop() || 'index.html';
     var id = new URLSearchParams(location.search).get('id');
@@ -210,16 +211,17 @@
   }
   function trackVisit() {
     try {
-      var key = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
-      var ref = '';
-      try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (_) { ref = ''; }
+      var last = Number(localStorage.getItem('fouda-visit-ts') || 0);
+      var now = Date.now();
+      if (last && now - last < VISIT_GAP_MS) return;
+      localStorage.setItem('fouda-visit-ts', String(now));
+      var key = now.toString(36) + Math.random().toString(36).slice(2, 7);
       fetch(VISITS_DB + '/visits/' + key + '.json', {
         method: 'PUT',
-        body: JSON.stringify({ p: visitPageId(), t: Date.now(), r: ref }),
+        body: JSON.stringify({ p: visitPageId(), t: now }),
         keepalive: true
       }).catch(function () {});
     } catch (_) {}
-    showVisits();
   }
   function showVisits() {
     var el = document.getElementById('visitsCount');
@@ -228,8 +230,7 @@
       if (!r.ok) return null;
       return r.json();
     }).then(function (data) {
-      if (!data) return;
-      var n = Object.keys(data).length;
+      var n = data ? Object.keys(data).length : 0;
       el.textContent = 'الزيارات: ' + n.toLocaleString('ar-EG');
       el.hidden = false;
     }).catch(function () {});
@@ -243,6 +244,7 @@
     el.style.cssText = 'display:block;margin-top:6px;color:#8FA79A;font-size:11.5px';
     f.appendChild(el);
     trackVisit();
+    showVisits();
   }
   function boot() {
     var grid = document.getElementById('appsGrid');
