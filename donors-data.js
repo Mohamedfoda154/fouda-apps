@@ -1,0 +1,1 @@
+window.FOUDA_DONORS = [];

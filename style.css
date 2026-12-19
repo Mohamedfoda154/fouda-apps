@@ -143,3 +143,9 @@ input:focus,textarea:focus,select:focus{outline:1px solid var(--gold);border-col
 .admin-empty{padding:14px;color:var(--muted);font-size:13px;margin:0}
 .admin-where{display:flex;flex-direction:column;align-items:flex-start;gap:2px;max-width:60%}
 .admin-country{font-size:11.5px;color:var(--gold)}
+
+/* شكرًا */
+.donors-card{border-color:rgba(214,178,94,.35)}
+.donors-list{list-style:none;padding:0;margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:8px}
+.donors-list li{background:rgba(214,178,94,.10);border:1px solid var(--line);color:var(--gold2);border-radius:999px;padding:5px 14px;font-size:13.5px}
+.donors-note{margin:0;font-size:12.5px;color:var(--muted)}
