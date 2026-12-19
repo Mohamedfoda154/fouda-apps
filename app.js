@@ -202,12 +202,55 @@
     var nav = document.getElementById('ideaNav');
     if (nav) nav.hidden = false;
   }
+  var VISITS_DB = 'https://fouda-chat-default-rtdb.europe-west1.firebasedatabase.app';
+  function visitPageId() {
+    var page = location.pathname.split('/').pop() || 'index.html';
+    var id = new URLSearchParams(location.search).get('id');
+    return id ? page + '?id=' + id : page;
+  }
+  function trackVisit() {
+    try {
+      var key = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+      var ref = '';
+      try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (_) { ref = ''; }
+      fetch(VISITS_DB + '/visits/' + key + '.json', {
+        method: 'PUT',
+        body: JSON.stringify({ p: visitPageId(), t: Date.now(), r: ref }),
+        keepalive: true
+      }).catch(function () {});
+    } catch (_) {}
+    showVisits();
+  }
+  function showVisits() {
+    var el = document.getElementById('visitsCount');
+    if (!el) return;
+    fetch(VISITS_DB + '/visits.json?shallow=true').then(function (r) {
+      if (!r.ok) return null;
+      return r.json();
+    }).then(function (data) {
+      if (!data) return;
+      var n = Object.keys(data).length;
+      el.textContent = 'الزيارات: ' + n.toLocaleString('ar-EG');
+      el.hidden = false;
+    }).catch(function () {});
+  }
+  function mountVisits() {
+    var f = document.getElementById('footerText');
+    if (!f || document.getElementById('visitsCount')) return;
+    var el = document.createElement('span');
+    el.id = 'visitsCount';
+    el.hidden = true;
+    el.style.cssText = 'display:block;margin-top:6px;color:#8FA79A;font-size:11.5px';
+    f.appendChild(el);
+    trackVisit();
+  }
   function boot() {
     var grid = document.getElementById('appsGrid');
     var detail = document.getElementById('appContent');
     getData().then(function (data) {
       var site = data.site || {}, apps = data.apps || [];
       if (document.getElementById('footerText')) document.getElementById('footerText').textContent = site.footer || '';
+      mountVisits();
       if (grid) {
         document.title = (site.title || '') + ' — ' + (site.subtitle || '');
         var ht = document.getElementById('heroTitle');
