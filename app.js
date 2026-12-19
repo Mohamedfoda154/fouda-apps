@@ -12,6 +12,11 @@
 
     installments: '<path d="M7 3.5h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z"/><path d="M9 7.5h6"/><path d="M9.2 11.4h.01M12 11.4h.01M14.8 11.4h.01M9.2 14.6h.01M12 14.6h.01M14.8 14.6h.01" stroke-width="2"/><path d="M9 17.6h6"/>',
     grades: '<rect x="4" y="3.5" width="16" height="17" rx="2.6"/><path d="M8 8.5h8M8 12h4"/><path d="M9.2 16.6l1.9 1.9 3.7-3.9" stroke-width="1.7"/>',
+    exams: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.6"/><path d="M3.5 9.6h17M8 3.2v3.6M16 3.2v3.6"/><path d="M7.4 13h2M11 13h2M14.6 13h2M7.4 16.6h2M11 16.6h2"/>',
+    tables: '<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M3.5 9h17M3.5 14.8h17M9 3.5v17M15 3.5v17" stroke-width="1.1"/><path d="M6.2 6.4l1.2 1.2 2-2.2" stroke-width="1.4"/>',
+    bank: '<path d="M4 8.4h16"/><path d="M5.6 8.4V19M9.9 8.4V19M14.1 8.4V19M18.4 8.4V19"/><path d="M3.2 19.4h17.6"/><path d="M12 3.6l8.2 4.4H3.8L12 3.6z"/>',
+    english: '<path d="M3.6 6.5h6.2v11H3.6z"/><path d="M13.9 6.5h6.5v11h-6.5z"/><path d="M4.9 9.4h3.6M4.9 12h3.6M4.9 14.6h2.4"/><path d="M15.6 9.6l2.6 4.4M18.2 9.6l-2.6 4.4" stroke-width="1.3"/>',
+    sci: '<rect x="4.5" y="2.8" width="15" height="18.4" rx="2.6"/><path d="M7.6 6.6h8.8"/><path d="M7.8 11.2h3.2M7.8 14.4h3.2M7.8 17.4h3.2"/><path d="M13.4 13.2c1.6-2.4 2.2.6 3.4-1.6M13.4 17.4l2.6-2.6M16 17.4l-2.6-2.6" stroke-width="1.2"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>'
   };
   var CAT_ORDER = ['تعليم', 'تواصل', 'تصفح', 'أدوات', 'صلاة وأذكار', 'ذكاء اصطناعي', 'ترفيه'];
@@ -224,8 +229,18 @@
       return /^[A-Z]{2}$/.test(c) ? c : '';
     }).catch(function () { clearTimeout(timer); return ''; });
   }
+  function isCheckVisit() {
+    try {
+      if (/(^|[?&])check=1(&|$)/.test(location.search || '')) return true;
+      var dnt = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      if (dnt === '1' || dnt === 'yes') return true;
+      if (navigator.webdriver) return true;
+    } catch (e) {}
+    return false;
+  }
   function trackVisit() {
     try {
+      if (isCheckVisit()) return Promise.resolve();
       var last = Number(localStorage.getItem('fouda-visit-ts') || 0);
       var now = Date.now();
       if (last && now - last < VISIT_GAP_MS) return Promise.resolve();
