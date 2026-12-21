@@ -24,6 +24,7 @@
     japanese: '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="12" cy="12" r="3.2"/>',
     chinese: '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M8.6 8.3l.8 1.8 2 .2-1.5 1.4.4 2-1.7-1.1-1.7 1.1.4-2-1.5-1.4 2-.2z" stroke-width="1"/>',
     sci: '<rect x="4.5" y="2.8" width="15" height="18.4" rx="2.6"/><path d="M7.6 6.6h8.8"/><path d="M7.8 11.2h3.2M7.8 14.4h3.2M7.8 17.4h3.2"/><path d="M13.4 13.2c1.6-2.4 2.2.6 3.4-1.6M13.4 17.4l2.6-2.6M16 17.4l-2.6-2.6" stroke-width="1.2"/>',
+    share: '<path d="M4.6 11.7l14.8-6.5-5.6 14.2-2.7-5.9-6.5-1.8z"/><path d="M11.1 13.5l3.3-3.3" stroke-width="1.1"/>',
     french: '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M9.2 5v14M14.8 5v14"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>'
   };
