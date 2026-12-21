@@ -15,6 +15,20 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  try {
+    var m = location.search.match(/[?&]id=([^&#]+)/);
+    if (!m) return;
+    var slug = decodeURIComponent(m[1]).toLowerCase().replace(/[^a-z0-9_-]/g, '');
+    if (!slug) return;
+    var target = 'app-' + slug + '.html';
+    fetch(target, { method: 'HEAD' }).then(function (r) {
+      if (r && r.ok) location.replace(target + (location.hash || ''));
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
