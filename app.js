@@ -43,13 +43,13 @@
   function ready(a) { return !!(a.ready && a.file); }
   function soon(a) { return !!a.soon; }
   function fileHref(f) { return /^https?:\/\//.test(f) ? f : encodeURIComponent(f); }
-  function dlHref(a) { return ready(a) ? fileHref(a.file) : 'app.html?id=' + encodeURIComponent(a.id); }
+  function dlHref(a) { return ready(a) ? fileHref(a.file) : 'app-' + encodeURIComponent(a.id) + '.html'; }
   function cardHTML(a) {
     var ver = a.version ? '<span class="ver">' + esc(a.version) + '</span>' : '';
     var body = '<div class="card-head"><span class="ico-wrap">' + iconHTML(a) + '</span><div><h3>' + esc(a.name) + '</h3><span class="tag">' + esc(a.tag) + '</span>' + ver + '</div></div>' +
       '<p>' + esc(a.short) + '</p>';
     if (soon(a)) return '<div class="card">' + body + '<span class="dl soon">قريبًا</span></div>';
-    var page = 'app.html?id=' + encodeURIComponent(a.id);
+    var page = 'app-' + encodeURIComponent(a.id) + '.html';
     var btn = ready(a)
       ? '<a class="dl" download href="' + fileHref(a.file) + '">تحميل التطبيق</a>'
       : '<a class="dl off" href="' + page + '">صفحة التطبيق</a>';
@@ -257,29 +257,7 @@
       return fresh;
     } catch (e) { return ''; }
   }
-  function brandLabel(model) {
-    model = String(model == null ? '' : model).trim();
-    if (!model || model.length < 2) return '';
-    var words = { samsung: 'سامسونج', realme: 'ريلمي', redmi: 'شاومي', poco: 'شاومي', xiaomi: 'شاومي', mi: 'شاومي', infinix: 'إنفينكس', tecno: 'تكنو', vivo: 'فيفو', oppo: 'أوبو', huawei: 'هواوي', honor: 'هونر', nokia: 'نوكيا', oneplus: 'ون بلس', google: 'جوجل', pixel: 'جوجل بيكسل', motorola: 'موتورولا', moto: 'موتورولا', sony: 'سوني', lenovo: 'لينوفو' };
-    var brand = '';
-    var w = model.match(/^([A-Za-z]+)\b\s*/);
-    if (w) {
-      var key = w[1].toLowerCase();
-      if (words[key]) { brand = words[key]; model = model.slice(w[0].length).trim(); }
-    }
-    if (!brand) {
-      var up = model.toUpperCase();
-      if (/^SM-/.test(up) || /^GT-/.test(up)) brand = 'سامسونج';
-      else if (/^RMX/.test(up)) brand = 'ريلمي';
-      else if (/^M2\d{3}/.test(up) || /^2\d{6,}/.test(up)) brand = 'شاومي';
-      else if (/^CPH/.test(up)) brand = 'أوبو';
-      else if (/^V\d{4}/.test(up)) brand = 'فيفو';
-      else if (/^(ANE|JNY|MAR|ELE|VOG|LIO|ELS)-/.test(up)) brand = 'هواوي';
-    }
-    var label = brand ? (model ? brand + ' ' + model : brand) : model;
-    return label.slice(0, 40);
-  }
-  function deviceLabelFromUA() {
+  function deviceLabel() {
     try {
       var ua = (navigator && navigator.userAgent) || '';
       if (/iPhone/i.test(ua)) return 'آيفون';
@@ -289,29 +267,26 @@
       var model = m ? m[1] : '';
       model = model.replace(/\s*Build\/.*$/i, '').replace(/\s*wv\b/i, '').trim();
       if (!model || model.length < 3 || /^(K|wv|Mobile|Tablet)$/i.test(model)) return 'أندرويد';
-      return brandLabel(model) || 'أندرويد';
-    } catch (e) { return ''; }
-  }
-  function deviceLabel() {
-    var fallback = deviceLabelFromUA();
-    return new Promise(function (resolve) {
-      var done = false, timer = null;
-      function finish(v) {
-        if (done) return;
-        done = true;
-        if (timer) clearTimeout(timer);
-        resolve(v || fallback);
+      var words = { samsung: 'سامسونج', realme: 'ريلمي', redmi: 'شاومي', poco: 'شاومي', xiaomi: 'شاومي', mi: 'شاومي', infinix: 'إنفينكس', tecno: 'تكنو', vivo: 'فيفو', oppo: 'أوبو', huawei: 'هواوي', honor: 'هونر', nokia: 'نوكيا', oneplus: 'ون بلس', google: 'جوجل', pixel: 'جوجل بيكسل', motorola: 'موتورولا', moto: 'موتورولا', sony: 'سوني', lenovo: 'لينوفو' };
+      var brand = '';
+      var w = model.match(/^([A-Za-z]+)\b\s*/);
+      if (w) {
+        var key = w[1].toLowerCase();
+        if (words[key]) { brand = words[key]; model = model.slice(w[0].length).trim(); }
       }
-      try {
-        var uad = navigator && navigator.userAgentData;
-        if (!uad || typeof uad.getHighEntropyValues !== 'function') { finish(fallback); return; }
-        timer = setTimeout(function () { finish(fallback); }, 1200);
-        uad.getHighEntropyValues(['model']).then(function (v) {
-          var model = v && v.model ? String(v.model).trim() : '';
-          finish(model ? (brandLabel(model) || fallback) : fallback);
-        }).catch(function () { finish(fallback); });
-      } catch (e) { finish(fallback); }
-    });
+      if (!brand) {
+        var up = model.toUpperCase();
+        if (/^SM-/.test(up) || /^GT-/.test(up)) brand = 'سامسونج';
+        else if (/^RMX/.test(up)) brand = 'ريلمي';
+        else if (/^M2\d{3}/.test(up) || /^2\d{6,}/.test(up)) brand = 'شاومي';
+        else if (/^CPH/.test(up)) brand = 'أوبو';
+        else if (/^V\d{4}/.test(up)) brand = 'فيفو';
+        else if (/^X\d{3,}/.test(up) && /Infinix/i.test(ua)) brand = 'إنفينكس';
+        else if (/^(ANE|JNY|MAR|ELE|VOG|LIO|ELS)-/.test(up)) brand = 'هواوي';
+      }
+      var label = brand ? (model ? brand + ' ' + model : brand) : model;
+      return label.slice(0, 40);
+    } catch (e) { return ''; }
   }
   function dayStamp(d) {
     var m = d.getMonth() + 1, day = d.getDate();
@@ -330,10 +305,8 @@
       } catch (e) { return Promise.resolve(); }
       var key = did + '_' + day;
       var page = visitPageId();
-      return Promise.all([geoCountry(), deviceLabel()]).then(function (r) {
-        var c = r[0], dv = r[1];
-        var body = { p: page, t: now, d: did };
-        if (dv) body.dv = dv;
+      return geoCountry().then(function (c) {
+        var body = { p: page, t: now, d: did, dv: deviceLabel() };
         if (ownerFlag()) body.me = true;
         if (selfFlag()) body.s = true;
         if (c) body.c = c;
@@ -457,15 +430,12 @@
       if (!did) return Promise.resolve();
       var day = dayStamp(new Date());
       if (localStorage.getItem('fouda-visit-day') !== day) return Promise.resolve();
-      return deviceLabel().then(function (dv) {
-        var body = { p: visitPageId(), t: Date.now(), d: did };
-        if (dv) body.dv = dv;
-        if (ownerFlag()) body.me = true;
-        if (selfFlag()) body.s = true;
-        return fetch(VISITS_DB + '/visits/' + did + '_' + day + '.json', {
-          method: 'PUT', body: JSON.stringify(body), keepalive: true
-        }).catch(function () {});
-      });
+      var body = { p: visitPageId(), t: Date.now(), d: did, dv: deviceLabel() };
+      if (ownerFlag()) body.me = true;
+      if (selfFlag()) body.s = true;
+      return fetch(VISITS_DB + '/visits/' + did + '_' + day + '.json', {
+        method: 'PUT', body: JSON.stringify(body), keepalive: true
+      }).catch(function () {});
     } catch (e) { return Promise.resolve(); }
   }
   function showClaimNote(msg) {
