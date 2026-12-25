@@ -1,71 +1,89 @@
 {
-  "schema": 2,
-  "app": "مانهوا",
-  "updated": "2026-12-25",
-  "stories": [
+ "schema": 2,
+ "app": "مانهوا",
+ "updated": "2026-12-25",
+ "stories": [
+  {
+   "id": "saql",
+   "title": "صقل",
+   "tagline": "مانهوا صينية ملوّنة",
+   "seasons": [
     {
-      "id": "saql",
-      "title": "صقل",
-      "tagline": "مانهوا صينية ملوّنة",
-      "seasons": [
-        {
-          "id": "s1",
-          "title": "اليوم اللي مت",
-          "episodes": [
-            {
-              "id": "ep01",
-              "num": 1,
-              "title": "اليوم اللي مت",
-              "panels": 20,
-              "zip": "ep01.zip",
-              "size": 8104036
-            },
-            {
-              "id": "ep02",
-              "num": 2,
-              "title": "عيلة تشاو",
-              "panels": 20,
-              "zip": "ep02.zip",
-              "size": 8305234
-            },
-            {
-              "id": "ep03",
-              "num": 3,
-              "title": "تشاو هان",
-              "panels": 24,
-              "zip": "ep03.zip",
-              "size": 10082040
-            }
-          ]
-        }
-      ],
-      "cover": "covers/saql.jpg"
+     "id": "s1",
+     "title": "اليوم اللي مت",
+     "episodes": [
+      {
+       "id": "ep01",
+       "num": 1,
+       "title": "اليوم اللي مت",
+       "panels": 20,
+       "zip": "ep01.zip",
+       "size": 8104036
+      },
+      {
+       "id": "ep02",
+       "num": 2,
+       "title": "عيلة تشاو",
+       "panels": 20,
+       "zip": "ep02.zip",
+       "size": 8305234
+      },
+      {
+       "id": "ep03",
+       "num": 3,
+       "title": "تشاو هان",
+       "panels": 24,
+       "zip": "ep03.zip",
+       "size": 10082040
+      },
+      {
+       "id": "ep04",
+       "num": 4,
+       "title": "الحجر اللي مش بيتكسر",
+       "panels": 22,
+       "zip": "ep04.zip",
+       "size": 9090384,
+       "cover": "covers/ep04.jpg"
+      }
+     ]
     }
-  ],
-  "episodes": [
-    {
-      "id": "ep01",
-      "num": 1,
-      "title": "اليوم اللي مت",
-      "panels": 20,
-      "zip": "ep01.zip",
-      "size": 8104036
-    },
-    {
-      "id": "ep02",
-      "num": 2,
-      "title": "عيلة تشاو",
-      "panels": 20,
-      "zip": "ep02.zip",
-      "size": 8305234
-    },
-    {
-      "id": "ep03",
-      "num": 3,
-      "title": "تشاو هان",
-      "panels": 24,
-      "zip": "ep03.zip",
-      "size": 10082040
-    }
-  ]
+   ],
+   "cover": "covers/saql.jpg"
+  }
+ ],
+ "episodes": [
+  {
+   "id": "ep01",
+   "num": 1,
+   "title": "اليوم اللي مت",
+   "panels": 20,
+   "zip": "ep01.zip",
+   "size": 8104036
+  },
+  {
+   "id": "ep02",
+   "num": 2,
+   "title": "عيلة تشاو",
+   "panels": 20,
+   "zip": "ep02.zip",
+   "size": 8305234
+  },
+  {
+   "id": "ep03",
+   "num": 3,
+   "title": "تشاو هان",
+   "panels": 24,
+   "zip": "ep03.zip",
+   "size": 10082040
+  },
+  {
+   "id": "ep04",
+   "num": 4,
+   "title": "الحجر اللي مش بيتكسر",
+   "panels": 22,
+   "zip": "ep04.zip",
+   "size": 9090384,
+   "cover": "covers/ep04.jpg"
+  }
+ ]
 }
