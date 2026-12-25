@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فودة مانجا — نظام الصقل</title>
+<title>مانهوا — صقل</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:linear-gradient(180deg,#0A3B28,#08120E 60%);color:#F3EFE2;
@@ -21,6 +21,16 @@ h1{margin:4px 0;font-size:30px;background:linear-gradient(90deg,#F0DEA6,#D8B356)
 .btn.gold{background:linear-gradient(160deg,#F0DEA6,#D8B356);color:#0A2A1D;font-weight:700;border:none}
 .hint{font-size:12.5px;color:#8AA396;text-align:center;line-height:1.9;margin:6px 0 22px}
 h2{font-size:18px;margin:26px 0 10px;color:#F0DEA6;border-right:3px solid #D8B356;padding-right:10px}
+.story{display:flex;align-items:center;gap:14px;padding:14px;border-radius:18px;text-decoration:none;color:inherit;
+ background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
+ border:1px solid rgba(216,179,86,.35)}
+.cover{width:60px;height:80px;flex:0 0 60px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+ font-size:26px;color:#F0DEA6;border:1px solid rgba(216,179,86,.55);background:linear-gradient(160deg,#0E5C3C,#0A2A1D)}
+.story .t{font-size:19px;font-weight:700;margin-bottom:4px}
+.story .s{font-size:12.5px;color:#93AFA2}
+.season{display:flex;justify-content:space-between;align-items:center;margin:18px 0 4px;padding:11px 14px;border-radius:14px;
+ background:rgba(14,92,60,.35);border:1px solid rgba(216,179,86,.3);font-size:14px;color:#D9E6DE}
+.season b{color:#F0DEA6}
 .ep{display:flex;align-items:center;gap:12px;padding:13px;margin:10px 0;border-radius:18px;
  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
  border:1px solid rgba(216,179,86,.28)}
@@ -30,7 +40,7 @@ h2{font-size:18px;margin:26px 0 10px;color:#F0DEA6;border-right:3px solid #D8B35
 .meta b{display:block;font-size:16px;margin-bottom:3px}
 .meta span{font-size:12.5px;color:#93AFA2}
 .ep a{font-size:13px;color:#F0DEA6;border:1px solid #D8B356;border-radius:12px;padding:9px 12px;text-decoration:none;white-space:nowrap}
-.soon{font-size:12.5px;color:#6F8A7C;border:1px dashed rgba(216,179,86,.3);border-radius:12px;padding:9px 12px}
+.soon{font-size:12.5px;color:#6F8A7C;border:1px dashed rgba(216,179,86,.3);border-radius:12px;padding:9px 12px;display:inline-block;margin-top:8px}
 .foot{text-align:center;color:#5F7A6C;font-size:11.5px;margin-top:34px;line-height:2}
 .foot a{color:#8AA396}
 </style>
@@ -39,21 +49,31 @@ h2{font-size:18px;margin:26px 0 10px;color:#F0DEA6;border-right:3px solid #D8B35
 <div class="wrap">
   <div class="hero">
     <div class="logo">書</div>
-    <h1>فودة مانجا</h1>
-    <p class="sub">نظام الصقل · الموسم الأول · مانهوا صينية ملوّنة</p>
+    <h1>مانهوا</h1>
+    <p class="sub">قصص مصوّرة ملوّنة · قارئ صغير بيحمّل الحلقات من هنا</p>
   </div>
 
   <div class="cta">
-    <a class="btn gold" href="fouda-manhua.apk" download>نزّل التطبيق (قارئ المانهوا)</a>
+    <a class="btn gold" href="fouda-manhua.apk" download>نزّل التطبيق (مانهوا)</a>
     <a class="btn" href="ep01.zip" download>حزمة الحلقة الأولى</a>
     <a class="btn" href="ep02.zip" download>حزمة الحلقة التانية</a>
   </div>
   <p class="hint">
     التطبيق صغير — بيحمّل الحلقات من هنا لوحده، فمش هتحتاج تنزّل نسخة جديدة كل حلقة.<br>
-    حزمة الحلقة الأولى ٧.٧ ميجا · حزمة الحلقة التانية ٨ ميجا · ٢٠ لوحة بدقة ١٠٨٠ عرض.
+    حزمة الحلقة الأولى ٧.٧ ميجا · حزمة الحلقة التانية ٧.٩ ميجا · ٢٠ لوحة بدقة ١٠٨٠ عرض.
   </p>
 
-  <h2>الحلقات</h2>
+  <h2>القصص</h2>
+  <a class="story" href="#saql">
+    <div class="cover">書</div>
+    <div>
+      <div class="t">صقل</div>
+      <div class="s">مانهوا صينية ملوّنة · موسم واحد · حلقتين</div>
+    </div>
+  </a>
+
+  <h2 id="saql">صقل — الموسم الأول</h2>
+  <div class="season"><span><b>اليوم اللي مت</b></span><span>٢ حلقة</span></div>
   <div class="ep">
     <div class="num">١</div>
     <div class="meta"><b>اليوم اللي مت</b><span>٢٠ لوحة · ٧.٧ ميجا</span></div>
@@ -61,13 +81,14 @@ h2{font-size:18px;margin:26px 0 10px;color:#F0DEA6;border-right:3px solid #D8B35
   </div>
   <div class="ep">
     <div class="num">٢</div>
-    <div class="meta"><b>عيلة تشاو</b><span>٢٠ لوحة · ٨ ميجا</span></div>
+    <div class="meta"><b>عيلة تشاو</b><span>٢٠ لوحة · ٧.٩ ميجا</span></div>
     <a href="ep02.zip" download>نزّل</a>
   </div>
+  <div class="soon">الحلقة التالتة في الطريق · قصص تانية قريبًا</div>
 
   <div class="foot">
-    صفحة المانهوا · <a href="manifest.json">ملف الحلقات</a><br>
-    نظام الصقل — قصة ورسم خاص بفودة
+    صفحة مانهوا · <a href="manifest.json">ملف القصص والحلقات</a><br>
+    صقل — قصة ورسم خاص بفودة
   </div>
 </div>
 </body>

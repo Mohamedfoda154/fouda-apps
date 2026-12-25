@@ -1,20 +1,26 @@
 {
- "season": "الموسم الأول",
- "title": "نظام الصقل",
- "episodes": [
-  {
-   "id": "ep01",
-   "title": "اليوم اللي مت",
-   "panels": 20,
-   "zip": "ep01.zip",
-   "size": 8104036
-  },
-  {
-   "id": "ep02",
-   "title": "عيلة تشاو",
-   "panels": 20,
-   "zip": "ep02.zip",
-   "size": 8305234
-  }
- ]
+  "schema": 2,
+  "app": "مانهوا",
+  "updated": "2026-12-25",
+  "stories": [
+    {
+      "id": "saql",
+      "title": "صقل",
+      "tagline": "مانهوا صينية ملوّنة",
+      "seasons": [
+        {
+          "id": "s1",
+          "title": "اليوم اللي مت",
+          "episodes": [
+            { "id": "ep01", "num": 1, "title": "اليوم اللي مت", "panels": 20, "zip": "ep01.zip", "size": 8104036 },
+            { "id": "ep02", "num": 2, "title": "عيلة تشاو", "panels": 20, "zip": "ep02.zip", "size": 8305234 }
+          ]
+        }
+      ]
+    }
+  ],
+  "episodes": [
+    { "id": "ep01", "num": 1, "title": "اليوم اللي مت", "panels": 20, "zip": "ep01.zip", "size": 8104036 },
+    { "id": "ep02", "num": 2, "title": "عيلة تشاو", "panels": 20, "zip": "ep02.zip", "size": 8305234 }
+  ]
 }
