@@ -28,6 +28,7 @@
     french: '<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M9.2 5v14M14.8 5v14"/>',
     calc: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.2 7.5h7.6"/><circle cx="9" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="12.2" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="16.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="16.4" r=".9" fill="currentColor" stroke="none"/>',
     quran: '<path d="M12 7c-1.6-1.2-3.7-1.9-6.2-2v11.5c2.5.1 4.6.8 6.2 2 1.6-1.2 3.7-1.9 6.2-2V5c-2.5.1-4.6.8-6.2 2z"/><path d="M12 7v11.5"/>',
+    books: '<path d="M4 5.5h4.2v13H4zM10.4 5.5h4.2v13h-4.2z"/><path d="M17.1 6.6l3.6-1 2.1 12.3-3.6 1z"/>',
     manhua: '<rect x="3.5" y="4" width="17" height="16" rx="2.6"/><path d="M3.5 10.6h17M11.2 10.6V20"/><path d="M7.2 7.3h3.4M14.6 7.3h2.2" stroke-width="1.2"/>'
   };
   var CAT_ORDER = ['تعليم', 'تواصل', 'تصفح', 'أدوات', 'صلاة وأذكار', 'ذكاء اصطناعي', 'ترفيه'];
