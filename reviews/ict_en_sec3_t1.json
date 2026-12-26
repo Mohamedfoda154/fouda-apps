@@ -1,0 +1,105 @@
+{
+ "title": "Review — ICT (Software Projects) — Grade 12 — Term 1",
+ "source": "كتاب الوزارة: Information Technology and Communication (Software Projects) - Secondary 3 - Term 1 2026/2027 (٨٧ صفحة، وحدتان)، قراءة من نص الكتاب",
+ "sections": [
+  {
+   "heading": "Study plan",
+   "lines": [
+    "ICT (Software Projects) — Grade 12, Term 1, 87 pages, two units.",
+    "Unit 1: producing a program that converts a number between numerical systems (decimal, binary, hexadecimal).",
+    "Unit 2: producing a project of logic gates simulation.",
+    "Exam pattern: conversions between number systems + truth tables + project stages + a short practical task."
+   ]
+  },
+  {
+   "heading": "Unit 1 — Numerical Systems",
+   "lines": [
+    "A number system is a way of representing numbers using symbols and a base.",
+    "Decimal (base 10): digits 0–9; the system we use daily.",
+    "Binary (base 2): digits 0 and 1; the computer's language because electronic circuits have two states (on/off).",
+    "Hexadecimal (base 16): digits 0–9 and A–F; used to shorten long binary numbers.",
+    "Place value: each position has a weight (a power of the base). In binary: 1, 2, 4, 8, 16… In hex: 1, 16, 256…"
+   ]
+  },
+  {
+   "heading": "Conversions between systems",
+   "lines": [
+    "Decimal → binary: repeated division by 2, read the remainders from bottom to top. Example: 13 → 1101.",
+    "Binary → decimal: multiply each digit by its weight and add. Example: 1101 = 8 + 4 + 0 + 1 = 13.",
+    "Decimal → hexadecimal: repeated division by 16. Example: 26 → 1A.",
+    "Hexadecimal → decimal: multiply each symbol by its weight. Example: 1A = 16 + 10 = 26.",
+    "Binary ↔ hexadecimal: every four binary digits equal one hexadecimal digit.",
+    "Reference table: 0=0000, 1=0001, 2=0010, 3=0011, 4=0100, 5=0101, 6=0110, 7=0111, 8=1000, 9=1001, A=1010, B=1011, C=1100, D=1101, E=1110, F=1111."
+   ]
+  },
+  {
+   "heading": "Unit 1 — Project implementation stages",
+   "lines": [
+    "Project stages: define the problem → analyse requirements → design the interface and algorithm → write the code → test → document → deliver.",
+    "Inputs: the number, the current system, the target system. Processing: the conversion. Output: the converted number.",
+    "Interface design: input textbox, current-system list, target-system list, Convert button, result box, Clear button.",
+    "Testing: normal cases (13 from decimal to binary = 1101), edge cases (zero), and invalid cases (letters in a decimal input) with error handling.",
+    "Documentation: project description, how to run it, and explanation of the code."
+   ]
+  },
+  {
+   "heading": "Unit 1 — Producing the project",
+   "lines": [
+    "Development environment: Visual Basic .NET (or a similar visual tool) for the graphical interface.",
+    "Steps: create the project → design the form and add controls → write the code inside the Convert button → run and test → fix errors.",
+    "Conversion logic in code: read the number → convert it to decimal as an intermediate step → convert it to the target system → display the result.",
+    "Input validation: accept only allowed digits, reject invalid symbols, and show a clear message using Try/Catch.",
+    "Quality criteria: clear interface, accurate results, error handling, ease of use."
+   ]
+  },
+  {
+   "heading": "Unit 2 — Logic Gates",
+   "lines": [
+    "A logic gate is an electronic circuit that produces one output (0 or 1) from one or more inputs.",
+    "AND: output is 1 only when all inputs are 1 (00→0, 01→0, 10→0, 11→1).",
+    "OR: output is 1 when at least one input is 1 (00→0, 01→1, 10→1, 11→1).",
+    "NOT: one input, output is the opposite (0→1, 1→0).",
+    "NAND: the inverse of AND (11→0, all others 1). NOR: the inverse of OR (00→1, all others 0).",
+    "XOR: output is 1 when the inputs differ (01→1, 10→1, 00→0, 11→0).",
+    "Boolean expressions: Y = A·B (AND), Y = A+B (OR), Y = A' (NOT).",
+    "Applications: digital circuits, processors, memory, control systems."
+   ]
+  },
+  {
+   "heading": "Unit 2 — Logic gates simulation project",
+   "lines": [
+    "Goal: build a small simulator that lets the user choose a gate, set the inputs, and see the output.",
+    "Stages: requirements → design (interface + truth table) → coding → testing against the truth table → documentation.",
+    "Interface: input switches (0/1) for A and B, a gate selector, an output indicator, and a truth-table panel.",
+    "Testing: every row of the truth table must match; test all gates and all input combinations.",
+    "Extensions: combine gates to build half adders or simple circuits."
+   ]
+  },
+  {
+   "heading": "Quick Q&A",
+   "lines": [
+    "Q: What is the base of the binary system? A: 2.",
+    "Q: Convert 10 (decimal) to binary. A: 1010.",
+    "Q: Convert 1101 (binary) to decimal. A: 13.",
+    "Q: What is 10 in hexadecimal? A: A.",
+    "Q: How many binary digits equal one hex digit? A: Four.",
+    "Q: What is the output of AND for inputs 1 and 0? A: 0.",
+    "Q: What is the output of OR for inputs 0 and 1? A: 1.",
+    "Q: Which gate gives 1 when the inputs differ? A: XOR.",
+    "Q: Name two project stages. A: Analysis and design; testing and documentation.",
+    "Q: Why is binary used in computers? A: Circuits have two states (on/off)."
+   ]
+  },
+  {
+   "heading": "Model exam",
+   "lines": [
+    "1) Complete: the hexadecimal system has base … and its symbols range from … to … . (16, 0, F)",
+    "2) Convert: (a) 25 decimal to binary. (b) 1111 binary to decimal. (c) 31 decimal to hexadecimal. (11001, 15, 1F)",
+    "3) Write the truth table of NAND. (00→1, 01→1, 10→1, 11→0)",
+    "4) List five stages of a software project.",
+    "5) What tests must be done before delivering the project?",
+    "6) Design the interface of a logic gate simulator: list the controls you would use."
+   ]
+  }
+ ]
+}
