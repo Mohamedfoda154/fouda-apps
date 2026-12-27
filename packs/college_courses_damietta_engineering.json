@@ -1,743 +1,791 @@
 {
- "version": 1,
- "updated": "2026-12-27",
- "university": "damietta",
- "university_name": "جامعة دمياط",
- "college": "engineering",
- "college_name": "كلية الهندسة",
- "note": "مراجعة لكل مادة داخل كل قسم - وصف ارشادي، مش مناهج رسمية.",
- "departments": [
-  {
-   "name": "الهندسة المدنية",
-   "courses": [
+  "version": 1,
+  "updated": "2026-12-28",
+  "university": "damietta",
+  "university_name": "جامعة دمياط",
+  "college": "engineering",
+  "college_name": "كلية الهندسة",
+  "note": "مراجعة لكل مادة داخل كل قسم - وصف ارشادي، مش مناهج رسمية.",
+  "departments": [
     {
-     "title": "مراجعة ميكانيكا إنشائية — الهندسة المدنية",
-     "source": "مذكرة محاضرات «CE 261 Structural Analysis» — د. محمد س. الشيجي، كلية الدراسات التكنولوجية (الكويت): https://ctscivil.com/wp-content/uploads/2019/08/Structural-analysis-Notes.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "مذكرة محاضرات «CE 261 Structural Analysis (Theory of Structures)» — د. محمد س. الشيجي، قسم تكنولوجيا الهندسة المدنية، كلية الدراسات التكنولوجية، الهيئة العامة للتعليم التطبيقي والتدريب (الكويت)، ١٦٢ صفحة (إنجليزي).",
-        "المذكرة مجموعة من أمثلة ونصوص من كتب مرجعية، ومكتوب ده صريح في مقدمة الملف.",
-        "الرابط: https://ctscivil.com/wp-content/uploads/2019/08/Structural-analysis-Notes.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المذكرة)",
-       "lines": [
-        "تعريف التحليل الإنشائي (ص2): «Structural Analysis: the determination of the structural response to specific loads and actions. Response: measured by establishing the forces and deformations throughout the structure. Analysis: based on engineering mechanics theory, laboratory research, experience, and engineering judgement»",
-        "عوامل اختيار شكل المنشأ (ص2): «The form of the structure depends on many considerations as: Functional requirements, Aesthetic (Beauty) requirement, Surface and subsurface conditions, Material availability, Construction Expertise, Economical limitations, Environmental impact, Safety»",
-        "عناصر الشد (ص2): «Tie Rods: Subjected to tensile force only. They are slender. They are referred to as tie rods and bracing ties. They are made from bars, angles, and channels. Strength is limited only by material strength»",
-        "الأعمدة (ص3): «Columns: Vertical elements resisting axial compressive loads. When subjected to both bending moments and axial load, they are referred to as beam column. Susceptible to buckling which limits the strength of the member»",
-        "الجمل الفراغية (ص4): «Trusses: Used for large spanned structures. Consist of slender elements arranged in a triangular fashion. Two major types: Planner and Space. Convert outside loads to compression and tension forces in members»",
-        "الكابلات والأقواس (ص4): «Cables and arches: Used to span long distances. Cables are flexible and carry the loads in tension. Arch achieves its strength in compression. Arch must be rigid»",
-        "الإطارات (ص4): «Frames: Composed of beams and columns that are pinned or fixed. Extents in two or three dimensions. Its strength is derived from the moment interaction between beams and columns»",
-        "المنشآت السطحية (ص5): «Surface Structures: Made from materials (flexible or rigid) having very small thickness compared to its other dimensions. They take several shapes like thin plates or shells. They support loads mainly in tension or compression with very little bending»",
-        "الأكواد (ص5): «The design loading for structures is often specified in codes such as: Minimum Design Loads for Buildings and Other Structures ASCE 7-16, International Building Code – 2018 (IBC-2018)»",
-        "أنواع الأحمال (ص6-7): «Concentrated loads: Applied over relatively small area. Examples: Column loads, Vehicular wheel load. Line loads: Distributed along a narrow strip of the structure. Examples: Beam self-weight, weight of wall or partition. Surface loads: Distributed over an area of the structure. Examples: floor and roof loads»",
-        "مراحل التصميم (ص1): «Conceptual Stage: Needs are identified then objectives are expressed to meet these needs. Preliminary Design Stage: Creative ideas by the engineers. Keep in mind construction aspects. Thorough consideration of expected loads on the structure at all construction stages and during occupancy of the finished structures. Sizing of structural elements for safety and serviceability»",
-        "— المقتطفات منقولة حرفيًا بالإنجليزي من صفحات المذكرة (أرقام الصفحات المطبوعة)، والباقي في الملف: تحليل الكمرات، الجمل، الإطارات، ترخيم الكمرات، والأحمال على المنشآت (٧ فصول)."
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: إيه هو التحليل الإنشائي؟ ← ج: «the determination of the structural response to specific loads and actions» والـresponse بيتقاس بـ«establishing the forces and deformations throughout the structure» (ص2)",
-        "س: على أي أساس بيتم التحليل؟ ← ج: «based on engineering mechanics theory, laboratory research, experience, and engineering judgement» (ص2)",
-        "س: إيه الفرق بين tie rod والعمود؟ ← ج: «Tie Rods: Subjected to tensile force only» بينما «Columns: Vertical elements resisting axial compressive loads» (ص2-3)",
-        "س: إمتى العمود بيبقى beam column؟ ← ج: «When subjected to both bending moments and axial load, they are referred to as beam column» (ص3)",
-        "س: إزاي الجمل بيحمل؟ ← ج: «Consist of slender elements arranged in a triangular fashion... Convert outside loads to compression and tension forces in members» (ص4)",
-        "س: القوس بيشتغل إزاي؟ والكابل؟ ← ج: «Cables are flexible and carry the loads in tension. Arch achieves its strength in compression. Arch must be rigid» (ص4)",
-        "س: منشأ سطحي إيه معناه؟ ← ج: «Made from materials (flexible or rigid) having very small thickness compared to its other dimensions... They support loads mainly in tension or compression with very little bending» (ص5)",
-        "س: اذكر أنواع الأحمال مع مثال لكل نوع. ← ج: «Concentrated loads: Applied over relatively small area. Examples: Column loads, Vehicular wheel load. Line loads: Distributed along a narrow strip... Examples: Beam self-weight, weight of wall or partition. Surface loads: Distributed over an area... Examples: floor and roof loads» (ص6-7)",
-        "س: إيه العوامل اللي بتحدد شكل المنشأ؟ ← ج: «Functional requirements, Aesthetic (Beauty) requirement, Surface and subsurface conditions, Material availability, Construction Expertise, Economical limitations, Environmental impact, Safety» (ص2)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة ميكانيكا إنشائية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المذكرة بتبدأ بتعريف التحليل الإنشائي وأنواع العناصر (tie rod / كمرة / عمود) وبعدها أنواع المنشآت (جمل، كابلات وأقواس، إطارات، سطحي) وبعدها الأحمال والأكواد — الترتيب ده هو اللي بيتبني عليه أسئلة التعريفات والمقارنات في المذكرة نفسها."
-       ]
-      }
-     ]
+      "name": "الهندسة المدنية",
+      "courses": [
+        {
+          "title": "مراجعة ميكانيكا إنشائية — الهندسة المدنية",
+          "source": "مذكرة محاضرات «CE 261 Structural Analysis» — د. محمد س. الشيجي، كلية الدراسات التكنولوجية (الكويت): https://ctscivil.com/wp-content/uploads/2019/08/Structural-analysis-Notes.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "مذكرة محاضرات «CE 261 Structural Analysis (Theory of Structures)» — د. محمد س. الشيجي، قسم تكنولوجيا الهندسة المدنية، كلية الدراسات التكنولوجية، الهيئة العامة للتعليم التطبيقي والتدريب (الكويت)، ١٦٢ صفحة (إنجليزي).",
+                "المذكرة مجموعة من أمثلة ونصوص من كتب مرجعية، ومكتوب ده صريح في مقدمة الملف.",
+                "الرابط: https://ctscivil.com/wp-content/uploads/2019/08/Structural-analysis-Notes.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المذكرة)",
+              "lines": [
+                "تعريف التحليل الإنشائي (ص2): «Structural Analysis: the determination of the structural response to specific loads and actions. Response: measured by establishing the forces and deformations throughout the structure. Analysis: based on engineering mechanics theory, laboratory research, experience, and engineering judgement»",
+                "عوامل اختيار شكل المنشأ (ص2): «The form of the structure depends on many considerations as: Functional requirements, Aesthetic (Beauty) requirement, Surface and subsurface conditions, Material availability, Construction Expertise, Economical limitations, Environmental impact, Safety»",
+                "عناصر الشد (ص2): «Tie Rods: Subjected to tensile force only. They are slender. They are referred to as tie rods and bracing ties. They are made from bars, angles, and channels. Strength is limited only by material strength»",
+                "الأعمدة (ص3): «Columns: Vertical elements resisting axial compressive loads. When subjected to both bending moments and axial load, they are referred to as beam column. Susceptible to buckling which limits the strength of the member»",
+                "الجمل الفراغية (ص4): «Trusses: Used for large spanned structures. Consist of slender elements arranged in a triangular fashion. Two major types: Planner and Space. Convert outside loads to compression and tension forces in members»",
+                "الكابلات والأقواس (ص4): «Cables and arches: Used to span long distances. Cables are flexible and carry the loads in tension. Arch achieves its strength in compression. Arch must be rigid»",
+                "الإطارات (ص4): «Frames: Composed of beams and columns that are pinned or fixed. Extents in two or three dimensions. Its strength is derived from the moment interaction between beams and columns»",
+                "المنشآت السطحية (ص5): «Surface Structures: Made from materials (flexible or rigid) having very small thickness compared to its other dimensions. They take several shapes like thin plates or shells. They support loads mainly in tension or compression with very little bending»",
+                "الأكواد (ص5): «The design loading for structures is often specified in codes such as: Minimum Design Loads for Buildings and Other Structures ASCE 7-16, International Building Code – 2018 (IBC-2018)»",
+                "أنواع الأحمال (ص6-7): «Concentrated loads: Applied over relatively small area. Examples: Column loads, Vehicular wheel load. Line loads: Distributed along a narrow strip of the structure. Examples: Beam self-weight, weight of wall or partition. Surface loads: Distributed over an area of the structure. Examples: floor and roof loads»",
+                "مراحل التصميم (ص1): «Conceptual Stage: Needs are identified then objectives are expressed to meet these needs. Preliminary Design Stage: Creative ideas by the engineers. Keep in mind construction aspects. Thorough consideration of expected loads on the structure at all construction stages and during occupancy of the finished structures. Sizing of structural elements for safety and serviceability»",
+                "— المقتطفات منقولة حرفيًا بالإنجليزي من صفحات المذكرة (أرقام الصفحات المطبوعة)، والباقي في الملف: تحليل الكمرات، الجمل، الإطارات، ترخيم الكمرات، والأحمال على المنشآت (٧ فصول)."
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: إيه هو التحليل الإنشائي؟ ← ج: «the determination of the structural response to specific loads and actions» والـresponse بيتقاس بـ«establishing the forces and deformations throughout the structure» (ص2)",
+                "س: على أي أساس بيتم التحليل؟ ← ج: «based on engineering mechanics theory, laboratory research, experience, and engineering judgement» (ص2)",
+                "س: إيه الفرق بين tie rod والعمود؟ ← ج: «Tie Rods: Subjected to tensile force only» بينما «Columns: Vertical elements resisting axial compressive loads» (ص2-3)",
+                "س: إمتى العمود بيبقى beam column؟ ← ج: «When subjected to both bending moments and axial load, they are referred to as beam column» (ص3)",
+                "س: إزاي الجمل بيحمل؟ ← ج: «Consist of slender elements arranged in a triangular fashion... Convert outside loads to compression and tension forces in members» (ص4)",
+                "س: القوس بيشتغل إزاي؟ والكابل؟ ← ج: «Cables are flexible and carry the loads in tension. Arch achieves its strength in compression. Arch must be rigid» (ص4)",
+                "س: منشأ سطحي إيه معناه؟ ← ج: «Made from materials (flexible or rigid) having very small thickness compared to its other dimensions... They support loads mainly in tension or compression with very little bending» (ص5)",
+                "س: اذكر أنواع الأحمال مع مثال لكل نوع. ← ج: «Concentrated loads: Applied over relatively small area. Examples: Column loads, Vehicular wheel load. Line loads: Distributed along a narrow strip... Examples: Beam self-weight, weight of wall or partition. Surface loads: Distributed over an area... Examples: floor and roof loads» (ص6-7)",
+                "س: إيه العوامل اللي بتحدد شكل المنشأ؟ ← ج: «Functional requirements, Aesthetic (Beauty) requirement, Surface and subsurface conditions, Material availability, Construction Expertise, Economical limitations, Environmental impact, Safety» (ص2)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة ميكانيكا إنشائية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المذكرة بتبدأ بتعريف التحليل الإنشائي وأنواع العناصر (tie rod / كمرة / عمود) وبعدها أنواع المنشآت (جمل، كابلات وأقواس، إطارات، سطحي) وبعدها الأحمال والأكواد — الترتيب ده هو اللي بيتبني عليه أسئلة التعريفات والمقارنات في المذكرة نفسها."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة خرسانة مسلحة — الهندسة المدنية",
+          "source": "كتاب محاضرات «Concrete Design» — د. م. وائل حسن 2023 (على الكود المصري ECP 203-2020): https://archive.org/details/full-book-concrete-design-dr.-wael-hassan-2023",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "كتاب محاضرات «Concrete Design — Design of Reinforced Concrete Structures» — د. م. وائل حسن، ٢٠٢٣، مبني على الكود المصري للمنشآت الخرسانية ECP 203 (الطبعة الخامسة ECP 203-2020).",
+                "الرابط: https://archive.org/details/full-book-concrete-design-dr.-wael-hassan-2023",
+                "نسخة الملف: `/downloads/Ch1_Introduction_Hassan_2023.pdf` و`Ch5_Footings_Hassan_2023.pdf`. المذكرات مكتوبة بخط اليد، فالنقل هنا يدوي من الصفحات المقروءة فقط (مفيش تخمين لأي رقم أو رمز غير واضح)."
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول يدويًا من صفحات المذكرات)",
+              "lines": [
+                "نطاق الكتاب (من مقدمة الملف): «This book presents my set of lecture notes on the Design of Reinforced Concrete Structures, primarily according to the Egyptian Code of Concrete Structures ECP 203... and the consistency with the most recent version of the Egyptian Code, the fifth revision ECP 203-2020.»",
+                "محتويات الفصول (من الفهرس): «Chapter 2: Design of Reinforced Concrete Beams — Loads on RC Beams, Straining Actions/Internal Forces of RC Beams... Chapter 3: Design of various types of floor slabs... Chapter 4: Design of reinforced concrete columns... Chapter 5: Design of isolated spread footings»",
+                "خطوات التصميم — القاعدة المسلحة (ص4 من فصل الأساسات): «steps of Design — 1. Design of P.C. footing. Guide to choose t.P.C.» ثم جدول يربط الحمل Pw بالسمك t.P.C: «Pw 0-50 → t.P.C 0.2-0.3، Pw 50-100 → 0.3-0.4، Pw 100-200 → 0.4-0.5، Pw 200-400 → 0.50-0.60، Pw ≥ 400 → 0.60-0.80» ومكتوب جنبه «usually t.P.C = 30cm»",
+                "أبعاد قاعدة P.C (ص4): «Dimensions of P.C. footing: A * B = Pt / B.C.gross»",
+                "جهد التحمّل (ص4): «B.C.gross: gross bearing capacity of soil = 1.5 kg/cm2 = 15 t/m2 if not given»، و«Pt = 1.15 Pw» ومكتوب جنبها بالعربي «(1.15: To take وزن القاعدة والتربة وعزم القاعدة نفسها)»",
+                "الحالة الأولى (ص4): «Case 1: If square column a = b ∴ A = B ∴ A = B = √(A * B)» ومكتوب «لو القاعدة مربعة يبقى الأبعاد متساوية»",
+                "الحالة الثانية (ص5): «Case 2: Rectangular Column a ≠ b. It's preferable to take A - B = a - b or A - a = B - b. knowing a, b & solving (i), (ii) get A, B»، ثم «A = B - b + a» و«B(B - b + a) = Pt / B.C.gross» وهي «معادلة من الدرجة الثانية في B»، وبعد إيجاد B «A ← من B»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: الكتاب مبني على أنهي كود؟ ← ج: «primarily according to the Egyptian Code of Concrete Structures ECP 203... the fifth revision ECP 203-2020» (مقدمة الملف)",
+                "س: إزاي بنختار سمك قاعدة P.C؟ ← ج: من الجدول: «Pw 0-50 → t.P.C 0.2-0.3، Pw 50-100 → 0.3-0.4، Pw 100-200 → 0.4-0.5، Pw 200-400 → 0.50-0.60، Pw ≥ 400 → 0.60-0.80» ومكتوب «usually t.P.C = 30cm» (ص4)",
+                "س: إزاي بنحدد أبعاد قاعدة P.C؟ ← ج: «A * B = Pt / B.C.gross» (ص4)",
+                "س: جهد تحمّل التربة الافتراضي لو مش معطى؟ ← ج: «B.C.gross = 1.5 kg/cm2 = 15 t/m2 if not given» (ص4)",
+                "س: ليه بنضرب الحمل في 1.15؟ ← ج: «Pt = 1.15 Pw» والسبب المكتوب: «To take وزن القاعدة والتربة وعزم القاعدة نفسها» (ص4)",
+                "س: لو العمود مربع، إزاي نطلع أبعاد القاعدة؟ ← ج: «If square column a = b ∴ A = B ∴ A = B = √(A * B)» (ص4)",
+                "س: لو العمود مستطيل، إزاي نطلع A و B؟ ← ج: «It's preferable to take A - B = a - b or A - a = B - b»، وبعدها «B(B - b + a) = Pt / B.C.gross» معادلة من الدرجة الثانية في B ثم «A = B - b + a» (ص5)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة خرسانة مسلحة لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "فصل الأساسات بيبدأ بخطوات تصميم قاعدة P.C: اختيار السمك من جدول Pw، ثم الأبعاد من A*B = Pt / B.C.gross مع Pt = 1.15 Pw، وبعدها حالتين (عمود مربع/مستطيل). الخطوات دي بالترتيب هي اللي بتتكرر في المسائل، فاتمرن على الحالة الثانية لأنها بتحتاج حل معادلة من الدرجة الثانية."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة هندسة الطرق — الهندسة المدنية",
+          "source": "محاضرات «إنشاء الطرق» — المحاضرة الأولى: https://iba.atu.edu.iq/wp-content/uploads/2021/10/محاضرات-انشاء-الطرق.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «إنشاء الطرق» — المحاضرة الأولى: المراحل والخطوات الرئيسية المتبعة في إنشاء الطريق (٣٧ صفحة، عربي).",
+                "الرابط: https://iba.atu.edu.iq/wp-content/uploads/2021/10/محاضرات-انشاء-الطرق.pdf",
+                "النص المستخرج من الملف غير مقروء (حروف مبدّلة)، فالصفحات اتقرأت كصور والنقل هنا يدوي من الصفحات ١-٣."
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول يدويًا من صفحات المحاضرة)",
+              "lines": [
+                "الخطوات الرئيسية (ص1): «المراحل والخطوات الرئيسية المتبعة في انشاء الطريق: اختيار افضل مسار للطريق. رفع مناسيب الارض الطبيعية. اعداد مخططات تفصيلية لمناسيب الارض الطبيعية. تصميم المنسوب النهائي للطريق. عملية التسطيح في الحقل (الموقع).»",
+                "اختيار أفضل مسار (ص1): «يتم ذلك من خلال: استطلاع المنطقة والتعرف على طبوغرافية الارض اي تضاريس الارض التي سيمر من خلالها الطريق. وجود العوارض سواء كانت طبيعية كالجبال او الغابات او الانهار او غير طبيعية مثل وجود املاك خاصة. التعرف على نوعية التربة.»",
+                "الصور الجوية (ص1): «وقد تستخدم الصور الجوية لتحديد افضل مسار للطريق من الناحية الفنية والهندسية وكذلك من الناحية الاقتصادية بحيث يصل هذا المسار بين نقطتين وتقليل الكلفة الانشائية قدر الامكان.»",
+                "أهمية المرحلة (ص1): «تعتبر هذه المرحلة من اهم المراحل، لكونها تؤثر على الناحية التصميمية للطريق كما تحدد الكلفة الانشائية للطريق.»",
+                "رفع المناسيب (ص1): «ويستخدم في ذلك اجهزة المساحة منها جهاز الثيودولات وجهاز التسوية واشرطة القياس الفولاذية والاوتاد والشواخص. يتم تقسيم الطريق الى محطات تتراوح المسافة بين محطة واخرى (50-100) م وقد تكون اقل من ذلك حسب طول الطريق وطبيعة الارض، علما ان رفع المناسيب يكون للخط الوسطي (Center Line) وكذلك على يمين ويسار الطريق حسب عرض الطريق مع الاكتاف. كما يتم رفع منسوب الارض كلما تغيرت طبوغرافية الارض وتثبت العوارض الطبيعية او غير الطبيعية كالانهار والجداول والمستنقعات وسكك الحديد.»",
+                "تعريف الاكتاف (ص2): «الاكتاف: هي الاجزاء الجانبية من الطريق الواقعة بين الحافة الخارجية لسطح الرصف (التبليط) والحافة الداخلية لقناة تصريف المياه.»",
+                "تصميم المنسوب النهائي (ص2): «يتم عن طريق مهندس الطرق بحيث يحقق توازن بين اعمال الردم والحفر لتقليل الكلفة في فقرة الاعمال الترابية.» ثم «كما يحدد الانحدار الطولي للطريق (الانحدارات الجانبية على طول الطريق)»",
+                "المنحنيات (ص3): «يقوم بتصميم المنحنيات الافقية والعمودية للطريق والمسافة (مسافة الرؤية) ومسافة التوقف طبقا للمواصفات الهندسية.»",
+                "الغاية من المنحنيات (ص3): «الغاية من المنحنيات: هو لتفادي التغير المفاجئ في مسار الطريق حيث تصل المنحنيات بين الخطوط المستقيمة والمتقاطعة لمسار الطريق.»",
+                "فوائد أخرى (ص3): «يحدد موقع القناطر ومنافذ تصريف المياه.»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: اذكر الخطوات الرئيسية المتبعة في إنشاء الطريق. ← ج: «اختيار افضل مسار للطريق. رفع مناسيب الارض الطبيعية. اعداد مخططات تفصيلية لمناسيب الارض الطبيعية. تصميم المنسوب النهائي للطريق. عملية التسطيح في الحقل (الموقع)» (ص1)",
+                "س: إزاي بنختار أفضل مسار؟ ← ج: «استطلاع المنطقة والتعرف على طبوغرافية الارض... وجود العوارض سواء كانت طبيعية كالجبال او الغابات او الانهار او غير طبيعية مثل وجود املاك خاصة. التعرف على نوعية التربة» (ص1)",
+                "س: إيه فايدة الصور الجوية في اختيار المسار؟ ← ج: «لتحديد افضل مسار للطريق من الناحية الفنية والهندسية وكذلك من الناحية الاقتصادية بحيث يصل هذا المسار بين نقطتين وتقليل الكلفة الانشائية قدر الامكان» (ص1)",
+                "س: إزاي بيتم رفع المناسيب وعلى أي مسافات؟ ← ج: «يتم تقسيم الطريق الى محطات تتراوح المسافة بين محطة واخرى (50-100) م... ورفع المناسيب يكون للخط الوسطي (Center Line) وكذلك على يمين ويسار الطريق حسب عرض الطريق مع الاكتاف» (ص1)",
+                "س: عرّف الاكتاف. ← ج: «هي الاجزاء الجانبية من الطريق الواقعة بين الحافة الخارجية لسطح الرصف (التبليط) والحافة الداخلية لقناة تصريف المياه» (ص2)",
+                "س: إزاي بيتصمم المنسوب النهائي؟ ← ج: «يتم عن طريق مهندس الطرق بحيث يحقق توازن بين اعمال الردم والحفر لتقليل الكلفة في فقرة الاعمال الترابية» (ص2)",
+                "س: إيه الغاية من المنحنيات؟ ← ج: «لتفادي التغير المفاجئ في مسار الطريق حيث تصل المنحنيات بين الخطوط المستقيمة والمتقاطعة لمسار الطريق» (ص3)",
+                "س: إيه اللي بيتصمم مع المنحنيات؟ ← ج: «يقوم بتصميم المنحنيات الافقية والعمودية للطريق والمسافة (مسافة الرؤية) ومسافة التوقف طبقا للمواصفات الهندسية» (ص3)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة هندسة الطرق لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة الأولى بتسرد مراحل إنشاء الطريق بالترتيب (مسار ← رفع مناسيب ← مخططات ← منسوب نهائي ← تسطيح)، وبعدها تشرح كل مرحلة. الترتيب ده هو الإجابة النموذجية لسؤال «اذكر الخطوات»، والتعريفات اللي بتيجي معاه هي الاكتاف ومسافة الرؤية ومسافة التوقف."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة هندسة المياه والصرف — الهندسة المدنية",
+          "source": "محاضرات «Lectures in Sanitary Sewage Engineering» — أ.د. كفاح م. خضير، جامعة البصرة: https://faculty.uobasrah.edu.iq/uploads/1673988471.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «Lectures in Sanitary Sewage Engineering» — أ.د. كفاح م. خضير، قسم الهندسة المدنية، كلية الهندسة، جامعة البصرة (١٥ أسبوع، ٣ ساعات/أسبوع، ١١٥ صفحة، إنجليزي).",
+                "الرابط: https://faculty.uobasrah.edu.iq/uploads/1673988471.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
+              "lines": [
+                "تعريف مياه الصرف (ص3): «Sewage is defined as a combination of; (a) the wastewater discharged from residences, business buildings and institutions (sanitary or domestic sewage), (b) the wastewater discharged from industrial establishments (industrial wastewater), (c) storm water, and (d) infiltration.»",
+                "معدل التصرف السكني (ص3): «Average sewage flow rate produced in residential areas is estimated to be 70 to 130% of average rate of water consumption. A percentage of 100% is frequently assumed including a moderate allowance for infiltration.»",
+                "معامل التصرف الأقصى (ص5): «Maximum sewage flow rate = M × average sewage flow rate» و«M = 1 + 14 / (4 + √P)» حيث P بعدد الآلاف من السكان.",
+                "من المثال المحلول (ص4-5): مدينة ٣٠٠٠٠ نسمة، متوسط طلب المياه ٣٠٠ لتر/فرد/يوم ⇒ «average water demand = 300/1000 × 30000 = 9000 m3/day»، ومتوسط الصرف = نفس القيمة ⇒ إجمالي متوسط صرف المدينة «9273.8 m3/day»، و«maximum sewage flowrate = 2.48 × 9273.8 = 22999.02 m3/day».",
+                "— المقتطفات منقولة حرفيًا بالإنجليزي من صفحات المحاضرات. الباقي في الملف: تصرفات المؤسسات غير السكنية (جدول 1.1)، التغيرات في التصرف، وتصميم شبكات الصرف والمعالجة (١٥ أسبوع)."
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف مياه الصرف (Sewage) ومكوناتها. ← ج: «a combination of; (a) the wastewater discharged from residences, business buildings and institutions (sanitary or domestic sewage), (b) the wastewater discharged from industrial establishments (industrial wastewater), (c) storm water, and (d) infiltration» (ص3)",
+                "س: إزاي بنقدّر متوسط تصرف الصرف في المناطق السكنية؟ ← ج: «estimated to be 70 to 130% of average rate of water consumption. A percentage of 100% is frequently assumed including a moderate allowance for infiltration» (ص3)",
+                "س: اكتب معادلة التصرف الأقصى. ← ج: «Maximum sewage flow rate = M × average sewage flow rate» و«M = 1 + 14/(4 + √P)» (ص5)",
+                "س: مدينة ٣٠٠٠٠ نسمة ومتوسط طلب المياه ٣٠٠ لتر/فرد/يوم — احسب متوسط الصرف السكني. ← ج: «average water demand = 300/1000 × 30000 = 9000 m3/day» ومتوسط الصرف = متوسط طلب المياه (ص4)",
+                "س: احسب معامل الذروة لمدينة ٣٠٠٠٠ نسمة. ← ج: «P=30000/1000=30» و«M = 1 + 14/(4 + √30) = 2.48» (ص5)",
+                "س: إجمالي متوسط الصرف في المثال كان كام؟ ← ج: «average sewage flowrate of the city = 9000 + 45 + 22.8 + 206 = 9273.8 m3/day» (ص5)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة هندسة المياه والصرف لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة الأولى كلها عن كمية مياه الصرف: المصادر الأربعة، تقدير المتوسط، معامل الذروة M = 1 + 14/(4+√P)، وبعدها المثال المحلول — المثال ده هو اللي بيتكرر في الامتحانات بنفس الخطوات، فاتمرن عليه بالترتيب: متوسط سكني ← مؤسسات ← إجمالي ← ذروة."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        }
+      ]
     },
     {
-     "title": "مراجعة خرسانة مسلحة — الهندسة المدنية",
-     "source": "كتاب محاضرات «Concrete Design» — د. م. وائل حسن 2023 (على الكود المصري ECP 203-2020): https://archive.org/details/full-book-concrete-design-dr.-wael-hassan-2023",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "كتاب محاضرات «Concrete Design — Design of Reinforced Concrete Structures» — د. م. وائل حسن، ٢٠٢٣، مبني على الكود المصري للمنشآت الخرسانية ECP 203 (الطبعة الخامسة ECP 203-2020).",
-        "الرابط: https://archive.org/details/full-book-concrete-design-dr.-wael-hassan-2023",
-        "نسخة الملف: `/downloads/Ch1_Introduction_Hassan_2023.pdf` و`Ch5_Footings_Hassan_2023.pdf`. المذكرات مكتوبة بخط اليد، فالنقل هنا يدوي من الصفحات المقروءة فقط (مفيش تخمين لأي رقم أو رمز غير واضح)."
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول يدويًا من صفحات المذكرات)",
-       "lines": [
-        "نطاق الكتاب (من مقدمة الملف): «This book presents my set of lecture notes on the Design of Reinforced Concrete Structures, primarily according to the Egyptian Code of Concrete Structures ECP 203... and the consistency with the most recent version of the Egyptian Code, the fifth revision ECP 203-2020.»",
-        "محتويات الفصول (من الفهرس): «Chapter 2: Design of Reinforced Concrete Beams — Loads on RC Beams, Straining Actions/Internal Forces of RC Beams... Chapter 3: Design of various types of floor slabs... Chapter 4: Design of reinforced concrete columns... Chapter 5: Design of isolated spread footings»",
-        "خطوات التصميم — القاعدة المسلحة (ص4 من فصل الأساسات): «steps of Design — 1. Design of P.C. footing. Guide to choose t.P.C.» ثم جدول يربط الحمل Pw بالسمك t.P.C: «Pw 0-50 → t.P.C 0.2-0.3، Pw 50-100 → 0.3-0.4، Pw 100-200 → 0.4-0.5، Pw 200-400 → 0.50-0.60، Pw ≥ 400 → 0.60-0.80» ومكتوب جنبه «usually t.P.C = 30cm»",
-        "أبعاد قاعدة P.C (ص4): «Dimensions of P.C. footing: A * B = Pt / B.C.gross»",
-        "جهد التحمّل (ص4): «B.C.gross: gross bearing capacity of soil = 1.5 kg/cm2 = 15 t/m2 if not given»، و«Pt = 1.15 Pw» ومكتوب جنبها بالعربي «(1.15: To take وزن القاعدة والتربة وعزم القاعدة نفسها)»",
-        "الحالة الأولى (ص4): «Case 1: If square column a = b ∴ A = B ∴ A = B = √(A * B)» ومكتوب «لو القاعدة مربعة يبقى الأبعاد متساوية»",
-        "الحالة الثانية (ص5): «Case 2: Rectangular Column a ≠ b. It's preferable to take A - B = a - b or A - a = B - b. knowing a, b & solving (i), (ii) get A, B»، ثم «A = B - b + a» و«B(B - b + a) = Pt / B.C.gross» وهي «معادلة من الدرجة الثانية في B»، وبعد إيجاد B «A ← من B»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: الكتاب مبني على أنهي كود؟ ← ج: «primarily according to the Egyptian Code of Concrete Structures ECP 203... the fifth revision ECP 203-2020» (مقدمة الملف)",
-        "س: إزاي بنختار سمك قاعدة P.C؟ ← ج: من الجدول: «Pw 0-50 → t.P.C 0.2-0.3، Pw 50-100 → 0.3-0.4، Pw 100-200 → 0.4-0.5، Pw 200-400 → 0.50-0.60، Pw ≥ 400 → 0.60-0.80» ومكتوب «usually t.P.C = 30cm» (ص4)",
-        "س: إزاي بنحدد أبعاد قاعدة P.C؟ ← ج: «A * B = Pt / B.C.gross» (ص4)",
-        "س: جهد تحمّل التربة الافتراضي لو مش معطى؟ ← ج: «B.C.gross = 1.5 kg/cm2 = 15 t/m2 if not given» (ص4)",
-        "س: ليه بنضرب الحمل في 1.15؟ ← ج: «Pt = 1.15 Pw» والسبب المكتوب: «To take وزن القاعدة والتربة وعزم القاعدة نفسها» (ص4)",
-        "س: لو العمود مربع، إزاي نطلع أبعاد القاعدة؟ ← ج: «If square column a = b ∴ A = B ∴ A = B = √(A * B)» (ص4)",
-        "س: لو العمود مستطيل، إزاي نطلع A و B؟ ← ج: «It's preferable to take A - B = a - b or A - a = B - b»، وبعدها «B(B - b + a) = Pt / B.C.gross» معادلة من الدرجة الثانية في B ثم «A = B - b + a» (ص5)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة خرسانة مسلحة لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "فصل الأساسات بيبدأ بخطوات تصميم قاعدة P.C: اختيار السمك من جدول Pw، ثم الأبعاد من A*B = Pt / B.C.gross مع Pt = 1.15 Pw، وبعدها حالتين (عمود مربع/مستطيل). الخطوات دي بالترتيب هي اللي بتتكرر في المسائل، فاتمرن على الحالة الثانية لأنها بتحتاج حل معادلة من الدرجة الثانية."
-       ]
-      }
-     ]
+      "name": "هندسة القوى الميكانيكية",
+      "courses": [
+        {
+          "title": "مراجعة ميكانيكا المواد — هندسة القوى الميكانيكية",
+          "source": "محاضرات «Strength of Materials» — كلية الهندسة، جامعة الأنبار: https://engineeringcollege.uoanbar.edu.iq/catalog/Strength%20of%20materials.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «Strength of Materials» — قسم هندسة السدود والموارد المائية، كلية الهندسة، جامعة الأنبار (١٠٣ صفحة، إنجليزي).",
+                "المراجع المذكورة في الملف: Singer & Pytel، Beer & Johnston، Hibbeler، Gere & Goodno، Popov وغيرها.",
+                "الرابط: https://engineeringcollege.uoanbar.edu.iq/catalog/Strength%20of%20materials.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
+              "lines": [
+                "الإجهاد البسيط (ص7): «Simple stress is expressed as the ratio of the applied force divided by the resisting area or: σ = Force / Area. It is the expression of force per unit area to structural members that are subjected to external forces and/or induced forces. Here we are using an assumption that the total force or total load carried by the bar is uniformly distributed over its cross_section.»",
+                "وحدات الإجهاد (ص7): «The basic units of stress in S.I units i.e. (International System) are N / m2 (or Pa, Pascal). MPa = 106 Pa , GPa = 109 Pa , KPa = 103 Pa... while US customary unit is pound per square inch, psi. (lb/in2).»",
+                "تصنيف الإجهاد البسيط (ص7): «Simple stress can be classified as normal stress, shear stress, and bearing stress.»",
+                "الإجهاد الطبيعي (ص7): «Normal stress develops when a force is applied perpendicular to the cross-sectional area of the material. If the force is going to pull the material, the stress is said to be tensile stress and compressive stress develops when the material is being compressed by two opposing forces.»",
+                "إجهاد القص (ص7): «Shear stress is developed if the applied force is parallel to the resisting area. Example is the bolt that holds the tension rod in its anchor. Another condition of shearing is when we twist a bar along its longitudinal axis. This type of shearing is called torsion»",
+                "إجهاد التحميل (ص7): «Another type of simple stress is the bearing stress, it is the contact pressure between two bodies. (It is in fact a compressive stress).»",
+                "مثال إنشائي (ص7): «Suspension bridges are good example of structures that carry these stresses. The weight of the vehicle is carried by the bridge deck and passes the force to the stringers (vertical cables), which in turn, supported by the main suspension cables. The suspension cables then transferred the force into bridge towers.»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف الإجهاد البسيط واكتب صيغته. ← ج: «the ratio of the applied force divided by the resisting area or: σ = Force / Area» (ص7)",
+                "س: إيه الفرض الأساسي في حساب الإجهاد البسيط؟ ← ج: «we are using an assumption that the total force or total load carried by the bar is uniformly distributed over its cross_section» (ص7)",
+                "س: اذكر وحدات الإجهاد في SI وفي النظام الأمريكي. ← ج: «N / m2 (or Pa, Pascal). MPa = 106 Pa , GPa = 109 Pa... US customary unit is pound per square inch, psi» (ص7)",
+                "س: اذكر أنواع الإجهاد البسيط. ← ج: «normal stress, shear stress, and bearing stress» (ص7)",
+                "س: إمتى يكون الإجهاد شد وإمتى ضغط؟ ← ج: «If the force is going to pull the material, the stress is said to be tensile stress and compressive stress develops when the material is being compressed by two opposing forces» (ص7)",
+                "س: إمتى ينشأ إجهاد القص؟ ومثال عليه. ← ج: «developed if the applied force is parallel to the resisting area. Example is the bolt that holds the tension rod in its anchor» (ص7)",
+                "س: عرّف إجهاد التحميل. ← ج: «it is the contact pressure between two bodies. (It is in fact a compressive stress)» (ص7)",
+                "س: وضّح انتقال الأحمال في الكوبري المعلق. ← ج: «The weight of the vehicle is carried by the bridge deck and passes the force to the stringers (vertical cables), which in turn, supported by the main suspension cables. The suspension cables then transferred the force into bridge towers» (ص7)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة ميكانيكا المواد لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة بتبدأ بالإجهاد البسيط σ = F/A وبعدها بتقسّمه لثلاثة أنواع (طبيعي، قص، تحميل) مع مثال لكل نوع — الأنواع الثلاثة والفرق بين الشد والضغط هي أول ما بيتسأل، وبعدها بتتوسع لنظريات الاجهادات والانفعال."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة ديناميكا حرارية — هندسة القوى الميكانيكية",
+          "source": "محاضرات «ديناميك الحرارة» — م.م. محود عبد علي، كلية الهندسة جامعة ديالى: https://engineering.uodiyala.edu.iq/uploads/depts/mechnics/teacher%20lec/qusay/Thermodynamics%20-2/Thermodynamics1.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «ديناميك الحرارة» — م.م. محود عبد علي غيدان (م. محود عبد علي)، المرحلة الثانية، قسم الهندسة الميكانيكية، كلية الهندسة، جامعة ديالى (٦٨ صفحة).",
+                "النص الأساسي إنجليزي والترويسة عربية. المراجع المذكورة في الملف: Sonntag/Borgnakke/van Wylen، Moran & Shapiro، Cengel & Boles، Rogers & Mayhew.",
+                "الرابط: https://engineering.uodiyala.edu.iq/uploads/depts/mechnics/teacher%20lec/qusay/Thermodynamics%20-2/Thermodynamics1.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
+              "lines": [
+                "تعريف الديناميكا الحرارية (ص1): «Thermodynamics is an engineering science topic, which deals with the science of motion (dynamics) and/or the transformation of heat (thermo) and energy into various other energy-containing forms conservation of energy principle»",
+                "الأبعاد والوحدات (ص1): «Any physical quantity can be characterized by dimensions. The magnitudes assigned to the dimensions are called units. Some basic dimensions such as mass m, length L, time t, and temperature T are selected as primary or fundamental dimensions, while others such as velocity V, energy E, and volume V are expressed in terms of the primary dimensions and are called secondary dimensions, or derived dimensions.»",
+                "الكثافة والحجم النوعي والكثافة النسبية (ص2): «Density is defined as mass per unit volume. The reciprocal of density is the specific volume v, which is defined as volume per unit mass... Sometimes the density of a substance is given relative to the density of a well-known substance. Then it is called specific gravity, or relative density, SG = ρ/ρH2O»",
+                "الوزن (ص3): «Weight - In SI weight can be calculated from Weight = F = mg, where g = 9.81 m/s2»",
+                "الطاقة الكامنة (ص3): «Potential Energy - Energy due to position in a force field, such as gravity. Ep = m g h»",
+                "الطاقة الحرارية والقدرة (ص4): «In SI the common units of thermal energy are J, and kJ, (and kJ/kg for specific quantities)... 1 Btu = 1055 J» و«In SI the unit is the Watt W (or kW), 1 W= 1J/s»",
+                "الضغط (ص4): «Pressure - A vector quantity, force per unit area. In SI the basic units of pressure are pascals Pa and kPa, 1 Pa = 1 N/m2... At sea level atmospheric pressure equals 101.3 kPa or 14.7 psi»",
+                "الحرارة (ص5): «Temperature is a measure of the molecular activity of a substance. The greater the movement of molecules, the higher the temperature. It is a relative measure of how hot or cold a substance is and can be used to predict the direction of heat transfer.»",
+                "مقياس الحرارة (ص5): «The Celsius scale has 100 units between these points, and the Fahrenheit scale has 180 units... °F = 32.0 + (9/5) °C , °C = (°F - 32.0) (5/9)»",
+                "— المقتطفات منقولة حرفيًا من صفحات الملف (أرقام الصفحات المطبوعة Page | n). الباقي فيه: الأنظمة المفتوحة والمغلقة، الشغل والحرارة، القانون الأول، والعمليات والغازات."
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: إيه اللي بيدرسه علم الديناميكا الحرارية؟ ← ج: «deals with the science of motion (dynamics) and/or the transformation of heat (thermo) and energy into various other energy-containing forms» (ص1)",
+                "س: إيه الفرق بين الأبعاد الأساسية والمشتقة؟ ← ج: «Some basic dimensions such as mass m, length L, time t, and temperature T are selected as primary or fundamental dimensions, while others such as velocity V, energy E, and volume V are expressed in terms of the primary dimensions and are called secondary dimensions, or derived dimensions» (ص1)",
+                "س: عرّف الكثافة والحجم النوعي والكثافة النسبية. ← ج: «Density is defined as mass per unit volume. The reciprocal of density is the specific volume v, which is defined as volume per unit mass» و«Specific gravity: SG = ρ/ρH2O» (ص2)",
+                "س: إزاي بنحسب الوزن في النظام الدولي؟ ← ج: «Weight = F = mg, where g = 9.81 m/s2» (ص3)",
+                "س: اكتب قانون الطاقة الكامنة. ← ج: «Energy due to position in a force field, such as gravity, Ep = m g h» (ص3)",
+                "س: إيه وحدة القدرة في SI وعلاقتها بالشغل؟ ← ج: «In SI the unit is the Watt W (or kW), 1 W= 1J/s» (ص4)",
+                "س: عرّف الضغط واذكر وحداته والضغط الجوي عند سطح البحر. ← ج: «A vector quantity, force per unit area. In SI the basic units of pressure are pascals Pa and kPa, 1 Pa = 1 N/m2... At sea level atmospheric pressure equals 101.3 kPa or 14.7 psi» (ص4)",
+                "س: عرّف درجة الحرارة وفيها بتتعلق إشارة انتقال الحرارة. ← ج: «Temperature is a measure of the molecular activity of a substance. The greater the movement of molecules, the higher the temperature... can be used to predict the direction of heat transfer» (ص5)",
+                "س: اكتب معادلة التحويل بين C و F. ← ج: «°F = 32.0 + (9/5) °C» و«°C = (°F - 32.0) (5/9)» (ص5)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة ديناميكا حرارية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة الأولى كلها تعريفات ووحدات: الأبعاد الأساسية والمشتقة، الكثافة والحجم النوعي والكثافة النسبية، الوزن والطاقة الكامنة، الوحدات (J, Btu, W, Pa, psi)، وبعدها مقاييس الحرارة والتحويل بينها — دي أكتر حاجة بتتسأل في أول ورقة، فاحفظ المعادلات بالوحدات بتاعتها."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة ميكانيكا الموائع — هندسة القوى الميكانيكية",
+          "source": "كتاب محاضرات «Incompressible Fluid Mechanics» — أ.د. إحسان ي. حسين، جامعة بغداد 2017: https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/2019/05/Incompressible-Fluid-Mechanics.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "كتاب محاضرات «Incompressible Fluid Mechanics» — أ.د. إحسان ي. حسين، قسم الهندسة الميكانيكية، كلية الهندسة، جامعة بغداد، 2017 (١٨٧ صفحة، إنجليزي) — مقرر ME202 لطلبة البكالوريوس، ٣٢ أسبوع × ٣ ساعات نظري + ساعة تمارين.",
+                "الرابط: https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/2019/05/Incompressible-Fluid-Mechanics.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
+              "lines": [
+                "تعريف المائع (ص12): «Fluid: It is a substance that deforms continuously when subjected to shear stress, no matter how small that shear stress may be. Fluids may be either liquids or gases. Solids, as compared to fluids, cannot be deformed permanently (plastic deformation) unless a certain value of shear stress (called the yield stress) is exerted on it.»",
+                "تصنيف المواد (ص12): «According to the variation of volume and shape with pressure, the state of matter is usually classified in to three states, solid, liquid and gas... Fluids in clued the liquids and gases.»",
+                "الموائع غير القابلة للانضغاط (ص13): «They are the fluids with constant density, or the change of density with pressure is so small that can be neglected... The incompressible fluids are basically the LIQUIDS. Gases at low velocities are usually considered as incompressible fluids also.»",
+                "دليل عملي على الانضغاطية (ص13): «the density of water at atmospheric pressure (0.1 MPa) is (1000 kg/m3). When the pressure is increased to (20 MPa), the density becomes (1010 kg/m3). Thus, increasing the pressure by a factor of (200) increases the density by only (1%)!!»",
+                "الموائع القابلة للانضغاط (ص13): «They are the fluids with variable density, or the change of density with pressure is large and cannot be neglected. These include basically the GASES. In some liquids problems, such as water hammer, the compressibility of liquids must be considered.»",
+                "تعريف ميكانيكا الموائع (ص13): «It is the science that deals with the action of forces on fluids, which may be either liquids or gases. Fluid mechanics, as a science, is a branch of the Engineering Mechanics»",
+                "الأبعاد والوحدات (ص15): «Dimensions are physical variables that specify the behavior and the nature of a certain system, whereas the Units are used to specify the amount of these dimensions... The base quantities in the (SI) system are the Mass (M), length (L) and time (T), therefore it is called the (MLT-system), whereas in the (U.S.) system, the base quantities are the force (F), Length (L) and time (T), and is called the FLT-system.»",
+                "تحويلات الوحدات (ص16): «1 ft = 0.3048 m , 1 in = 2.54 cm , 1 mile = 1609 m , 1 lbf = 4.448 N , K = oC + 273 , R = oF + 460 , F = 1.8 oC + 32»",
+                "توزيع الدرجات (ص11): «The final mark (100%) is distributed along the teaching period as follows; Quizzes (15-20 Nos.) 15% , Comprehensive Tests (2Nos.) 10% , Extracurricular Activities 5% , Final Test 70%»",
+                "— المقتطفات منقولة حرفيًا من صفحات الملف (أرقام الصفحات المطبوعة). الباقي فيه: لزوجة نيوتن، استاتيكا الموائع، الضغط، القوى على الأسطح، الطفو والاستقرار، معادلات الاستمرارية والطاقة والزخم، والتحليل البُعدي (٤ فصول + تمارين)."
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف المائع. ← ج: «It is a substance that deforms continuously when subjected to shear stress, no matter how small that shear stress may be» (ص12)",
+                "س: إيه الفرق بين الصلب والمائع في الاستجابة لإجهاد القص؟ ← ج: «Solids, as compared to fluids, cannot be deformed permanently (plastic deformation) unless a certain value of shear stress (called the yield stress) is exerted on it» (ص12)",
+                "س: عرّف المائع غير القابل للانضغاط ومَثّل. ← ج: «They are the fluids with constant density, or the change of density with pressure is so small that can be neglected... The incompressible fluids are basically the LIQUIDS» (ص13)",
+                "س: إزاي بنعتبر السوائل غير قابلة للانضغاط رغم إنها بتتأثر بالضغط؟ ← ج: المثال: «density of water at atmospheric pressure (0.1 MPa) is (1000 kg/m3). When the pressure is increased to (20 MPa), the density becomes (1010 kg/m3). Thus, increasing the pressure by a factor of (200) increases the density by only (1%)» (ص13)",
+                "س: إمتى لازم نعتبر انضغاطية السائل؟ ← ج: «In some liquids problems, such as water hammer, the compressibility of liquids must be considered» (ص13)",
+                "س: عرّف ميكانيكا الموائع وفرعها من أي علم. ← ج: «It is the science that deals with the action of forces on fluids... a branch of the Engineering Mechanics» (ص13)",
+                "س: إيه الفرق بين نظام MLT ونظام FLT؟ ← ج: «The base quantities in the (SI) system are the Mass (M), length (L) and time (T), therefore it is called the (MLT-system), whereas in the (U.S.) system, the base quantities are the force (F), Length (L) and time (T), and is called the FLT-system» (ص15)",
+                "س: حوّل 1 ft و 1 in و 1 lbf لوحدات SI. ← ج: «1 ft = 0.3048 m , 1 in = 2.54 cm , 1 lbf = 4.448 N» (ص16)",
+                "س: إزاي الدرجات متوزعة على الترم؟ ← ج: «Quizzes (15-20 Nos.) 15% , Comprehensive Tests (2Nos.) 10% , Extracurricular Activities 5% , Final Test 70%» (ص11)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة ميكانيكا الموائع لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "الفصل الأول كله تعريفات وتصنيف: المائع بيتشوّه باستمرار تحت إجهاد القص، والسوائل غير قابلة للانضغاط عمليًا (مثال الماء 1000 ← 1010 kg/m3 عند 200 ضعف الضغط)، وبعده الأبعاد والوحدات (MLT مقابل FLT) والتحويلات — التعريفات دي بتتكرر في أول سؤال في الورقة، والتحويلات بتحتاجها في كل مسألة."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة تصميم آلات — هندسة القوى الميكانيكية",
+          "source": "محاضرات «MECH 344 Machine Element Design» — جامعة كونكورديا: http://users.encs.concordia.ca/~nrskumar/Index_files/Mech344/Lectures/Lecture_1.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «MECH 344 — Machine Element Design»، المحاضرة الأولى — قسم الهندسة الميكانيكية والصناعية، جامعة كونكورديا (كندا)، ٤٥ شريحة (إنجليزي).",
+                "الرابط: http://users.encs.concordia.ca/~nrskumar/Index_files/Mech344/Lectures/Lecture_1.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من شرائح المحاضرة)",
+              "lines": [
+                "تعريف التصميم الهندسي (ص4): «Engineering design is the process of applying the various techniques and scientific principles for the purpose of defining a device, a process, or a system in sufficient detail to permit its realization.»",
+                "تعريف الآلة (ص4): «A Machine is: (1) An apparatus consisting of interrelated units, or (2) A device that modifies force or motion. A Structure has no moving parts, e.g. bridges, buildings.»",
+                "الآلة كناقل للطاقة (ص5): «A machine is a device that transforms energy. Has fixed and moving parts. Connects the source of power and the work to be done. In case of motor and generator electricity is converted to mechanical movement and vice versa. In IC engine, connecting rod and crank shaft transfers energy»",
+                "قيود التصميم (ص6): «The design process: Design involves constrained creation. Constraints: Technology limits, Human and environment concerns, Durability and reliability, Cost, Market requirements»",
+                "عناصر عملية التصميم (ص7): «Basic requirements to be able to perform a design: REPRESENTATION, PERCEPTION, KNOWLEDGE, INTUITION, CONCEPT, PURE CONCEPT, EMPIRICAL CONCEPT, NOTION, IDEA. All the above interacts in your judgment even if you are not aware of it.»",
+                "نتيجة التصميم (ص8): «A design is created after analysis, full understanding of requirements and constraints and synthesis. Two individuals may not come with the same solution to the same problem»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف التصميم الهندسي. ← ج: «the process of applying the various techniques and scientific principles for the purpose of defining a device, a process, or a system in sufficient detail to permit its realization» (ص4)",
+                "س: عرّف الآلة، وإيه الفرق بينها وبين المنشأ؟ ← ج: «A device that modifies force or motion» بينما «A Structure has no moving parts, e.g. bridges, buildings» (ص4)",
+                "س: إزاي الآلة بتربط مصدر الطاقة بالشغل؟ ← ج: «Connects the source of power and the work to be done... In case of motor and generator electricity is converted to mechanical movement and vice versa» (ص5)",
+                "س: اذكر قيود التصميم. ← ج: «Technology limits, Human and environment concerns, Durability and reliability, Cost, Market requirements» (ص6)",
+                "س: اذكر المتطلبات الأساسية للقيام بالتصميم. ← ج: «REPRESENTATION, PERCEPTION, KNOWLEDGE, INTUITION, CONCEPT, PURE CONCEPT, EMPIRICAL CONCEPT, NOTION, IDEA» (ص7)",
+                "س: إمتى يكون التصميم جاهز؟ وليه حلين لنفس المسألة ممكن يختلفوا؟ ← ج: «A design is created after analysis, full understanding of requirements and constraints and synthesis. Two individuals may not come with the same solution to the same problem» (ص8)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة تصميم آلات لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة الأولى تعريفية: معنى التصميم الهندسي، الفرق بين الآلة والمنشأ، قيود التصميم، ومتطلبات عملية التصميم — دي التعريفات اللي بتتسأل في أول الورقة قبل مسائل العناصر الميكانيكية."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        }
+      ]
     },
     {
-     "title": "مراجعة هندسة الطرق — الهندسة المدنية",
-     "source": "محاضرات «إنشاء الطرق» — المحاضرة الأولى: https://iba.atu.edu.iq/wp-content/uploads/2021/10/محاضرات-انشاء-الطرق.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «إنشاء الطرق» — المحاضرة الأولى: المراحل والخطوات الرئيسية المتبعة في إنشاء الطريق (٣٧ صفحة، عربي).",
-        "الرابط: https://iba.atu.edu.iq/wp-content/uploads/2021/10/محاضرات-انشاء-الطرق.pdf",
-        "النص المستخرج من الملف غير مقروء (حروف مبدّلة)، فالصفحات اتقرأت كصور والنقل هنا يدوي من الصفحات ١-٣."
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول يدويًا من صفحات المحاضرة)",
-       "lines": [
-        "الخطوات الرئيسية (ص1): «المراحل والخطوات الرئيسية المتبعة في انشاء الطريق: اختيار افضل مسار للطريق. رفع مناسيب الارض الطبيعية. اعداد مخططات تفصيلية لمناسيب الارض الطبيعية. تصميم المنسوب النهائي للطريق. عملية التسطيح في الحقل (الموقع).»",
-        "اختيار أفضل مسار (ص1): «يتم ذلك من خلال: استطلاع المنطقة والتعرف على طبوغرافية الارض اي تضاريس الارض التي سيمر من خلالها الطريق. وجود العوارض سواء كانت طبيعية كالجبال او الغابات او الانهار او غير طبيعية مثل وجود املاك خاصة. التعرف على نوعية التربة.»",
-        "الصور الجوية (ص1): «وقد تستخدم الصور الجوية لتحديد افضل مسار للطريق من الناحية الفنية والهندسية وكذلك من الناحية الاقتصادية بحيث يصل هذا المسار بين نقطتين وتقليل الكلفة الانشائية قدر الامكان.»",
-        "أهمية المرحلة (ص1): «تعتبر هذه المرحلة من اهم المراحل، لكونها تؤثر على الناحية التصميمية للطريق كما تحدد الكلفة الانشائية للطريق.»",
-        "رفع المناسيب (ص1): «ويستخدم في ذلك اجهزة المساحة منها جهاز الثيودولات وجهاز التسوية واشرطة القياس الفولاذية والاوتاد والشواخص. يتم تقسيم الطريق الى محطات تتراوح المسافة بين محطة واخرى (50-100) م وقد تكون اقل من ذلك حسب طول الطريق وطبيعة الارض، علما ان رفع المناسيب يكون للخط الوسطي (Center Line) وكذلك على يمين ويسار الطريق حسب عرض الطريق مع الاكتاف. كما يتم رفع منسوب الارض كلما تغيرت طبوغرافية الارض وتثبت العوارض الطبيعية او غير الطبيعية كالانهار والجداول والمستنقعات وسكك الحديد.»",
-        "تعريف الاكتاف (ص2): «الاكتاف: هي الاجزاء الجانبية من الطريق الواقعة بين الحافة الخارجية لسطح الرصف (التبليط) والحافة الداخلية لقناة تصريف المياه.»",
-        "تصميم المنسوب النهائي (ص2): «يتم عن طريق مهندس الطرق بحيث يحقق توازن بين اعمال الردم والحفر لتقليل الكلفة في فقرة الاعمال الترابية.» ثم «كما يحدد الانحدار الطولي للطريق (الانحدارات الجانبية على طول الطريق)»",
-        "المنحنيات (ص3): «يقوم بتصميم المنحنيات الافقية والعمودية للطريق والمسافة (مسافة الرؤية) ومسافة التوقف طبقا للمواصفات الهندسية.»",
-        "الغاية من المنحنيات (ص3): «الغاية من المنحنيات: هو لتفادي التغير المفاجئ في مسار الطريق حيث تصل المنحنيات بين الخطوط المستقيمة والمتقاطعة لمسار الطريق.»",
-        "فوائد أخرى (ص3): «يحدد موقع القناطر ومنافذ تصريف المياه.»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: اذكر الخطوات الرئيسية المتبعة في إنشاء الطريق. ← ج: «اختيار افضل مسار للطريق. رفع مناسيب الارض الطبيعية. اعداد مخططات تفصيلية لمناسيب الارض الطبيعية. تصميم المنسوب النهائي للطريق. عملية التسطيح في الحقل (الموقع)» (ص1)",
-        "س: إزاي بنختار أفضل مسار؟ ← ج: «استطلاع المنطقة والتعرف على طبوغرافية الارض... وجود العوارض سواء كانت طبيعية كالجبال او الغابات او الانهار او غير طبيعية مثل وجود املاك خاصة. التعرف على نوعية التربة» (ص1)",
-        "س: إيه فايدة الصور الجوية في اختيار المسار؟ ← ج: «لتحديد افضل مسار للطريق من الناحية الفنية والهندسية وكذلك من الناحية الاقتصادية بحيث يصل هذا المسار بين نقطتين وتقليل الكلفة الانشائية قدر الامكان» (ص1)",
-        "س: إزاي بيتم رفع المناسيب وعلى أي مسافات؟ ← ج: «يتم تقسيم الطريق الى محطات تتراوح المسافة بين محطة واخرى (50-100) م... ورفع المناسيب يكون للخط الوسطي (Center Line) وكذلك على يمين ويسار الطريق حسب عرض الطريق مع الاكتاف» (ص1)",
-        "س: عرّف الاكتاف. ← ج: «هي الاجزاء الجانبية من الطريق الواقعة بين الحافة الخارجية لسطح الرصف (التبليط) والحافة الداخلية لقناة تصريف المياه» (ص2)",
-        "س: إزاي بيتصمم المنسوب النهائي؟ ← ج: «يتم عن طريق مهندس الطرق بحيث يحقق توازن بين اعمال الردم والحفر لتقليل الكلفة في فقرة الاعمال الترابية» (ص2)",
-        "س: إيه الغاية من المنحنيات؟ ← ج: «لتفادي التغير المفاجئ في مسار الطريق حيث تصل المنحنيات بين الخطوط المستقيمة والمتقاطعة لمسار الطريق» (ص3)",
-        "س: إيه اللي بيتصمم مع المنحنيات؟ ← ج: «يقوم بتصميم المنحنيات الافقية والعمودية للطريق والمسافة (مسافة الرؤية) ومسافة التوقف طبقا للمواصفات الهندسية» (ص3)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة هندسة الطرق لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة الأولى بتسرد مراحل إنشاء الطريق بالترتيب (مسار ← رفع مناسيب ← مخططات ← منسوب نهائي ← تسطيح)، وبعدها تشرح كل مرحلة. الترتيب ده هو الإجابة النموذجية لسؤال «اذكر الخطوات»، والتعريفات اللي بتيجي معاه هي الاكتاف ومسافة الرؤية ومسافة التوقف."
-       ]
-      }
-     ]
+      "name": "هندسة القوى والآلات الكهربية",
+      "courses": [
+        {
+          "title": "مراجعة دوائر كهربية — هندسة القوى والآلات الكهربية",
+          "source": "محاضرات «الدارات الكهربائية» CEDC206 — د. علاء الدين أحمد حسام الدين، جامعة المنارة: https://manara.edu.sy/downloads/files/1709462553_1.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «الدارات الكهربائية» (CEDC206) — د. علاء الدين أحمد حسام الدين، قسم هندسة الروبوت والأنظمة الذكية، جامعة المنارة (٦٢ صفحة).",
+                "الرابط: https://manara.edu.sy/downloads/files/1709462553_1.pdf",
+                "الملف عربي واتقرأ كصور صفحات، والنص هنا منقول يدويًا من الشرائح نفسها."
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول يدويًا من صفحات المحاضرات)",
+              "lines": [
+                "التيار الكهربائي (ص3): «عندما نضع ناقلًا في حقل كهربائي تنتقل حوامل الشحنات المتحركة في الناقل تحت تأثير الحقل، مما يؤدي إلى تسوية الجهود في جميع نقاط الناقل. ولكن إذا حافظنا بطريقة ما بصورة اصطناعية على جهدين مختلفين في نقطتين من الناقل، في هذه الحالة ينشأ حقل داخل الناقل يسبب حركة مستمرة للشحنات. وتتحرك الشحنات الموجبة عند ذلك من النقاط ذات الجهد الكبير إلى النقاط ذات الجهد الصغير، بينما تتحرك الشحنات السالبة بالعكس. نسمي اتجاه حركة الشحنات الحرة في الناقل تحت تأثير قوى الحقل تيارًا كهربائيًا. ويعبَّر رياضيًا عن التيار الكهربائي بأنه معدل سريان الشحنة بالنسبة للزمن، فالتيار الكهربائي يسري في ناقل ما عندما تنتقل شحنة q من نقطة إلى أخرى فيه.» i = dq/dt، ووحدة القياس الأمبير [A].",
+                "اصطلاح اتجاه التيار (ص4): «اتُّفق على أن يكون الاتجاه الموجب للتيار بشكل موافق لاتجاه سريان الشحنات الموجبة، أو عكس اتجاه سريان الشحنات السالبة.» و«يكون مفهوم التيار الموجب والسالب معنى عندما تتم مقارنة اتجاهه في الناقل مع اتجاه مرجعي يعتبر موجبًا. ويتم اختيار الاتجاه الموجب للتيار بشكل افتراضي، ويُمثَّل على شكل سهم في الدارة.»",
+                "نوعا التيار (ص4): «يسمى التيار المتغير القيمة خلال الزمن متناوبًا Alternating Current (AC) والتيار الثابت القيمة مع الزمن تيارًا مستمرًّا Direct (DC) Current.»",
+                "كثافة التيار (ص5): «كثافة التيار الكهربائي Current Density: تمثّل معدل سريان التيار بالنسبة لمساحة مقطع الناقل: j = di/dS ووحدتها [A/m2]. يميّز المقدار j سرعة نقل الشحنة في الناقل خلال وحدة المساحة من مقطعه العرضي. وعندما يكون سيل الشحنات موزعًا بانتظام على كامل المساحة S من مقطع الناقل تكون كثافة التيار هي: J = I/S»",
+                "فرق الجهد (ص6): «يعبر فرق الجهد بين نقطتين vab عن العمل w اللازم لنقل واحدة الشحنة من إحدى هاتين النقطتين إلى الأخرى. ووحدته الفولت [V] [Volt]، الذي يعرف على أنه فرق الجهد بين نقطتين عندما يكون العمل مساويًا 1 [Joule] لنقل شحنة قيمتها 1 [C].» vab = dw/dq، و[Volt] = [Joule]/[Coulomb] = [Newton·meter]/[Coulomb].",
+                "إشارة الجهد (ص7): «يتم استخدام الإشارات (+) و(-) للتعبير عن الاتجاه المرجعي أو قطبية الجهد... كومن النقطة a أعلى من كومن النقطة b، أو كومن النقطة a بالنسبة للنقطة b هو vab، وبالتالي يكون: vab = -vba»",
+                "قانون أوم (ص8): «قانون أوم Ohm's Law: تعطى علاقة كثافة التيار كما ذكرنا سابقًا بالعلاقة J = I/S... J ~ E ومنها J = γ·E. يسمى عامل التناسب γ (الناقلية النوعية Conductivity)، وهو يتعلق بطبيعة المادة التي صنع منها الناقل، وكذلك بحرارة الناقل.»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف التيار الكهربائي ووحدته. ← ج: «معدل سريان الشحنة بالنسبة للزمن» و«يقاس التيار بواحدة الأمبير [A]» (ص3)",
+                "س: ليه بيتحرك الشحن داخل الناقل باستمرار؟ ← ج: «إذا حافظنا بطريقة ما بصورة اصطناعية على جهدين مختلفين في نقطتين من الناقل، في هذه الحالة ينشأ حقل داخل الناقل يسبب حركة مستمرة للشحنات» (ص3)",
+                "س: إيه اصطلاح اتجاه التيار الموجب؟ ← ج: «اتُّفق على أن يكون الاتجاه الموجب للتيار بشكل موافق لاتجاه سريان الشحنات الموجبة، أو عكس اتجاه سريان الشحنات السالبة» (ص4)",
+                "س: إيه الفرق بين AC و DC؟ ← ج: «يسمى التيار المتغير القيمة خلال الزمن متناوبًا Alternating Current (AC) والتيار الثابت القيمة مع الزمن تيارًا مستمرًّا Direct (DC) Current» (ص4)",
+                "س: عرّف كثافة التيار ووحدتها. ← ج: «تمثّل معدل سريان التيار بالنسبة لمساحة مقطع الناقل j = di/dS ووحدتها [A/m2]» (ص5)",
+                "س: إمتى تكون J = I/S؟ ← ج: «عندما يكون سيل الشحنات موزعًا بانتظام على كامل المساحة S من مقطع الناقل تكون كثافة التيار هي J = I/S» (ص5)",
+                "س: عرّف الفولت. ← ج: «فرق الجهد بين نقطتين عندما يكون العمل مساويًا 1 [Joule] لنقل شحنة قيمتها 1 [C]» (ص6)",
+                "س: ما علاقة vab بـ vba؟ ← ج: «vab = -vba» (ص7)",
+                "س: اكتب قانون أوم بصيغة كثافة التيار، وفسّر الناقلية النوعية. ← ج: «J ~ E ومنها J = γ·E. يسمى عامل التناسب γ (الناقلية النوعية Conductivity)، وهو يتعلق بطبيعة المادة التي صنع منها الناقل، وكذلك بحرارة الناقل» (ص8)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة دوائر كهربية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "الشرائح بتبني المفهوم بالترتيب: تيار ← اصطلاح اتجاهه وAC/DC ← كثافة التيار ← فرق الجهد والفولت ← إشارة الجهد ← قانون أوم بصيغة J = γE. الرموز والتعريفات دي (وحدة الأمبير، الفولت = جول/كولوم، J = I/S) هي اللي بتتسأل في أول أسئلة المادة، فاحفظها مع وحداتها."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة آلات كهربية — هندسة القوى والآلات الكهربية",
+          "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
+                "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة شبكات — هندسة القوى والآلات الكهربية",
+          "source": "محاضرات «Lectures on Power System Analysis» — د. قاسم العنباري، الجامعة المستنصرية: https://uomustansiriyah.edu.iq/media/lectures/5/5_2020_12_21!10_02_23_PM.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «Lectures on Power System Analysis» — د. قاسم العنباري، قسم الهندسة الكهربائية، كلية الهندسة، الجامعة المستنصرية (بغداد)، ٢٥ صفحة (إنجليزي).",
+                "المرجع المذكور في الملف: Glover, Sarma & Overbye, Power System Analysis and Design, Cengage Learning, 2012.",
+                "الرابط: https://uomustansiriyah.edu.iq/media/lectures/5/5_2020_12_21!10_02_23_PM.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
+              "lines": [
+                "مكونات الشبكة اللي بتتمثل رياضيًا (ص3): «Modelling of Power System Components: Transformer (single phase, three phase), Transmission Lines (Over head, Under ground Cables), Load (Con. Power, Current, Impedance), Generators»",
+                "مناطق الجهد (ص4): «Low voltage(tension) side LV, Zone 1... High voltage(tension) side HV, Zone 2, 33kV, 132 kV»",
+                "إرجاع المعاوقات لجانب واحد من المحول (ص4-5): «Referring to one side yield X1, X’2» ثم «R = R1 + R’2 , X = X1 + X’2»",
+                "تبسيط دائرة المحول (ص5): «Since R<<X, the simplified equivalent circuit of a single phase transformer: X = X1 + X’2 ... Where X is the equivalent transformer reactance referred to one side»",
+                "موديل خط النقل (ص6): «Transmission Line π model: L ... VS Sending end voltage ... C/2 R C/2 ... VR Receiving end voltage»",
+                "معاملات الخط (ص6): «R = Resistance of the line = Length of line * resistance per unit length, L = Inductance of the line = Length of line * inductance per unit length, C = Capacitance of the line = Length of line * capacitance per unit length»",
+                "الخطوط القصيرة (ص6): «For short lines <50 km, Capacitance and resistance are neglected»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: اذكر مكونات نظام القدرة اللي بيتعمل لها موديل رياضي. ← ج: «Transformer (single phase, three phase), Transmission Lines (Over head, Under ground Cables), Load (Con. Power, Current, Impedance), Generators» (ص3)",
+                "س: إزاي بنرجّع معاوقة المحول لجانب واحد؟ ← ج: «Referring to one side yield X1, X’2» ثم «R = R1 + R’2 , X = X1 + X’2» (ص4-5)",
+                "س: ليه بنهمل R في دائرة المحول المكافئة المبسطة؟ ← ج: «Since R<<X, the simplified equivalent circuit of a single phase transformer: X = X1 + X’2» (ص5)",
+                "س: ارسم/اذكر موديل π لخط النقل. ← ج: «Transmission Line π model: L ... VS Sending end voltage ... C/2 R C/2 ... VR Receiving end voltage» (ص6)",
+                "س: إزاي بنحسب R و L و C للخط؟ ← ج: «R = Resistance of the line = Length of line * resistance per unit length» وكذلك L و C (ص6)",
+                "س: إمتى بنهمل السعة والمقاومة في خط النقل؟ ← ج: «For short lines <50 km, Capacitance and resistance are neglected» (ص6)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة شبكات (كهربائية) لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة بتبدأ بنمذجة مكونات الشبكة (محول، خط نقل، حمل، مولد) وبعدها الموديل المكافئ للمحول وخط النقل π — الموديلات دي هي اللي بتُستخدم بعدها في حسابات تدفق الأحمال، فابدأ بيها قبل أي مسألة حسابية."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة إلكترونيات القوى — هندسة القوى والآلات الكهربية",
+          "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
+                "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        }
+      ]
     },
     {
-     "title": "مراجعة هندسة المياه والصرف — الهندسة المدنية",
-     "source": "محاضرات «Lectures in Sanitary Sewage Engineering» — أ.د. كفاح م. خضير، جامعة البصرة: https://faculty.uobasrah.edu.iq/uploads/1673988471.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «Lectures in Sanitary Sewage Engineering» — أ.د. كفاح م. خضير، قسم الهندسة المدنية، كلية الهندسة، جامعة البصرة (١٥ أسبوع، ٣ ساعات/أسبوع، ١١٥ صفحة، إنجليزي).",
-        "الرابط: https://faculty.uobasrah.edu.iq/uploads/1673988471.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
-       "lines": [
-        "تعريف مياه الصرف (ص3): «Sewage is defined as a combination of; (a) the wastewater discharged from residences, business buildings and institutions (sanitary or domestic sewage), (b) the wastewater discharged from industrial establishments (industrial wastewater), (c) storm water, and (d) infiltration.»",
-        "معدل التصرف السكني (ص3): «Average sewage flow rate produced in residential areas is estimated to be 70 to 130% of average rate of water consumption. A percentage of 100% is frequently assumed including a moderate allowance for infiltration.»",
-        "معامل التصرف الأقصى (ص5): «Maximum sewage flow rate = M × average sewage flow rate» و«M = 1 + 14 / (4 + √P)» حيث P بعدد الآلاف من السكان.",
-        "من المثال المحلول (ص4-5): مدينة ٣٠٠٠٠ نسمة، متوسط طلب المياه ٣٠٠ لتر/فرد/يوم ⇒ «average water demand = 300/1000 × 30000 = 9000 m3/day»، ومتوسط الصرف = نفس القيمة ⇒ إجمالي متوسط صرف المدينة «9273.8 m3/day»، و«maximum sewage flowrate = 2.48 × 9273.8 = 22999.02 m3/day».",
-        "— المقتطفات منقولة حرفيًا بالإنجليزي من صفحات المحاضرات. الباقي في الملف: تصرفات المؤسسات غير السكنية (جدول 1.1)، التغيرات في التصرف، وتصميم شبكات الصرف والمعالجة (١٥ أسبوع)."
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف مياه الصرف (Sewage) ومكوناتها. ← ج: «a combination of; (a) the wastewater discharged from residences, business buildings and institutions (sanitary or domestic sewage), (b) the wastewater discharged from industrial establishments (industrial wastewater), (c) storm water, and (d) infiltration» (ص3)",
-        "س: إزاي بنقدّر متوسط تصرف الصرف في المناطق السكنية؟ ← ج: «estimated to be 70 to 130% of average rate of water consumption. A percentage of 100% is frequently assumed including a moderate allowance for infiltration» (ص3)",
-        "س: اكتب معادلة التصرف الأقصى. ← ج: «Maximum sewage flow rate = M × average sewage flow rate» و«M = 1 + 14/(4 + √P)» (ص5)",
-        "س: مدينة ٣٠٠٠٠ نسمة ومتوسط طلب المياه ٣٠٠ لتر/فرد/يوم — احسب متوسط الصرف السكني. ← ج: «average water demand = 300/1000 × 30000 = 9000 m3/day» ومتوسط الصرف = متوسط طلب المياه (ص4)",
-        "س: احسب معامل الذروة لمدينة ٣٠٠٠٠ نسمة. ← ج: «P=30000/1000=30» و«M = 1 + 14/(4 + √30) = 2.48» (ص5)",
-        "س: إجمالي متوسط الصرف في المثال كان كام؟ ← ج: «average sewage flowrate of the city = 9000 + 45 + 22.8 + 206 = 9273.8 m3/day» (ص5)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة هندسة المياه والصرف لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة الأولى كلها عن كمية مياه الصرف: المصادر الأربعة، تقدير المتوسط، معامل الذروة M = 1 + 14/(4+√P)، وبعدها المثال المحلول — المثال ده هو اللي بيتكرر في الامتحانات بنفس الخطوات، فاتمرن عليه بالترتيب: متوسط سكني ← مؤسسات ← إجمالي ← ذروة."
-       ]
-      }
-     ]
+      "name": "الرياضيات والفيزيقا الهندسية",
+      "courses": [
+        {
+          "title": "مراجعة تفاضل وتكامل — الرياضيات والفيزيقا الهندسية",
+          "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
+                "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة جبر — الرياضيات والفيزيقا الهندسية",
+          "source": "كتاب «الجبر — الجزء الأول: مبادئ الجبر المجرد» — د. عمران قوبا، المعهد العالي للعلوم التطبيقية والتكنولوجيا 2017: https://uomustansiriyah.edu.iq/media/lectures/12/12_2019_05_13!11_18_40_AM.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "كتاب «الجبر — الجزء الأول: مبادئ الجبر المجرد» — د. عمران قوبا، منشورات المعهد العالي للعلوم التطبيقية والتكنولوجيا (سوريا)، الطبعة الثانية 2017 (نسخة منشورة على موقع الجامعة المستنصرية، ٤٣٦ صفحة).",
+                "الرابط: https://uomustansiriyah.edu.iq/media/lectures/12/12_2019_05_13!11_18_40_AM.pdf",
+                "ملاحظة: الكتاب بيبدأ بالمنطق ثم المجموعات والتطبيقات وقوانين التشكيل — ودي أساس الجبر اللي بتُبنى عليه بقية الفصول."
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
+              "lines": [
+                "القضية (ص18): «القضية: نص غير محتوٍ على متحولات، ولا مفهوم أولي لا يمكن تعريفه، ونكتفي بالقول إنها لا تأخذ إلا واحدة من قيمتين منطقيتين: صحيحة (T) أو خاطئة (F).»",
+                "الروابط المنطقية (ص18): «لتكن A و B قضيتين. تفيد الجداول التالية، التي نسميها جداول الحقيقة، في تعريف خمس قضايا جديدة انطلاقاً من القضيتين A و B، هي ¬A وتُقرأ نفي A، و A ∧ B وتُقرأ A و B، و A ∨ B وتُقرأ A أو B، و A ⇒ B وتُقرأ A يقتضي B، وأخيراً A ⇔ B وهي تُقرأ A يكافئ منطقياً B.»",
+                "مكمّلا الشمول والوجود (ص20): «يسمى الرمزان ∀ و ∃ مكمّمي الشمول ومكمّمي الوجود على التوالي... كل من القضيتين ∀x, A(x) و ∃x, A(x) غير محتوية على المتحول x، فيسمى الرمز x في هذه الحالة متحولاً أبكم.»",
+                "نفي المكممات (ص20): «¬(∃x, A(x)) ≡ ∀x, ¬A(x) و ¬(∀x, A(x)) ≡ ∃x, ¬A(x)»",
+                "المجموعة الجزئية (ص24): «إذا كانت A و B مجموعتين، فإننا نستعمل الرمز A ⊃ B أو (B ⊂ A) للدلالة على أن كل عنصر ينتمي إلى B ينتمي أيضاً إلى A، ونقول في هذه الحالة إن B محتواة في A أو إن B مجموعة جزئية من A. ونقول إن A = B إذا وفقط إذا كان (B ⊂ A) و (A ⊂ B).»",
+                "التطبيق (ص24): «إذا كانت A و B مجموعتين، واستطعنا أن نقرن بكل عنصر a من A عنصراً وحيداً f(a) ينتمي إلى B، وذلك وفق قاعدة محددة تماماً، قلنا إننا قد عرفنا تطبيقاً f منطلقه A ومستقره B، ونكتب f: A → B, a ↦ f(a)»",
+                "مجموعة الأجزاء (ص24): «إذا كانت Ω مجموعة فإننا نرمز بالرمز P(Ω) إلى مجموعة أجزائها أي (A ∈ P(Ω)) ⇔ (A ⊂ Ω)»",
+                "الاجتماع والتقاطع (ص25): «نسمي اجتماع الجماعة (Xa)a∈A ونكتب ∪Xa مجموعة عناصر Ω التي ينتمي كل منها إلى واحدة على الأقل من المجموعات Xa أي x ∈ ∪Xa ⇔ ∃b ∈ A, x ∈ Xb، ونسمي تقاطع هذه الجماعة ونكتب ∩Xa مجموعة عناصر Ω التي ينتمي كل منها إلى جميع...»",
+                "التجزئة (ص26): «نقول إن الجماعة (Xa)a∈A من عناصر P(Ω) تؤلّف تجزئة للمجموعة Ω إذا وفقط إذا كان: ∀a ∈ A, Xa ≠ ∅ ; a1 ≠ a2 ⇒ Xa1 ∩ Xa2 = ∅ ; Ω = ∪Xa»",
+                "الفرق والفرق المتماثل (ص26): «إذا كانت A و B مجموعتين، فإننا نستعمل الرمز A\\B ونقرؤه A فرق B دلالة على مجموعة العناصر التي تنتمي إلى A ولا تنتمي إلى B. ونستعمل الرمز A∆B الذي نسميه...»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف القضية. ← ج: «نص غير محتوٍ على متحولات... لا تأخذ إلا واحدة من قيمتين منطقيتين: صحيحة (T) أو خاطئة (F)» (ص18)",
+                "س: اذكر الروابط المنطقية الخمس وقراءتها. ← ج: «¬A وتُقرأ نفي A، و A ∧ B وتُقرأ A و B، و A ∨ B وتُقرأ A أو B، و A ⇒ B وتُقرأ A يقتضي B، وأخيراً A ⇔ B وهي تُقرأ A يكافئ منطقياً B» (ص18)",
+                "س: إيه معنى مكمّمي الشمول والوجود؟ ومتى يكون المتحول أبكم؟ ← ج: «يسمى الرمزان ∀ و ∃ مكمّمي الشمول ومكمّمي الوجود على التوالي... فيسمى الرمز x في هذه الحالة متحولاً أبكم» (ص20)",
+                "س: اكتب نفي ∃x, A(x) ونفي ∀x, A(x). ← ج: «¬(∃x, A(x)) ≡ ∀x, ¬A(x)» و«¬(∀x, A(x)) ≡ ∃x, ¬A(x)» (ص20)",
+                "س: إمتى نقول إن B مجموعة جزئية من A؟ وإمتى A = B؟ ← ج: «كل عنصر ينتمي إلى B ينتمي أيضاً إلى A» و«A = B إذا وفقط إذا كان (B ⊂ A) و (A ⊂ B)» (ص24)",
+                "س: عرّف التطبيق من A إلى B. ← ج: «أن نقرن بكل عنصر a من A عنصراً وحيداً f(a) ينتمي إلى B، وذلك وفق قاعدة محددة تماماً» (ص24)",
+                "س: إيه هي P(Ω)؟ ← ج: «مجموعة أجزائها أي (A ∈ P(Ω)) ⇔ (A ⊂ Ω)» (ص24)",
+                "س: عرّف الاجتماع والتقاطع. ← ج: «اجتماع الجماعة... مجموعة عناصر Ω التي ينتمي كل منها إلى واحدة على الأقل من المجموعات Xa» و«تقاطع... مجموعة عناصر Ω التي ينتمي كل منها إلى جميع» (ص25)",
+                "س: عرّف تجزئة مجموعة. ← ج: «∀a ∈ A, Xa ≠ ∅ ; a1 ≠ a2 ⇒ Xa1 ∩ Xa2 = ∅ ; Ω = ∪Xa» (ص26)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة جبر لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "الكتاب بيبدأ بالمنطق (قضايا، جداول حقيقة، مكممات) وبعدها ينتقل للمجموعات والتطبيقات — والترتيب ده مقصود لأن التطبيقات والمجموعات بتُعرَّف بالمنطق. ذاكر جدول الحقيقة ونفي المكممات قبل تعريفات المجموعات."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة ميكانيكا — الرياضيات والفيزيقا الهندسية",
+          "source": "كتاب «محاضرات في الفيزياء العامة — الميكانيكا» — د. حازم فلاح سكيك، جامعة الأزهر غزة 2001: https://www.hazemsakeek.net/wp-content/uploads/2020/03/GeneralPhysics1MechanicsHazeemSakeek.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "كتاب «محاضرات في الفيزياء العامة — الجزء الأول: الميكانيكا، أساسيات وتطبيقات» — د. حازم فلاح سكيك، أستاذ الفيزياء المشارك، جامعة الأزهر — غزة، الطبعة الأولى يوليو 2001 (٣١٩ صفحة، ١٠ فصول).",
+                "الرابط: https://www.hazemsakeek.net/wp-content/uploads/2020/03/GeneralPhysics1MechanicsHazeemSakeek.pdf"
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
+              "lines": [
+                "تعريف علم الفيزياء (ص16): «علم الفيزياء هو علم تجريبي يهتم بكشف أسرار الطبيعة، فكل شيء نعرفه عن هذا الكون وعن القوانين التي تحكمه تم التوصل إليها عن طريق القياسات والملاحظات لأي ظاهرة طبيعية. ويعرف علم الفيزياء أيضًا بأنه علم القياس Science of measurements»",
+                "مقولة كلفن (ص16): «عندما تستطيع قياس ما تتكلم عنه وتعبر عنه بالأرقام فإنك إذًا تعرف شيئًا عنه، ولكنها عندما لا تستطيع التعبير عنه بالأرقام فإن معرفتك في هذه الحالة غير كافية ولكن تعتبر البداية»",
+                "الكمية الفيزيائية الأساسية والمشتقة (ص16): «يمكن تعريف المسافة والزمن بواسطة وصف الطريقة التي يمكن أن نقيس كلًا منهما، وبالتالي يمكن تعريف سرعة جسم متحرك بواسطة حساب حاصل قسمة المسافة على الزمن. في هذه الحالة فإن كلًا من المسافة والزمن هما كميتان فيزيائيتان أساسيتان بينما السرعة فهي كمية فيزيائية مشتقة Derived Physical Quantity»",
+                "التعريف الإجرائي (ص16): «تسمى هذه الطريقة من التعريف بالتعريف الإجرائي Operational Definition. وبالتالي تعتمد على وصف طريقة القياس لأية كمية فيزيائية... فمثلًا في علم الميكانيكا فإن الكميات الأساسية التي سنستخدمها هي الكتلة والطول والزمن»",
+                "النظام الدولي (ص17): «By international agreement the metric system was formalized in 1971 into the International System of Units (SI). There are seven basic units in the SI... For this book only three units are used, the meter, kilogram, and second»",
+                "تحليل الأبعاد (ص19): «The word dimension in physics indicates the physical nature of the quantity. For example the distance has a dimension of length, and the speed has a dimension of length/time. The dimensional analysis is used to check the formula, since the dimension of the left hand side and the right hand side of the formula must be the same.»",
+                "أبعاد السرعة والقوة (ص19): «[Speed] = L/T = LT-1 , [Force] = ML/T2 = MLT-2»",
+                "الكميات القياسية والمتجهة (ص22): «جميع الكميات الفيزيائية (أساسية أو مشتقة) يمكن تقسيمها إلى نوعين: الأول الكمية القياسية scalar والثانية الكمية المتجهة vector. الكمية القياسية يمكن تحديدها بمقدارها فقط مثل أن تقول أن كتلة جسم 5kg، أما الكمية المتجهة تحتاج إلى أن تحدد اتجاهها بالإضافة إلى مقدارها مثل سرعة الرياح 10km/h غربًا»",
+                "فصول الكتاب (ص8): «يركز الفصل الأول على الوحدات الفيزيائية وعلم المتجهات والتعامل معها لأنها تشكل الأساس الرياضي للعديد من المفاهيم الفيزيائية، والفصل الثاني والثالث يتناولان علم ميكانيكا الحركة الخطية من ناحية علم وصف الحركة الكينماتيكا ومن ناحية مؤثرات الحركة الديناميكا، كما يدرس الفصلان الرابع والخامس الطاقة الميكانيكية والشغل... ويتناول الفصل السادس دراسة قانون الحفاظ على كمية الحركة والتصادمات... والفصل السابع يركز على مفهوم الحركة الدورانية... والثامن يدرس مفهوم عجلة الجاذبية وقانون الجذب العام لنيوتن... والتاسع الحركة الاهتزازية... والعاشر ميكانيكا الموائع»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: عرّف علم الفيزياء كما في الكتاب. ← ج: «علم تجريبي يهتم بكشف أسرار الطبيعة... ويعرف علم الفيزياء أيضًا بأنه علم القياس Science of measurements» (ص16)",
+                "س: إيه الفرق بين الكمية الأساسية والكمية المشتقة؟ ← ج: «كلًا من المسافة والزمن هما كميتان فيزيائيتان أساسيتان بينما السرعة فهي كمية فيزيائية مشتقة» (ص16)",
+                "س: إيه هو التعريف الإجرائي؟ ← ج: «تعتمد على وصف طريقة القياس لأية كمية فيزيائية... في علم الميكانيكا فإن الكميات الأساسية التي سنستخدمها هي الكتلة والطول والزمن» (ص16)",
+                "س: كام وحدة أساسية في النظام الدولي وليه بيستخدم الكتاب ٣ بس؟ ← ج: «There are seven basic units in the SI... For this book only three units are used, the meter, kilogram, and second» (ص17)",
+                "س: إيه فايدة تحليل الأبعاد؟ ← ج: «The dimensional analysis is used to check the formula, since the dimension of the left hand side and the right hand side of the formula must be the same» (ص19)",
+                "س: اكتب أبعاد السرعة والقوة. ← ج: «[Speed] = L/T = LT-1 , [Force] = ML/T2 = MLT-2» (ص19)",
+                "س: إيه الفرق بين الكمية القياسية والمتجهة مع مثال؟ ← ج: «الكمية القياسية يمكن تحديدها بمقدارها فقط مثل أن تقول أن كتلة جسم 5kg، أما الكمية المتجهة تحتاج إلى أن تحدد اتجاهها بالإضافة إلى مقدارها مثل سرعة الرياح 10km/h غربًا» (ص22)",
+                "س: اذكر محتوى فصول الكتاب بالترتيب. ← ج: «الوحدات الفيزيائية وعلم المتجهات... الحركة الخطية (كينماتيكا وديناميكا)... الطاقة الميكانيكية والشغل... كمية الحركة والتصادمات... الحركة الدورانية... الجاذبية وقانون الجذب العام... الحركة الاهتزازية... ميكانيكا الموائع» (ص8)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة ميكانيكا (فيزياء عامة) لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "الفصل الأول هو أساس الكتاب كله: وحدات، تحليل أبعاد، ومتجهات — والكتاب نفسه بيقول إن الفصل ده «يشكل الأساس الرياضي للعديد من المفاهيم الفيزيائية»، فابدأ بيه قبل الكينماتيكا. وفي نهاية الكتاب «ما يزيد عن مائة مسألة اختيار متعدد» لتغطية الفصول."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        },
+        {
+          "title": "مراجعة كهربية — الرياضيات والفيزيقا الهندسية",
+          "source": "محاضرات «الكهرومغناطيسية» — أ.د. بشرى كاظم حسون وآخرين، كلية التربية للعلوم الصرفة ابن الهيثم، جامعة بغداد: https://ihcoedu.uobaghdad.edu.iq/wp-content/uploads/sites/27/2018/12/كهرو.pdf",
+          "sections": [
+            {
+              "heading": "المصدر",
+              "lines": [
+                "نطاق الترم: المصدر مش بيحدد ترم.",
+                "محاضرات «الكهرومغناطيسية» لطلبة المرحلة الرابعة، قسم الفيزياء، كلية التربية للعلوم الصرفة (ابن الهيثم)، جامعة بغداد — إعداد: أ.د. بشرى كاظم حسون، أ.م.د. فاروق إبراهيم حسين، أ.م.د. مي عبد الستار محمد (١٢٠ صفحة).",
+                "الرابط: https://ihcoedu.uobaghdad.edu.iq/wp-content/uploads/sites/27/2018/12/كهرو.pdf",
+                "ملاحظة: النص المستخرج من الـPDF نضيف، واتنقل منه حرفيًا مع تصحيح بسيط للحروف المكررة (االول ← الأول). المعادلات الرياضية في الملف متفرقة الحروف في الاستخراج، فالمقتطفات هنا من الشرح النصي."
+              ]
+            },
+            {
+              "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
+              "lines": [
+                "لماذا تحليل المتجهات (ص5): «إن استخدام تحليل المتجهات في موضوع الكهربائية والمغناطيسية يوضح الأفكار الفيزيائية التي تتضمنها المعادلات الرياضية وللتعرف على عدد من المفاهيم الأساسية»",
+                "الكميات المتجهة والعددية (ص5): «تقسم الكميات الفيزيائية إلى نوعين: 1- كميات متجهة vectors: تعرف الكمية الاتجاهية على أنها تلك الكمية التي تميز كليًا بمقدارها واتجاهها مثل السرعة، التعجيل، القوة والمجال الكهربائي. 2- كميات المتجهة (عددية) scalars: وهي تلك الكمية التي تميز كليًا بمقدارها فقط مثل درجة الحرارة، الكثافة، الطول والحجم.»",
+                "متجهات الوحدة (ص5): «متجهات الوحدة المتعامدة unit vectors: ومقدارها وحدة واحدة وتكتب (i, j, k) وهي باتجاه المحاور الديكارتية أو الكارتيزية (x, y, z) على الترتيب.»",
+                "مركبات المتجه (ص6): «حسب نظام الإحداثيات الديكارتية يحدد المتجه بثلاث مركبات باتجاه الإحداثيات (x, y, z) لو فرضنا أنه لدينا المتجه A فيكون له ثلاث مركبات» ثم يكتب المتجه بدلالة متجهات الوحدة ومقدار المتجه بدلالة مركباته.",
+                "المتجه السالب (ص7): «المتجه السالب: هو المتجه الذي تكون مركباته مساوية للمركبات المناظرة للمتجه الأصلي ولكن بإشارة سالبة أي يساويه بالمقدار ويعاكسه بالاتجاه والزاوية بينهما (180°)»",
+                "الضرب العددي (ص8): «الضرب العددي: dot product وله تسميات أخرى مثل الضرب العددي scalar product أو الضرب الداخلي inner product ويكون الناتج النهائي لهذه العملية هو كمية عددية غير متجه»",
+                "الانحدار (ص10): «الانحدار (الميل) Gradient: هي مشتقة اتجاهية يقصد بها تغير الدالة باتجاه معين. إذا دخل متجه الانحدار على كمية عددية مثل الجهد (∅) أصبح الناتج كمية متجهة»",
+                "فصول المقرر (ص2): «الفصل الأول: تحليل المتجهات vector Analysis — الفصل الثاني: الكهربائية المستقرة Electrostatic — الفصل الثالث: حلول المسائل الكهروستاتيكية — الفصل الرابع: المجال الكهروستاتيكي في الأوساط العازلة — الفصل الخامس: الطاقة الكهروستاتيكية — الفصل السادس: التيار الكهربائي — الفصل السابع: المغناطيسية — الفصل الثامن: النظرية المجهرية للتمغنط»"
+              ]
+            },
+            {
+              "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+              "lines": [
+                "س: إيه فايدة تحليل المتجهات في الكهرباء والمغناطيسية؟ ← ج: «يوضح الأفكار الفيزيائية التي تتضمنها المعادلات الرياضية وللتعرف على عدد من المفاهيم الأساسية» (ص5)",
+                "س: عرّف الكمية المتجهة والكمية العددية مع مثال لكل واحدة. ← ج: «الكمية الاتجاهية... تميز كليًا بمقدارها واتجاهها مثل السرعة، التعجيل، القوة والمجال الكهربائي» و«الكمية... تميز كليًا بمقدارها فقط مثل درجة الحرارة، الكثافة، الطول والحجم» (ص5)",
+                "س: إيه هي متجهات الوحدة المتعامدة واتجاهاتها؟ ← ج: «ومقدارها وحدة واحدة وتكتب (i, j, k) وهي باتجاه المحاور الديكارتية أو الكارتيزية (x, y, z) على الترتيب» (ص5)",
+                "س: عرّف المتجه السالب والزاوية بينه وبين المتجه الأصلي. ← ج: «هو المتجه الذي تكون مركباته مساوية للمركبات المناظرة للمتجه الأصلي ولكن بإشارة سالبة أي يساويه بالمقدار ويعاكسه بالاتجاه والزاوية بينهما (180°)» (ص7)",
+                "س: ناتج الضرب العددي dot product نوعه إيه؟ ← ج: «يكون الناتج النهائي لهذه العملية هو كمية عددية غير متجه» (ص8)",
+                "س: إيه هو الانحدار gradient وإيه اللي يحصل لو دخل على الجهد؟ ← ج: «هي مشتقة اتجاهية يقصد بها تغير الدالة باتجاه معين. إذا دخل متجه الانحدار على كمية عددية مثل الجهد (∅) أصبح الناتج كمية متجهة» (ص10)",
+                "س: اذكر فصول المقرر. ← ج: «تحليل المتجهات — الكهربائية المستقرة — حلول المسائل الكهروستاتيكية — المجال الكهروستاتيكي في الأوساط العازلة — الطاقة الكهروستاتيكية — التيار الكهربائي — المغناطيسية — النظرية المجهرية للتمغنط» (ص2)"
+              ]
+            },
+            {
+              "heading": "أوراق امتحانات سابقة (بإجاباتها)",
+              "lines": [
+                "مفيش ورقة امتحان منشورة لمادة كهربية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
+              ]
+            },
+            {
+              "heading": "نصيحة مذاكرة (من المصدر)",
+              "lines": [
+                "المحاضرة بتبدأ بتحليل المتجهات قبل أي كهرباء، لأن المقرر كله مكتوب بلغة المتجهات (المجال، الجهد، الانحدار) — يعني لو المتجهات واقفة، باقي الفصول هتبقى صعبة. ابدأ بالتعريفات (متجهة/عددية، متجهات الوحدة) وبعدها جمع وطرح المتجهات وأنواع الضرب."
+              ]
+            }
+          ],
+          "term_scope": "unspecified",
+          "term_evidence": "المصدر مش بيحدد ترم."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "هندسة القوى الميكانيكية",
-   "courses": [
-    {
-     "title": "مراجعة ميكانيكا المواد — هندسة القوى الميكانيكية",
-     "source": "محاضرات «Strength of Materials» — كلية الهندسة، جامعة الأنبار: https://engineeringcollege.uoanbar.edu.iq/catalog/Strength%20of%20materials.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «Strength of Materials» — قسم هندسة السدود والموارد المائية، كلية الهندسة، جامعة الأنبار (١٠٣ صفحة، إنجليزي).",
-        "المراجع المذكورة في الملف: Singer & Pytel، Beer & Johnston، Hibbeler، Gere & Goodno، Popov وغيرها.",
-        "الرابط: https://engineeringcollege.uoanbar.edu.iq/catalog/Strength%20of%20materials.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
-       "lines": [
-        "الإجهاد البسيط (ص7): «Simple stress is expressed as the ratio of the applied force divided by the resisting area or: σ = Force / Area. It is the expression of force per unit area to structural members that are subjected to external forces and/or induced forces. Here we are using an assumption that the total force or total load carried by the bar is uniformly distributed over its cross_section.»",
-        "وحدات الإجهاد (ص7): «The basic units of stress in S.I units i.e. (International System) are N / m2 (or Pa, Pascal). MPa = 106 Pa , GPa = 109 Pa , KPa = 103 Pa... while US customary unit is pound per square inch, psi. (lb/in2).»",
-        "تصنيف الإجهاد البسيط (ص7): «Simple stress can be classified as normal stress, shear stress, and bearing stress.»",
-        "الإجهاد الطبيعي (ص7): «Normal stress develops when a force is applied perpendicular to the cross-sectional area of the material. If the force is going to pull the material, the stress is said to be tensile stress and compressive stress develops when the material is being compressed by two opposing forces.»",
-        "إجهاد القص (ص7): «Shear stress is developed if the applied force is parallel to the resisting area. Example is the bolt that holds the tension rod in its anchor. Another condition of shearing is when we twist a bar along its longitudinal axis. This type of shearing is called torsion»",
-        "إجهاد التحميل (ص7): «Another type of simple stress is the bearing stress, it is the contact pressure between two bodies. (It is in fact a compressive stress).»",
-        "مثال إنشائي (ص7): «Suspension bridges are good example of structures that carry these stresses. The weight of the vehicle is carried by the bridge deck and passes the force to the stringers (vertical cables), which in turn, supported by the main suspension cables. The suspension cables then transferred the force into bridge towers.»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف الإجهاد البسيط واكتب صيغته. ← ج: «the ratio of the applied force divided by the resisting area or: σ = Force / Area» (ص7)",
-        "س: إيه الفرض الأساسي في حساب الإجهاد البسيط؟ ← ج: «we are using an assumption that the total force or total load carried by the bar is uniformly distributed over its cross_section» (ص7)",
-        "س: اذكر وحدات الإجهاد في SI وفي النظام الأمريكي. ← ج: «N / m2 (or Pa, Pascal). MPa = 106 Pa , GPa = 109 Pa... US customary unit is pound per square inch, psi» (ص7)",
-        "س: اذكر أنواع الإجهاد البسيط. ← ج: «normal stress, shear stress, and bearing stress» (ص7)",
-        "س: إمتى يكون الإجهاد شد وإمتى ضغط؟ ← ج: «If the force is going to pull the material, the stress is said to be tensile stress and compressive stress develops when the material is being compressed by two opposing forces» (ص7)",
-        "س: إمتى ينشأ إجهاد القص؟ ومثال عليه. ← ج: «developed if the applied force is parallel to the resisting area. Example is the bolt that holds the tension rod in its anchor» (ص7)",
-        "س: عرّف إجهاد التحميل. ← ج: «it is the contact pressure between two bodies. (It is in fact a compressive stress)» (ص7)",
-        "س: وضّح انتقال الأحمال في الكوبري المعلق. ← ج: «The weight of the vehicle is carried by the bridge deck and passes the force to the stringers (vertical cables), which in turn, supported by the main suspension cables. The suspension cables then transferred the force into bridge towers» (ص7)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة ميكانيكا المواد لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة بتبدأ بالإجهاد البسيط σ = F/A وبعدها بتقسّمه لثلاثة أنواع (طبيعي، قص، تحميل) مع مثال لكل نوع — الأنواع الثلاثة والفرق بين الشد والضغط هي أول ما بيتسأل، وبعدها بتتوسع لنظريات الاجهادات والانفعال."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة ديناميكا حرارية — هندسة القوى الميكانيكية",
-     "source": "محاضرات «ديناميك الحرارة» — م.م. محود عبد علي، كلية الهندسة جامعة ديالى: https://engineering.uodiyala.edu.iq/uploads/depts/mechnics/teacher%20lec/qusay/Thermodynamics%20-2/Thermodynamics1.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «ديناميك الحرارة» — م.م. محود عبد علي غيدان (م. محود عبد علي)، المرحلة الثانية، قسم الهندسة الميكانيكية، كلية الهندسة، جامعة ديالى (٦٨ صفحة).",
-        "النص الأساسي إنجليزي والترويسة عربية. المراجع المذكورة في الملف: Sonntag/Borgnakke/van Wylen، Moran & Shapiro، Cengel & Boles، Rogers & Mayhew.",
-        "الرابط: https://engineering.uodiyala.edu.iq/uploads/depts/mechnics/teacher%20lec/qusay/Thermodynamics%20-2/Thermodynamics1.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
-       "lines": [
-        "تعريف الديناميكا الحرارية (ص1): «Thermodynamics is an engineering science topic, which deals with the science of motion (dynamics) and/or the transformation of heat (thermo) and energy into various other energy-containing forms conservation of energy principle»",
-        "الأبعاد والوحدات (ص1): «Any physical quantity can be characterized by dimensions. The magnitudes assigned to the dimensions are called units. Some basic dimensions such as mass m, length L, time t, and temperature T are selected as primary or fundamental dimensions, while others such as velocity V, energy E, and volume V are expressed in terms of the primary dimensions and are called secondary dimensions, or derived dimensions.»",
-        "الكثافة والحجم النوعي والكثافة النسبية (ص2): «Density is defined as mass per unit volume. The reciprocal of density is the specific volume v, which is defined as volume per unit mass... Sometimes the density of a substance is given relative to the density of a well-known substance. Then it is called specific gravity, or relative density, SG = ρ/ρH2O»",
-        "الوزن (ص3): «Weight - In SI weight can be calculated from Weight = F = mg, where g = 9.81 m/s2»",
-        "الطاقة الكامنة (ص3): «Potential Energy - Energy due to position in a force field, such as gravity. Ep = m g h»",
-        "الطاقة الحرارية والقدرة (ص4): «In SI the common units of thermal energy are J, and kJ, (and kJ/kg for specific quantities)... 1 Btu = 1055 J» و«In SI the unit is the Watt W (or kW), 1 W= 1J/s»",
-        "الضغط (ص4): «Pressure - A vector quantity, force per unit area. In SI the basic units of pressure are pascals Pa and kPa, 1 Pa = 1 N/m2... At sea level atmospheric pressure equals 101.3 kPa or 14.7 psi»",
-        "الحرارة (ص5): «Temperature is a measure of the molecular activity of a substance. The greater the movement of molecules, the higher the temperature. It is a relative measure of how hot or cold a substance is and can be used to predict the direction of heat transfer.»",
-        "مقياس الحرارة (ص5): «The Celsius scale has 100 units between these points, and the Fahrenheit scale has 180 units... °F = 32.0 + (9/5) °C , °C = (°F - 32.0) (5/9)»",
-        "— المقتطفات منقولة حرفيًا من صفحات الملف (أرقام الصفحات المطبوعة Page | n). الباقي فيه: الأنظمة المفتوحة والمغلقة، الشغل والحرارة، القانون الأول، والعمليات والغازات."
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: إيه اللي بيدرسه علم الديناميكا الحرارية؟ ← ج: «deals with the science of motion (dynamics) and/or the transformation of heat (thermo) and energy into various other energy-containing forms» (ص1)",
-        "س: إيه الفرق بين الأبعاد الأساسية والمشتقة؟ ← ج: «Some basic dimensions such as mass m, length L, time t, and temperature T are selected as primary or fundamental dimensions, while others such as velocity V, energy E, and volume V are expressed in terms of the primary dimensions and are called secondary dimensions, or derived dimensions» (ص1)",
-        "س: عرّف الكثافة والحجم النوعي والكثافة النسبية. ← ج: «Density is defined as mass per unit volume. The reciprocal of density is the specific volume v, which is defined as volume per unit mass» و«Specific gravity: SG = ρ/ρH2O» (ص2)",
-        "س: إزاي بنحسب الوزن في النظام الدولي؟ ← ج: «Weight = F = mg, where g = 9.81 m/s2» (ص3)",
-        "س: اكتب قانون الطاقة الكامنة. ← ج: «Energy due to position in a force field, such as gravity, Ep = m g h» (ص3)",
-        "س: إيه وحدة القدرة في SI وعلاقتها بالشغل؟ ← ج: «In SI the unit is the Watt W (or kW), 1 W= 1J/s» (ص4)",
-        "س: عرّف الضغط واذكر وحداته والضغط الجوي عند سطح البحر. ← ج: «A vector quantity, force per unit area. In SI the basic units of pressure are pascals Pa and kPa, 1 Pa = 1 N/m2... At sea level atmospheric pressure equals 101.3 kPa or 14.7 psi» (ص4)",
-        "س: عرّف درجة الحرارة وفيها بتتعلق إشارة انتقال الحرارة. ← ج: «Temperature is a measure of the molecular activity of a substance. The greater the movement of molecules, the higher the temperature... can be used to predict the direction of heat transfer» (ص5)",
-        "س: اكتب معادلة التحويل بين C و F. ← ج: «°F = 32.0 + (9/5) °C» و«°C = (°F - 32.0) (5/9)» (ص5)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة ديناميكا حرارية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة الأولى كلها تعريفات ووحدات: الأبعاد الأساسية والمشتقة، الكثافة والحجم النوعي والكثافة النسبية، الوزن والطاقة الكامنة، الوحدات (J, Btu, W, Pa, psi)، وبعدها مقاييس الحرارة والتحويل بينها — دي أكتر حاجة بتتسأل في أول ورقة، فاحفظ المعادلات بالوحدات بتاعتها."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة ميكانيكا الموائع — هندسة القوى الميكانيكية",
-     "source": "كتاب محاضرات «Incompressible Fluid Mechanics» — أ.د. إحسان ي. حسين، جامعة بغداد 2017: https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/2019/05/Incompressible-Fluid-Mechanics.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "كتاب محاضرات «Incompressible Fluid Mechanics» — أ.د. إحسان ي. حسين، قسم الهندسة الميكانيكية، كلية الهندسة، جامعة بغداد، 2017 (١٨٧ صفحة، إنجليزي) — مقرر ME202 لطلبة البكالوريوس، ٣٢ أسبوع × ٣ ساعات نظري + ساعة تمارين.",
-        "الرابط: https://coeng.uobaghdad.edu.iq/wp-content/uploads/sites/3/2019/05/Incompressible-Fluid-Mechanics.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
-       "lines": [
-        "تعريف المائع (ص12): «Fluid: It is a substance that deforms continuously when subjected to shear stress, no matter how small that shear stress may be. Fluids may be either liquids or gases. Solids, as compared to fluids, cannot be deformed permanently (plastic deformation) unless a certain value of shear stress (called the yield stress) is exerted on it.»",
-        "تصنيف المواد (ص12): «According to the variation of volume and shape with pressure, the state of matter is usually classified in to three states, solid, liquid and gas... Fluids in clued the liquids and gases.»",
-        "الموائع غير القابلة للانضغاط (ص13): «They are the fluids with constant density, or the change of density with pressure is so small that can be neglected... The incompressible fluids are basically the LIQUIDS. Gases at low velocities are usually considered as incompressible fluids also.»",
-        "دليل عملي على الانضغاطية (ص13): «the density of water at atmospheric pressure (0.1 MPa) is (1000 kg/m3). When the pressure is increased to (20 MPa), the density becomes (1010 kg/m3). Thus, increasing the pressure by a factor of (200) increases the density by only (1%)!!»",
-        "الموائع القابلة للانضغاط (ص13): «They are the fluids with variable density, or the change of density with pressure is large and cannot be neglected. These include basically the GASES. In some liquids problems, such as water hammer, the compressibility of liquids must be considered.»",
-        "تعريف ميكانيكا الموائع (ص13): «It is the science that deals with the action of forces on fluids, which may be either liquids or gases. Fluid mechanics, as a science, is a branch of the Engineering Mechanics»",
-        "الأبعاد والوحدات (ص15): «Dimensions are physical variables that specify the behavior and the nature of a certain system, whereas the Units are used to specify the amount of these dimensions... The base quantities in the (SI) system are the Mass (M), length (L) and time (T), therefore it is called the (MLT-system), whereas in the (U.S.) system, the base quantities are the force (F), Length (L) and time (T), and is called the FLT-system.»",
-        "تحويلات الوحدات (ص16): «1 ft = 0.3048 m , 1 in = 2.54 cm , 1 mile = 1609 m , 1 lbf = 4.448 N , K = oC + 273 , R = oF + 460 , F = 1.8 oC + 32»",
-        "توزيع الدرجات (ص11): «The final mark (100%) is distributed along the teaching period as follows; Quizzes (15-20 Nos.) 15% , Comprehensive Tests (2Nos.) 10% , Extracurricular Activities 5% , Final Test 70%»",
-        "— المقتطفات منقولة حرفيًا من صفحات الملف (أرقام الصفحات المطبوعة). الباقي فيه: لزوجة نيوتن، استاتيكا الموائع، الضغط، القوى على الأسطح، الطفو والاستقرار، معادلات الاستمرارية والطاقة والزخم، والتحليل البُعدي (٤ فصول + تمارين)."
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف المائع. ← ج: «It is a substance that deforms continuously when subjected to shear stress, no matter how small that shear stress may be» (ص12)",
-        "س: إيه الفرق بين الصلب والمائع في الاستجابة لإجهاد القص؟ ← ج: «Solids, as compared to fluids, cannot be deformed permanently (plastic deformation) unless a certain value of shear stress (called the yield stress) is exerted on it» (ص12)",
-        "س: عرّف المائع غير القابل للانضغاط ومَثّل. ← ج: «They are the fluids with constant density, or the change of density with pressure is so small that can be neglected... The incompressible fluids are basically the LIQUIDS» (ص13)",
-        "س: إزاي بنعتبر السوائل غير قابلة للانضغاط رغم إنها بتتأثر بالضغط؟ ← ج: المثال: «density of water at atmospheric pressure (0.1 MPa) is (1000 kg/m3). When the pressure is increased to (20 MPa), the density becomes (1010 kg/m3). Thus, increasing the pressure by a factor of (200) increases the density by only (1%)» (ص13)",
-        "س: إمتى لازم نعتبر انضغاطية السائل؟ ← ج: «In some liquids problems, such as water hammer, the compressibility of liquids must be considered» (ص13)",
-        "س: عرّف ميكانيكا الموائع وفرعها من أي علم. ← ج: «It is the science that deals with the action of forces on fluids... a branch of the Engineering Mechanics» (ص13)",
-        "س: إيه الفرق بين نظام MLT ونظام FLT؟ ← ج: «The base quantities in the (SI) system are the Mass (M), length (L) and time (T), therefore it is called the (MLT-system), whereas in the (U.S.) system, the base quantities are the force (F), Length (L) and time (T), and is called the FLT-system» (ص15)",
-        "س: حوّل 1 ft و 1 in و 1 lbf لوحدات SI. ← ج: «1 ft = 0.3048 m , 1 in = 2.54 cm , 1 lbf = 4.448 N» (ص16)",
-        "س: إزاي الدرجات متوزعة على الترم؟ ← ج: «Quizzes (15-20 Nos.) 15% , Comprehensive Tests (2Nos.) 10% , Extracurricular Activities 5% , Final Test 70%» (ص11)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة ميكانيكا الموائع لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "الفصل الأول كله تعريفات وتصنيف: المائع بيتشوّه باستمرار تحت إجهاد القص، والسوائل غير قابلة للانضغاط عمليًا (مثال الماء 1000 ← 1010 kg/m3 عند 200 ضعف الضغط)، وبعده الأبعاد والوحدات (MLT مقابل FLT) والتحويلات — التعريفات دي بتتكرر في أول سؤال في الورقة، والتحويلات بتحتاجها في كل مسألة."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة تصميم آلات — هندسة القوى الميكانيكية",
-     "source": "محاضرات «MECH 344 Machine Element Design» — جامعة كونكورديا: http://users.encs.concordia.ca/~nrskumar/Index_files/Mech344/Lectures/Lecture_1.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «MECH 344 — Machine Element Design»، المحاضرة الأولى — قسم الهندسة الميكانيكية والصناعية، جامعة كونكورديا (كندا)، ٤٥ شريحة (إنجليزي).",
-        "الرابط: http://users.encs.concordia.ca/~nrskumar/Index_files/Mech344/Lectures/Lecture_1.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من شرائح المحاضرة)",
-       "lines": [
-        "تعريف التصميم الهندسي (ص4): «Engineering design is the process of applying the various techniques and scientific principles for the purpose of defining a device, a process, or a system in sufficient detail to permit its realization.»",
-        "تعريف الآلة (ص4): «A Machine is: (1) An apparatus consisting of interrelated units, or (2) A device that modifies force or motion. A Structure has no moving parts, e.g. bridges, buildings.»",
-        "الآلة كناقل للطاقة (ص5): «A machine is a device that transforms energy. Has fixed and moving parts. Connects the source of power and the work to be done. In case of motor and generator electricity is converted to mechanical movement and vice versa. In IC engine, connecting rod and crank shaft transfers energy»",
-        "قيود التصميم (ص6): «The design process: Design involves constrained creation. Constraints: Technology limits, Human and environment concerns, Durability and reliability, Cost, Market requirements»",
-        "عناصر عملية التصميم (ص7): «Basic requirements to be able to perform a design: REPRESENTATION, PERCEPTION, KNOWLEDGE, INTUITION, CONCEPT, PURE CONCEPT, EMPIRICAL CONCEPT, NOTION, IDEA. All the above interacts in your judgment even if you are not aware of it.»",
-        "نتيجة التصميم (ص8): «A design is created after analysis, full understanding of requirements and constraints and synthesis. Two individuals may not come with the same solution to the same problem»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف التصميم الهندسي. ← ج: «the process of applying the various techniques and scientific principles for the purpose of defining a device, a process, or a system in sufficient detail to permit its realization» (ص4)",
-        "س: عرّف الآلة، وإيه الفرق بينها وبين المنشأ؟ ← ج: «A device that modifies force or motion» بينما «A Structure has no moving parts, e.g. bridges, buildings» (ص4)",
-        "س: إزاي الآلة بتربط مصدر الطاقة بالشغل؟ ← ج: «Connects the source of power and the work to be done... In case of motor and generator electricity is converted to mechanical movement and vice versa» (ص5)",
-        "س: اذكر قيود التصميم. ← ج: «Technology limits, Human and environment concerns, Durability and reliability, Cost, Market requirements» (ص6)",
-        "س: اذكر المتطلبات الأساسية للقيام بالتصميم. ← ج: «REPRESENTATION, PERCEPTION, KNOWLEDGE, INTUITION, CONCEPT, PURE CONCEPT, EMPIRICAL CONCEPT, NOTION, IDEA» (ص7)",
-        "س: إمتى يكون التصميم جاهز؟ وليه حلين لنفس المسألة ممكن يختلفوا؟ ← ج: «A design is created after analysis, full understanding of requirements and constraints and synthesis. Two individuals may not come with the same solution to the same problem» (ص8)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة تصميم آلات لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة الأولى تعريفية: معنى التصميم الهندسي، الفرق بين الآلة والمنشأ، قيود التصميم، ومتطلبات عملية التصميم — دي التعريفات اللي بتتسأل في أول الورقة قبل مسائل العناصر الميكانيكية."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "هندسة القوى والآلات الكهربية",
-   "courses": [
-    {
-     "title": "مراجعة دوائر كهربية — هندسة القوى والآلات الكهربية",
-     "source": "محاضرات «الدارات الكهربائية» CEDC206 — د. علاء الدين أحمد حسام الدين، جامعة المنارة: https://manara.edu.sy/downloads/files/1709462553_1.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «الدارات الكهربائية» (CEDC206) — د. علاء الدين أحمد حسام الدين، قسم هندسة الروبوت والأنظمة الذكية، جامعة المنارة (٦٢ صفحة).",
-        "الرابط: https://manara.edu.sy/downloads/files/1709462553_1.pdf",
-        "الملف عربي واتقرأ كصور صفحات، والنص هنا منقول يدويًا من الشرائح نفسها."
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول يدويًا من صفحات المحاضرات)",
-       "lines": [
-        "التيار الكهربائي (ص3): «عندما نضع ناقلًا في حقل كهربائي تنتقل حوامل الشحنات المتحركة في الناقل تحت تأثير الحقل، مما يؤدي إلى تسوية الجهود في جميع نقاط الناقل. ولكن إذا حافظنا بطريقة ما بصورة اصطناعية على جهدين مختلفين في نقطتين من الناقل، في هذه الحالة ينشأ حقل داخل الناقل يسبب حركة مستمرة للشحنات. وتتحرك الشحنات الموجبة عند ذلك من النقاط ذات الجهد الكبير إلى النقاط ذات الجهد الصغير، بينما تتحرك الشحنات السالبة بالعكس. نسمي اتجاه حركة الشحنات الحرة في الناقل تحت تأثير قوى الحقل تيارًا كهربائيًا. ويعبَّر رياضيًا عن التيار الكهربائي بأنه معدل سريان الشحنة بالنسبة للزمن، فالتيار الكهربائي يسري في ناقل ما عندما تنتقل شحنة q من نقطة إلى أخرى فيه.» i = dq/dt، ووحدة القياس الأمبير [A].",
-        "اصطلاح اتجاه التيار (ص4): «اتُّفق على أن يكون الاتجاه الموجب للتيار بشكل موافق لاتجاه سريان الشحنات الموجبة، أو عكس اتجاه سريان الشحنات السالبة.» و«يكون مفهوم التيار الموجب والسالب معنى عندما تتم مقارنة اتجاهه في الناقل مع اتجاه مرجعي يعتبر موجبًا. ويتم اختيار الاتجاه الموجب للتيار بشكل افتراضي، ويُمثَّل على شكل سهم في الدارة.»",
-        "نوعا التيار (ص4): «يسمى التيار المتغير القيمة خلال الزمن متناوبًا Alternating Current (AC) والتيار الثابت القيمة مع الزمن تيارًا مستمرًّا Direct (DC) Current.»",
-        "كثافة التيار (ص5): «كثافة التيار الكهربائي Current Density: تمثّل معدل سريان التيار بالنسبة لمساحة مقطع الناقل: j = di/dS ووحدتها [A/m2]. يميّز المقدار j سرعة نقل الشحنة في الناقل خلال وحدة المساحة من مقطعه العرضي. وعندما يكون سيل الشحنات موزعًا بانتظام على كامل المساحة S من مقطع الناقل تكون كثافة التيار هي: J = I/S»",
-        "فرق الجهد (ص6): «يعبر فرق الجهد بين نقطتين vab عن العمل w اللازم لنقل واحدة الشحنة من إحدى هاتين النقطتين إلى الأخرى. ووحدته الفولت [V] [Volt]، الذي يعرف على أنه فرق الجهد بين نقطتين عندما يكون العمل مساويًا 1 [Joule] لنقل شحنة قيمتها 1 [C].» vab = dw/dq، و[Volt] = [Joule]/[Coulomb] = [Newton·meter]/[Coulomb].",
-        "إشارة الجهد (ص7): «يتم استخدام الإشارات (+) و(-) للتعبير عن الاتجاه المرجعي أو قطبية الجهد... كومن النقطة a أعلى من كومن النقطة b، أو كومن النقطة a بالنسبة للنقطة b هو vab، وبالتالي يكون: vab = -vba»",
-        "قانون أوم (ص8): «قانون أوم Ohm's Law: تعطى علاقة كثافة التيار كما ذكرنا سابقًا بالعلاقة J = I/S... J ~ E ومنها J = γ·E. يسمى عامل التناسب γ (الناقلية النوعية Conductivity)، وهو يتعلق بطبيعة المادة التي صنع منها الناقل، وكذلك بحرارة الناقل.»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف التيار الكهربائي ووحدته. ← ج: «معدل سريان الشحنة بالنسبة للزمن» و«يقاس التيار بواحدة الأمبير [A]» (ص3)",
-        "س: ليه بيتحرك الشحن داخل الناقل باستمرار؟ ← ج: «إذا حافظنا بطريقة ما بصورة اصطناعية على جهدين مختلفين في نقطتين من الناقل، في هذه الحالة ينشأ حقل داخل الناقل يسبب حركة مستمرة للشحنات» (ص3)",
-        "س: إيه اصطلاح اتجاه التيار الموجب؟ ← ج: «اتُّفق على أن يكون الاتجاه الموجب للتيار بشكل موافق لاتجاه سريان الشحنات الموجبة، أو عكس اتجاه سريان الشحنات السالبة» (ص4)",
-        "س: إيه الفرق بين AC و DC؟ ← ج: «يسمى التيار المتغير القيمة خلال الزمن متناوبًا Alternating Current (AC) والتيار الثابت القيمة مع الزمن تيارًا مستمرًّا Direct (DC) Current» (ص4)",
-        "س: عرّف كثافة التيار ووحدتها. ← ج: «تمثّل معدل سريان التيار بالنسبة لمساحة مقطع الناقل j = di/dS ووحدتها [A/m2]» (ص5)",
-        "س: إمتى تكون J = I/S؟ ← ج: «عندما يكون سيل الشحنات موزعًا بانتظام على كامل المساحة S من مقطع الناقل تكون كثافة التيار هي J = I/S» (ص5)",
-        "س: عرّف الفولت. ← ج: «فرق الجهد بين نقطتين عندما يكون العمل مساويًا 1 [Joule] لنقل شحنة قيمتها 1 [C]» (ص6)",
-        "س: ما علاقة vab بـ vba؟ ← ج: «vab = -vba» (ص7)",
-        "س: اكتب قانون أوم بصيغة كثافة التيار، وفسّر الناقلية النوعية. ← ج: «J ~ E ومنها J = γ·E. يسمى عامل التناسب γ (الناقلية النوعية Conductivity)، وهو يتعلق بطبيعة المادة التي صنع منها الناقل، وكذلك بحرارة الناقل» (ص8)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة دوائر كهربية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "الشرائح بتبني المفهوم بالترتيب: تيار ← اصطلاح اتجاهه وAC/DC ← كثافة التيار ← فرق الجهد والفولت ← إشارة الجهد ← قانون أوم بصيغة J = γE. الرموز والتعريفات دي (وحدة الأمبير، الفولت = جول/كولوم، J = I/S) هي اللي بتتسأل في أول أسئلة المادة، فاحفظها مع وحداتها."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة آلات كهربية — هندسة القوى والآلات الكهربية",
-     "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
-        "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة شبكات — هندسة القوى والآلات الكهربية",
-     "source": "محاضرات «Lectures on Power System Analysis» — د. قاسم العنباري، الجامعة المستنصرية: https://uomustansiriyah.edu.iq/media/lectures/5/5_2020_12_21!10_02_23_PM.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «Lectures on Power System Analysis» — د. قاسم العنباري، قسم الهندسة الكهربائية، كلية الهندسة، الجامعة المستنصرية (بغداد)، ٢٥ صفحة (إنجليزي).",
-        "المرجع المذكور في الملف: Glover, Sarma & Overbye, Power System Analysis and Design, Cengage Learning, 2012.",
-        "الرابط: https://uomustansiriyah.edu.iq/media/lectures/5/5_2020_12_21!10_02_23_PM.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
-       "lines": [
-        "مكونات الشبكة اللي بتتمثل رياضيًا (ص3): «Modelling of Power System Components: Transformer (single phase, three phase), Transmission Lines (Over head, Under ground Cables), Load (Con. Power, Current, Impedance), Generators»",
-        "مناطق الجهد (ص4): «Low voltage(tension) side LV, Zone 1... High voltage(tension) side HV, Zone 2, 33kV, 132 kV»",
-        "إرجاع المعاوقات لجانب واحد من المحول (ص4-5): «Referring to one side yield X1, X’2» ثم «R = R1 + R’2 , X = X1 + X’2»",
-        "تبسيط دائرة المحول (ص5): «Since R<<X, the simplified equivalent circuit of a single phase transformer: X = X1 + X’2 ... Where X is the equivalent transformer reactance referred to one side»",
-        "موديل خط النقل (ص6): «Transmission Line π model: L ... VS Sending end voltage ... C/2 R C/2 ... VR Receiving end voltage»",
-        "معاملات الخط (ص6): «R = Resistance of the line = Length of line * resistance per unit length, L = Inductance of the line = Length of line * inductance per unit length, C = Capacitance of the line = Length of line * capacitance per unit length»",
-        "الخطوط القصيرة (ص6): «For short lines <50 km, Capacitance and resistance are neglected»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: اذكر مكونات نظام القدرة اللي بيتعمل لها موديل رياضي. ← ج: «Transformer (single phase, three phase), Transmission Lines (Over head, Under ground Cables), Load (Con. Power, Current, Impedance), Generators» (ص3)",
-        "س: إزاي بنرجّع معاوقة المحول لجانب واحد؟ ← ج: «Referring to one side yield X1, X’2» ثم «R = R1 + R’2 , X = X1 + X’2» (ص4-5)",
-        "س: ليه بنهمل R في دائرة المحول المكافئة المبسطة؟ ← ج: «Since R<<X, the simplified equivalent circuit of a single phase transformer: X = X1 + X’2» (ص5)",
-        "س: ارسم/اذكر موديل π لخط النقل. ← ج: «Transmission Line π model: L ... VS Sending end voltage ... C/2 R C/2 ... VR Receiving end voltage» (ص6)",
-        "س: إزاي بنحسب R و L و C للخط؟ ← ج: «R = Resistance of the line = Length of line * resistance per unit length» وكذلك L و C (ص6)",
-        "س: إمتى بنهمل السعة والمقاومة في خط النقل؟ ← ج: «For short lines <50 km, Capacitance and resistance are neglected» (ص6)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة شبكات (كهربائية) لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة بتبدأ بنمذجة مكونات الشبكة (محول، خط نقل، حمل، مولد) وبعدها الموديل المكافئ للمحول وخط النقل π — الموديلات دي هي اللي بتُستخدم بعدها في حسابات تدفق الأحمال، فابدأ بيها قبل أي مسألة حسابية."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة إلكترونيات القوى — هندسة القوى والآلات الكهربية",
-     "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
-        "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "الرياضيات والفيزيقا الهندسية",
-   "courses": [
-    {
-     "title": "مراجعة تفاضل وتكامل — الرياضيات والفيزيقا الهندسية",
-     "source": "لسه مفيش مصدر محاضرات ولا ورقة امتحان رسمية للمادة دي.",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المادة دي لسه من غير مصدر حقيقي (محاضرات أو ورقة امتحان رسمية).",
-        "مش هنكتب محتوى من دماغنا؛ أول ما نلاقي مصدر تتبني المراجعة منه ويظهر الرابط هنا."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة جبر — الرياضيات والفيزيقا الهندسية",
-     "source": "كتاب «الجبر — الجزء الأول: مبادئ الجبر المجرد» — د. عمران قوبا، المعهد العالي للعلوم التطبيقية والتكنولوجيا 2017: https://uomustansiriyah.edu.iq/media/lectures/12/12_2019_05_13!11_18_40_AM.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "كتاب «الجبر — الجزء الأول: مبادئ الجبر المجرد» — د. عمران قوبا، منشورات المعهد العالي للعلوم التطبيقية والتكنولوجيا (سوريا)، الطبعة الثانية 2017 (نسخة منشورة على موقع الجامعة المستنصرية، ٤٣٦ صفحة).",
-        "الرابط: https://uomustansiriyah.edu.iq/media/lectures/12/12_2019_05_13!11_18_40_AM.pdf",
-        "ملاحظة: الكتاب بيبدأ بالمنطق ثم المجموعات والتطبيقات وقوانين التشكيل — ودي أساس الجبر اللي بتُبنى عليه بقية الفصول."
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
-       "lines": [
-        "القضية (ص18): «القضية: نص غير محتوٍ على متحولات، ولا مفهوم أولي لا يمكن تعريفه، ونكتفي بالقول إنها لا تأخذ إلا واحدة من قيمتين منطقيتين: صحيحة (T) أو خاطئة (F).»",
-        "الروابط المنطقية (ص18): «لتكن A و B قضيتين. تفيد الجداول التالية، التي نسميها جداول الحقيقة، في تعريف خمس قضايا جديدة انطلاقاً من القضيتين A و B، هي ¬A وتُقرأ نفي A، و A ∧ B وتُقرأ A و B، و A ∨ B وتُقرأ A أو B، و A ⇒ B وتُقرأ A يقتضي B، وأخيراً A ⇔ B وهي تُقرأ A يكافئ منطقياً B.»",
-        "مكمّلا الشمول والوجود (ص20): «يسمى الرمزان ∀ و ∃ مكمّمي الشمول ومكمّمي الوجود على التوالي... كل من القضيتين ∀x, A(x) و ∃x, A(x) غير محتوية على المتحول x، فيسمى الرمز x في هذه الحالة متحولاً أبكم.»",
-        "نفي المكممات (ص20): «¬(∃x, A(x)) ≡ ∀x, ¬A(x) و ¬(∀x, A(x)) ≡ ∃x, ¬A(x)»",
-        "المجموعة الجزئية (ص24): «إذا كانت A و B مجموعتين، فإننا نستعمل الرمز A ⊃ B أو (B ⊂ A) للدلالة على أن كل عنصر ينتمي إلى B ينتمي أيضاً إلى A، ونقول في هذه الحالة إن B محتواة في A أو إن B مجموعة جزئية من A. ونقول إن A = B إذا وفقط إذا كان (B ⊂ A) و (A ⊂ B).»",
-        "التطبيق (ص24): «إذا كانت A و B مجموعتين، واستطعنا أن نقرن بكل عنصر a من A عنصراً وحيداً f(a) ينتمي إلى B، وذلك وفق قاعدة محددة تماماً، قلنا إننا قد عرفنا تطبيقاً f منطلقه A ومستقره B، ونكتب f: A → B, a ↦ f(a)»",
-        "مجموعة الأجزاء (ص24): «إذا كانت Ω مجموعة فإننا نرمز بالرمز P(Ω) إلى مجموعة أجزائها أي (A ∈ P(Ω)) ⇔ (A ⊂ Ω)»",
-        "الاجتماع والتقاطع (ص25): «نسمي اجتماع الجماعة (Xa)a∈A ونكتب ∪Xa مجموعة عناصر Ω التي ينتمي كل منها إلى واحدة على الأقل من المجموعات Xa أي x ∈ ∪Xa ⇔ ∃b ∈ A, x ∈ Xb، ونسمي تقاطع هذه الجماعة ونكتب ∩Xa مجموعة عناصر Ω التي ينتمي كل منها إلى جميع...»",
-        "التجزئة (ص26): «نقول إن الجماعة (Xa)a∈A من عناصر P(Ω) تؤلّف تجزئة للمجموعة Ω إذا وفقط إذا كان: ∀a ∈ A, Xa ≠ ∅ ; a1 ≠ a2 ⇒ Xa1 ∩ Xa2 = ∅ ; Ω = ∪Xa»",
-        "الفرق والفرق المتماثل (ص26): «إذا كانت A و B مجموعتين، فإننا نستعمل الرمز A\\B ونقرؤه A فرق B دلالة على مجموعة العناصر التي تنتمي إلى A ولا تنتمي إلى B. ونستعمل الرمز A∆B الذي نسميه...»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف القضية. ← ج: «نص غير محتوٍ على متحولات... لا تأخذ إلا واحدة من قيمتين منطقيتين: صحيحة (T) أو خاطئة (F)» (ص18)",
-        "س: اذكر الروابط المنطقية الخمس وقراءتها. ← ج: «¬A وتُقرأ نفي A، و A ∧ B وتُقرأ A و B، و A ∨ B وتُقرأ A أو B، و A ⇒ B وتُقرأ A يقتضي B، وأخيراً A ⇔ B وهي تُقرأ A يكافئ منطقياً B» (ص18)",
-        "س: إيه معنى مكمّمي الشمول والوجود؟ ومتى يكون المتحول أبكم؟ ← ج: «يسمى الرمزان ∀ و ∃ مكمّمي الشمول ومكمّمي الوجود على التوالي... فيسمى الرمز x في هذه الحالة متحولاً أبكم» (ص20)",
-        "س: اكتب نفي ∃x, A(x) ونفي ∀x, A(x). ← ج: «¬(∃x, A(x)) ≡ ∀x, ¬A(x)» و«¬(∀x, A(x)) ≡ ∃x, ¬A(x)» (ص20)",
-        "س: إمتى نقول إن B مجموعة جزئية من A؟ وإمتى A = B؟ ← ج: «كل عنصر ينتمي إلى B ينتمي أيضاً إلى A» و«A = B إذا وفقط إذا كان (B ⊂ A) و (A ⊂ B)» (ص24)",
-        "س: عرّف التطبيق من A إلى B. ← ج: «أن نقرن بكل عنصر a من A عنصراً وحيداً f(a) ينتمي إلى B، وذلك وفق قاعدة محددة تماماً» (ص24)",
-        "س: إيه هي P(Ω)؟ ← ج: «مجموعة أجزائها أي (A ∈ P(Ω)) ⇔ (A ⊂ Ω)» (ص24)",
-        "س: عرّف الاجتماع والتقاطع. ← ج: «اجتماع الجماعة... مجموعة عناصر Ω التي ينتمي كل منها إلى واحدة على الأقل من المجموعات Xa» و«تقاطع... مجموعة عناصر Ω التي ينتمي كل منها إلى جميع» (ص25)",
-        "س: عرّف تجزئة مجموعة. ← ج: «∀a ∈ A, Xa ≠ ∅ ; a1 ≠ a2 ⇒ Xa1 ∩ Xa2 = ∅ ; Ω = ∪Xa» (ص26)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة جبر لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "الكتاب بيبدأ بالمنطق (قضايا، جداول حقيقة، مكممات) وبعدها ينتقل للمجموعات والتطبيقات — والترتيب ده مقصود لأن التطبيقات والمجموعات بتُعرَّف بالمنطق. ذاكر جدول الحقيقة ونفي المكممات قبل تعريفات المجموعات."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة ميكانيكا — الرياضيات والفيزيقا الهندسية",
-     "source": "كتاب «محاضرات في الفيزياء العامة — الميكانيكا» — د. حازم فلاح سكيك، جامعة الأزهر غزة 2001: https://www.hazemsakeek.net/wp-content/uploads/2020/03/GeneralPhysics1MechanicsHazeemSakeek.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "كتاب «محاضرات في الفيزياء العامة — الجزء الأول: الميكانيكا، أساسيات وتطبيقات» — د. حازم فلاح سكيك، أستاذ الفيزياء المشارك، جامعة الأزهر — غزة، الطبعة الأولى يوليو 2001 (٣١٩ صفحة، ١٠ فصول).",
-        "الرابط: https://www.hazemsakeek.net/wp-content/uploads/2020/03/GeneralPhysics1MechanicsHazeemSakeek.pdf"
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات الكتاب)",
-       "lines": [
-        "تعريف علم الفيزياء (ص16): «علم الفيزياء هو علم تجريبي يهتم بكشف أسرار الطبيعة، فكل شيء نعرفه عن هذا الكون وعن القوانين التي تحكمه تم التوصل إليها عن طريق القياسات والملاحظات لأي ظاهرة طبيعية. ويعرف علم الفيزياء أيضًا بأنه علم القياس Science of measurements»",
-        "مقولة كلفن (ص16): «عندما تستطيع قياس ما تتكلم عنه وتعبر عنه بالأرقام فإنك إذًا تعرف شيئًا عنه، ولكنها عندما لا تستطيع التعبير عنه بالأرقام فإن معرفتك في هذه الحالة غير كافية ولكن تعتبر البداية»",
-        "الكمية الفيزيائية الأساسية والمشتقة (ص16): «يمكن تعريف المسافة والزمن بواسطة وصف الطريقة التي يمكن أن نقيس كلًا منهما، وبالتالي يمكن تعريف سرعة جسم متحرك بواسطة حساب حاصل قسمة المسافة على الزمن. في هذه الحالة فإن كلًا من المسافة والزمن هما كميتان فيزيائيتان أساسيتان بينما السرعة فهي كمية فيزيائية مشتقة Derived Physical Quantity»",
-        "التعريف الإجرائي (ص16): «تسمى هذه الطريقة من التعريف بالتعريف الإجرائي Operational Definition. وبالتالي تعتمد على وصف طريقة القياس لأية كمية فيزيائية... فمثلًا في علم الميكانيكا فإن الكميات الأساسية التي سنستخدمها هي الكتلة والطول والزمن»",
-        "النظام الدولي (ص17): «By international agreement the metric system was formalized in 1971 into the International System of Units (SI). There are seven basic units in the SI... For this book only three units are used, the meter, kilogram, and second»",
-        "تحليل الأبعاد (ص19): «The word dimension in physics indicates the physical nature of the quantity. For example the distance has a dimension of length, and the speed has a dimension of length/time. The dimensional analysis is used to check the formula, since the dimension of the left hand side and the right hand side of the formula must be the same.»",
-        "أبعاد السرعة والقوة (ص19): «[Speed] = L/T = LT-1 , [Force] = ML/T2 = MLT-2»",
-        "الكميات القياسية والمتجهة (ص22): «جميع الكميات الفيزيائية (أساسية أو مشتقة) يمكن تقسيمها إلى نوعين: الأول الكمية القياسية scalar والثانية الكمية المتجهة vector. الكمية القياسية يمكن تحديدها بمقدارها فقط مثل أن تقول أن كتلة جسم 5kg، أما الكمية المتجهة تحتاج إلى أن تحدد اتجاهها بالإضافة إلى مقدارها مثل سرعة الرياح 10km/h غربًا»",
-        "فصول الكتاب (ص8): «يركز الفصل الأول على الوحدات الفيزيائية وعلم المتجهات والتعامل معها لأنها تشكل الأساس الرياضي للعديد من المفاهيم الفيزيائية، والفصل الثاني والثالث يتناولان علم ميكانيكا الحركة الخطية من ناحية علم وصف الحركة الكينماتيكا ومن ناحية مؤثرات الحركة الديناميكا، كما يدرس الفصلان الرابع والخامس الطاقة الميكانيكية والشغل... ويتناول الفصل السادس دراسة قانون الحفاظ على كمية الحركة والتصادمات... والفصل السابع يركز على مفهوم الحركة الدورانية... والثامن يدرس مفهوم عجلة الجاذبية وقانون الجذب العام لنيوتن... والتاسع الحركة الاهتزازية... والعاشر ميكانيكا الموائع»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: عرّف علم الفيزياء كما في الكتاب. ← ج: «علم تجريبي يهتم بكشف أسرار الطبيعة... ويعرف علم الفيزياء أيضًا بأنه علم القياس Science of measurements» (ص16)",
-        "س: إيه الفرق بين الكمية الأساسية والكمية المشتقة؟ ← ج: «كلًا من المسافة والزمن هما كميتان فيزيائيتان أساسيتان بينما السرعة فهي كمية فيزيائية مشتقة» (ص16)",
-        "س: إيه هو التعريف الإجرائي؟ ← ج: «تعتمد على وصف طريقة القياس لأية كمية فيزيائية... في علم الميكانيكا فإن الكميات الأساسية التي سنستخدمها هي الكتلة والطول والزمن» (ص16)",
-        "س: كام وحدة أساسية في النظام الدولي وليه بيستخدم الكتاب ٣ بس؟ ← ج: «There are seven basic units in the SI... For this book only three units are used, the meter, kilogram, and second» (ص17)",
-        "س: إيه فايدة تحليل الأبعاد؟ ← ج: «The dimensional analysis is used to check the formula, since the dimension of the left hand side and the right hand side of the formula must be the same» (ص19)",
-        "س: اكتب أبعاد السرعة والقوة. ← ج: «[Speed] = L/T = LT-1 , [Force] = ML/T2 = MLT-2» (ص19)",
-        "س: إيه الفرق بين الكمية القياسية والمتجهة مع مثال؟ ← ج: «الكمية القياسية يمكن تحديدها بمقدارها فقط مثل أن تقول أن كتلة جسم 5kg، أما الكمية المتجهة تحتاج إلى أن تحدد اتجاهها بالإضافة إلى مقدارها مثل سرعة الرياح 10km/h غربًا» (ص22)",
-        "س: اذكر محتوى فصول الكتاب بالترتيب. ← ج: «الوحدات الفيزيائية وعلم المتجهات... الحركة الخطية (كينماتيكا وديناميكا)... الطاقة الميكانيكية والشغل... كمية الحركة والتصادمات... الحركة الدورانية... الجاذبية وقانون الجذب العام... الحركة الاهتزازية... ميكانيكا الموائع» (ص8)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة ميكانيكا (فيزياء عامة) لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "الفصل الأول هو أساس الكتاب كله: وحدات، تحليل أبعاد، ومتجهات — والكتاب نفسه بيقول إن الفصل ده «يشكل الأساس الرياضي للعديد من المفاهيم الفيزيائية»، فابدأ بيه قبل الكينماتيكا. وفي نهاية الكتاب «ما يزيد عن مائة مسألة اختيار متعدد» لتغطية الفصول."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "مراجعة كهربية — الرياضيات والفيزيقا الهندسية",
-     "source": "محاضرات «الكهرومغناطيسية» — أ.د. بشرى كاظم حسون وآخرين، كلية التربية للعلوم الصرفة ابن الهيثم، جامعة بغداد: https://ihcoedu.uobaghdad.edu.iq/wp-content/uploads/sites/27/2018/12/كهرو.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "محاضرات «الكهرومغناطيسية» لطلبة المرحلة الرابعة، قسم الفيزياء، كلية التربية للعلوم الصرفة (ابن الهيثم)، جامعة بغداد — إعداد: أ.د. بشرى كاظم حسون، أ.م.د. فاروق إبراهيم حسين، أ.م.د. مي عبد الستار محمد (١٢٠ صفحة).",
-        "الرابط: https://ihcoedu.uobaghdad.edu.iq/wp-content/uploads/sites/27/2018/12/كهرو.pdf",
-        "ملاحظة: النص المستخرج من الـPDF نضيف، واتنقل منه حرفيًا مع تصحيح بسيط للحروف المكررة (االول ← الأول). المعادلات الرياضية في الملف متفرقة الحروف في الاستخراج، فالمقتطفات هنا من الشرح النصي."
-       ]
-      },
-      {
-       "heading": "نص المصدر (منقول حرفيًا من صفحات المحاضرات)",
-       "lines": [
-        "لماذا تحليل المتجهات (ص5): «إن استخدام تحليل المتجهات في موضوع الكهربائية والمغناطيسية يوضح الأفكار الفيزيائية التي تتضمنها المعادلات الرياضية وللتعرف على عدد من المفاهيم الأساسية»",
-        "الكميات المتجهة والعددية (ص5): «تقسم الكميات الفيزيائية إلى نوعين: 1- كميات متجهة vectors: تعرف الكمية الاتجاهية على أنها تلك الكمية التي تميز كليًا بمقدارها واتجاهها مثل السرعة، التعجيل، القوة والمجال الكهربائي. 2- كميات المتجهة (عددية) scalars: وهي تلك الكمية التي تميز كليًا بمقدارها فقط مثل درجة الحرارة، الكثافة، الطول والحجم.»",
-        "متجهات الوحدة (ص5): «متجهات الوحدة المتعامدة unit vectors: ومقدارها وحدة واحدة وتكتب (i, j, k) وهي باتجاه المحاور الديكارتية أو الكارتيزية (x, y, z) على الترتيب.»",
-        "مركبات المتجه (ص6): «حسب نظام الإحداثيات الديكارتية يحدد المتجه بثلاث مركبات باتجاه الإحداثيات (x, y, z) لو فرضنا أنه لدينا المتجه A فيكون له ثلاث مركبات» ثم يكتب المتجه بدلالة متجهات الوحدة ومقدار المتجه بدلالة مركباته.",
-        "المتجه السالب (ص7): «المتجه السالب: هو المتجه الذي تكون مركباته مساوية للمركبات المناظرة للمتجه الأصلي ولكن بإشارة سالبة أي يساويه بالمقدار ويعاكسه بالاتجاه والزاوية بينهما (180°)»",
-        "الضرب العددي (ص8): «الضرب العددي: dot product وله تسميات أخرى مثل الضرب العددي scalar product أو الضرب الداخلي inner product ويكون الناتج النهائي لهذه العملية هو كمية عددية غير متجه»",
-        "الانحدار (ص10): «الانحدار (الميل) Gradient: هي مشتقة اتجاهية يقصد بها تغير الدالة باتجاه معين. إذا دخل متجه الانحدار على كمية عددية مثل الجهد (∅) أصبح الناتج كمية متجهة»",
-        "فصول المقرر (ص2): «الفصل الأول: تحليل المتجهات vector Analysis — الفصل الثاني: الكهربائية المستقرة Electrostatic — الفصل الثالث: حلول المسائل الكهروستاتيكية — الفصل الرابع: المجال الكهروستاتيكي في الأوساط العازلة — الفصل الخامس: الطاقة الكهروستاتيكية — الفصل السادس: التيار الكهربائي — الفصل السابع: المغناطيسية — الفصل الثامن: النظرية المجهرية للتمغنط»"
-       ]
-      },
-      {
-       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
-       "lines": [
-        "س: إيه فايدة تحليل المتجهات في الكهرباء والمغناطيسية؟ ← ج: «يوضح الأفكار الفيزيائية التي تتضمنها المعادلات الرياضية وللتعرف على عدد من المفاهيم الأساسية» (ص5)",
-        "س: عرّف الكمية المتجهة والكمية العددية مع مثال لكل واحدة. ← ج: «الكمية الاتجاهية... تميز كليًا بمقدارها واتجاهها مثل السرعة، التعجيل، القوة والمجال الكهربائي» و«الكمية... تميز كليًا بمقدارها فقط مثل درجة الحرارة، الكثافة، الطول والحجم» (ص5)",
-        "س: إيه هي متجهات الوحدة المتعامدة واتجاهاتها؟ ← ج: «ومقدارها وحدة واحدة وتكتب (i, j, k) وهي باتجاه المحاور الديكارتية أو الكارتيزية (x, y, z) على الترتيب» (ص5)",
-        "س: عرّف المتجه السالب والزاوية بينه وبين المتجه الأصلي. ← ج: «هو المتجه الذي تكون مركباته مساوية للمركبات المناظرة للمتجه الأصلي ولكن بإشارة سالبة أي يساويه بالمقدار ويعاكسه بالاتجاه والزاوية بينهما (180°)» (ص7)",
-        "س: ناتج الضرب العددي dot product نوعه إيه؟ ← ج: «يكون الناتج النهائي لهذه العملية هو كمية عددية غير متجه» (ص8)",
-        "س: إيه هو الانحدار gradient وإيه اللي يحصل لو دخل على الجهد؟ ← ج: «هي مشتقة اتجاهية يقصد بها تغير الدالة باتجاه معين. إذا دخل متجه الانحدار على كمية عددية مثل الجهد (∅) أصبح الناتج كمية متجهة» (ص10)",
-        "س: اذكر فصول المقرر. ← ج: «تحليل المتجهات — الكهربائية المستقرة — حلول المسائل الكهروستاتيكية — المجال الكهروستاتيكي في الأوساط العازلة — الطاقة الكهروستاتيكية — التيار الكهربائي — المغناطيسية — النظرية المجهرية للتمغنط» (ص2)"
-       ]
-      },
-      {
-       "heading": "أوراق امتحانات سابقة (بإجاباتها)",
-       "lines": [
-        "مفيش ورقة امتحان منشورة لمادة كهربية لقيتها لحد الآن — مش هنألف ورقة ولا إجابة."
-       ]
-      },
-      {
-       "heading": "نصيحة مذاكرة (من المصدر)",
-       "lines": [
-        "المحاضرة بتبدأ بتحليل المتجهات قبل أي كهرباء، لأن المقرر كله مكتوب بلغة المتجهات (المجال، الجهد، الانحدار) — يعني لو المتجهات واقفة، باقي الفصول هتبقى صعبة. ابدأ بالتعريفات (متجهة/عددية، متجهات الوحدة) وبعدها جمع وطرح المتجهات وأنواع الضرب."
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
