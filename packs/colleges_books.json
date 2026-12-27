@@ -33,7 +33,8 @@
      "note": "٦ سنوات + سنة امتياز",
      "status": "blocked",
      "plans_url": "https://med.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "nursing",
@@ -50,7 +51,8 @@
      "note": "",
      "status": "blocked",
      "plans_url": "https://nur.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "engineering",
@@ -75,114 +77,109 @@
        "quality": "نص نظيف (كود + اسم + ساعات + وصف)"
       }
      ],
-     "departments_detail": [
+     "status": "partial",
+     "plans_url": "https://eng.du.edu.eg/",
+     "coverage_note": "مسجل: الفرقة الإعدادية — الترم الثاني فقط (٧ مقررات). باقي الفرق لوائحها مش متاحة كملفات.",
+     "programs": [
       {
        "id": "prep-year",
        "name": "الفرقة الإعدادية (عام)",
-       "levels": [
+       "groups": [
         {
-         "id": "l0",
-         "name": "الفرقة الإعدادية",
-         "terms": [
+         "id": "l0-t2",
+         "name": "الفرقة الإعدادية — الترم الثاني",
+         "source": "https://www.du.edu.eg/upFilesCenter/eng/1549742303.pdf",
+         "complete": true,
+         "subjects": [
           {
-           "id": "t2",
-           "name": "الترم الثاني",
-           "source": "https://www.du.edu.eg/upFilesCenter/eng/1549742303.pdf",
-           "subjects": [
-            {
-             "code": "MPH102",
-             "name": "رياضيات (٢)",
-             "hours": {
-              "lec": 2,
-              "tut": 3,
-              "lab": 0
-             },
-             "credits": 3,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "MPH202",
-             "name": "فيزياء (٢)",
-             "hours": {
-              "lec": 2,
-              "tut": 1,
-              "lab": 2
-             },
-             "credits": 3,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "MPH302",
-             "name": "ميكانيكا (٢)",
-             "hours": {
-              "lec": 2,
-              "tut": 3,
-              "lab": 0
-             },
-             "credits": 3,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "MEC102",
-             "name": "رسم هندسى",
-             "hours": {
-              "lec": 1,
-              "tut": 0,
-              "lab": 3
-             },
-             "credits": 2,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "MEC103",
-             "name": "هندسة الانتاج",
-             "hours": {
-              "lec": 1,
-              "tut": 0,
-              "lab": 3
-             },
-             "credits": 2,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "UNV102",
-             "name": "مقدمة في البرمجة",
-             "hours": {
-              "lec": 1,
-              "tut": 0,
-              "lab": 3
-             },
-             "credits": 2,
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "UNV103",
-             "name": "الهندسة والبيئة",
-             "hours": {
-              "lec": 2,
-              "tut": 0,
-              "lab": 0
-             },
-             "credits": 2,
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "MPH102",
+           "name": "رياضيات (٢)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MPH202",
+           "name": "فيزياء (٢)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "MPH302",
+           "name": "ميكانيكا (٢)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC102",
+           "name": "رسم هندسى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC103",
+           "name": "هندسة الانتاج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "UNV102",
+           "name": "مقدمة في البرمجة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "UNV103",
+           "name": "الهندسة والبيئة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
           }
          ]
         }
        ]
       }
-     ],
-     "status": "partial",
-     "plans_url": "https://eng.du.edu.eg/",
-     "coverage_note": "مسجل: الفرقة الإعدادية — الترم الثاني فقط (٧ مقررات). باقي الفرق لوائحها مش متاحة كملفات."
+     ]
     },
     {
      "id": "computers",
@@ -202,11 +199,8 @@
      "status": "blocked",
      "plans_url": "https://cai.du.edu.eg/",
      "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
-     "programs_names": [
-      "الذكاء الاصطناعي التطبيقي",
-      "المعلوماتية الطبية",
-      "الأمن السيبراني والأدلة الجنائية الرقمية"
-     ]
+     "programs_names_note": "برامج مميزة معلنة على موقع الكلية: الذكاء الاصطناعي التطبيقي، المعلوماتية الطبية، الأمن السيبراني والأدلة الجنائية الرقمية",
+     "programs": []
     },
     {
      "id": "science",
@@ -229,7 +223,8 @@
      "note": "فيه صفحة «كتب منشورة» لقسم النبات (كتب ورقية من دور نشر، مش PDF)",
      "status": "blocked",
      "plans_url": "https://sci.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "agriculture",
@@ -251,7 +246,8 @@
      "note": "اللائحة الجديدة ببرامج (٦ برامج) مش أقسام",
      "status": "blocked",
      "plans_url": "https://agr.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "commerce",
@@ -269,206 +265,194 @@
      ],
      "depts_verified": false,
      "note": "صفحة «خطة الدراسة» فيها جداول لكل مستوى وترم",
-     "departments_detail": [
+     "status": "partial",
+     "plans_url": "https://com.du.edu.eg/",
+     "coverage_note": "مسجل: المستوى الأول كامل + المستوى الثاني (أسماء المواد متسجلة، والوحدات ناقصة في الاستخراج).",
+     "programs": [
       {
        "id": "general",
        "name": "المقررات العامة (خطة الدراسة)",
-       "levels": [
+       "groups": [
         {
-         "id": "l1",
-         "name": "المستوى الأول",
-         "terms": [
+         "id": "l1-t1",
+         "name": "المستوى الأول — الترم الأول",
+         "source": "https://com.du.edu.eg/Unit/Details/44/222/",
+         "complete": true,
+         "subjects": [
           {
-           "id": "t1",
-           "name": "الترم الأول",
-           "source": "https://com.du.edu.eg/Unit/Details/44/222/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "111",
-             "name": "أساسيات المحاسبة (1)",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "121",
-             "name": "مبادئ إدارة أعمال",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "123",
-             "name": "مبادئ الإدارة العامة",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 2
-            },
-            {
-             "code": "131",
-             "name": "مبادئ الاقتصاد الجزئي",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "141",
-             "name": "رياضيات الأعمال",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "151",
-             "name": "مدخل قانون",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 2
-            },
-            {
-             "code": "132",
-             "name": "تطور اقتصادي وموارد اقتصادية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 2
-            }
-           ]
+           "code": "111",
+           "name": "أساسيات المحاسبة (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
           },
           {
-           "id": "t2",
-           "name": "الترم الثاني",
-           "source": "https://com.du.edu.eg/Unit/Details/44/222/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "112",
-             "name": "أساسيات المحاسبة (2)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "122",
-             "name": "السلوك التنظيمي",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "133",
-             "name": "مبادئ الاقتصاد الكلي",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "124",
-             "name": "إدارة الإنتاج والعمليات",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "142",
-             "name": "رياضيات تجارية واقتصادية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "152",
-             "name": "دراسات تجارية باللغة الإنجليزية",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "121",
+           "name": "مبادئ إدارة أعمال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "123",
+           "name": "مبادئ الإدارة العامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "131",
+           "name": "مبادئ الاقتصاد الجزئي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "141",
+           "name": "رياضيات الأعمال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "151",
+           "name": "مدخل قانون",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "132",
+           "name": "تطور اقتصادي وموارد اقتصادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
           }
          ]
         },
         {
-         "id": "l2",
-         "name": "المستوى الثاني",
-         "terms": [
+         "id": "l1-t2",
+         "name": "المستوى الأول — الترم الثاني",
+         "source": "https://com.du.edu.eg/Unit/Details/44/222/",
+         "complete": true,
+         "subjects": [
           {
-           "id": "t1",
-           "name": "الترم الأول",
-           "source": "https://com.du.edu.eg/Unit/Details/44/222/",
-           "complete": false,
-           "subjects": [
-            {
-             "code": "211",
-             "name": "المحاسبة المتوسطة (1)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "213",
-             "name": "المحاسبة في المنشآت المتخصصة",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "222",
-             "name": "مبادئ التسويق",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "231",
-             "name": "اقتصاديات النقود والمصارف",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "241",
-             "name": "مبادئ الإحصاء",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "112",
+           "name": "أساسيات المحاسبة (2)",
+           "status": "none",
+           "note": "مفيش منشور"
           },
           {
-           "id": "t2",
-           "name": "الترم الثاني",
-           "source": "https://com.du.edu.eg/Unit/Details/44/222/",
-           "complete": false,
-           "subjects": [
-            {
-             "code": "212",
-             "name": "المحاسبة المتوسطة (2)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "214",
-             "name": "أصول محاسبة التكاليف",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "221",
-             "name": "إدارة الموارد البشرية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "242",
-             "name": "رياضيات التمويل والاستثمار",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "252",
-             "name": "دراسات تجارية باللغة الإنجليزية",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "122",
+           "name": "السلوك التنظيمي",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "133",
+           "name": "مبادئ الاقتصاد الكلي",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "124",
+           "name": "إدارة الإنتاج والعمليات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "142",
+           "name": "رياضيات تجارية واقتصادية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "152",
+           "name": "دراسات تجارية باللغة الإنجليزية",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l2-t1",
+         "name": "المستوى الثاني — الترم الأول",
+         "source": "https://com.du.edu.eg/Unit/Details/44/222/",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "211",
+           "name": "المحاسبة المتوسطة (1)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "213",
+           "name": "المحاسبة في المنشآت المتخصصة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "222",
+           "name": "مبادئ التسويق",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "231",
+           "name": "اقتصاديات النقود والمصارف",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "241",
+           "name": "مبادئ الإحصاء",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l2-t2",
+         "name": "المستوى الثاني — الترم الثاني",
+         "source": "https://com.du.edu.eg/Unit/Details/44/222/",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "212",
+           "name": "المحاسبة المتوسطة (2)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "214",
+           "name": "أصول محاسبة التكاليف",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "221",
+           "name": "إدارة الموارد البشرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "242",
+           "name": "رياضيات التمويل والاستثمار",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "252",
+           "name": "دراسات تجارية باللغة الإنجليزية",
+           "status": "none",
+           "note": "مفيش منشور"
           }
          ]
         }
        ]
       }
-     ],
-     "status": "partial",
-     "plans_url": "https://com.du.edu.eg/",
-     "coverage_note": "مسجل: المستوى الأول كامل + المستوى الثاني (أسماء المواد متسجلة، والوحدات ناقصة في الاستخراج)."
+     ]
     },
     {
      "id": "law",
@@ -486,7 +470,8 @@
      "note": "الأقسام من صفحة «الأقسام العلمية»؛ دليل الكليات القديم كان بيقول عام/خاص — تعارض",
      "status": "blocked",
      "plans_url": "https://law.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "arts",
@@ -508,463 +493,457 @@
      ],
      "depts_verified": true,
      "note": "صفحة «رؤساء الأقسام» بتقول ٨ أقسام؛ دليل الكليات القديم بيقول ١٣ — تعارض",
-     "departments_detail": [
+     "status": "partial",
+     "plans_url": "https://art.du.edu.eg/",
+     "coverage_note": "مسجل: برنامج نظم المعلومات الجغرافية وعلوم المساحة والتخطيط (٨ فصول). خطط أقسام اللغة والتاريخ والجغرافيا وغيرها مش منشورة كجداول.",
+     "programs": [
       {
        "id": "gis",
        "name": "برنامج نظم المعلومات الجغرافية وعلوم المساحة والتخطيط (برنامج مميز)",
-       "levels": [
+       "groups": [
         {
-         "id": "l1",
-         "name": "المستويات الأربعة",
-         "terms": [
+         "id": "l1-t1",
+         "name": "المستويات الأربعة — المستوى الأول — الفصل الأول",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
           {
-           "id": "t1",
-           "name": "المستوى الأول — الفصل الأول",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 101",
-             "name": "البنية والتضاريس",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 102",
-             "name": "مبادىء الخرائط والمساحة",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 103",
-             "name": "أسس الجغرافية البشرية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Arb 104",
-             "name": "اللغة العربية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 105",
-             "name": "مناهج البحث الجغرافى",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 106",
-             "name": "ادارة الموارد الطبيعية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 107",
-             "name": "الجغرافية النباتية",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 101",
+           "name": "البنية والتضاريس",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
           },
           {
-           "id": "t2",
-           "name": "المستوى الأول — الفصل الثاني",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 108",
-             "name": "مقدمة فى نظم المعلومات الجغرافية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 109",
-             "name": "الأساليب الكمية فى الجغرافية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 110",
-             "name": "مبادىء الاستشعار عن بعد",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Eng 111",
-             "name": "اللغة الانجليزية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Law 112",
-             "name": "حقوق الانسان (المحميات الطبيعية والقوانيين البيئية)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 113",
-             "name": "الحاسب الالى وتطبيقات فى الجغرافية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 114",
-             "name": "التخطيط العمرانى",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 102",
+           "name": "مبادىء الخرائط والمساحة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
           },
           {
-           "id": "t3",
-           "name": "المستوى الثانى — الفصل الأول",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 201",
-             "name": "الجغرافية المناخية والأرصاد الجوية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 202",
-             "name": "المساحة المستوية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 203",
-             "name": "جغرافية السكان",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 204",
-             "name": "جغرافية التربة",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 205",
-             "name": "الجغرافية الاقتصادية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 206",
-             "name": "جغرافية العمران الريفى والحضرى",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 207",
-             "name": "ادارة الأزمات والكوراث الطبيبعية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 208",
-             "name": "الاراضى الجافة",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 103",
+           "name": "أسس الجغرافية البشرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
           },
           {
-           "id": "t4",
-           "name": "المستوى الثانى — الفصل الثاني",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 209",
-             "name": "الجغرافية الطبية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 210",
-             "name": "جغرافية الصناعة والطاقة البديلة",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 211",
-             "name": "جغرافية البحار والمحيطات",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 212",
-             "name": "الجيمورفولوجيا",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 213",
-             "name": "الجغرافية الزراعية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Engi 215",
-             "name": "هندسة الموانى البحرية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Engi 216",
-             "name": "هندسة الطرق والانشاءات",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Arb 104",
+           "name": "اللغة العربية",
+           "status": "none",
+           "note": "مفيش منشور"
           },
           {
-           "id": "t5",
-           "name": "المستوى الثالث — الفصل الأول",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 301",
-             "name": "الخرائط الكنتورية والطبوغرافية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 302",
-             "name": "الدراسة الميدانية (بشرية)",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 303",
-             "name": "الخرائط الجيولوجية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 304",
-             "name": "نصوص جغرافية بلغة أجنبية (طبيعية)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 305",
-             "name": "المساحة التاكومترية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 306",
-             "name": "نمذجة نظم المعلومات الجغرافية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 307",
-             "name": "جغرافية السياحة والنقل والاتصالات",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 308",
-             "name": "جغرافية الجريمة",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 105",
+           "name": "مناهج البحث الجغرافى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
           },
           {
-           "id": "t6",
-           "name": "المستوى الثالث — الفصل الثاني",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 309",
-             "name": "مساقط الخرائط والخرائط البحرية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 310",
-             "name": "استشعار عن بعد متقدم",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 311",
-             "name": "خرائط التوزيعات",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 312",
-             "name": "أنظمة وسياسات التخطيط",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 313",
-             "name": "المساحة الجيوديسية و GPS",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 314",
-             "name": "المساحة التصويرية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 315",
-             "name": "التغيرات المناخية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 316",
-             "name": "البيئة والمجتمع",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 106",
+           "name": "ادارة الموارد الطبيعية",
+           "status": "none",
+           "note": "مفيش منشور"
           },
           {
-           "id": "t7",
-           "name": "المستوى الرابع — الفصل الأول",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Geogs 401",
-             "name": "تصميم وانتاج الخرائط الآلية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 402",
-             "name": "جغرافية مصر",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 403",
-             "name": "التنمية البشرية",
-             "status": "none",
-             "note": "مفيش منشور",
-             "credits": 3
-            },
-            {
-             "code": "Geogs 404",
-             "name": "جغرافية الموارد المائية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 405",
-             "name": "دراسة ميدانية (طبيعية وبيئية)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "His 407",
-             "name": "حضارة مصر الاسلامية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "His 408",
-             "name": "تاريخ مصر الحديث",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 107",
+           "name": "الجغرافية النباتية",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t2",
+         "name": "المستويات الأربعة — المستوى الأول — الفصل الثاني",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 108",
+           "name": "مقدمة فى نظم المعلومات الجغرافية",
+           "status": "none",
+           "note": "مفيش منشور"
           },
           {
-           "id": "t8",
-           "name": "المستوى الرابع — الفصل الثاني",
-           "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
-           "complete": true,
-           "subjects": [
-            {
-             "code": "Eng 409",
-             "name": "هندسة المرافق والانشاءات",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 410",
-             "name": "تحليل الصور الجوية والمرئيات الفضائية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 411",
-             "name": "خرائط الطقس والمناخ",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 412",
-             "name": "نصوص جغرافية بلغة أجنبية (بشرية)",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 413",
-             "name": "الجغرافية السياسية",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 414",
-             "name": "مشروع تخرج *",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 415",
-             "name": "قضايا البيئة والتنمية فى مصر",
-             "status": "none",
-             "note": "مفيش منشور"
-            },
-            {
-             "code": "Geogs 416",
-             "name": "الهجرة الدولية والعولمة",
-             "status": "none",
-             "note": "مفيش منشور"
-            }
-           ]
+           "code": "Geogs 109",
+           "name": "الأساليب الكمية فى الجغرافية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 110",
+           "name": "مبادىء الاستشعار عن بعد",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Eng 111",
+           "name": "اللغة الانجليزية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Law 112",
+           "name": "حقوق الانسان (المحميات الطبيعية والقوانيين البيئية)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 113",
+           "name": "الحاسب الالى وتطبيقات فى الجغرافية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 114",
+           "name": "التخطيط العمرانى",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t3",
+         "name": "المستويات الأربعة — المستوى الثانى — الفصل الأول",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 201",
+           "name": "الجغرافية المناخية والأرصاد الجوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 202",
+           "name": "المساحة المستوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 203",
+           "name": "جغرافية السكان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 204",
+           "name": "جغرافية التربة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 205",
+           "name": "الجغرافية الاقتصادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 206",
+           "name": "جغرافية العمران الريفى والحضرى",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 207",
+           "name": "ادارة الأزمات والكوراث الطبيبعية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 208",
+           "name": "الاراضى الجافة",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t4",
+         "name": "المستويات الأربعة — المستوى الثانى — الفصل الثاني",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 209",
+           "name": "الجغرافية الطبية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 210",
+           "name": "جغرافية الصناعة والطاقة البديلة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 211",
+           "name": "جغرافية البحار والمحيطات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 212",
+           "name": "الجيمورفولوجيا",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 213",
+           "name": "الجغرافية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Engi 215",
+           "name": "هندسة الموانى البحرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Engi 216",
+           "name": "هندسة الطرق والانشاءات",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t5",
+         "name": "المستويات الأربعة — المستوى الثالث — الفصل الأول",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 301",
+           "name": "الخرائط الكنتورية والطبوغرافية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 302",
+           "name": "الدراسة الميدانية (بشرية)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 303",
+           "name": "الخرائط الجيولوجية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 304",
+           "name": "نصوص جغرافية بلغة أجنبية (طبيعية)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 305",
+           "name": "المساحة التاكومترية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 306",
+           "name": "نمذجة نظم المعلومات الجغرافية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 307",
+           "name": "جغرافية السياحة والنقل والاتصالات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 308",
+           "name": "جغرافية الجريمة",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t6",
+         "name": "المستويات الأربعة — المستوى الثالث — الفصل الثاني",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 309",
+           "name": "مساقط الخرائط والخرائط البحرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 310",
+           "name": "استشعار عن بعد متقدم",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 311",
+           "name": "خرائط التوزيعات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 312",
+           "name": "أنظمة وسياسات التخطيط",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 313",
+           "name": "المساحة الجيوديسية و GPS",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 314",
+           "name": "المساحة التصويرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 315",
+           "name": "التغيرات المناخية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 316",
+           "name": "البيئة والمجتمع",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t7",
+         "name": "المستويات الأربعة — المستوى الرابع — الفصل الأول",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Geogs 401",
+           "name": "تصميم وانتاج الخرائط الآلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 402",
+           "name": "جغرافية مصر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 403",
+           "name": "التنمية البشرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "Geogs 404",
+           "name": "جغرافية الموارد المائية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 405",
+           "name": "دراسة ميدانية (طبيعية وبيئية)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "His 407",
+           "name": "حضارة مصر الاسلامية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "His 408",
+           "name": "تاريخ مصر الحديث",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "l1-t8",
+         "name": "المستويات الأربعة — المستوى الرابع — الفصل الثاني",
+         "source": "https://art.du.edu.eg/Unit/Details/1062/3331/",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "Eng 409",
+           "name": "هندسة المرافق والانشاءات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 410",
+           "name": "تحليل الصور الجوية والمرئيات الفضائية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 411",
+           "name": "خرائط الطقس والمناخ",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 412",
+           "name": "نصوص جغرافية بلغة أجنبية (بشرية)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 413",
+           "name": "الجغرافية السياسية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 414",
+           "name": "مشروع تخرج *",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 415",
+           "name": "قضايا البيئة والتنمية فى مصر",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "Geogs 416",
+           "name": "الهجرة الدولية والعولمة",
+           "status": "none",
+           "note": "مفيش منشور"
           }
          ]
         }
        ]
       }
-     ],
-     "status": "partial",
-     "plans_url": "https://art.du.edu.eg/",
-     "coverage_note": "مسجل: برنامج نظم المعلومات الجغرافية وعلوم المساحة والتخطيط (٨ فصول). خطط أقسام اللغة والتاريخ والجغرافيا وغيرها مش منشورة كجداول."
+     ]
     },
     {
      "id": "education",
@@ -984,7 +963,8 @@
      "note": "",
      "status": "blocked",
      "plans_url": "https://edu.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "specific-education",
@@ -1006,7 +986,8 @@
      "note": "",
      "status": "blocked",
      "plans_url": "https://spe.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "sports-science",
@@ -1029,7 +1010,8 @@
      "note": "الاسم الرسمي «كلية علوم الرياضة». اللائحة PDF كاملة (١٦ جدول: ٤ فرق × ٢ ترم + شعب)",
      "status": "blocked",
      "plans_url": "https://phy.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "archaeology",
@@ -1050,7 +1032,8 @@
      "note": "الموقع بيسميها برامج",
      "status": "blocked",
      "plans_url": "https://arch.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "applied-arts",
@@ -1075,9 +1058,15 @@
      "note": "موقع قديم على du.edu.eg/faculty/app/",
      "status": "blocked",
      "plans_url": "https://www.du.edu.eg/faculty/app/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     }
-   ]
+   ],
+   "progress": {
+    "colleges_total": 14,
+    "colleges_with_subjects": 3,
+    "colleges_blocked": 11
+   }
   },
   {
    "id": "cairo",
@@ -1091,7 +1080,8 @@
      "site": "http://www.medicine.cu.edu.eg/beta/",
      "status": "blocked",
      "plans_url": "http://www.medicine.cu.edu.eg/beta/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "dentistry",
@@ -1099,7 +1089,8 @@
      "site": "http://dentistry.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://dentistry.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "pharmacy",
@@ -1107,7 +1098,8 @@
      "site": "http://www.pharma.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://www.pharma.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "nursing",
@@ -1115,7 +1107,8 @@
      "site": "http://www.nursing.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://www.nursing.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "veterinary",
@@ -1123,7 +1116,8 @@
      "site": "https://vet.cu.edu.eg/new-web/Home/",
      "status": "blocked",
      "plans_url": "https://vet.cu.edu.eg/new-web/Home/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "engineering",
@@ -1131,7 +1125,8 @@
      "site": "https://eng.cu.edu.eg/ar/",
      "status": "blocked",
      "plans_url": "https://eng.cu.edu.eg/ar/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "computers",
@@ -1139,7 +1134,8 @@
      "site": "http://www.fci.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://www.fci.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "science",
@@ -1147,7 +1143,8 @@
      "site": "http://www.sci.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://www.sci.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "agriculture",
@@ -3159,7 +3156,8 @@
      "site": "http://www.foc.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://www.foc.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "law",
@@ -3167,7 +3165,8 @@
      "site": "https://law.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "https://law.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "arts",
@@ -3175,7 +3174,8 @@
      "site": "http://artsportal.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://artsportal.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "alsun",
@@ -3183,7 +3183,8 @@
      "site": null,
      "status": "blocked",
      "plans_url": null,
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "kindergarten",
@@ -3191,7 +3192,8 @@
      "site": "http://kind.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://kind.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "specific-education",
@@ -3199,7 +3201,8 @@
      "site": "http://fose.cu.edu.eg",
      "status": "blocked",
      "plans_url": "http://fose.cu.edu.eg",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "masscomm",
@@ -3207,7 +3210,8 @@
      "site": "http://masscomm.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://masscomm.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "archaeology",
@@ -3215,7 +3219,8 @@
      "site": "http://fa-arch.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://fa-arch.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "economics",
@@ -3223,7 +3228,8 @@
      "site": "http://www.feps.edu.eg",
      "status": "blocked",
      "plans_url": "http://www.feps.edu.eg",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "urban-planning",
@@ -3231,7 +3237,8 @@
      "site": "https://www.frup.info/",
      "status": "blocked",
      "plans_url": "https://www.frup.info/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "physicaltherapy",
@@ -3239,7 +3246,8 @@
      "site": "http://fptcu.site/",
      "status": "blocked",
      "plans_url": "http://fptcu.site/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     },
     {
      "id": "daraloom",
@@ -3247,9 +3255,15 @@
      "site": "http://darelom.cu.edu.eg/",
      "status": "blocked",
      "plans_url": "http://darelom.cu.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": []
     }
-   ]
+   ],
+   "progress": {
+    "colleges_total": 21,
+    "colleges_with_subjects": 1,
+    "colleges_blocked": 20
+   }
   }
  ],
  "other_sources": [
@@ -3275,28 +3289,11 @@
   }
  ],
  "progress": {
-  "colleges_total": 14,
-  "colleges_with_subjects": 3,
-  "colleges_blocked": 11,
-  "blocked_reason": "صفحات اللوائح على مواقع الكليات بتعرض «اضغط هنا» بدون روابط؛ جالب الصفحات مش بيرجّع hrefs والمتصفح السحابي مش قادر يوصل du.edu.eg.",
-  "blocked": [
-   "medicine",
-   "nursing",
-   "computers",
-   "science",
-   "agriculture",
-   "law",
-   "education",
-   "specific-education",
-   "sports-science",
-   "archaeology",
-   "applied-arts"
-  ],
-  "partial": [
-   "engineering",
-   "commerce",
-   "arts"
-  ]
+  "colleges_total": 35,
+  "colleges_with_subjects": 4,
+  "colleges_blocked": 31,
+  "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
+  "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
   "subjects_damietta": 90,
