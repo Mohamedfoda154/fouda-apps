@@ -1,6 +1,6 @@
 {
- "version": 1,
- "updated": "2026-12-27",
+ "version": 2,
+ "updated": "2026-12-28",
  "title": "كتب الكليات",
  "status": "draft",
  "policy": "الكتاب الرسمي بس لو منشور ومتحقق (200 + حجم + غلاف). غير كده status = none (مفيش). ممنوع اختراع كتاب أو مؤلف أو رابط.",
@@ -198,15 +198,15 @@
       "تكنولوجيا المعلومات"
      ],
      "depts_verified": true,
-     "programs": [
-      "الذكاء الاصطناعي التطبيقي",
-      "المعلوماتية الطبية",
-      "الأمن السيبراني والأدلة الجنائية الرقمية"
-     ],
      "note": "الاسم الرسمي: الحاسبات والذكاء الاصطناعى. الأقسام من صفحة رسمية ٢٠١٩، والبرامج من جداول ٢٠٢٥/٢٠٢٦",
      "status": "blocked",
      "plans_url": "https://cai.du.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs_names": [
+      "الذكاء الاصطناعي التطبيقي",
+      "المعلوماتية الطبية",
+      "الأمن السيبراني والأدلة الجنائية الرقمية"
+     ]
     },
     {
      "id": "science",
@@ -1078,6 +1078,2178 @@
      "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
     }
    ]
+  },
+  {
+   "id": "cairo",
+   "name": "جامعة القاهرة",
+   "type": "government",
+   "city": "القاهرة",
+   "colleges": [
+    {
+     "id": "medicine",
+     "name": "كلية الطب",
+     "site": "http://www.medicine.cu.edu.eg/beta/",
+     "status": "blocked",
+     "plans_url": "http://www.medicine.cu.edu.eg/beta/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "dentistry",
+     "name": "كلية طب الأسنان",
+     "site": "http://dentistry.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://dentistry.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "pharmacy",
+     "name": "كلية الصيدلة",
+     "site": "http://www.pharma.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://www.pharma.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "nursing",
+     "name": "كلية التمريض",
+     "site": "http://www.nursing.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://www.nursing.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "veterinary",
+     "name": "كلية الطب البيطري",
+     "site": "https://vet.cu.edu.eg/new-web/Home/",
+     "status": "blocked",
+     "plans_url": "https://vet.cu.edu.eg/new-web/Home/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "engineering",
+     "name": "كلية الهندسة",
+     "site": "https://eng.cu.edu.eg/ar/",
+     "status": "blocked",
+     "plans_url": "https://eng.cu.edu.eg/ar/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "computers",
+     "name": "كلية الحاسبات والذكاء الاصطناعي",
+     "site": "http://www.fci.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://www.fci.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "science",
+     "name": "كلية العلوم",
+     "site": "http://www.sci.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://www.sci.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "http://www.agr.cu.edu.eg/",
+     "status": "partial",
+     "plans_url": "http://www.agr.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
+     "programs": [
+      {
+       "id": "anim-prod",
+       "name": "بكالوريوس العلوم الزراعية — الإنتاج الحيواني",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-ANIM-PROD.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "مقررات البرنامج",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "أ ن ب 101",
+           "name": "نبات زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ى و 101",
+           "name": "حيوان زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 101",
+           "name": "كيمياء عضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ك ر 101",
+           "name": "ميكروبيولوجيا زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "و ر ث 101",
+           "name": "وراثة (عام)",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 102",
+           "name": "فيزياء وأرصاد جوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 102",
+           "name": "أساسيات إقتصاد",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 102",
+           "name": "أساسيات الإنتاج الحيواني والداجنى",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 102",
+           "name": "كيمياء عضوية كيمياء حيوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ د ب 103",
+           "name": "لغة إنجليزية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 106",
+           "name": "أساسيات علوم الأراضي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ز ر ع 201",
+           "name": "التفكير العلمي وإعداد التقارير العلمية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ق ق 202",
+           "name": "تشريعات الزراعة والبيئة وحقوق الإنسان",
+           "hours": {
+            "units": "3",
+            "practical": "3",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ـ ن د 202",
+           "name": "أساسيات الهندسة الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ش ر 205",
+           "name": "أساسيات وقاية النبات",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 202",
+           "name": "فسيولوجى حيوان",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 205",
+           "name": "الحيواني والداجني – الإنتاج الحيواني",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 328",
+           "name": "فسيولوجيا الإنتاج الحيواني",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 329",
+           "name": "نظم إنتاج الحيوان والدواجن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 332",
+           "name": "مواد علف وتجهيزها",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 354",
+           "name": "تمثيل الغذ ا ء والطاقة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 368",
+           "name": "السلوك والرفق بالحيوان",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 370",
+           "name": "الغدد الصماء والأقلمة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 371",
+           "name": "تغذية أسماك وقشريات",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 403",
+           "name": "تغذية دواجن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 411",
+           "name": "تحسين حيوان ودواجن *",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 440",
+           "name": "تكنولوجيا منتجات اللحوم والألبان",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ط ر 304",
+           "name": "أمراض حيوان ودواجن وأسماك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 320",
+           "name": "إدارة مشروعات زراعية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 411",
+           "name": "إرشاد زراعي",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 421",
+           "name": "إنتاج محاصيل العلف والحبوب",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 420",
+           "name": "محاسبة وتسويق",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ـ ن د 471",
+           "name": "مباني زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 401",
+           "name": "رعاية ماشية اللبن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 402",
+           "name": "إنتاج الأغنام والماعز",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 404",
+           "name": "إنتاج اللحوم",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 487",
+           "name": "الإتجاهات الحديثة في الإنتاج الحيواني",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 305",
+           "name": "فسيولوجيا الدواجن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 331",
+           "name": "رعاية أمهات الدجاج",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 441",
+           "name": "رعاية الطيور الداجنة والأرانب",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 458",
+           "name": "إنتاج لحم وبيض الدجاج",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 486",
+           "name": "الإتجاهات الحديثة في إنتاج الدواجن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 369",
+           "name": "التفريخ والحضانة في الأسماك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 409",
+           "name": "مزارع سمكية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 463",
+           "name": "فسيولوجيا الأسماك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 464",
+           "name": "إنتاج أسماك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 485",
+           "name": "الإتجاهات الحديثة في إنتاج الأسماك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "plant-prod",
+       "name": "بكالوريوس العلوم الزراعية — الإنتاج النباتي",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-PLANT-PROD.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "مقررات البرنامج",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "أ ن ب 101",
+           "name": "نبات زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ى و 101",
+           "name": "حيوان زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 101",
+           "name": "كيمياء عضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ك ر 101",
+           "name": "ميكروبيولوجيا زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "و ر ث 101",
+           "name": "وراثة (عام)",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 102",
+           "name": "فيزياء وأرصاد جوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 102",
+           "name": "أساسيات إقتصاد",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 102",
+           "name": "أساسيات الإنتاج الحيواني والداجنى",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 102",
+           "name": "كيمياء عضوية كيمياء حيوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ د ب 103",
+           "name": "لغة إنجليزية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 106",
+           "name": "أساسيات علوم الأراضي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ز ر ع 201",
+           "name": "التفكير العلمي وإعداد التقارير العلمية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ق ق 202",
+           "name": "تشريعات الزراعة والبيئة وحقوق الإنسان",
+           "hours": {
+            "units": "3",
+            "practical": "3",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ـ ن د 202",
+           "name": "أساسيات الهندسة الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ش ر 205",
+           "name": "أساسيات وقاية النبات",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ب 201",
+           "name": "فسيولوجى نبات",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 201",
+           "name": "العلوم أساسيات المحاصيل البستانية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 201",
+           "name": "أساسيات محاصيل محاصيل حقلية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 303",
+           "name": "إنتاج النباتات الطبية والعطرية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 305",
+           "name": "الحشائش ومقاومتها",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 308",
+           "name": "إنتاج خضر المواسم المعتدلة والباردة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 309",
+           "name": "إنتاج خضر المواسم الدافئة والحارة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 310",
+           "name": "إنتاج الفاكهة ال متساقطة الأوراق",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 311",
+           "name": "إنتاج الفاكهة ال مستديمة الخضرة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 314",
+           "name": "الزراعة العضوية للمحاصيل والبساتين",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 320",
+           "name": "أسس تربية المحاصيل الحقلية والبستانية *",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 462",
+           "name": "إنتاج نباتات الزينة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 462",
+           "name": "إنتاج المحاصيل الصناعية )ألياف -زيت -سكر(",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 463",
+           "name": "إنتاج محاصيل الغذاء )حبوب – بقول -علف(",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ش ر 313",
+           "name": "آفات زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 320",
+           "name": "إدارة مشروعات زراعية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ م ر 410",
+           "name": "أمراض نبات ونيماتودا",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 414",
+           "name": "خصوبة أراضى وتسميد",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 420",
+           "name": "محاسبة وتسويق",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 323",
+           "name": "تكنولوجيا إنتاج التقاوى",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 324",
+           "name": "طرق تربية محاصيل الحقل",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 368",
+           "name": "نظم وبرامج محصولية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 371",
+           "name": "أسس تصميم وتحليل التجارب الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 424",
+           "name": "فحص وفرز الألياف",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 301",
+           "name": "إنتاج الموالح",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 303",
+           "name": "إنتاج العنب",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 413",
+           "name": "إنشاء وخدمة مزارع الفاكهة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 414",
+           "name": "تربية وتحسين وإكثار أشجار الفاكهة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 415",
+           "name": "معاملات ماقبل ومابعد الحصاد لثمار",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 311",
+           "name": "تربية محاصيل الخضر",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 401",
+           "name": "فسيولوجيا الخضر",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 402",
+           "name": "إنتاج الخضر المحمية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 406",
+           "name": "إعداد وتداول وتخزين الخضر",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 407",
+           "name": "تكنولوجيا إكثار الخضر",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 312",
+           "name": "إنتاج نباتات الصوب والتنسيق الداخلي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 359",
+           "name": "إكثار نباتات الزينة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 367",
+           "name": "تنسيق الحدائق",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 412",
+           "name": "أشجار وشجيرات ونخيل الزينة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ز ن 417",
+           "name": "تداول نباتات الزينة والطبية والعطرية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "int-agr",
+       "name": "بكالوريوس الزراعة الدولية (بالإنجليزية) — متطلبات الكلية والجامعة",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-INT-AGR.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "مقررات البرنامج",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "أ ج ش 101",
+           "name": "مقدمة في الاجتماع الريفي",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ب 101",
+           "name": "نبات زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ب ف ك 101",
+           "name": "نبات زراعي أساسيات العلوم البستانية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 101",
+           "name": "نبات زراعي أساسيات محاصيل",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ك ر 101",
+           "name": "ميكروبيولوجيا زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ي و 101",
+           "name": "حيوان زراعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 101",
+           "name": "كيمياء عضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "و ر ث 101",
+           "name": "وراثة (عام)",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 102",
+           "name": "فيزياء وأرصاد جوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 102",
+           "name": "أساسيات إقتصاد",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 102",
+           "name": "أساسيات الإنتاج الحيواني والداجني",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ك م ح 102",
+           "name": "كيمياء عضوية كيمياء حيوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 102",
+           "name": "رياضة",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ د ب 103",
+           "name": "لغة إنجليزية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 103",
+           "name": "أساسيات علوم الغذاء والألبان",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 103",
+           "name": "إحصاء",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 106",
+           "name": "أساسيات علوم الأراضي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ز ر ع 201",
+           "name": "التفكير العلمي وإعداد التقارير العلمية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ق ق 202",
+           "name": "تشريعات الزراعة والبيئة وحقوق الإنسان",
+           "hours": {
+            "units": "3",
+            "practical": "3",
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ـ ن د 202",
+           "name": "أساسيات الهندسة الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ح ش ر 205",
+           "name": "أساسيات وقاية النبات",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ك ر 304",
+           "name": "ميكروبيولوجيا أراضي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ب 307",
+           "name": "أسس علم البيئة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 316",
+           "name": "أساسيات الزراعة العضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 207",
+           "name": "أسس تنمية المجتمع",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 317",
+           "name": "نظم المعلومات الجغرافية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 324",
+           "name": "تخطيط وتقييم المشروعات الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 325",
+           "name": "سلوك تنظيمي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 425",
+           "name": "تسويق",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 421",
+           "name": "إدارة الجودة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 458",
+           "name": "إرشاد زراعي مقارن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "agr-bus",
+       "name": "تخصص إدارة أعمال زراعية",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-INT-AGR-BUS.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "المستوى الثالث والرابع — الفصلان الدراسيان",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "أ ق ت 305",
+           "name": "تحليل أسعار زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 306",
+           "name": "إدارة مزرعية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 311",
+           "name": "إنتاج محاصيل حقلية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 314",
+           "name": "إنتاج حيوان ودواجن",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 321",
+           "name": "إدارة المخزون",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 322",
+           "name": "إدارة موارد بشرية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 404",
+           "name": "محاسبة زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 408",
+           "name": "إنتاج المحاصيل البستانية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 419",
+           "name": "تمويل زراعي",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 424",
+           "name": "نظم معلومات الأعمال",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 426",
+           "name": "التجارة الدولية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 435",
+           "name": "تكنولوجيا تصنيع الأغذية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 451",
+           "name": "بحوث العمليات في إدارة الأعمال الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 351",
+           "name": "إقتصاديات المستهلك",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 368",
+           "name": "إدارة الأعمال الكترونيًا",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 455",
+           "name": "التنبؤ الاقتصادي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 465",
+           "name": "تنمية إقتصادية وسياسة زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "org",
+       "name": "تخصص الزراعة العضوية",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-INT-ORG.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "المستوى الثالث والرابع — الفصلان الدراسيان",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "أ ر ض 319",
+           "name": "الري البيئي",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 320",
+           "name": "علاقة التربة والنبات",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "م ح ص 321",
+           "name": "إدارة الحشائش في الزراعة العضوية",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 324",
+           "name": "إدارة المغذيات النباتية في الزراعة العضوية",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ م ر 403",
+           "name": "أمراض النبات",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 415",
+           "name": "تدوير المخلفات الزراعية",
+           "hours": {
+            "units": null,
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ـ ن د 409",
+           "name": "ميكنة زراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 442",
+           "name": "تصنيع وتداول الأغذية العضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 465",
+           "name": "معاملات ما بعد الحصاد للمحاصيل العضوية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "rural",
+       "name": "تخصص تنمية مجتمع ريفي",
+       "source": "http://www.agr.cu.edu.eg/images/Student/prog/CH-3-INT-SOC.pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "المستوى الثالث والرابع — الفصلان الدراسيان",
+         "complete": false,
+         "note": "اللائحة بتجمّع المقررات على مستوى/مستويين مع بعض، مش ترم بترم",
+         "subjects": [
+          {
+           "code": "م ح ص 311",
+           "name": "إنتاج محاصيل حقلية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ن ح 314",
+           "name": "إنتاج حيوان ودواجن",
+           "hours": {
+            "units": "3",
+            "practical": null,
+            "theory": null
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 323",
+           "name": "النظريات والمناهج الدولية في التنمية الريفية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 324",
+           "name": "ديناميكية الجماعة والقيادة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 326",
+           "name": "منظمات ومؤسسات ريفية",
+           "hours": {
+            "units": "2",
+            "practical": "2",
+            "theory": "1"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 344",
+           "name": "تغذية الإنسان والتنمية الريفية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 346",
+           "name": "صناعات ريفية صغيرة",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "خ ض ر 408",
+           "name": "إنتاج المحاصيل البستانية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 413",
+           "name": "دراسات سكانية في الدول النامية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 423",
+           "name": "مبادئ وطرق البحث الاجتماعي",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "ص ن ع 435",
+           "name": "تكنولوجيا تصنيع الأغذية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ق ت 322",
+           "name": "إدارة موارد بشرية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 323",
+           "name": "إدارة التربة والمياه وصيانتها",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ر ض 415",
+           "name": "تدوير المخلفات الزراعية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "أ ج ش 472",
+           "name": "نظم المعلومات للتنمية الريفية",
+           "hours": {
+            "units": "3",
+            "practical": "2",
+            "theory": "2"
+           },
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "coverage_note": "٦ برامج مسجلة من ملفات اللوائح الرسمية (الباب الثالث). المقررات مجمّعة على مستويين مش ترم بترم."
+    },
+    {
+     "id": "commerce",
+     "name": "كلية التجارة",
+     "site": "http://www.foc.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://www.foc.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "law",
+     "name": "كلية الحقوق",
+     "site": "https://law.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://law.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "arts",
+     "name": "كلية الآداب",
+     "site": "http://artsportal.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://artsportal.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "alsun",
+     "name": "كلية الألسن",
+     "site": null,
+     "status": "blocked",
+     "plans_url": null,
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "kindergarten",
+     "name": "كلية التربية للطفولة المبكرة",
+     "site": "http://kind.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://kind.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "specific-education",
+     "name": "كلية التربية النوعية",
+     "site": "http://fose.cu.edu.eg",
+     "status": "blocked",
+     "plans_url": "http://fose.cu.edu.eg",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "masscomm",
+     "name": "كلية الإعلام",
+     "site": "http://masscomm.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://masscomm.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "archaeology",
+     "name": "كلية الآثار",
+     "site": "http://fa-arch.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://fa-arch.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "economics",
+     "name": "كلية الاقتصاد والعلوم السياسية",
+     "site": "http://www.feps.edu.eg",
+     "status": "blocked",
+     "plans_url": "http://www.feps.edu.eg",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "urban-planning",
+     "name": "كلية التخطيط الإقليمي والعمراني",
+     "site": "https://www.frup.info/",
+     "status": "blocked",
+     "plans_url": "https://www.frup.info/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "physicaltherapy",
+     "name": "كلية العلاج الطبيعي",
+     "site": "http://fptcu.site/",
+     "status": "blocked",
+     "plans_url": "http://fptcu.site/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    },
+    {
+     "id": "daraloom",
+     "name": "كلية دار العلوم",
+     "site": "http://darelom.cu.edu.eg/",
+     "status": "blocked",
+     "plans_url": "http://darelom.cu.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية"
+    }
+   ]
   }
  ],
  "other_sources": [
@@ -1127,9 +3299,11 @@
   ]
  },
  "counts": {
-  "subjects": 90,
-  "colleges_with_subjects": 3,
-  "colleges_blocked": 11,
-  "colleges_total": 14
+  "subjects_damietta": 90,
+  "subjects_cairo": 173,
+  "subjects_total": 263,
+  "colleges_total": 35,
+  "colleges_with_subjects": 4,
+  "colleges_blocked": 31
  }
 }
