@@ -61,15 +61,6 @@
           "sha": "b2c98c96ca44c8182796c39d3ed7941f2f303345dd57391b983411bacbc68944"
         },
         {
-          "college": "commerce",
-          "college_name": "كلية التجارة",
-          "file": "packs/college_courses_damietta_commerce.json",
-          "departments": 4,
-          "courses": 16,
-          "size": 162820,
-          "sha": "7ae8e37c1edc2614d31cf04fbc500d1c6e39bf1905d557e1bca2fbbd303a70ee"
-        },
-        {
           "college": "law",
           "college_name": "كلية الحقوق",
           "file": "packs/college_courses_damietta_law.json",
@@ -149,6 +140,15 @@
           "courses": 127,
           "size": 203986,
           "sha": "36ea97e96a98173e557884bcf6718145697952e9c73d2337b7f21187b21f2258"
+        },
+        {
+          "college": "commerce",
+          "college_name": "كلية التجارة",
+          "file": "packs/college_courses_damietta_commerce.json",
+          "departments": 2,
+          "courses": 69,
+          "size": 268886,
+          "sha": "39ad715c5f8c7abb9a0f3b9f7cd19b9746129f3d01aaf681c38e883b06f75bad"
         }
       ]
     },
@@ -1076,6 +1076,15 @@
           "courses": 74,
           "size": 92914,
           "sha": "35c79db84cfc837df5a90befee1f9a1a7915236ce667a15cd9c2c4ce37ebe2b6"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_menoufia_arts.json",
+          "departments": 4,
+          "courses": 275,
+          "size": 211210,
+          "sha": "192dd6a69bda27bca424b6d53efdf24a6d9160d09df11ebd6ef988d6b6b88e22"
         }
       ]
     },
@@ -1271,6 +1280,21 @@
           "courses": 77,
           "size": 95891,
           "sha": "ef19dd11768f308b5a29e3852f68bd3c5c5bc579a78a7c81e01a14ea7a1e8e2d"
+        }
+      ]
+    },
+    {
+      "university": "aou",
+      "university_name": "الجامعة العربية المفتوحة",
+      "colleges": [
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_aou_education.json",
+          "departments": 1,
+          "courses": 81,
+          "size": 100814,
+          "sha": "dc8b9e9f6b86c67b1a22d3fffd7535ce92e07874cba3ad3b590cf3d14fe29687"
         }
       ]
     }
