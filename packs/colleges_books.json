@@ -28118,11 +28118,12 @@
      "status": "partial",
      "plan": [
       "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
-      "https://aun.edu.eg/fci/sites/default/files/pdf/students_affairs/Software_Engineering_2025.pdf"
+      "https://aun.edu.eg/fci/sites/default/files/pdf/students_affairs/Software_Engineering_2025.pdf",
+      "https://serverdell.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/Bioinformatics_2025.pdf"
      ],
      "plans_url": "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
      "plans_note": "لوائح 2025 الرسمية (إنجليزي): البرنامج العام + هندسة البرمجيات",
-     "coverage_note": "164 مقرر بكود واسم وساعات معتمدة من لائحتي 2025 (البرنامج العام 103 + هندسة البرمجيات 61). اللائحة مش منشورة بتوزيع فرق/ترم، فالمجموعات متقسمة بكود المقرر (HUM/MATH/CS/IS/IT...).",
+     "coverage_note": "164 مقرر بكود واسم وساعات معتمدة من لائحتي 2025 (البرنامج العام 103 + هندسة البرمجيات 61). اللائحة مش منشورة بتوزيع فرق/ترم، فالمجموعات متقسمة بكود المقرر (HUM/MATH/CS/IS/IT...). زيادة: برنامج المعلوماتية الحيوية 52 مقرر من لائحة 2025.",
      "programs": [
       {
        "id": "general",
@@ -29423,6 +29424,467 @@
          ]
         }
        ]
+      },
+      {
+       "id": "bioinformatics",
+       "name": "برنامج المعلوماتية الحيوية (Bioinformatics)",
+       "groups": [
+        {
+         "id": "code-it",
+         "name": "مقررات بأكواد IT",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IT101",
+           "name": "IT Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT351",
+           "name": "Computer Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-math",
+         "name": "مقررات بأكواد MATH",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MATH101",
+           "name": "Mathematics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH102",
+           "name": "Mathematics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH201",
+           "name": "Mathematics III",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH202",
+           "name": "Probability and Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MATH301",
+           "name": "Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-phys",
+         "name": "مقررات بأكواد PHYS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHYS101",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "PHYS102",
+           "name": "Introduction to Biophysics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-ee",
+         "name": "مقررات بأكواد EE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EE101",
+           "name": "Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "EE102",
+           "name": "Digital Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "EE201",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-bio",
+         "name": "مقررات بأكواد BIO",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "BIO111",
+           "name": "Introduction to Biology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-hum",
+         "name": "مقررات بأكواد HUM",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "HUM111",
+           "name": "English Language I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM112",
+           "name": "English Language II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM122",
+           "name": "Intellectual Property",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM131",
+           "name": "Organizational Behavior",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM133",
+           "name": "Computing Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM141",
+           "name": "Computer Law",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM151",
+           "name": "Hand Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM152",
+           "name": "History of Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM153",
+           "name": "Islamic Culture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM154",
+           "name": "Scientific Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM231",
+           "name": "Business Administration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM232",
+           "name": "Technical Writing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM241",
+           "name": "Computers and Ethics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          }
+         ]
+        },
+        {
+         "id": "code-cs",
+         "name": "مقررات بأكواد CS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CS201",
+           "name": "Discrete Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS301",
+           "name": "Operation Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS302",
+           "name": "Simulation and Modeling",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS341",
+           "name": "Visual Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS361",
+           "name": "Artificial Intelligence",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS351",
+           "name": "Computer Graphics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS391",
+           "name": "Software Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS401",
+           "name": "Operating Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-chem",
+         "name": "مقررات بأكواد CHEM",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CHEM211",
+           "name": "Introduction to BioChemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-is",
+         "name": "مقررات بأكواد IS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IS211",
+           "name": "File Organization",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS212",
+           "name": "Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS221",
+           "name": "Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "IS331",
+           "name": "Systems Analysis and Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-ce",
+         "name": "مقررات بأكواد CE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CE221",
+           "name": "Computer Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-bnf",
+         "name": "مقررات بأكواد BNF",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "BNF352",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "BNF301",
+           "name": "Introduction to Bioinformatics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "BNF302",
+           "name": "Algorithms in Bioinformatics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "BNF431",
+           "name": "Integration in Life",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "BNF424",
+           "name": "Biological Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "BNF422",
+           "name": "Computational Biology Techniques I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "BNF423",
+           "name": "Computational Biology Techniques II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "BNF415",
+           "name": "Bioinformatics Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "BNF416",
+           "name": "Bioinformatics Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-gen",
+         "name": "مقررات بأكواد GEN",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "GEN301",
+           "name": "Fundamentals of Genetics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "GEN414",
+           "name": "Genetic Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-phy",
+         "name": "مقررات بأكواد PHY",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHY101",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -29503,7 +29965,7 @@
     "colleges_total": 7,
     "colleges_with_subjects": 1,
     "colleges_blocked": 6,
-    "subjects": 164
+    "subjects": 216
    }
   }
  ],
@@ -29533,12 +29995,12 @@
   "colleges_total": 61,
   "colleges_with_subjects": 20,
   "colleges_blocked": 41,
-  "subjects_total": 2747,
+  "subjects_total": 2799,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 2747,
+  "subjects_total": 2799,
   "colleges_total": 61,
   "colleges_with_subjects": 20,
   "colleges_blocked": 41,
@@ -29547,6 +30009,6 @@
   "subjects_tanta": 1033,
   "subjects_alexandria": 309,
   "subjects_benha": 508,
-  "subjects_assiut": 164
+  "subjects_assiut": 216
  }
 }
