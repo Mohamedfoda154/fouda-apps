@@ -6,15 +6,1617 @@
  "college": "science",
  "college_name": "كلية العلوم",
  "note": "لائحة مرحلة البكالوريوس بكلية العلوم جامعة بني سويف بنظام الساعات المعتمدة (2019-2020)، الصادرة/المعدلة بقرار وزاري 4904 بتاريخ 2019/10/29 مع إضافة برنامج ميكروبيولوجي/كيمياء مزدوج. الدرجة 136 ساعة معتمدة. الملف مبني برنامجًا برنامجًا من جداول الفصل الدراسي (المستوى الأول إلى الرابع، فصل أول/ثاني)، فالحقل term مأخوذ حرفيًا من عنوان الجدول (الفصل الدراسي الأول = t1، الثاني = t2).",
- "coverage_note": "المصدر: https://www.science.bsu.edu.eg/Backend/Uploads/PDF/كلية العلوم/لوائح وقوانين/لائحة الدراسة لدرجة البكالوريوس 2019-2020 كلية العلوم جامعة بني سويف.pdf (من صفحة https://www.science.bsu.edu.eg/Content.aspx?cat_id=10&section_id=15801). الـPDF 242 صفحة مسح ضوئي بدون طبقة نص، فاتقرأ بصريًا. حقول credits = عمود «س م» (ساعة معتمدة) وhours = أعمدة ن/ت/ع (نظري/تمارين/عملي) زي ما هي مطبوعة. التغطية: البرامج المنفردة السبعة كاملة (الرياضيات ص22-26، علوم الحاسب ص27-31، الإحصاء ص32-36، كيمياء خاص ص37-41، فيزياء ص42-46، الجيولوجيا ص47-51، كيمياء حيوي ص52-56) وكمان 4 برامج مزدوجة: الرياضيات والفيزياء ص57-61، الكيمياء والفيزياء ص62-66، النبات والكيمياء ص67-71، النبات والميكروبيولوجي ص72-76. لسه فاضل 6 برامج مزدوجة في اللائحة (الميكروبيولوجي والكيمياء ص77-81، الحيوان والكيمياء ص82-86، الحشرات والكيمياء ص87-91، الجيولوجيا والكيمياء ص92-96، الكيمياء والكيمياء الحيوية ص97-101، الكيمياء والجيولوجيا ص102-106) — هتتبعت في ملف تالي. اللائحة مفيهاش برامج منفردة للنبات أو الميكروبيولوجي أو الحيوان أو الحشرات؛ دي موجودة كمزدوجة بس. تنبيه: إجماليات الفصل المطبوعة في المصدر مش مطابقة دايمًا لمجموع الصفوف (مثال: الفصل الأول رياضيات مكتوب 12 ساعة ومجموع الصفوف 13)، فاتسجّل الصفوف كما هي والفرق موثّق هنا.",
+ "coverage_note": "المصدر: https://www.science.bsu.edu.eg/Backend/Uploads/PDF/كلية العلوم/لوائح وقوانين/لائحة الدراسة لدرجة البكالوريوس 2019-2020 كلية العلوم جامعة بني سويف.pdf (من صفحة https://www.science.bsu.edu.eg/Content.aspx?cat_id=10&section_id=15801). الـPDF 242 صفحة مسح ضوئي بدون طبقة نص، فاتقرأ بصريًا. حقول credits = عمود «س م» (ساعة معتمدة) وhours = أعمدة ن/ت/ع (نظري/تمارين/عملي) زي ما هي مطبوعة. التغطية: البرامج المنفردة السبعة كاملة (الرياضيات ص22-26، علوم الحاسب ص27-31، الإحصاء ص32-36، كيمياء خاص ص37-41، فيزياء ص42-46، الجيولوجيا ص47-51، كيمياء حيوي ص52-56) وكمان 8 برامج مزدوجة: الرياضيات والفيزياء ص57-61، الكيمياء والفيزياء ص62-66، النبات والكيمياء ص67-71، النبات والميكروبيولوجي ص72-76، الميكروبيولوجي والكيمياء ص77-81، الحيوان والكيمياء ص82-86. لسه فاضل 4 برامج مزدوجة في اللائحة (الحشرات والكيمياء ص87-91، الجيولوجيا والكيمياء ص92-96، الكيمياء والكيمياء الحيوية ص97-101، الكيمياء والجيولوجيا ص102-106) — هتتبعت في ملف تالي. اللائحة مفيهاش برامج منفردة للنبات أو الميكروبيولوجي أو الحيوان أو الحشرات؛ دي موجودة كمزدوجة بس. تنبيه: إجماليات الفصل المطبوعة في المصدر مش مطابقة دايمًا لمجموع الصفوف (مثال: الفصل الأول رياضيات مكتوب 12 ساعة ومجموع الصفوف 13)، فاتسجّل الصفوف كما هي والفرق موثّق هنا.",
  "counts": {
-  "departments": 11,
-  "courses": 855,
-  "t1": 429,
-  "t2": 426,
+  "departments": 13,
+  "courses": 1014,
+  "t1": 510,
+  "t2": 504,
   "unspecified": 0
  },
  "departments": [
+  {
+   "id": "animal_chemistry",
+   "name": "برنامج الحيوان والكيمياء",
+   "department_type": "program",
+   "program_info": {
+    "degree_hours": 136,
+    "granting_department": "قسم علم الحيوان - قسم الكيمياء",
+    "pages": "82-86",
+    "program_type": "مزدوج",
+    "printed_counts": {
+     "compulsory_courses": 51,
+     "elective_courses": 15
+    }
+   },
+   "counts": {
+    "courses": 79,
+    "credits_compulsory": 104,
+    "credits_elective": 62
+   },
+   "courses": [
+    {
+     "code": "1001-001",
+     "code_note": null,
+     "name_ar": "لغة انجليزية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3121-001",
+     "code_note": null,
+     "name_ar": "مقدمة في الحاسب",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2201-001",
+     "code_note": null,
+     "name_ar": "كيمياء غير عضوية (1) وفيزيائية (2)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2301-001",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 1",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2111-005",
+     "code_note": null,
+     "name_ar": "تفاضل وتكامل (1) وهندسة",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2201-002",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية (1) وحيوية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1001-002",
+     "code_note": null,
+     "name_ar": "مبادئ ادارة",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1001-003",
+     "code_note": null,
+     "name_ar": "ثقافة بنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-004",
+     "code_note": null,
+     "name_ar": "التفكير العلمي والكتابة العلمية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3122-002",
+     "code_note": null,
+     "name_ar": "مبادئ برمجة",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3121-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2501-001",
+     "code_note": null,
+     "name_ar": "أساسيات علم الحيوان 1 (فسيولوجي ونسجة)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2402-001",
+     "code_note": null,
+     "name_ar": "نبات عام",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2602-001",
+     "code_note": null,
+     "name_ar": "جيولوجيا عامة (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4502-003",
+     "code_note": null,
+     "name_ar": "أساسيات علم البيئة",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4502-004",
+     "code_note": null,
+     "name_ar": "بيئة صحراوية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-005",
+     "code_note": null,
+     "name_ar": "تاريخ وفلسفة العلوم",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-006",
+     "code_note": null,
+     "name_ar": "حقوق انسان ومكافحة الفساد",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3123-003",
+     "code_note": null,
+     "name_ar": "تحليل وعرض بيانات",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3122-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2203-003",
+     "code_note": null,
+     "name_ar": "كيمياء تحليلية وفيزيائية (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2201-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2303-002",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2301-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2113-140",
+     "code_note": null,
+     "name_ar": "رياضة عامة 1",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2111-005",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2403-002",
+     "code_note": null,
+     "name_ar": "مقدمة في التقسيم والميكروبيولوجي",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2402-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4233-058",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4213-005",
+     "code_note": null,
+     "name_ar": "كيمياء المحاليل الالكتروليتية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4503-005",
+     "code_note": null,
+     "name_ar": "علم الوراثة",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2502-001"
+    },
+    {
+     "code": "4503-006",
+     "code_note": null,
+     "name_ar": "تكنولوجيا حيوية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2502-001"
+    },
+    {
+     "code": "4243-011",
+     "code_note": null,
+     "name_ar": "كيمياء المركبات الاروماتية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4233-012",
+     "code_note": null,
+     "name_ar": "كيمياء المواد المنظمة",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3124-004",
+     "code_note": null,
+     "name_ar": "تطوير مواقع الويب",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3123-003",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2304-003",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 3",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2303-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2114-141",
+     "code_note": null,
+     "name_ar": "رياضة عامة 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2113-140",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2504-002",
+     "code_note": null,
+     "name_ar": "أساسيات علم الحيوان 2 (الفقاريات وفقاريات)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4504-007",
+     "code_note": null,
+     "name_ar": "بيولوجيا الخلية",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-051",
+     "code_note": null,
+     "name_ar": "كيمياء عامة (3)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4504-008",
+     "code_note": null,
+     "name_ar": "أساسيات مناعة",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4504-009",
+     "code_note": null,
+     "name_ar": "مناعة الأمراض المعدية",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-060",
+     "code_note": null,
+     "name_ar": "كيمياء الادوية",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-014",
+     "code_note": null,
+     "name_ar": "كيمياء الاصباغ",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2605-002",
+     "code_note": null,
+     "name_ar": "جيولوجيا عامة (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2602-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4225-061",
+     "code_note": null,
+     "name_ar": "كيمياء العناصر الانتقالية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4215-016",
+     "code_note": null,
+     "name_ar": "كيمياء الديناميكا الحرارية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4215-062",
+     "code_note": null,
+     "name_ar": "كيمياء التركيب والطيف الجزيئي",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4505-010",
+     "code_note": null,
+     "name_ar": "بيولوجيا الخلية الجزيئية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4504-007",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4505-011",
+     "code_note": null,
+     "name_ar": "فسيولوجي 1",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4505-012",
+     "code_note": null,
+     "name_ar": "فقاريات",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2504-002"
+    },
+    {
+     "code": "4505-013",
+     "code_note": null,
+     "name_ar": "حبليات",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2504-002"
+    },
+    {
+     "code": "4235-026",
+     "code_note": null,
+     "name_ar": "التحليل باستخدام الأجهزة",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4235-063",
+     "code_note": null,
+     "name_ar": "التحليل الكروماتوجرافي",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4506-014",
+     "code_note": null,
+     "name_ar": "لافقاريات 1",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2504-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4506-015",
+     "code_note": null,
+     "name_ar": "تشريح مقارن",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4505-012",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4506-016",
+     "code_note": null,
+     "name_ar": "فسيولوجي 2",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4245-010",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية فيزيائية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4215-015",
+     "code_note": null,
+     "name_ar": "ك حركية التفاعلات الكيميائية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك حركية التفاعلات الكيميائية»"
+    },
+    {
+     "code": "4245-037",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية غير متجانسة الحلقات",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4506-017",
+     "code_note": null,
+     "name_ar": "علم الطفيليات",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4506-018",
+     "code_note": null,
+     "name_ar": "لافقاريات 2",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4245-044",
+     "code_note": null,
+     "name_ar": "ك المنتجات الطبيعية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك المنتجات الطبيعية»"
+    },
+    {
+     "code": "4245-064",
+     "code_note": null,
+     "name_ar": "ك المواد الملونة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك المواد الملونة»"
+    },
+    {
+     "code": "4507-019",
+     "code_note": null,
+     "name_ar": "مشروع تخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 1,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4247-045",
+     "code_note": null,
+     "name_ar": "ك الاظياف الجزيئية التطبيقية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك الاظياف الجزيئية التطبيقية»"
+    },
+    {
+     "code": "4217-065",
+     "code_note": null,
+     "name_ar": "كيمياء كهربية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4247-023",
+     "code_note": null,
+     "name_ar": "ك البلمرات الطبيعية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك البلمرات الطبيعية»"
+    },
+    {
+     "code": "4507-020",
+     "code_note": null,
+     "name_ar": "مناعة الأمراض المعدية ومناعة متقدمة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4507-021",
+     "code_note": null,
+     "name_ar": "فسيولوجي 3",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4507-022",
+     "code_note": null,
+     "name_ar": "علم الأجنة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4506-015",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4507-023",
+     "code_note": null,
+     "name_ar": "علم الطفيليات-1",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4506-014"
+    },
+    {
+     "code": "4507-024",
+     "code_note": null,
+     "name_ar": "لافقاريات 2",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4506-014"
+    },
+    {
+     "code": "4247-027",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية حلقية وعديدة الحلقات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4247-021",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية فلزية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4228-057",
+     "code_note": null,
+     "name_ar": "ك اشعاعية ونووية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "اسم المقرر مطبوع في المصدر «ك اشعاعية ونووية»"
+    },
+    {
+     "code": "4218-032",
+     "code_note": null,
+     "name_ar": "كيمياء البلمرات الفلزية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4218-035",
+     "code_note": null,
+     "name_ar": "ميكانيكية التفاعلات العضوية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4508-025",
+     "code_note": null,
+     "name_ar": "كيمياء انسجة",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4508-026",
+     "code_note": null,
+     "name_ar": "فسيولوجي 4",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4508-027",
+     "code_note": null,
+     "name_ar": "بيولوجيا جزيئية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4505-010",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4508-028",
+     "code_note": null,
+     "name_ar": "علم الطفيليات 2",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4506-014"
+    },
+    {
+     "code": "4508-029",
+     "code_note": null,
+     "name_ar": "لافقاريات 3",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4506-014"
+    },
+    {
+     "code": "4248-066",
+     "code_note": null,
+     "name_ar": "كيمياء المبيدات",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4218-040",
+     "code_note": null,
+     "name_ar": "التحليل الحراري",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    }
+   ]
+  },
   {
    "id": "biochemistry",
    "name": "برنامج كيمياء حيوي (منفرد)",
@@ -10864,6 +12466,1628 @@
      "description": null,
      "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
      "note": null
+    }
+   ]
+  },
+  {
+   "id": "microbiology_chemistry",
+   "name": "برنامج الميكروبيولوجي والكيمياء",
+   "department_type": "program",
+   "program_info": {
+    "degree_hours": 136,
+    "granting_department": "قسم النبات والميكروبيولوجي - قسم الكيمياء",
+    "pages": "77-81",
+    "program_type": "مزدوج",
+    "printed_counts": {
+     "compulsory_courses": 53,
+     "elective_courses": 15
+    }
+   },
+   "counts": {
+    "courses": 80,
+    "credits_compulsory": 106,
+    "credits_elective": 61
+   },
+   "courses": [
+    {
+     "code": "1001-001",
+     "code_note": null,
+     "name_ar": "لغة انجليزية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2401-001",
+     "code_note": null,
+     "name_ar": "نبات عام",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2201-001",
+     "code_note": null,
+     "name_ar": "كيمياء غير عضوية (1) وفيزيائية (2)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2301-001",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 1",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2111-005",
+     "code_note": null,
+     "name_ar": "تفاضل وتكامل (1) وهندسة",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2201-002",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية (1) وحيوية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1001-002",
+     "code_note": null,
+     "name_ar": "مبادئ ادارة",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1001-003",
+     "code_note": null,
+     "name_ar": "ثقافة بنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-004",
+     "code_note": null,
+     "name_ar": "التفكير العلمي والكتابة العلمية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3122-001",
+     "code_note": null,
+     "name_ar": "مقدمة في الحاسب",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2502-001",
+     "code_note": null,
+     "name_ar": "أساسيات علم الحيوان 1 (فسيولوجي ونسجة)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2402-002",
+     "code_note": null,
+     "name_ar": "مقدمة في التقسيم والميكروبيولوجي",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2602-001",
+     "code_note": null,
+     "name_ar": "جيولوجيا عامة (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4422-031",
+     "code_note": null,
+     "name_ar": "مبادئ علم الخلية والوراثة الميكروبية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4422-032",
+     "code_note": null,
+     "name_ar": "مهارات معملية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-005",
+     "code_note": null,
+     "name_ar": "تاريخ وفلسفة العلوم",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "1002-006",
+     "code_note": null,
+     "name_ar": "حقوق انسان ومكافحة الفساد",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3123-002",
+     "code_note": null,
+     "name_ar": "مبادئ برمجة",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3122-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2203-003",
+     "code_note": null,
+     "name_ar": "كيمياء تحليلية وفيزيائية (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2201-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2303-002",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2301-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2113-140",
+     "code_note": null,
+     "name_ar": "رياضة عامة (1)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2111-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4243-058",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4213-005",
+     "code_note": null,
+     "name_ar": "كيمياء المحاليل الالكتروليتية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4423-032",
+     "code_note": null,
+     "name_ar": "تقسيم بكتريا",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2402-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4423-033",
+     "code_note": null,
+     "name_ar": "بيئة كائنات دقيقة",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2403-002"
+    },
+    {
+     "code": "4423-034",
+     "code_note": null,
+     "name_ar": "أكتينوميسيتات",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2403-002"
+    },
+    {
+     "code": "4243-011",
+     "code_note": null,
+     "name_ar": "كيمياء المركبات الاروماتية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4233-012",
+     "code_note": null,
+     "name_ar": "كيمياء المواد المنظمة",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3124-003",
+     "code_note": null,
+     "name_ar": "تحليل وعرض بيانات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3123-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2304-003",
+     "code_note": null,
+     "name_ar": "فيزياء عامة 3",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2303-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2114-141",
+     "code_note": null,
+     "name_ar": "رياضة عامة 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2113-140",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2504-002",
+     "code_note": null,
+     "name_ar": "أساسيات علم الحيوان 2 (الفقاريات وفقاريات)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2502-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-051",
+     "code_note": null,
+     "name_ar": "كيمياء عامة (3)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4424-035",
+     "code_note": null,
+     "name_ar": "تقسيم فطريات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4424-036",
+     "code_note": null,
+     "name_ar": "ميكروبيولوجيا المياه",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4424-037",
+     "code_note": null,
+     "name_ar": "ميكروبيولوجيا البترول",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-060",
+     "code_note": null,
+     "name_ar": "كيمياء الادوية",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4244-014",
+     "code_note": null,
+     "name_ar": "كيمياء الاصباغ",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "2605-002",
+     "code_note": null,
+     "name_ar": "جيولوجيا عامة (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2602-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "3125-004",
+     "code_note": null,
+     "name_ar": "تطوير مواقع الويب",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "3124-003",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4425-038",
+     "code_note": null,
+     "name_ar": "تلوث بيئي ميكروبي",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2401-001",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4425-039",
+     "code_note": null,
+     "name_ar": "بروتستا",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4423-032",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4425-042",
+     "code_note": null,
+     "name_ar": "فسيولوجي كائنات دقيقة",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2402-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4225-061",
+     "code_note": null,
+     "name_ar": "كيمياء العناصر الانتقالية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4215-016",
+     "code_note": null,
+     "name_ar": "كيمياء الديناميكا الحرارية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4425-040",
+     "code_note": null,
+     "name_ar": "خمائر",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4424-035"
+    },
+    {
+     "code": "4425-041",
+     "code_note": null,
+     "name_ar": "تحلل حيوي",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4423-032"
+    },
+    {
+     "code": "4235-026",
+     "code_note": null,
+     "name_ar": "التحليل باستخدام الاجهزة",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4235-063",
+     "code_note": null,
+     "name_ar": "التحاليل باستخدام الطبقة الرقيقة",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4216-062",
+     "code_note": null,
+     "name_ar": "كيمياء التركيب والطيف الجزيئي",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4216-015",
+     "code_note": null,
+     "name_ar": "كيمياء حركة التفاعلات الكيميائية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4246-037",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية غير متجانسة الحلقات",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4246-010",
+     "code_note": null,
+     "name_ar": "كيمياء عضوية فيزيائية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4426-043",
+     "code_note": null,
+     "name_ar": "موضوعات مختارة 1أ",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4426-044",
+     "code_note": null,
+     "name_ar": "إحيائية الطحالب المجهرية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4426-046",
+     "code_note": null,
+     "name_ar": "ميكروبيولوجيا صناعية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4425-042"
+    },
+    {
+     "code": "4426-047",
+     "code_note": null,
+     "name_ar": "علم المناعة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4425-042"
+    },
+    {
+     "code": "4245-044",
+     "code_note": null,
+     "name_ar": "كيمياء المنتجات الطبيعية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4245-064",
+     "code_note": null,
+     "name_ar": "كيمياء المواد الملونة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4408-059",
+     "code_note": null,
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 1,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4427-049",
+     "code_note": null,
+     "name_ar": "فيروسات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "2402-002",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4427-050",
+     "code_note": null,
+     "name_ar": "تقنية المزارع الطحلبية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4426-044",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4427-051",
+     "code_note": null,
+     "name_ar": "موضوعات مختارة 3أ",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4247-045",
+     "code_note": null,
+     "name_ar": "كيمياء الاطياف الجزيئية التطبيقية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4217-065",
+     "code_note": null,
+     "name_ar": "كيمياء كهربية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4247-023",
+     "code_note": null,
+     "name_ar": "كيمياء البلمرات الطبيعية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4427-052",
+     "code_note": null,
+     "name_ar": "تدريبات في تقنيات الميكروبيولوجيا الغذائية والبيئة وصحة الأنسان",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4425-042"
+    },
+    {
+     "code": "4427-053",
+     "code_note": null,
+     "name_ar": "تدريبات في ميكروبيولوجيا المعامل الصحية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "4425-042"
+    },
+    {
+     "code": "4217-054",
+     "code_note": null,
+     "name_ar": "كيمياء السطوح",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4217-042",
+     "code_note": null,
+     "name_ar": "كيمياء المحاليل الغروية",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4428-054",
+     "code_note": null,
+     "name_ar": "موضوعات مختارة 4أ",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4428-055",
+     "code_note": null,
+     "name_ar": "الأيض الميكروبي",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4425-042",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4428-056",
+     "code_note": null,
+     "name_ar": "امراض نبات ووقاية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": "4424-035",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4228-057",
+     "code_note": null,
+     "name_ar": "كيمياء نووية واشعاعية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4248-035",
+     "code_note": null,
+     "name_ar": "ميكانيكا التفاعلات العضوية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4218-032",
+     "code_note": null,
+     "name_ar": "كيمياء البلمرات الفلزية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4248-066",
+     "code_note": null,
+     "name_ar": "كيمياء المبيدات",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4218-055",
+     "code_note": null,
+     "name_ar": "كيمياء الحفز",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": null
+    },
+    {
+     "code": "4428-057",
+     "code_note": null,
+     "name_ar": "بيولوجيا جزيئية ميكروبية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2402-002"
+    },
+    {
+     "code": "4428-058",
+     "code_note": null,
+     "name_ar": "وراثة ميكروبية متقدمة",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": false,
+     "requirement": "اختياري",
+     "prerequisite": "اختياري (يختار مقررًا واحدًا)",
+     "description": null,
+     "source": "https://www.science.bsu.edu.eg/Backend/Uploads/PDF/%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D9%84%D9%88%D8%A7%D8%A6%D8%AD%20%D9%88%D9%82%D9%86%D9%88%D8%A7%D9%86%D9%8A%D9%86/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D9%84%D8%AF%D8%B1%D8%AC%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3%202019-2020%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D9%88%D9%8A%D9%81.pdf",
+     "note": "2402-002"
     }
    ]
   },
