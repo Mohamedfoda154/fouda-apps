@@ -1,0 +1,2303 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "suez_canal",
+ "university_name": "جامعة قناة السويس",
+ "college": "computers",
+ "college_name": "كلية الحاسبات والمعلومات — اللائحة الداخلية الرسمية (بكالوريوس ٢٠٠٨)",
+ "note": "مراجعات مبنية على اللائحة الداخلية الرسمية لكلية الحاسبات والمعلومات – جامعة قناة السويس: الفرقتان الأولى والثانية (مقررات مشتركة)، ثم تخصصا علوم الحاسب ونظم المعلومات في الفرقتين الثالثة والرابعة. المحتوى منقول من جداول الباب الثالث وتوصيف المقررات في الباب الرابع.",
+ "coverage_note": "المصدر الرسمي: اللائحة الداخلية لكلية الحاسبات والمعلومات – جامعة قناة السويس، مرحلة البكالوريوس، مارس ٢٠٠٨: https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf (٤٤ صفحة، فيها طبقة نص فاتقرأت كاملة). ⚠️ دي اللائحة الوحيدة المنشورة اللي قدرت أوصلها: صفحة الكلية ci.suez.edu.eg وصفحة الجامعة suez.edu.eg بترجّع 403، ودومين staging هو اللي فيه الملف — يعني ممكن تكون قديمة ومش المعمول بها حاليًا، والطالب لازم يتأكد من الكلية. الملف بيغطي ١٢ جدول فصلي (الفرقة الأولى والثانية مشتركة + علوم الحاسب ونظم المعلومات في الثالثة والرابعة) و٥٩ مقررًا مسمّى، منهم ٥٨ لهم توصيف في الباب الرابع. المقررات الاختيارية مذكورة بأرقامها وقوايم اختيارها فقط لأن اللائحة بتحيل تسميتها لمجلس الكلية قبل كل فصل.",
+ "counts": {
+  "own_source": 36,
+  "shared_source": 23,
+  "total": 59
+ },
+ "programs": [
+  {
+   "name": "الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+   "program_type": "فرقة مشتركة",
+   "note": "مقررات الفرقة الأولى كما تطبعها جداول الباب الثالث في اللائحة؛ يدرسها كل طلاب الكلية قبل التخصص.",
+   "counts": {
+    "own_source": 0,
+    "shared_source": 11
+   },
+   "courses": [
+    {
+     "title": "تفاضل وتكامل — BS101",
+     "code": "BS101",
+     "credits": 7,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: تفاضل وتكامل — كود BS101",
+        "الفرقة/الفصل: First year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS101",
+        "اسم المقرر: تفاضل وتكامل (Calculus)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 4 معمل/تمارين = 7 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the basics of calculus, topics covers real numbers and functions, inequalities and absolute values, the domain and the range of a function, operations and properties of functions, composite functions, even and odd functions, increasing and decreasing functions, the inverse functions, limits and continuity of functions, limit of sequences, differentiation, the integration, definite integrals and applications of the integration.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "مقدمة في علوم الحاسب — CS101",
+     "code": "CS101",
+     "credits": 7,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: مقدمة في علوم الحاسب — كود CS101",
+        "الفرقة/الفصل: First year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS101",
+        "اسم المقرر: مقدمة في علوم الحاسب (Introduction to Computer Science)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 4 معمل/تمارين = 7 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course provides the student with basic the computer terminology, hardware and software components, and communications technology. The different number systems (decimal, binary, hexadecimal) should be explored and conversions among them mastered. The student should be exposed to the logic and arithmetic operations of the computer, the concept of algorithm, and the process of designing computer- based solutions to a range of problems. The course should give a tour of the branches of computer science: computer programming, graphics, networks, system analysis and design. This course also focuses on Operating systems design and implementation. Basic structure, Process and thread management, process synchronization and communication mechanisms; Implementation of processes scheduling and protection; Memory organization and management, including virtual memory, I/O device management, secondary storage, and file systems.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "برمجة الحاسبات — CS102",
+     "code": "CS102",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: برمجة الحاسبات — كود CS102",
+        "الفرقة/الفصل: First year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS102",
+        "اسم المقرر: برمجة الحاسبات (Computer Programming)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course gives the student the programming concepts in a light of learning a programming language, the course includes: introduction to programming, how to think in designing a program, writing a program, the compiler, programming language fundamentals (basic data types – program structure – statements – expressions – I/O operations – control statements – computer architecture - algorithms).»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "مقدمة في نظم المعلومات — IS101",
+     "code": "IS101",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: مقدمة في نظم المعلومات — كود IS101",
+        "الفرقة/الفصل: First year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS101",
+        "اسم المقرر: مقدمة في نظم المعلومات (Introduction to Information Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course is designed to provide an overview of computer and information systems concepts along with a working knowledge of some of the most popular software tools currently available. Upon the completion of this course, the student will be acquainted with some typical systems such as management information systems (MIS), library information systems (LIS), and geographical information systems (GIS).»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الرياضيات الغير متصلة — BS103",
+     "code": "BS103",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الرياضيات الغير متصلة — كود BS103",
+        "الفرقة/الفصل: First year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS103",
+        "اسم المقرر: الرياضيات الغير متصلة (Discrete Mathematics)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the mathematical topics most directly related to computer science. Topics included: logic, relations, functions, basic set theory, countability and counting arguments, proof techniques, mathematical induction, graph theory, combinatory, discrete probability, recursion, recurrence relations, and number theory, with an emphasis on application on computer science.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "مقدمة في نظم قواعد البيانات — IS123",
+     "code": "IS123",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: مقدمة في نظم قواعد البيانات — كود IS123",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS123",
+        "اسم المقرر: مقدمة في نظم قواعد البيانات (Introduction to Database Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Topics include database models and systems: hierarchical, network, relational, and object-relational; database design principles; structures for efficient data access; query languages and processing; database applications development; views; security; concurrency; recovery. This course investigates the process of relational database design starting from conceptual database design, through logical database design up to and including physical database design, database tuning and administration Introduction to data abstraction E-R models, normalization theory. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الجبر الخطي — BS102",
+     "code": "BS102",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الجبر الخطي — كود BS102",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS102",
+        "اسم المقرر: الجبر الخطي (Linear Algebra)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the following topics: Linear systems and matrices, introduction to linear systems, Gauss-Jordan elimination, matrix operations, inverses of matrices, determinants, 2 x 2 determinants, higher-order determinants, determinants and elementary row operations, Cramer's rule and inverse matrices, vectors in the plane and in space, vector spaces, the vector spaces R2, the vector space R3, orthogonally and the Dot product.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "١ اللغة الإنجليزية — G105",
+     "code": "G105",
+     "credits": 5,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: ١ اللغة الإنجليزية — كود G105",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: G105",
+        "اسم المقرر: ١ اللغة الإنجليزية (English Language 1)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 3 معمل/تمارين = 5 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course introduces the student to the technical English styles and modern trends, with the aim to allow the student to communicate an idea or a problem in English to a reader effectively. It helps students in researching, planning, writing, revising and presenting a formal technical report. The emphasis will be on the technical English that is oriented towards computer and information technology.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "إحصاء و احتمالات — BS110",
+     "code": "BS110",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: إحصاء و احتمالات — كود BS110",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS110",
+        "اسم المقرر: إحصاء و احتمالات (Statistics and Probabilities)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course gives an introduction to probability theory and mathematical statistics that emphasizes the probabilistic foundations required to understand probability models and statistical methods. Topics covered will include the probability axioms, basic combinatory, discrete and continuous random variables, probability distributions, mathematical expectation, common families of probability distributions, and the central limit theorem. Most of exercises are related to the computer applications. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "البرمجة الشيئية — CS103",
+     "code": "CS103",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: البرمجة الشيئية — كود CS103",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS103",
+        "اسم المقرر: البرمجة الشيئية (Object Oriented Programming)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course uses an Object-Oriented language with procedural capabilities (such as C++ or Java) to teach object-oriented concepts, design and programming topics including: classes, inheritance, encapsulation, polymorphism, information hiding, patterns, and CRC cards. Typical programming language topics might include: templates, exception handling, virtual functions, and the parameterized data types. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "اللغة العربية — G104",
+     "code": "G104",
+     "credits": 3,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «First year - Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: اللغة العربية — كود G104",
+        "الفرقة/الفصل: First year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الأولى (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: G104",
+        "اسم المقرر: اللغة العربية (Arabic Language)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 1 معمل/تمارين = 3 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 60: امتحان نهائي 40 + شفوي/عملي - + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course is designed to increase vocabulary and extend facility with Arabic grammatical forms. Reading and writing abilities will develop beyond the range of a simple sentence to that of more complexes. Emphasis will be on the technical uses of the Arabic Language.»"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+   "program_type": "فرقة مشتركة",
+   "note": "مقررات الفرقة الثانية كما تطبعها الجداول؛ مشتركة بين تخصصي علوم الحاسب ونظم المعلومات.",
+   "counts": {
+    "own_source": 0,
+    "shared_source": 12
+   },
+   "courses": [
+    {
+     "title": "المعادلات التفاضلية — BS203",
+     "code": "BS203",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: المعادلات التفاضلية — كود BS203",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS203",
+        "اسم المقرر: المعادلات التفاضلية (Differential Equations)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course provides an introduction to the basic methods of solving differential equations (both ordinary & partial). Separable, homogenous, exact and linear differential equations are addressed. The main techniques considered to solve higher order differential equations are operator method, series solution, Laplace transform, and numerical methods, Euler's method, Runge-Kutta methods, multistep methods, predictor-corrector methods, stability theory, stiff systems. The course presents view of: First Order PDE's, linear equations and quasi-linear equations, shock waves, Parabolic Problems (heat equation, separation of variables, integral transform methods), Hyperbolic Problems (wave equation, D'Alembert Solution), Elliptic Problems (Dirichlet problem, Green's functions.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "هياكل البيانات — CS201",
+     "code": "CS201",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: هياكل البيانات — كود CS201",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS201",
+        "اسم المقرر: هياكل البيانات (Data Structures)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course investigates abstract data types (ADTs), including lists, tacks, queues, priority queues, trees, and graphs. The emphasis is on he trade-offs associated with implementing alternative data structures for these ADTs. There will be four or five substantial programming assignments.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الرياضيات المتقدمة — BS204",
+     "code": "BS204",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الرياضيات المتقدمة — كود BS204",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS204",
+        "اسم المقرر: الرياضيات المتقدمة (Advanced Mathematics)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي - + أعمال فصل 30.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the study of integral transforms, especially the Laplace and Fourier transforms and convolution theorems; Topics include definitions, basic formulas, relations, operational properties, complex analysis and integration, inversion formulas, and solutions of ordinary and partial differential equations.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "٢ اللغة الإنجليزية — G203",
+     "code": "G203",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: ٢ اللغة الإنجليزية — كود G203",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: G203",
+        "اسم المقرر: ٢ اللغة الإنجليزية (English Language 2)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي - + أعمال فصل 30.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This syllabus provides a general outline proposal for creating courses for advanced level students. The objective of this course is to improve Daily life interrogative and discourse capabilities, Basic person and place descriptive abilities, Number, time, quantity, and cost use, Daily life receptive understanding skills, written usage to express situations, give instructions and explanations, communicate opinions, and narrate and comprehend stories. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "أساسيات الوسائط المتعددة — IS253",
+     "code": "IS253",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: أساسيات الوسائط المتعددة — كود IS253",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS253",
+        "اسم المقرر: أساسيات الوسائط المتعددة (Fundamentals of Multimedia)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Introduction to the use of mixed-media software tools for effective communication. The course will include multimedia hardware: multimedia objects and their acquisition, applications of multimedia, multimedia tools and techniques; authoring advanced multimedia applications using authoring systems; investigating Windows programs for multimedia applications. The course will discuss types of multimedia information: text, speech, audio, images, graphics, video, animation and their characterization; multimedia processing, compression standards and techniques; multimedia systems, storage and I/O devices as well as content generation and manipulation tools; multimedia networking characteristics, requirements and protocols; multimedia applications in communication, database and entertainment. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "تحليل وتصميم النظم — IS210",
+     "code": "IS210",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: تحليل وتصميم النظم — كود IS210",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الأول",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS210",
+        "اسم المقرر: تحليل وتصميم النظم (Systems Analysis and Design)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course focuses on the systems analysis and Design techniques employed in the development of software applications. Topics include: software process and process models (e.g. Rational Unified Process), project management, structured and object oriented analysis, system design, quality systems, system and software architecture, design patterns, re-use and component-based design, change control and configuration management. Analysis and design will be covered primarily from an object oriented perspectives.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "بحوث العمليات — BS205",
+     "code": "BS205",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: بحوث العمليات — كود BS205",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS205",
+        "اسم المقرر: بحوث العمليات (Operations Research)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي - + أعمال فصل 40.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course presents new description: convex set function and concave function, feasible region of solution, and modeling in operations research, linear programming, graphical method, Duality, sensitivity analysis, network models, shortest path, maximum flow problems, transportation and assignment problems. The course also includes case studies on Game theory, Fractional linear programming. The student should understand how to formulate problems, construct and solve mathematical models, and apply the systems approach to problem solving. Also be able to apply the general concepts of optimization to solve these models. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "معالجة الملفات — CS211",
+     "code": "CS211",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: معالجة الملفات — كود CS211",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS211",
+        "اسم المقرر: معالجة الملفات (File Processing)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course gives an overview of files: file design, file manipulation, blocking and buffering (both single & double buffering). Types of storage devices (magnetic tapes, magnetic disks) are presented. Space and time calculation, Sequential file, relative file, indexed sequential file, multiple key file, and direct access file. External sort / merge algorithms. File systems-disk scheduling.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "فيزياء — BS221",
+     "code": "BS221",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: فيزياء — كود BS221",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS221",
+        "اسم المقرر: فيزياء (Physics)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course gives an introduction to analog and digital electronics with an emphasis on their use in the laboratory. Topics include linear devices and basic linear circuit analysis, diodes, transistors, op-amps, the use of digital components including logic gates, flip-flops, counters, clocks and microcontrollers, and analog to digital conversions. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬ ‫المقررات عامة‬-٤ General Courses»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "العمليات التصادفية — BS211",
+     "code": "BS211",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: العمليات التصادفية — كود BS211",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: BS211",
+        "اسم المقرر: العمليات التصادفية (Stochastic Processes)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي - + أعمال فصل 30.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course includes an introduction to elementary stochastic processes and their applications to various phenomena in engineering, management science, the physical and social sciences, and operations research. It also covers: Markov chains and processes, Brownian motion and Gaussian processes, point processes and renewal processes, martingales and weakly dependent stochastic processes, and convergence of stochastic processes.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظرية المعلومات — IS201",
+     "code": "IS201",
+     "credits": 6,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظرية المعلومات — كود IS201",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS201",
+        "اسم المقرر: نظرية المعلومات (Information Theory)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Information theory explores the fundamental limits of the representation and transmission of information. The course will include discrete information systems, random events and information content, entropy, information sources, characteristics of languages, optimum coding, prefix codes, block codes, communication channels (general, binary, ternary), channel capacity, errorless transmission boundaries, error- correcting codes, hamming codes, linear codes, BCH, convolution codes, signals, line spectrum, Fourier series and integral, sampling , Gaussian random process, random signal and noise, modulation and detection principles, sampling theorem, pulse modulations, power spectrum and limits, noise and error, non equidistant quantization, and capacity of band-limited channel.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الكتابة الفنية — G202",
+     "code": "G202",
+     "credits": 4,
+     "source_kind": "shared",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Second year – Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الكتابة الفنية — كود G202",
+        "الفرقة/الفصل: Second year — الفصل الدراسي الثاني",
+        "البرنامج: الفرقة الثانية (المقررات المشتركة لكل التخصصات)",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: G202",
+        "اسم المقرر: الكتابة الفنية (Technical Writing)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي - + أعمال فصل 30.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «By the end of the course, the student should have been exposed to writing such documents as proposals, projects, term papers, specification sheets, user manuals and project catalogs.»"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+   "program_type": "تخصص",
+   "note": "مقررات تخصص علوم الحاسب في الفرقتين الثالثة والرابعة كما تطبعها الجداول، والمقررات الاختيارية بأرقامها دون تسمية لأن اللائحة تحدد أسماءها قبل كل فصل.",
+   "counts": {
+    "own_source": 18,
+    "shared_source": 0
+   },
+   "courses": [
+    {
+     "title": "تحليل الخوارزميات — CS312",
+     "code": "CS312",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year– Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: تحليل الخوارزميات — كود CS312",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS312",
+        "اسم المقرر: تحليل الخوارزميات (Analysis of Algorithms)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the following topics: problem solving strategies, principles of algorithm design, metrics for evaluating designs, iterative and recursive algorithms, structured and object-oriented paradigms. Algorithms for sorting and selection, randomized techniques, search structures (heaps, balanced trees, hash tables), dynamic programming and greedy algorithms, amortized analysis and graph algorithms (breadth- and depth-first search, MSTs, shortest paths). ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Programming Languages Concepts — CS303",
+     "code": "CS303",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year– Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: Programming Languages Concepts — كود CS303",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS303",
+        "اسم المقرر: — (Programming Languages Concepts)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Language concepts are studied from an abstract point of view, with examples drawn from particular languages and implementations. Students study programming language syntax, semantic definitions, translation and interpretation, variable referencing methods, control structures, data types, input/output, procedures and functions, scope and referencing environments, concurrent computation, and compilation environments.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الرسم بالحاسب — CS340",
+     "code": "CS340",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year– Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الرسم بالحاسب — كود CS340",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS340",
+        "اسم المقرر: الرسم بالحاسب (Computer Graphics)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course includes an introduction to the basic concepts, 2-D and 3-D modeling and transformations, viewing transformations, projections, rendering techniques, graphical software packages and graphics systems. Students will be expected to develop a graphics application in C in conjunction with a specially developed graphics library. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "مقدمة في شبكات الحاسب — CS350",
+     "code": "CS350",
+     "credits": 5,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year– Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: مقدمة في شبكات الحاسب — كود CS350",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS350",
+        "اسم المقرر: مقدمة في شبكات الحاسب (Introduction to Computer Networks)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 2 معمل/تمارين = 5 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course introduces the computer networks fundamentals with emphasis on higher level protocols and functions are considered. Course contents include network design considerations, software design and layering concepts, interface design, routing and congestion control algorithms, internetworking, transport protocol design, end-to-end communication, session and application protocols. Specific examples of commercial and international standards are cited.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "لغة التجميع — CS304",
+     "code": "CS304",
+     "credits": 5,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year– Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: لغة التجميع — كود CS304",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS304",
+        "اسم المقرر: لغة التجميع (Assembly Language)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 3 معمل/تمارين = 5 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «An introduction to the assembly levels machine organization. The course emphasizes on the architecture of processors, memory system organization and architecture, input/output, exceptions/interrupts and software interfaces. The general concepts of assemblers and assembly language programming as seen through the Intel 80 x 86 processor families are studied.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظرية وتصميم المترجمات — CS321",
+     "code": "CS321",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظرية وتصميم المترجمات — كود CS321",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS321",
+        "اسم المقرر: نظرية وتصميم المترجمات (Theory and Design of Compilers)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course aims to acquire the student the practical skills to write a simple compiler for an imperative programming language. It allows the student to understand the concepts of scanning, parsing, name management in nested scopes, and code generation. Also it aims to transfer the skills to general software engineering tasks (e.g. parsing of structured data files or argument lists).»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "البرمجة المنطقية — CS307",
+     "code": "CS307",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: البرمجة المنطقية — كود CS307",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS307",
+        "اسم المقرر: البرمجة المنطقية (Logic Programming)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course deals with the logic programming paradigm and Prolog. It discusses the syntax and the semantics of Prolog, the working of a Prolog interpreter and various applications of Prolog. In particular, the course considers the use of Prolog for Database Querying, for Parsing and for Problem Solving in Artificial Intelligence etc. Meta-Programming aspects of Prolog will be emphasized.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "بناء الحاسب — CS320",
+     "code": "CS320",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: بناء الحاسب — كود CS320",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS320",
+        "اسم المقرر: بناء الحاسب (Computer Architecture)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Computer Architecture course gives a study of computer systems with an emphasis on contemporary designs. Pipelining, cache and memory design, input/output, how the various computer components process the data, and how the operating system and the hardware cooperate to make computer operation possible.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "هندسة البرمجيات — CS315",
+     "code": "CS315",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: هندسة البرمجيات — كود CS315",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS315",
+        "اسم المقرر: هندسة البرمجيات (Software Engineering)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course aims to understand and apply a wide range of principles and tools available to the software engineer, such as design methodologies, choice of algorithm, language, software libraries and user interface technique. It also introduces the basics of the software life cycle, from requirements definition to development and evaluation.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "النمذجة والمحاكاة — CS351",
+     "code": "CS351",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: النمذجة والمحاكاة — كود CS351",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS351",
+        "اسم المقرر: النمذجة والمحاكاة (Modeling and Simulation)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course introduces the concepts and terminology of the modeling and simulation field to students. It provides both analytical and simulative tools that serve as a basis for addressing several performance analyses and engineering problems in computer networks and communication systems. This course also familiarizes the student with the types of software used and exposes them to simulation software through projects. Also, it discusses distributed simulation techniques and simulation protocols.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "اتصالات البيانات — CS452",
+     "code": "CS452",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: اتصالات البيانات — كود CS452",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS452",
+        "اسم المقرر: اتصالات البيانات (Data Communications)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers the basics of digital communications and local area networks. The topics studied include data transmission, transmission media, signal encoding techniques, error detection and correction, data compression, ARQ protocols, ALOHA protocol, and Ethernet. Topics include multiplexing, spread spectrum, switching and routing algorithms.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "معالجة الصور الرقمية — CS443",
+     "code": "CS443",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: معالجة الصور الرقمية — كود CS443",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS443",
+        "اسم المقرر: معالجة الصور الرقمية (Digital Image Processing)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course focuses on the properties of digital images, design of display systems and algorithms, time and frequency representations, filters, image formation and enhancement, Image sampling and quantization, color, point operations, segmentation, linear image filtering and correlation, image transforms, Eigen images, multidimensional signals and systems, multi-resolution image processing, wavelets, morphological image processing, noise reduction and restoration, simple feature extraction and recognition tasks. Students write and investigate image processing algorithms in Matlab.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظريات نظم التشغيل — CS431",
+     "code": "CS431",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظريات نظم التشغيل — كود CS431",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS431",
+        "اسم المقرر: نظريات نظم التشغيل (Theory of Operating Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course covers in detail many advanced topics in operating system design and implementation. It starts with topics such as operating systems structuring, multithreading and synchronization and then moves on to systems issues in parallel and distributed computing systems. The course will also introduce topics such as virtual memory management, file systems, protection and security, operating system extension techniques, fault tolerance, and the history of systems programming. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "اللغات الديناميكية — CS409",
+     "code": "CS409",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: اللغات الديناميكية — كود CS409",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS409",
+        "اسم المقرر: اللغات الديناميكية (Dynamic Languages)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course introduces the tools and techniques on the approach to language as a dynamical system. It seeks to fruitfully integrate linguistic theory, psycholinguistics, corpus linguistics, and historical linguistics through the means of mathematical modeling. Topics include: string processing, dynamical systems and stability, stochastic processes, mathematical models of population dynamics, and dynamical models of language learning, processing, and change.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "تعريب الحاسب — CS417",
+     "code": "CS417",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: تعريب الحاسب — كود CS417",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS417",
+        "اسم المقرر: تعريب الحاسب (Computer Arabization)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course discusses issues and techniques that arise in computer Arabization. Topics include Arabic coding systems, Arabic display (visual output), Arabic speech synthesis (audio output), Arabic optical character recognition (visual input), and Arabic speech recognition (audio input).»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": " — CS460",
+     "code": "CS460",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر:  — كود CS460",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS460",
+        "اسم المقرر: — ()",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "اللائحة تطبع جدول هذا المقرر (الساعات والدرجات) لكنها لا تطبع له توصيفًا في الباب الرابع."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم الرؤية بالحاسب — CS445",
+     "code": "CS445",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم الرؤية بالحاسب — كود CS445",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS445",
+        "اسم المقرر: نظم الرؤية بالحاسب (Computer Vision Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The aim of this course is to introduce the principles, models and applications of computer vision, as well as some mechanisms used in biological visual systems that may inspire design of artificial ones. The course will cover: image formation, structure, and coding; edge and feature detection; neural operators for image analysis; texture, color, stereo, and motion; wavelet methods for visual coding and ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬ analysis; interpretation of surfaces, solids, and shapes; data fusion; probabilistic classifiers; visual inference and learning.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الأنظمة الموزعة — CS432",
+     "code": "CS432",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Computer Science -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الأنظمة الموزعة — كود CS432",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: علوم الحاسب (Computer Science) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: CS432",
+        "اسم المقرر: الأنظمة الموزعة (Distributed Systems)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The structure of distributed systems using multiple levels of software is investigated. The aim of this course is to take a look at different parts of distributed systems by considering programming paradigms for distributed systems and the different basic distributed algorithms, which gives an impression of the basic problems involved in developing distributed systems. Also, the course discusses DS security, and how services are located. Finally, it exemplifies the application level by looking at file services, replications and distributed shared memory.»"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+   "program_type": "تخصص",
+   "note": "مقررات تخصص نظم المعلومات في الفرقتين الثالثة والرابعة كما تطبعها الجداول، والمقررات الاختيارية بأرقامها دون تسمية لأن اللائحة تحدد أسماءها قبل كل فصل.",
+   "counts": {
+    "own_source": 18,
+    "shared_source": 0
+   },
+   "courses": [
+    {
+     "title": "إدارة شبكات الحاسب — IS340",
+     "code": "IS340",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: إدارة شبكات الحاسب — كود IS340",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS340",
+        "اسم المقرر: إدارة شبكات الحاسب (Computer Networks Management)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course covers the basic principles of telecommunication, computer networking technologies, and managing a local area network (LAN) in a business environment. The course provides hands-on experience in LAN administration using widely adopted networking software in a computer laboratory. Topics covered include the concepts of computer networking and data communication, understanding and evaluating telecommunication media and devices, understanding and evaluating network protocols, setting up and configuring network services, creating and managing network user environment, and performing network administrative tasks.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم استرجاع المعلومات — IS308",
+     "code": "IS308",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم استرجاع المعلومات — كود IS308",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS308",
+        "اسم المقرر: نظم استرجاع المعلومات (Information Retrieval Systems)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Principles of information retrieval and their application to information systems and services are introduced. The course emphasizes models of user information seeking behavior, human information processing and their relationship to retrieval models in information systems. It focuses on the principles and methods of information retrieval through interactive database searching. Problems of online database organization and structure, search strategy formulation, and online search service management are investigated.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الأعمال الالكترونية — IS360",
+     "code": "IS360",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الأعمال الالكترونية — كود IS360",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS360",
+        "اسم المقرر: الأعمال الالكترونية (Electronic Business)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This subject aims to provide students with an understanding of e-Business fundamentals. It covers key areas of e-Business, including: business-to-consumer, business-to-business and business-to-government electronic commerce (EC), online business models and electronic payment systems (EPS) and EC technology basics, standards, regulation and policy, security and social and economic issues will also be considered in the contexts of business Intranets, Extranets and the Internet. The subject also provides an introduction to the 'Patterns for e-Business' approach to e- Business analysis and design. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم دعم اتخاذ القرار — IS311",
+     "code": "IS311",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم دعم اتخاذ القرار — كود IS311",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS311",
+        "اسم المقرر: نظم دعم اتخاذ القرار (Decision Support Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course gives an introduction to decision analysis with elements of human cognition under uncertainty. Topics include structuring decision problems and developing creative decision options, quantifying uncertainty and preferences, and combining uncertainty and preferences to arrive at optimal decisions. The class provides the foundation needed to apply methods of decision analysis in decision support systems. NOTE: This course can also be used to fulfill the distribution requirement in the Cognitive Science area.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "قواعد البيانات الشيئية — IS331",
+     "code": "IS331",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: قواعد البيانات الشيئية — كود IS331",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS331",
+        "اسم المقرر: قواعد البيانات الشيئية (Object-Oriented Database)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course gives the students knowledge about problems concerning relational databases, extensions of the relational model, especially nested relational systems. Also, this course provides theoretical foundations for the nested relational model, object-oriented databases' concepts and problems, semantic modeling, meta programming and concurrent problems. The course will also introduce prototypes and interfaces for object-oriented database handling, existing commercial and experimental object oriented database handling systems and distributed object- oriented database handling systems.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "الحكومة الإلكترونية — IS365",
+     "code": "IS365",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: الحكومة الإلكترونية — كود IS365",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS365",
+        "اسم المقرر: الحكومة الإلكترونية (Electronic Government)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course will introduce the ways in which internet technologies are affecting how people interact with government, and how governments, in turn, are using and managing these technologies to better provide information and services to the public. Course content is divided into three main themes, and begins with an overview of development techniques and assessment methods for public web sites and on-line applications. The course will then examine key policy issues relevant to implementation of e-government programs, as well as to the broader use of information technology in democratic societies. Finally, you will have a chance to explore the skills and concepts needed to effectively manage e-government projects and programs. A variety of internet tools to help accomplish this, including blogs, RSS feeds, and virtual technologies, such as Second Life are investigated.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "قواعد بيانات الوسائط المتعددة — IS334",
+     "code": "IS334",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: قواعد بيانات الوسائط المتعددة — كود IS334",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS334",
+        "اسم المقرر: قواعد بيانات الوسائط المتعددة (Multimedia Databases)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course introduces the student to the principles of multimedia information processing and retrieval. The media to be considered include text, image, audio and video. At the conclusion of this course, the students should understand what multimedia information retrieval is, the principles, which allow the location of relevant information from amongst a large corpus of multimedia data, and the applications of multimedia information retrieval. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "قواعد البيانات المتسلسلة زمني ًا — IS330",
+     "code": "IS330",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: قواعد البيانات المتسلسلة زمني ًا — كود IS330",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS330",
+        "اسم المقرر: قواعد البيانات المتسلسلة زمني ًا (Time-Series Databases)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «In the real world, there are thousands of time series data that coexists with other data. Every day tons of data is collected in the form of time series. Time series is a collection of observations that is recorded or measured over time on a regular or irregular basis generally sequentially. Time series arise in financial, economic, and scientific applications. Typical examples are the recording of different values of stock prices, bank transactions, consumer price index, electricity and telecommunication data, etc. In theory, such data is processed, analyzed, disseminated, and presented. However, many institutions are facing some difficult issues in organizing such a vast amount of data. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "أمن المعلومات — IS302",
+     "code": "IS302",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: أمن المعلومات — كود IS302",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS302",
+        "اسم المقرر: أمن المعلومات (Information Security)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course provides a broad overview of the threats to the security of information systems, the responsibilities and basic tools for information security, and the levels of training and expertise needed in organizations to reach and maintain a state of acceptable security. This course also introduces the authentication models and protection models. It also aims to let the student understand the security kernels, secure programming, intrusion detection and response, and operational security issues.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "إدارة شبكات المؤسسات — IS341",
+     "code": "IS341",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Third year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: إدارة شبكات المؤسسات — كود IS341",
+        "الفرقة/الفصل: Third year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS341",
+        "اسم المقرر: إدارة شبكات المؤسسات (Enterprise Networks Management)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course addresses modern enterprise network systems which are complex, multi- vendor, and vital to organizations functioning. They include Local Area Networks (LAN) integrated with Network Management Systems (NMS) that are comprised of internetworking devices, bridges, routers, gateways, and backbone interfaces. Topics cover various aspects: such as NMS standards, hardware and software tools for NMS and configuration management, along with management policies.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "المعلوماتية الحيوية — IS480",
+     "code": "IS480",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: المعلوماتية الحيوية — كود IS480",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS480",
+        "اسم المقرر: المعلوماتية الحيوية (Bioinformatics)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course introduces principles, concepts, methods, techniques, algorithms, tools, and strategies to transform and process the masses of information from biological experiments, focusing particularly on biological sequence data. It covers topics such as: DNA and protein sequence alignment and analysis, sequence analysis software, database searching, database search heuristic algorithms, sequence alignment dynamic programming algorithms, RNA folding, and multiple sequence alignment and analysis.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "التنقيب عن البيانات — IS471",
+     "code": "IS471",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: التنقيب عن البيانات — كود IS471",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS471",
+        "اسم المقرر: التنقيب عن البيانات (Data Mining)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Data mining plays an important role in financial industry, retail industry, Internet services, and e-business. It integrates techniques from databases, machine learning, artificial intelligence, statistics, and visualization to discover implicit and useful knowledge from large datasets. The course will provide a comprehensive introduction to data mining, various data mining techniques, and some successful applications. The emphasis is on modern approaches such as OLAP, decision tree learning, Bayesian learning, clustering, and association learning. Real world applications with data mining algorithms and tools will be emphasized.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم قواعد المعرفة — IS450",
+     "code": "IS450",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم قواعد المعرفة — كود IS450",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS450",
+        "اسم المقرر: نظم قواعد المعرفة (Knowledge Based Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course reviews the first-order logic, relational algebra, and relational calculus. Fundamentals of logic programming and logic for knowledge representation are introduced. Architecture of a knowledge-base system. Fundamentals of deductive databases. Top-down and bottom-up query processing. Some important query processing strategies and their comparison. Project or term paper on current research topics. The course also includes knowledge-based methods for artificial intelligence systems: knowledge representation, organization, and application. Typical content includes: Principles of memory organization, indexing and retrieval. Memory-based, analogical, and case-based reasoning. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم المعلومات الطبية — IS407",
+     "code": "IS407",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t1",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- First term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم المعلومات الطبية — كود IS407",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الأول",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS407",
+        "اسم المقرر: نظم المعلومات الطبية (Medical Information Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «This course will provide the student with a framework for understanding the vocabulary, theory and issues germane to the advancement of informatics and its application in the medical and health sciences. While the emphasis will be on health sciences as exemplars of applied informatics, some working systems will be explored. This overview of medical and health informatics will focus on the multi-disciplinary nature of the field.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "نظم المعلومات الجغرافية — IS405",
+     "code": "IS405",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: نظم المعلومات الجغرافية — كود IS405",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS405",
+        "اسم المقرر: نظم المعلومات الجغرافية (Geographical Information Systems)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 100: امتحان نهائي 70 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «Geographic Information Systems (GIS) are systems of hardware, software, and procedures designed to support the capture, management, manipulation, analysis, modeling and display of spatially referenced data for solving complex planning problems. This course covers underlying geographic concepts (world coordinate system and projections, vector map topology, tiled and layered maps, standard computer map file formats, urban applications, etc.) and provides computer lab tutorials and case studies on the leading GIS software, ArcGIS. By the end of the course, students will have sufficient background so that with on-the-job experience, they can become expert users of GIS in organizations - building, managing, and using GIS maps and data.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "مستودعات البيانات — IS470",
+     "code": "IS470",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: مستودعات البيانات — كود IS470",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS470",
+        "اسم المقرر: مستودعات البيانات (Data Warehouses)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «In this course, students study the issues involved in planning, designing, building, populating, and maintaining a successful data warehouse. Students learn the reasons why data warehousing is a compelling decision-support solution in today's business climate. Upon course completion, the student should be able to explain how a data warehouse can be used to support all levels of management when making strategic, tactical and operational decisions that affect the organization. ٢٠٠٨ ‫اللائحة الداخلية لمرحلة البكالوريوس‬ ‫كلية الحاسبات والمعلومات – جامعة قناة السويس‬»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "قواعد البيانات الموزعة — IS435",
+     "code": "IS435",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: قواعد البيانات الموزعة — كود IS435",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS435",
+        "اسم المقرر: قواعد البيانات الموزعة (Distributed Databases)",
+        "الساعات كما تطبعها اللائحة: 2 محاضرات + 2 معمل/تمارين = 4 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 80: امتحان نهائي 50 + شفوي/عملي 15 + أعمال فصل 15.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The principles and system organization of distributed databases are introduced. Data fragmentation and distribution, distributed database design, query processing and optimization, distributed concurrency control, reliability and commit protocols, and replicated data management. Distributed algorithms for data management: clocks, deadlock detection, and mutual exclusion are discussed. Heterogeneous and federated distributed database systems are introduced.»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "النظم الخبيرة — IS451",
+     "code": "IS451",
+     "credits": 6,
+     "source_kind": "own_source",
+     "term_scope": "t2",
+     "term_evidence": "اللائحة تحط المقرر في جدول «Fourth year – Information Systems -- Second term» في الباب الثالث، فتحدد الفرقة والفصل صريح.",
+     "source": "https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لكلية الحاسبات والمعلومات — جامعة قناة السويس (مرحلة البكالوريوس، مارس ٢٠٠٨): https://staging-ci.suez.edu.eg/wp-content/uploads/2022/08/l7F.pdf",
+        "المقرر: النظم الخبيرة — كود IS451",
+        "الفرقة/الفصل: Fourth year — الفصل الدراسي الثاني",
+        "البرنامج: نظم المعلومات (Information Systems) — الفرقة الثالثة والرابعة",
+        "الجهة: **كلية الحاسبات والمعلومات — جامعة قناة السويس** (اللائحة الرسمية المنشورة).",
+        "⚠️ اللائحة الوحيدة المنشورة على موقع الجامعة/الكلية هي لائحة ٢٠٠٨ (منشورة على دومين staging)، فممكن تكون قديمة — راجعها مع الكلية قبل الاعتماد عليها."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "الكود: IS451",
+        "اسم المقرر: النظم الخبيرة (Expert Systems)",
+        "الساعات كما تطبعها اللائحة: 3 محاضرات + 3 معمل/تمارين = 6 ساعة أسبوعيًا (اللائحة تطبع ساعات المحاضرات والمعامل والتمارين، ولا تطبع ساعات معتمدة).",
+        "توزيع الدرجات كما يطبعه الجدول: الدرجة الكلية 120: امتحان نهائي 80 + شفوي/عملي 20 + أعمال فصل 20.",
+        "قايمة للحفظ: الاسم ← الكود ← الفرقة ← الفصل ← الساعات ← الدرجة الكلية."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "توصيف المقرر من الباب الرابع في اللائحة: «The course includes topics such as concepts of knowledge-based systems and expert systems. Use of artificial intelligence concepts in the development of systems for expert decision making, with application to business problems. Review and use of selected commercial expert systems software packages. Components of expert systems. Knowledge acquisition. Expert systems development with a commercial shell. Manipulation of quantified uncertainty factors. Derivation of knowledge from data. Significance of groupware and document management systems to decision- making.»"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
