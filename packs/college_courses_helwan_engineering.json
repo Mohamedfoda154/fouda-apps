@@ -6,12 +6,12 @@
  "college": "engineering",
  "college_name": "كلية الهندسة بحلوان",
  "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية، وبرنامج هندسة القوى والوقاية الكهربية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
- "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. وأُضيف برنامج هندسة الاتصالات والمعلومات (8brnamj-hndst-alatsalat-walmlwmat.pdf) — إنجليزي أيضًا؛ جدوله عمودين (Term 1 و Term 2 جانب بعض) والأسماء اتجمّعت من خلايا مقسومة في الـPDF (مثل «Linear algebra» و«Microprocessors and microcontrollers») مع الحفاظ على صياغة المصدر، والأكواد والساعات منقولة كما هي. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
+ "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. وأُضيف برنامج هندسة الاتصالات والمعلومات (8brnamj-hndst-alatsalat-walmlwmat.pdf) — إنجليزي أيضًا؛ جدوله عمودين (Term 1 و Term 2 جانب بعض) والأسماء اتجمّعت من خلايا مقسومة في الـPDF (مثل «Linear algebra» و«Microprocessors and microcontrollers») مع الحفاظ على صياغة المصدر، والأكواد والساعات منقولة كما هي. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note. أُضيف برنامج هندسة الميكاترونيات (mykatrwnks.pdf) — الفرقتان الثالثة والرابعة اتقرأوا بصريًا من صفحات الـPDF (جدول 8 وجدول 9)، والفرقتان الأولى والثانية من جداول قسم الهندسة الميكانيكية المشتركة (جدول 2 وجدول 3) اللي نفس المقررات موجودة في الشجرة (صفحة 5).",
  "counts": {
-  "departments": 6,
-  "courses": 226,
-  "t1": 108,
-  "t2": 118,
+  "departments": 7,
+  "courses": 271,
+  "t1": 130,
+  "t2": 141,
   "unspecified": 0
  },
  "departments": [
@@ -4202,6 +4202,829 @@
      "requirement": "إجباري",
      "description": null,
      "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mechatronics",
+   "name": "برنامج هندسة الميكاترونيات",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 45,
+    "t1": 22,
+    "t2": 23,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "عام 1001",
+     "code_note": null,
+     "name_ar": "رياضيات (3)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 1002",
+     "code_note": null,
+     "name_ar": "سباكة ولحام",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 5,
+     "hours": {
+      "lecture": 4,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "كهر 1003",
+     "code_note": null,
+     "name_ar": "هندسة كهربية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "عام 1004",
+     "code_note": null,
+     "name_ar": "تقارير فنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "عام 1005",
+     "code_note": null,
+     "name_ar": "رسم ميكانيكى",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "عام 1006",
+     "code_note": null,
+     "name_ar": "رسم بمساعدة الحاسب",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 1007",
+     "code_note": null,
+     "name_ar": "نظرية ماكينات (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 1008",
+     "code_note": null,
+     "name_ar": "هندسة مواد (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 4,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "عام 1009",
+     "code_note": null,
+     "name_ar": "ديناميكا حرارية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 1010",
+     "code_note": null,
+     "name_ar": "احصاء هندسى",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 1011",
+     "code_note": null,
+     "name_ar": "سلامة مهنية وبيئية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2001",
+     "code_note": null,
+     "name_ar": "اقتصاد هندسى",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "إلك 2002",
+     "code_note": null,
+     "name_ar": "دوائر إلكترونية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2003",
+     "code_note": null,
+     "name_ar": "ميكانيكا الموائع",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "حاس 2004",
+     "code_note": null,
+     "name_ar": "برمجة الحاسب",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2005",
+     "code_note": null,
+     "name_ar": "نظرية ماكينات (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2006",
+     "code_note": null,
+     "name_ar": "تحليل عددى",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2007",
+     "code_note": null,
+     "name_ar": "إدارة مشروعات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2008",
+     "code_note": null,
+     "name_ar": "أجهزة القياس والقياسات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2009",
+     "code_note": null,
+     "name_ar": "ضبط الجودة",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 2010",
+     "code_note": null,
+     "name_ar": "التحكم الآلى",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "كهر 2011",
+     "code_note": null,
+     "name_ar": "آلات كهربية",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "كهر 3301",
+     "code_note": null,
+     "name_ar": "الكترونيات القوى",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "كهر 3302",
+     "code_note": null,
+     "name_ar": "دوائر المنطق الرقمى",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "كهر 3303",
+     "code_note": null,
+     "name_ar": "معدات كهروميكانيكية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 3304",
+     "code_note": null,
+     "name_ar": "نمذجة ومحاكاة النظم الديناميكية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: مكن3305 تصميم ميكانيكى، مكن3306 آليات ميكانيكية، مكن3307 موضوعات مختارة",
+     "name_ar": "مقرر اختيارى (1)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود؛ 100 درجة في المصدر ومفيش ساعات معتمدة",
+     "name_ar": "تدريب ميدانى",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 3308",
+     "code_note": null,
+     "name_ar": "تحكم دينامى وهيدرولى",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "حاس 3309",
+     "code_note": null,
+     "name_ar": "نظم الزمن الحقيقى المتكاملة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "الك 3301",
+     "code_note": null,
+     "name_ar": "المعالجات والمتحكمات الدقيقة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 3011",
+     "code_note": "الكود مطبوع كده في المصدر (مكن 3011)",
+     "name_ar": "اهتزازات ميكانيكية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: كهر3312 نظم الطاقة الجديدة والمتجددة، كهر3313 نظم التحكم الذكية، كهر3314 موضوعات مختارة",
+     "name_ar": "مقرر اختيارى (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4301",
+     "code_note": null,
+     "name_ar": "التحليل والتحكم في الروبوتات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4302",
+     "code_note": null,
+     "name_ar": "مراقبة حالة الماكينات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4303",
+     "code_note": null,
+     "name_ar": "التحكم بالحركة والنظم الموازرة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4304",
+     "code_note": null,
+     "name_ar": "تصميم نظم ميكاترونية (1)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: مكن4305 ميكاترونيات السيارات، مكن4306 ماكينات التحكم الرقمى، مكن4307 موضوعات مختارة",
+     "name_ar": "مقرر اختيارى (3)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود؛ التقدير مستمر",
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "حاس 4308",
+     "code_note": null,
+     "name_ar": "النظم المدمجة",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4309",
+     "code_note": null,
+     "name_ar": "تصميم نظم ميكاترونية (2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4310",
+     "code_note": null,
+     "name_ar": "الأتمتة والتحكم المنطقى المبرمج",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4311",
+     "code_note": null,
+     "name_ar": "نظم التحكم الرقمى",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: الك4312 معالجة الاشارات، مكن4313 نظم التصنيع المستدامة، مكن4314 موضوعات مختارة",
+     "name_ar": "مقرر اختيارى (4)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    },
+    {
+     "code": "مكن 4315",
+     "code_note": null,
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": 4
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
     }
    ]
   }
