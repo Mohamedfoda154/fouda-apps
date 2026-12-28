@@ -19295,12 +19295,2947 @@
      "id": "engineering",
      "name": "كلية الهندسة",
      "site": "https://eng.tanta.edu.eg/",
-     "status": "blocked",
+     "years": 5,
+     "status": "partial",
+     "plan": "بكالوريوس بنظام الساعات المعتمدة",
      "plans_url": "https://eng.tanta.edu.eg/files/new-bylaw2022.pdf",
-     "plans_note": "لائحة ٢٠٢٢ (٩.٩ ميجا) — الملف صور مش نص، محتاج OCR.",
-     "programs": [],
-     "plan": [
-      "https://eng.tanta.edu.eg/files/new-bylaw2022.pdf"
+     "plans_note": "اللائحة الداخلية 2022 (PDF، 728 صفحة) على موقع الكلية",
+     "coverage_note": "242 مقرر بكود واسم إنجليزي وساعات معتمدة ونظري/تمارين/معمل، مقسّمين على الفرقة والترم من عناوين «Level X, 1st/2nd term». اللائحة بتعرض خطة كل برنامج لوحده، وأسماء البرامج العربية متشوهة في الـPDF، فماعملتش تقسيم أقسام ونسبت المقررات للكلية كوحدة بدل ما أنسبها لقسم غلط. أكواد المقررات موجودة (EMP/PDE/HUM أساسية، ARE عمارة، EAE عمارة بيئية، EPE قوى كهربية، MPE ميكانيكية، CCE/CSE/EEC/CPW/CWR تخصصات هندسية).",
+     "programs": [
+      {
+       "id": "credit-hours",
+       "name": "كلية الهندسة — برنامج الساعات المعتمدة (من غير تقسيم أقسام في المصدر)",
+       "groups": [
+        {
+         "id": "g0",
+         "name": "الفرقة الإعدادية — الفصل الأول",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EMP011",
+           "name": "Engineering Mathematics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EMP021",
+           "name": "Engineering Mechanics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EMP041",
+           "name": "Engineering Physics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE021",
+           "name": "Engineering Drawing (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EMP031",
+           "name": "Engineering Chemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "HUM011",
+           "name": "Technical English Language",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g1",
+         "name": "الفرقة الإعدادية — الفصل الثاني",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EMP012",
+           "name": "Engineering Mathematics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EMP022",
+           "name": "Engineering Mechanics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EMP042",
+           "name": "Engineering Physics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE022",
+           "name": "Engineering Drawing (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "PDE011",
+           "name": "Production Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE023",
+           "name": "Production Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "HUM061",
+           "name": "History of Engineering and Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "MPE111",
+           "name": "Thermodynamics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE113",
+           "name": "Machine Drawing (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE141",
+           "name": "Applied Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE152",
+           "name": "Measuring Instruments",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE112",
+           "name": "Thermodynamics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE114",
+           "name": "Engineering Materials and Testing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE121",
+           "name": "Fluid Mechanics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE251",
+           "name": "Theory of machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE215",
+           "name": "Principles of Machine Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE231",
+           "name": "Combustion Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE213",
+           "name": "Heat Transfer (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE332",
+           "name": "Internal combustion engines (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE315",
+           "name": "Refrigeration Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE314",
+           "name": "Heat Transfer (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE333",
+           "name": "Internal combustion engines (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE316",
+           "name": "Air Conditioning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE317",
+           "name": "New and Renewable Energy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE334",
+           "name": "Fuel Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE323",
+           "name": "Gas Dynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE424",
+           "name": "Hydraulic Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3
+          },
+          {
+           "code": "MPE418",
+           "name": "Power Plants",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE454",
+           "name": "Graduation project (A",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE419",
+           "name": "Water Desalination plants",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "MPE425",
+           "name": "Hydraulic and Pneumatic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE426",
+           "name": "Turbo-machinery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "MPE455",
+           "name": "Graduation project (B)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g2",
+         "name": "الفرقة الأولى — الفصل الأول",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE111",
+           "name": "Architectural Design (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "ARE121",
+           "name": "Building Construction (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE111",
+           "name": "Structural Analysis (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CWR121",
+           "name": "Civil Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CWR111",
+           "name": "Hydraulics 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CSE151",
+           "name": "Engineering Geology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EPE111",
+           "name": "Electrical Measurements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EPE112",
+           "name": "Electric Circuits (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EPE115",
+           "name": "Electric Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC111",
+           "name": "Electronics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC112",
+           "name": "Logic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "HUM131",
+           "name": "Introduction in programing and Information Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "CCE121",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE112",
+           "name": "Digital Logic Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE111",
+           "name": "Mechanical Drawing (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "PDE121",
+           "name": "Engineering Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE131",
+           "name": "Production Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CWR123",
+           "name": "Civil Engineering Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2
+          },
+          {
+           "code": "EAE111",
+           "name": "Environmental Architectural Design (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "EAE121",
+           "name": "Buikding Construction (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g3",
+         "name": "الفرقة الأولى — الفصل الثاني",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE112",
+           "name": "Architectural Design (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "ARE122",
+           "name": "Building Construction (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE171",
+           "name": "Theory of Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE112",
+           "name": "Structural Analysis (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CPW111",
+           "name": "Surveying (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC118",
+           "name": "Electronic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE113",
+           "name": "Electric Circuits (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE114",
+           "name": "Electromagnetic Fields",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE128",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE100",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC113",
+           "name": "Electronics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "ECE101",
+           "name": "Electronic Devices and Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE122",
+           "name": "Object-Oriented Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "ENG161",
+           "name": "Technical Writing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "PDE112",
+           "name": "Mechanical Drawing (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE122",
+           "name": "Strength and Testing of Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE151",
+           "name": "Thermodynamics and Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE112",
+           "name": "Environmental Architectural Design (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "EAE122",
+           "name": "Building Construction (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE152",
+           "name": "Architectural Model Making",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EAE153",
+           "name": "Computer Applications (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EMP131",
+           "name": "Electrochemical Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g4",
+         "name": "الفرقة الثانية — الفصل الأول",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE211",
+           "name": "Architectural Design (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "CSE271",
+           "name": "Soil and Foundations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE251",
+           "name": "Landscape Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE213",
+           "name": "Structural Analysis (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE231",
+           "name": "Design of Concrete Structures (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CSE252",
+           "name": "Soil Mechanics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CPW212",
+           "name": "Surveying (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CWR231",
+           "name": "Hydraulogy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EPE211",
+           "name": "Electrical Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE221",
+           "name": "Electrical Power Engineering (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EEC214",
+           "name": "Electronic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC243",
+           "name": "Modeling and Simulation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC241",
+           "name": "Signals and Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE231",
+           "name": "Signals and Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE221",
+           "name": "Data Structures and Algorithms",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE222",
+           "name": "Database Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE211",
+           "name": "Stress Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE212",
+           "name": "Theory of Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE231",
+           "name": "Metal Casting",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE233",
+           "name": "Electric Drives",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CSE223",
+           "name": "Concrete Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CPW211",
+           "name": "Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CWR235",
+           "name": "Fundamentals of Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE211",
+           "name": "Environmental Architectural Design (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "CCE211",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g5",
+         "name": "الفرقة الثانية — الفصل الثاني",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE212",
+           "name": "Architectural Design (4)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "ARE222",
+           "name": "Working Drawings(1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE252",
+           "name": "Urban Planning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE272",
+           "name": "Engineering Survey",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE232",
+           "name": "Design of Concrete Structures (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CSE253",
+           "name": "Soil Mechanics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CPW213",
+           "name": "Topographic Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CWR261",
+           "name": "Irrigation Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE258",
+           "name": "Mechanical Power Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "CCE238",
+           "name": "Automatic Control Principles",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE222",
+           "name": "Electrical Power Engineering (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE232",
+           "name": "Synchronous Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EPE241",
+           "name": "Power Electronics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC215",
+           "name": "Electronic Measurements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE232",
+           "name": "Principle of Control Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC218",
+           "name": "Digital Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC244",
+           "name": "Machine Learning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE233",
+           "name": "Control System Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE234",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE213",
+           "name": "Machine Design (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "PDE214",
+           "name": "Measurements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE241",
+           "name": "Design of Steel Structures - 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3
+          },
+          {
+           "code": "CSE261",
+           "name": "Engineering Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3
+          },
+          {
+           "code": "EAE212",
+           "name": "Environmental Architectural Design (4)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "EAE251",
+           "name": "Computer Applications (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE273",
+           "name": "Technical and Sanitary Fixtures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE252",
+           "name": "Mechatronics Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE221",
+           "name": "Mechanical Engineering Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE212",
+           "name": "Power Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE212",
+           "name": "Computer Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE251",
+           "name": "Direct Current Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "MEP211",
+           "name": "Thermodynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g6",
+         "name": "الفرقة الثالثة — الفصل الأول",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE311",
+           "name": "Architectural Design (5)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "ARE321",
+           "name": "Working Drawings (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE331",
+           "name": "Contemporary Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE351",
+           "name": "Urban Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE332",
+           "name": "Environmental Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE333",
+           "name": "Design of Concrete Structures (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CSE354",
+           "name": "Foundation Design (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CWR342",
+           "name": "Hydraulic Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE318",
+           "name": "Thermal Power Stations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "CCE348",
+           "name": "Digital Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE341",
+           "name": "Power Electronics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE351",
+           "name": "Direct Current Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC321",
+           "name": "Analog Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC342",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC332",
+           "name": "Electromagnetic Waves",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EEC324",
+           "name": "Optoelectronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE321",
+           "name": "Software Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE311",
+           "name": "Computer Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CCE341",
+           "name": "Digital Control Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE311",
+           "name": "Theory of Vibrations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE312",
+           "name": "Machine Design (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE341",
+           "name": "Industrial Operations Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE348",
+           "name": "Steel Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE342",
+           "name": "Design of Steel Structures - 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3
+          },
+          {
+           "code": "EAE311",
+           "name": "Environmental Architectural Design (5)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "EAE341",
+           "name": "Sustainable Interior Design (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE361",
+           "name": "Environmental Urban Design (1 Stu)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE354",
+           "name": "Robotics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE321",
+           "name": "Mechanical Vibrations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EEC312",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE311",
+           "name": "Electrical Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE331",
+           "name": "Induction Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MEP321",
+           "name": "Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g7",
+         "name": "الفرقة الثالثة — الفصل الثاني",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE312",
+           "name": "Architectural Engineering (6)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "ARE352",
+           "name": "Housing Studies",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "ARE361",
+           "name": "Interior Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE321",
+           "name": "Electrical Power System Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC351",
+           "name": "Communication Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC333",
+           "name": "Antennas Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC319",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EEC322",
+           "name": "Digital Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE312",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE313",
+           "name": "Distributed Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE342",
+           "name": "Fuzzy Control Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE323",
+           "name": "Artificial Neural Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE313",
+           "name": "Machine Design (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE314",
+           "name": "Maintenance and Failure Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE332",
+           "name": "Forming Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE333",
+           "name": "Welding Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE342",
+           "name": "Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CPW321",
+           "name": "Highway Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE312",
+           "name": "Environmental Architectural Design (6)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 6
+           }
+          },
+          {
+           "code": "EAE362",
+           "name": "Environmental Urban Design(2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE331",
+           "name": "Hydraulic/Pneumatic Systems Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC311",
+           "name": "Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "HUM333",
+           "name": "Scientific Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "EPE322",
+           "name": "High Voltage Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE323",
+           "name": "Electrical Power System Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MEP311",
+           "name": "Thermal Power Stations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g8",
+         "name": "الفرقة الرابعة — الفصل الأول",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE481",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE431",
+           "name": "Special Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE432",
+           "name": "Control of Electrical Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE461",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EEC481",
+           "name": "Senior Project (A)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EEC423",
+           "name": "Information Theory",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC428",
+           "name": "Optical Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC425",
+           "name": "Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "CCE461",
+           "name": "Graduation Project (A)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 1
+           }
+          },
+          {
+           "code": "CCE441",
+           "name": "Smart Control Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE422",
+           "name": "Computer and Network Security",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "PDE421",
+           "name": "Theory of Plasticity and Metal Forming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE441",
+           "name": "Facilities Planning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "CSE467",
+           "name": "Project Resource Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3
+          },
+          {
+           "code": "CSE468",
+           "name": "Cost Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3
+          },
+          {
+           "code": "CSE469",
+           "name": "Building Information Modeling",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "CSE461",
+           "name": "Management in Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3
+          },
+          {
+           "code": "EAE481",
+           "name": "Graduation Project Studies",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE352",
+           "name": "Building Information Modeling BIM",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "MPE441",
+           "name": "Automotive Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC411",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "MPE251",
+           "name": "Occupational health and Safety",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0
+           }
+          },
+          {
+           "code": "MPE461",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EPE421",
+           "name": "Protection of Electrical Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EPE451",
+           "name": "Energy Storage Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EPE471",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 1
+           }
+          }
+         ],
+         "groups": null
+        },
+        {
+         "id": "g9",
+         "name": "الفرقة الرابعة — الفصل الثاني",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "ARE482",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 7,
+           "hours": {
+            "theory": 2,
+            "practical": 14
+           }
+          },
+          {
+           "code": "EPE423",
+           "name": "Control of Electrical Power Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE462",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          },
+          {
+           "code": "EEC482",
+           "name": "Graduation Project (B)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 5
+           }
+          },
+          {
+           "code": "EEC435",
+           "name": "Microwave Devices",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EEC427",
+           "name": "Satellite Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "CCE462",
+           "name": "Graduation Project (B)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "CCE442",
+           "name": "Robotic Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 3
+           }
+          },
+          {
+           "code": "CCE431",
+           "name": "Industrial Process Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE412",
+           "name": "Die Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "PDE442",
+           "name": "Technical Feasibility Study",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EAE482",
+           "name": "Graduation Project",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 7,
+           "hours": {
+            "theory": 2,
+            "practical": 10
+           }
+          },
+          {
+           "code": "MPE451",
+           "name": "Industrial Process Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 4
+           }
+          },
+          {
+           "code": "MPE462",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "EPE452",
+           "name": "Smart Grids",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "EPE464",
+           "name": "Nuclear Power Plants",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1
+           }
+          },
+          {
+           "code": "EPE472",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 3
+           }
+          }
+         ],
+         "groups": null
+        }
+       ]
+      }
      ]
     },
     {
@@ -20278,9 +23213,9 @@
    ],
    "progress": {
     "colleges_total": 15,
-    "colleges_with_subjects": 6,
-    "colleges_blocked": 9,
-    "subjects": 1033
+    "colleges_with_subjects": 7,
+    "colleges_blocked": 8,
+    "subjects": 1273
    }
   },
   {
@@ -63389,20 +66324,20 @@
  ],
  "progress": {
   "colleges_total": 66,
-  "colleges_with_subjects": 25,
-  "colleges_blocked": 41,
-  "subjects_total": 5263,
+  "colleges_with_subjects": 26,
+  "colleges_blocked": 40,
+  "subjects_total": 5503,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 5263,
+  "subjects_total": 5503,
   "colleges_total": 66,
-  "colleges_with_subjects": 25,
-  "colleges_blocked": 41,
+  "colleges_with_subjects": 26,
+  "colleges_blocked": 40,
   "subjects_damietta": 515,
   "subjects_cairo": 218,
-  "subjects_tanta": 1033,
+  "subjects_tanta": 1273,
   "subjects_alexandria": 807,
   "subjects_benha": 508,
   "subjects_assiut": 216,
