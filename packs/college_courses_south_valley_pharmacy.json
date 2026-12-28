@@ -1,0 +1,2668 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "south_valley",
+ "university_name": "جامعة جنوب الوادي",
+ "college": "pharmacy",
+ "college_name": "كلية الصيدلة — جامعة جنوب الوادي (لائحة البكالوريوس)",
+ "note": "مقررات كلية الصيدلة بجامعة جنوب الوادي من اللائحة الرسمية: الكود والاسم الإنجليزي والساعات النظرية والعملية.",
+ "coverage_note": "المصدر: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf (٤٥ صفحة). استُخرج 66 مقررًا بالكود والاسم والساعات (محاضرات+عملي). حدود: (١) الأسماء إنجليزية كما تطبعها اللائحة. (٢) الساعات المعتمدة مش مطبوعة في نفس الصف فـ`credits` فاضي. (٣) الفصل الدراسي مش مسجّل لأن جدول الأسماء مش موزّع على فصول (رغم أن اللائحة تشرح نظام الترقيم). (٤) ٧ أكواد ظهرت في اللائحة بدون صف اسم مكتمل.",
+ "counts": {
+  "own_source": 66,
+  "shared_source": 0,
+  "total": 66
+ },
+ "programs": [
+  {
+   "name": "بكالوريوس الصيدلة — جامعة جنوب الوادي",
+   "program_type": "برنامج بكالوريوس",
+   "note": "المقررات كما تطبعها اللائحة.",
+   "counts": {
+    "own_source": 66,
+    "shared_source": 0
+   },
+   "courses": [
+    {
+     "title": "Anatomy& Histology",
+     "code": "MD201",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Anatomy& Histology",
+        "الكود: MD201",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Anatomy& Histology",
+        "الكود: MD201",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «MD201 Anatomy& Histology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Physiology",
+     "code": "MD303",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Physiology",
+        "الكود: MD303",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Physiology",
+        "الكود: MD303",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «MD303 Physiology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pathology",
+     "code": "MD604",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pathology",
+        "الكود: MD604",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pathology",
+        "الكود: MD604",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «MD604 Pathology (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mathematics",
+     "code": "NP101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Mathematics",
+        "الكود: NP101",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Mathematics",
+        "الكود: NP101",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP101 Mathematics (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Information Technology",
+     "code": "NP102",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Information Technology",
+        "الكود: NP102",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Information Technology",
+        "الكود: NP102",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP102 Information Technology (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Human Rights and Fighting Corruption",
+     "code": "NP103",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Human Rights and Fighting Corruption",
+        "الكود: NP103",
+        "الساعات: محاضرات 2 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Human Rights and Fighting Corruption",
+        "الكود: NP103",
+        "الساعات: 2 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP103 Human Rights and Fighting Corruption (2+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Communication skills",
+     "code": "NP605",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Communication skills",
+        "الكود: NP605",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Communication skills",
+        "الكود: NP605",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP605 Communication skills (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Scientific Writing",
+     "code": "NP806",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Scientific Writing",
+        "الكود: NP806",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Scientific Writing",
+        "الكود: NP806",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP806 Scientific Writing (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Marketing & Pharmacoeconomics",
+     "code": "NP907",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Marketing & Pharmacoeconomics",
+        "الكود: NP907",
+        "الساعات: محاضرات 2 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Marketing & Pharmacoeconomics",
+        "الكود: NP907",
+        "الساعات: 2 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP907 Marketing & Pharmacoeconomics (2+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Entrepreneurship",
+     "code": "NP908",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Entrepreneurship",
+        "الكود: NP908",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Entrepreneurship",
+        "الكود: NP908",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «NP908 Entrepreneurship (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Quality Control of Pharmaceuticals",
+     "code": "PA005",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Quality Control of Pharmaceuticals",
+        "الكود: PA005",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Quality Control of Pharmaceuticals",
+        "الكود: PA005",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PA005 Quality Control of Pharmaceuticals (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Analytical Chemistry I",
+     "code": "PA101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Analytical Chemistry I",
+        "الكود: PA101",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Analytical Chemistry I",
+        "الكود: PA101",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PA101 Pharmaceutical Analytical Chemistry I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Analytical Chemistry II",
+     "code": "PA202",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Analytical Chemistry II",
+        "الكود: PA202",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Analytical Chemistry II",
+        "الكود: PA202",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PA202 Pharmaceutical Analytical Chemistry II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Analytical Chemistry III",
+     "code": "PA303",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Analytical Chemistry III",
+        "الكود: PA303",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Analytical Chemistry III",
+        "الكود: PA303",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PA303 Pharmaceutical Analytical Chemistry III (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Instrumental Analysis",
+     "code": "PA404",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Instrumental Analysis",
+        "الكود: PA404",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Instrumental Analysis",
+        "الكود: PA404",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PA404 Instrumental Analysis (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cell Biology",
+     "code": "PB201",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Cell Biology",
+        "الكود: PB201",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Cell Biology",
+        "الكود: PB201",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PB201 Cell Biology (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biochemistry I",
+     "code": "PB402",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Biochemistry I",
+        "الكود: PB402",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Biochemistry I",
+        "الكود: PB402",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PB402 Biochemistry I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biochemistry II",
+     "code": "PB503",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Biochemistry II",
+        "الكود: PB503",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Biochemistry II",
+        "الكود: PB503",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PB503 Biochemistry II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Biochemistry",
+     "code": "PB704",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Clinical Biochemistry",
+        "الكود: PB704",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Clinical Biochemistry",
+        "الكود: PB704",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PB704 Clinical Biochemistry (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Organic Chemistry I",
+     "code": "PC101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Organic Chemistry I",
+        "الكود: PC101",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Organic Chemistry I",
+        "الكود: PC101",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PC101 Pharmaceutical Organic Chemistry I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Organic Chemistry II",
+     "code": "PC202",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Organic Chemistry II",
+        "الكود: PC202",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Organic Chemistry II",
+        "الكود: PC202",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PC202 Pharmaceutical Organic Chemistry II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Organic Chemistry III",
+     "code": "PC303",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Organic Chemistry III",
+        "الكود: PC303",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Organic Chemistry III",
+        "الكود: PC303",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PC303 Pharmaceutical Organic Chemistry III (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Organic Chemistry IV",
+     "code": "PC404",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Organic Chemistry IV",
+        "الكود: PC404",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Organic Chemistry IV",
+        "الكود: PC404",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PC404 Pharmaceutical Organic Chemistry IV (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Drug Design",
+     "code": "PD501",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Drug Design",
+        "الكود: PD501",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Drug Design",
+        "الكود: PD501",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PD501 Drug Design (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Chemistry I",
+     "code": "PD602",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medicinal Chemistry I",
+        "الكود: PD602",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medicinal Chemistry I",
+        "الكود: PD602",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PD602 Medicinal Chemistry I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Chemistry II",
+     "code": "PD703",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medicinal Chemistry II",
+        "الكود: PD703",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medicinal Chemistry II",
+        "الكود: PD703",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PD703 Medicinal Chemistry II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Chemistry III",
+     "code": "PD804",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medicinal Chemistry III",
+        "الكود: PD804",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medicinal Chemistry III",
+        "الكود: PD804",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PD804 Medicinal Chemistry III (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Plants",
+     "code": "PG101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medicinal Plants",
+        "الكود: PG101",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medicinal Plants",
+        "الكود: PG101",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG101 Medicinal Plants (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacognosy I",
+     "code": "PG202",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacognosy I",
+        "الكود: PG202",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacognosy I",
+        "الكود: PG202",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG202 Pharmacognosy I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacognosy II",
+     "code": "PG303",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacognosy II",
+        "الكود: PG303",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacognosy II",
+        "الكود: PG303",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG303 Pharmacognosy II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phytochemistry I",
+     "code": "PG404",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Phytochemistry I",
+        "الكود: PG404",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Phytochemistry I",
+        "الكود: PG404",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG404 Phytochemistry I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phytochemistry II",
+     "code": "PG505",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Phytochemistry II",
+        "الكود: PG505",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Phytochemistry II",
+        "الكود: PG505",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG505 Phytochemistry II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Applied & Forensic Pharmacognosy",
+     "code": "PG606",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Applied & Forensic Pharmacognosy",
+        "الكود: PG606",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Applied & Forensic Pharmacognosy",
+        "الكود: PG606",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG606 Applied & Forensic Pharmacognosy (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phytotherapy and Aromatherapy",
+     "code": "PG807",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Phytotherapy and Aromatherapy",
+        "الكود: PG807",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Phytotherapy and Aromatherapy",
+        "الكود: PG807",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PG807 Phytotherapy and Aromatherapy (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Good Manufacturing Practice",
+     "code": "PI103",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Good Manufacturing Practice",
+        "الكود: PI103",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Good Manufacturing Practice",
+        "الكود: PI103",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PI103 Good Manufacturing Practice (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Technology I",
+     "code": "PI701",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Technology I",
+        "الكود: PI701",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Technology I",
+        "الكود: PI701",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PI701 Pharmaceutical Technology I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Technology II",
+     "code": "PI802",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Technology II",
+        "الكود: PI802",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Technology II",
+        "الكود: PI802",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PI802 Pharmaceutical Technology II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "General Microbiology and Immunology",
+     "code": "PM301",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: General Microbiology and Immunology",
+        "الكود: PM301",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): General Microbiology and Immunology",
+        "الكود: PM301",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM301 General Microbiology and Immunology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Microbiology",
+     "code": "PM402",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Microbiology",
+        "الكود: PM402",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Microbiology",
+        "الكود: PM402",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM402 Pharmaceutical Microbiology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medical Microbiology",
+     "code": "PM503",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medical Microbiology",
+        "الكود: PM503",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medical Microbiology",
+        "الكود: PM503",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM503 Medical Microbiology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Parasitology",
+     "code": "PM704",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Parasitology",
+        "الكود: PM704",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Parasitology",
+        "الكود: PM704",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM704 Parasitology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Biotechnology",
+     "code": "PM905",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Biotechnology",
+        "الكود: PM905",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Biotechnology",
+        "الكود: PM905",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM905 Pharmaceutical Biotechnology (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Public Health",
+     "code": "PM906",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Public Health",
+        "الكود: PM906",
+        "الساعات: محاضرات 2 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Public Health",
+        "الكود: PM906",
+        "الساعات: 2 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PM906 Public Health (2+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "First Aid",
+     "code": "PO007",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: First Aid",
+        "الكود: PO007",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): First Aid",
+        "الكود: PO007",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO007 First Aid (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medical Terminology",
+     "code": "PO101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Medical Terminology",
+        "الكود: PO101",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Medical Terminology",
+        "الكود: PO101",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO101 Medical Terminology (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology-I",
+     "code": "PO502",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacology-I",
+        "الكود: PO502",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacology-I",
+        "الكود: PO502",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO502 Pharmacology-I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology-II",
+     "code": "PO603",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacology-II",
+        "الكود: PO603",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacology-II",
+        "الكود: PO603",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO603 Pharmacology-II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology-III",
+     "code": "PO704",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacology-III",
+        "الكود: PO704",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacology-III",
+        "الكود: PO704",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO704 Pharmacology-III (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Drug Bioassay and Biostatistics",
+     "code": "PO705",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Drug Bioassay and Biostatistics",
+        "الكود: PO705",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Drug Bioassay and Biostatistics",
+        "الكود: PO705",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO705 Drug Bioassay and Biostatistics (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Toxicology & Forensic Chemistry",
+     "code": "PO806",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Toxicology & Forensic Chemistry",
+        "الكود: PO806",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Toxicology & Forensic Chemistry",
+        "الكود: PO806",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PO806 Toxicology & Forensic Chemistry (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Pharmacy II & Pharmacotherapeutics",
+     "code": "PP005",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Clinical Pharmacy II & Pharmacotherapeutics",
+        "الكود: PP005",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Clinical Pharmacy II & Pharmacotherapeutics",
+        "الكود: PP005",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP005 Clinical Pharmacy II & Pharmacotherapeutics (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical research, Pharmacoepidemiology and Pharmacovigilance",
+     "code": "PP006",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Clinical research, Pharmacoepidemiology and Pharmacovigilance",
+        "الكود: PP006",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Clinical research, Pharmacoepidemiology and Pharmacovigilance",
+        "الكود: PP006",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP006 Clinical research, Pharmacoepidemiology and Pharmacovigilance (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Professional Ethics",
+     "code": "PP007",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Professional Ethics",
+        "الكود: PP007",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Professional Ethics",
+        "الكود: PP007",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP007 Professional Ethics (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Community Pharmacy Practice",
+     "code": "PP801",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Community Pharmacy Practice",
+        "الكود: PP801",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Community Pharmacy Practice",
+        "الكود: PP801",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP801 Community Pharmacy Practice (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hospital Pharmacy",
+     "code": "PP902",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Hospital Pharmacy",
+        "الكود: PP902",
+        "الساعات: محاضرات 1 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Hospital Pharmacy",
+        "الكود: PP902",
+        "الساعات: 1 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP902 Hospital Pharmacy (1+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Pharmacy I",
+     "code": "PP903",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Clinical Pharmacy I",
+        "الكود: PP903",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Clinical Pharmacy I",
+        "الكود: PP903",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP903 Clinical Pharmacy I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Pharmacokinetics",
+     "code": "PP904",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Clinical Pharmacokinetics",
+        "الكود: PP904",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Clinical Pharmacokinetics",
+        "الكود: PP904",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PP904 Clinical Pharmacokinetics (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Advanced Drug Delivery Systems",
+     "code": "PT009",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Advanced Drug Delivery Systems",
+        "الكود: PT009",
+        "الساعات: محاضرات 2 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Advanced Drug Delivery Systems",
+        "الكود: PT009",
+        "الساعات: 2 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT009 Advanced Drug Delivery Systems (2+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacy Orientation",
+     "code": "PT101",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmacy Orientation",
+        "الكود: PT101",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmacy Orientation",
+        "الكود: PT101",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT101 Pharmacy Orientation (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Physical Pharmacy",
+     "code": "PT202",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Physical Pharmacy",
+        "الكود: PT202",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Physical Pharmacy",
+        "الكود: PT202",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT202 Physical Pharmacy (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutics I",
+     "code": "PT303",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutics I",
+        "الكود: PT303",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutics I",
+        "الكود: PT303",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT303 Pharmaceutics I (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutical Legislations and Regulatory Affairs",
+     "code": "PT304",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutical Legislations and Regulatory Affairs",
+        "الكود: PT304",
+        "الساعات: محاضرات 1 + عملي 0"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutical Legislations and Regulatory Affairs",
+        "الكود: PT304",
+        "الساعات: 1 محاضرات + 0 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT304 Pharmaceutical Legislations and Regulatory Affairs (1+0)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutics II",
+     "code": "PT405",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutics II",
+        "الكود: PT405",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutics II",
+        "الكود: PT405",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT405 Pharmaceutics II (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutics III",
+     "code": "PT506",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutics III",
+        "الكود: PT506",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutics III",
+        "الكود: PT506",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT506 Pharmaceutics III (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biopharmaceutics and Pharmacokinetics",
+     "code": "PT607",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Biopharmaceutics and Pharmacokinetics",
+        "الكود: PT607",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Biopharmaceutics and Pharmacokinetics",
+        "الكود: PT607",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT607 Biopharmaceutics and Pharmacokinetics (2+1)»"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmaceutics IV",
+     "code": "PT608",
+     "credits": null,
+     "contact_hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 1
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "اللائحة تنص إن الرقم الأول في كود المقرر هو الفصل الدراسي، لكن الجدول اللي فيه الأسماء مش بيوزّع المقررات على فصول — فالفصل مش مسجّل بدل ما نخمّنه.",
+     "source": "https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: اللائحة الداخلية لمرحلة البكالوريوس — كلية الصيدلة، جامعة جنوب الوادي: https://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/كلية-الصيدلة.pdf",
+        "المقرر: Pharmaceutics IV",
+        "الكود: PT608",
+        "الساعات: محاضرات 2 + عملي 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "اسم المقرر كما تطبعه اللائحة (إنجليزي): Pharmaceutics IV",
+        "الكود: PT608",
+        "الساعات: 2 محاضرات + 1 عملي (كما تطبعها اللائحة بين قوسين)",
+        "الساعات المعتمدة: مش مطبوعة في نفس الصف، فالحقل فاضي."
+       ]
+      },
+      {
+       "heading": "نص المصدر",
+       "lines": [
+        "سطر الجدول: «PT608 Pharmaceutics IV (2+1)»"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
