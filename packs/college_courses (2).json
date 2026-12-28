@@ -1,0 +1,1686 @@
+{
+  "version": 1,
+  "updated": "2026-12-28",
+  "universities": [
+    {
+      "university": "damietta",
+      "university_name": "جامعة دمياط",
+      "colleges": [
+        {
+          "college": "medicine",
+          "college_name": "كلية الطب",
+          "file": "packs/college_courses_damietta_medicine.json",
+          "departments": 1,
+          "courses": 0,
+          "size": 3853,
+          "sha": "d19ae095f90180afa0fa1c8eb95254fd582872a63fa383d522e609adfafa57da"
+        },
+        {
+          "college": "nursing",
+          "college_name": "كلية التمريض",
+          "file": "packs/college_courses_damietta_nursing.json",
+          "departments": 1,
+          "courses": 0,
+          "size": 1969,
+          "sha": "41a0406d84bdba430cd268721bc748cd01fc9843657dcbfd7a53958d5561a2a1"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_damietta_engineering.json",
+          "departments": 4,
+          "courses": 203,
+          "size": 956917,
+          "sha": "0c8fc05fb73e7278450588ae0b746764bea30583494c3db26b55fc50ec56cfea"
+        },
+        {
+          "college": "computers",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_damietta_computers.json",
+          "departments": 1,
+          "courses": 37,
+          "size": 103356,
+          "sha": "8090de429853f4fe90bd28349080ac9fea2013abd7f40b4f70464ec669297cbf"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_damietta_science.json",
+          "departments": 7,
+          "courses": 28,
+          "size": 309090,
+          "sha": "fd516ee26ce575db53a6d6c85a8f030a10a2fdc924334e795a512db2ead2aa25"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_damietta_agriculture.json",
+          "departments": 18,
+          "courses": 72,
+          "size": 716679,
+          "sha": "b2c98c96ca44c8182796c39d3ed7941f2f303345dd57391b983411bacbc68944"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_damietta_law.json",
+          "departments": 1,
+          "courses": 45,
+          "size": 292037,
+          "sha": "acea547a61f560eb9bc88819f9157d37717c2a181978d4f44a72fb29a1d08410"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_damietta_arts.json",
+          "departments": 13,
+          "courses": 44,
+          "size": 475728,
+          "sha": "dc7729f3087a59e69f1cdd094eb7c38c395043ae3c63957bbc70c3032f4fac08"
+        },
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_damietta_education.json",
+          "departments": 4,
+          "courses": 16,
+          "size": 143256,
+          "sha": "13b2f11d22335c96e6707a6790aadea5de5d987055d47b8632f5adbd0d78e942"
+        },
+        {
+          "college": "specific-education",
+          "college_name": "كلية التربية النوعية",
+          "file": "packs/college_courses_damietta_specific_education.json",
+          "departments": 5,
+          "courses": 413,
+          "size": 645892,
+          "sha": "4b7a467edefa75f758eebfccb097cb3a0e82c1b52711cb1b35b825b084e5b0eb"
+        },
+        {
+          "college": "archaeology",
+          "college_name": "كلية الآثار",
+          "file": "packs/college_courses_damietta_archaeology.json",
+          "departments": 5,
+          "courses": 18,
+          "size": 123040,
+          "sha": "9e713cfb721d0a535d8c60dc69f11f915f06f0928acfffc200fe8857fa41a464"
+        },
+        {
+          "college": "applied-arts",
+          "college_name": "كلية الفنون التطبيقية",
+          "file": "packs/college_courses_damietta_applied-arts.json",
+          "departments": 11,
+          "courses": 40,
+          "size": 218699,
+          "sha": "ea3b3894a190f0fdda6b1679c55d4c07d6b5ef1bd6dcf1e353cda99605f3f0c5"
+        },
+        {
+          "college": "arts_gis",
+          "college_name": "كلية الآداب — نظم المعلومات الجغرافية",
+          "file": "packs/college_courses_damietta_arts_gis.json",
+          "departments": 1,
+          "courses": 60,
+          "size": 210558,
+          "sha": "b6d906ccde64bb5645cf7dec56046faff536a757673b69b72892620848682980"
+        },
+        {
+          "college": "sports_science",
+          "college_name": "كلية علوم الرياضة",
+          "file": "packs/college_courses_damietta_sports_science.json",
+          "departments": 1,
+          "courses": 127,
+          "size": 203986,
+          "sha": "36ea97e96a98173e557884bcf6718145697952e9c73d2337b7f21187b21f2258"
+        },
+        {
+          "college": "commerce",
+          "college_name": "كلية التجارة",
+          "file": "packs/college_courses_damietta_commerce.json",
+          "departments": 2,
+          "courses": 69,
+          "size": 268886,
+          "sha": "39ad715c5f8c7abb9a0f3b9f7cd19b9746129f3d01aaf681c38e883b06f75bad"
+        }
+      ]
+    },
+    {
+      "university": "cairo",
+      "university_name": "جامعة القاهرة",
+      "colleges": [
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_cairo_agriculture.json",
+          "departments": 34,
+          "courses": 136,
+          "size": 1034328,
+          "sha": "4ab0f16cd3cd37f17efb7d76c1567969bb99940f8fb4367538be0d90d0d7689f"
+        },
+        {
+          "college": "commerce",
+          "college_name": "كلية التجارة",
+          "file": "packs/college_courses_cairo_commerce.json",
+          "departments": 13,
+          "courses": 68,
+          "size": 287103,
+          "sha": "b9bf00d1787b5154cacbdbb30972aa3d189911da2510675893953bc189e1154b"
+        },
+        {
+          "college": "mass_communication",
+          "college_name": "كلية الإعلام",
+          "file": "packs/college_courses_cairo_mass_communication.json",
+          "departments": 1,
+          "courses": 45,
+          "size": 163061,
+          "sha": "2d74c1301e6af0a4daa995e157a11a9f7c7539b5fbf830be207f2fd91d2accd1"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_cairo_science.json",
+          "departments": 10,
+          "courses": 503,
+          "size": 555900,
+          "sha": "6d19bd762a7ae16ed90d422225952c13e020ccee7ff6a95839c2330d4587d149"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_cairo_engineering.json",
+          "departments": 4,
+          "courses": 418,
+          "size": 530798,
+          "sha": "9c4af1072df7e6760c1e7c40b857d8c691f13cc771c1004b7c91197ed7040379"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_cairo_law.json",
+          "departments": 1,
+          "courses": 97,
+          "size": 98388,
+          "sha": "5edf581662da7103f5e7495e58f2397b953c41b8920bfc5e18d146d5d602f126"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_cairo_pharmacy.json",
+          "departments": 1,
+          "courses": 96,
+          "size": 67432,
+          "sha": "21a9bfcc1c99a171114659d3fb41bc76ef84d5caa529a15e6fecf37c5726e226"
+        }
+      ]
+    },
+    {
+      "university": "tanta",
+      "university_name": "جامعة طنطا",
+      "colleges": [
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_tanta_science.json",
+          "departments": 21,
+          "courses": 796,
+          "size": 3302803,
+          "sha": "30b149beb2b1dc024f6fe32a9fda8fb537c1c0e15e343187691c657b7a2ad806"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "departments": 1,
+          "courses": 65,
+          "file": "packs/college_courses_tanta_pharmacy.json",
+          "size": 279349,
+          "sha": "f958376849d44e4f88abc238f1299fbc018fc61ee388b65ff77b9748ee5315e6"
+        },
+        {
+          "college": "medicine",
+          "college_name": "كلية الطب",
+          "departments": 1,
+          "courses": 48,
+          "file": "packs/college_courses_tanta_medicine.json",
+          "size": 158708,
+          "sha": "573b8abb11e466c2250c67dda0bfae06e9197e96b57565ec893f8c623b27d7dc"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "departments": 1,
+          "courses": 48,
+          "file": "packs/college_courses_tanta_arts.json",
+          "size": 129306,
+          "sha": "e6df7320601bcf314e1158b2f45e7c3459e67ecd4d2cfac870f348ab28c86daa"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الأسنان",
+          "departments": 1,
+          "courses": 39,
+          "file": "packs/college_courses_tanta_dentistry.json",
+          "size": 135067,
+          "sha": "6a83505fab400d1e1916cecb22f41010659dafead1ecf95e72a6c32722ab49ee"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "departments": 1,
+          "courses": 70,
+          "file": "packs/college_courses_tanta_agriculture.json",
+          "size": 285720,
+          "sha": "21d9777d450f53a3a0bad846c4279ae5973bd3a3d88424944036d79af62474e1"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_tanta_engineering.json",
+          "departments": 1,
+          "courses": 451,
+          "size": 693591,
+          "sha": "26067fc409c034659def36ba36e62aaaa2852d3035fc899482cae8775d7b1d08"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_tanta_computers_information.json",
+          "departments": 1,
+          "courses": 141,
+          "size": 212475,
+          "sha": "94d814e9ccc062b6847b0d8f0a262905982667adf0d41687ba5fbc9b2af98870"
+        }
+      ]
+    },
+    {
+      "university": "alexandria",
+      "university_name": "جامعة الإسكندرية",
+      "colleges": [
+        {
+          "college": "fcds",
+          "college_name": "كلية الحوسبة وعلوم البيانات",
+          "file": "packs/college_courses_alexandria_fcds.json",
+          "departments": 6,
+          "courses": 164,
+          "size": 657289,
+          "sha": "a3ed719bbba89f69fd5a796ac1f450e385e4d8610fe0c7bd72411747bc9d4da7"
+        },
+        {
+          "college": "commerce",
+          "college_name": "كلية التجارة",
+          "file": "packs/college_courses_alexandria_commerce.json",
+          "departments": 8,
+          "courses": 368,
+          "size": 550071,
+          "sha": "3b9271b50aae6449c338254b5b39290df9106dd2510386c4f75fb39ea40ca0c6"
+        }
+      ]
+    },
+    {
+      "university": "benha",
+      "university_name": "جامعة بنها",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة ببنها",
+          "departments": 5,
+          "courses": 487,
+          "file": "packs/college_courses_benha_engineering.json",
+          "size": 2070989,
+          "sha": "5fb338575724497abc6d0b497001f942499885eb63c8c417777e14367fcc01f8"
+        },
+        {
+          "college": "fci",
+          "college_name": "كلية الحاسبات والذكاء الاصطناعي",
+          "file": "packs/college_courses_benha_fci.json",
+          "departments": 1,
+          "courses": 99,
+          "size": 400746,
+          "sha": "afe6072c1c779a934d19cd23cd524eef102c5ea4df8846103d9b2bae21ad65f1"
+        },
+        {
+          "college": "commerce",
+          "college_name": "كلية التجارة",
+          "file": "packs/college_courses_benha_commerce.json",
+          "departments": 1,
+          "courses": 36,
+          "size": 111362,
+          "sha": "1cbbc0f19e1c0fdd51b4bd12c3e1ed648d4dfc96f77de3a7635595cd9e70f13c"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_benha_arts.json",
+          "departments": 7,
+          "courses": 344,
+          "size": 1103124,
+          "sha": "33787c8a8ac0b22edbc69a7709a6266e670d886ffabc87ef4f8bb71af0f5de47"
+        },
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_benha_education.json",
+          "departments": 10,
+          "courses": 450,
+          "size": 1537814,
+          "sha": "63c3ebadd3f748a50b8f6586bccf2e4c486408c0a4348fcf4c9e8c5cd0c93e5f"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_benha_science.json",
+          "departments": 6,
+          "courses": 753,
+          "size": 2281522,
+          "sha": "ea39ea51e4c4cdbcac4a140b822312fdf11383c9fb468aa1165ab04ea5b45c83"
+        },
+        {
+          "college": "veterinary",
+          "college_name": "كلية الطب البيطري",
+          "file": "packs/college_courses_benha_veterinary.json",
+          "departments": 1,
+          "courses": 72,
+          "size": 236361,
+          "sha": "cd2d8ac52d33013080f19fc28e72bcd67930b7b3dab6e215bf7e6dc1b5b8b3ce"
+        },
+        {
+          "college": "physical_education",
+          "college_name": "كلية التربية الرياضية",
+          "file": "packs/college_courses_benha_physical_education.json",
+          "departments": 1,
+          "courses": 125,
+          "size": 365237,
+          "sha": "b32827e420abda6744580ba1f294a5878f6b37e8ea547dfeb0807d2386ac610e"
+        },
+        {
+          "college": "specific_education",
+          "college_name": "كلية التربية النوعية",
+          "file": "packs/college_courses_benha_specific_education.json",
+          "departments": 1,
+          "courses": 112,
+          "size": 366070,
+          "sha": "77260a3cc852b02c624da0688832d8bc3727d1c8f2111bb199cb64600bd44401"
+        },
+        {
+          "college": "specific_education_art",
+          "college_name": "كلية التربية النوعية — التربية الفنية",
+          "file": "packs/college_courses_benha_specific_education_art.json",
+          "departments": 1,
+          "courses": 59,
+          "size": 190027,
+          "sha": "e41f8cfb633d1b76fb5141902a445560c55bf85e49df644f83a2f8b4d7e053e9"
+        },
+        {
+          "college": "specific_education_theatre",
+          "college_name": "كلية التربية النوعية — المسرح التربوي",
+          "file": "packs/college_courses_benha_specific_education_theatre.json",
+          "departments": 1,
+          "courses": 59,
+          "size": 192642,
+          "sha": "7e40d0c17a071eafa5e5048851b2761db3052029c109191864d9d1ed330734a7"
+        },
+        {
+          "college": "specific_education_home_economics",
+          "college_name": "كلية التربية النوعية — الاقتصاد المنزلي",
+          "file": "packs/college_courses_benha_specific_education_home_economics.json",
+          "departments": 1,
+          "courses": 60,
+          "size": 196076,
+          "sha": "74742f9f440fba399da33bd057d894497e64bd1c2c867d42db8dfa241966e14b"
+        },
+        {
+          "college": "specific_education_music_special_needs",
+          "college_name": "كلية التربية النوعية — موسيقى لذوي الاحتياجات الخاصة",
+          "file": "packs/college_courses_benha_specific_education_music_special_needs.json",
+          "departments": 6,
+          "courses": 187,
+          "size": 692209,
+          "sha": "a50c515a661b34cb3a200e4a99ddf41ff2999948a9c729ece57e78f5fecc5f2c"
+        },
+        {
+          "college": "specific_education_computer_teacher",
+          "college_name": "كلية التربية النوعية — معلم الحاسب الآلي",
+          "file": "packs/college_courses_benha_specific_education_computer_teacher.json",
+          "departments": 3,
+          "courses": 136,
+          "size": 474245,
+          "sha": "bb5df296c7859a58a0c988c9d322a2e52ebe8534f81e08088f342624c6aad89e"
+        },
+        {
+          "college": "nursing",
+          "college_name": "كلية التمريض",
+          "file": "packs/college_courses_benha_nursing.json",
+          "departments": 1,
+          "courses": 64,
+          "size": 115532,
+          "sha": "348d2f8c26cdb6c4b0679fc603161a4c083273efcf6309c2ae8e624f9f6b9b8c"
+        }
+      ]
+    },
+    {
+      "university": "assyut",
+      "university_name": "جامعة أسيوط",
+      "colleges": [
+        {
+          "college": "fci",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "departments": 2,
+          "courses": 159,
+          "file": "packs/college_courses_assyut_fci.json",
+          "size": 528906,
+          "sha": "51db14931fc445ad80e06faa40dde0d0b7bd422d228b0b62a51ee319e4e74351"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_assyut_pharmacy.json",
+          "departments": 1,
+          "courses": 71,
+          "size": 105257,
+          "sha": "51dc3f62615aa2e438da9b864f60e230c5b39bbccb129aff90314447085c89f1"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_assyut_agriculture.json",
+          "departments": 16,
+          "courses": 404,
+          "size": 637307,
+          "sha": "b6fca0793850a19982f57877297bbccb0863eb1f09232d34f98fd15fcafe8d72"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_assyut_science.json",
+          "departments": 1,
+          "courses": 425,
+          "size": 484540,
+          "sha": "f0004eded19567763a473238a64be34a51f61720bfe2b8d22133e06eb9370c5a"
+        }
+      ]
+    },
+    {
+      "university": "fayoum",
+      "university_name": "جامعة الفيوم",
+      "colleges": [
+        {
+          "college": "social_work",
+          "college_name": "كلية الخدمة الاجتماعية",
+          "file": "packs/college_courses_fayoum_social_work.json",
+          "departments": 1,
+          "courses": 67,
+          "size": 199339,
+          "sha": "821fe02b69c02a1ceea11c76dbc048e7c9c309112deb3afd222d98aec3de1724"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_fayoum_engineering.json",
+          "departments": 1,
+          "courses": 248,
+          "size": 674966,
+          "sha": "0f5604e079b9fe0a85825f9d9ede088542c9cb46f6f82a74aa33202e56c2469a"
+        },
+        {
+          "college": "specific_education",
+          "college_name": "كلية التربية النوعية",
+          "file": "packs/college_courses_fayoum_specific_education.json",
+          "departments": 1,
+          "courses": 63,
+          "size": 169900,
+          "sha": "6d5a8c84bf498362cf8d96692be7f385da361160d26da776de9cfcb701015309"
+        },
+        {
+          "college": "nursing",
+          "college_name": "كلية التمريض",
+          "file": "packs/college_courses_fayoum_nursing.json",
+          "departments": 1,
+          "courses": 55,
+          "size": 83174,
+          "sha": "0f5d2f23492a3302303a07a1a960ce961acba6cde4ecba452ddd62629869b680"
+        }
+      ]
+    },
+    {
+      "university": "aswan",
+      "university_name": "جامعة أسوان",
+      "colleges": [
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_aswan_science.json",
+          "departments": 14,
+          "courses": 775,
+          "size": 2191271,
+          "sha": "b099248a6efdf27b76f6e757a3975d51d9f12f7a58355e7d5734770fa6d701d8"
+        },
+        {
+          "college": "medicine",
+          "college_name": "كلية الطب",
+          "file": "packs/college_courses_aswan_medicine.json",
+          "departments": 1,
+          "courses": 39,
+          "size": 116358,
+          "sha": "fc414ddfdd468b0224392d240c0d8bb06b186f7c49cdabb2450b16461ae5d644"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_aswan_engineering.json",
+          "departments": 7,
+          "courses": 255,
+          "size": 774996,
+          "sha": "0b5792b23434100c45d805acf8ec4bd59ce3fcafabb4f3205d22760292c90389"
+        },
+        {
+          "college": "science_specialized_programs",
+          "college_name": "كلية العلوم — البرامج المميزة",
+          "file": "packs/college_courses_aswan_science_specialized_programs.json",
+          "departments": 1,
+          "courses": 133,
+          "size": 178323,
+          "sha": "5268ee8dd3fceaaff0ffde6aec4b7d0b1e620b68ddd93891403574750dcbaac1"
+        }
+      ]
+    },
+    {
+      "university": "beni_suef",
+      "university_name": "جامعة بني سويف",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_beni_suef_engineering.json",
+          "departments": 5,
+          "courses": 197,
+          "size": 233563,
+          "sha": "54fd1940559ac001b9fe3d5e951275c39b780f0c22e3199ae2fd2c8f1f77826e"
+        },
+        {
+          "college": "political_economy",
+          "college_name": "كلية السياسة والاقتصاد",
+          "file": "packs/college_courses_beni_suef_political_economy.json",
+          "departments": 3,
+          "courses": 120,
+          "size": 150589,
+          "sha": "b379a9f9c5864015c6979ee00fb982621fdecbefbd351ebb054930533e659425"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_beni_suef_arts.json",
+          "departments": 11,
+          "courses": 413,
+          "size": 341431,
+          "sha": "bb315cdbde7d54df5f833f3f1c50c8855cceb1e5510df7fd0012edde68950ed7"
+        },
+        {
+          "college": "veterinary",
+          "college_name": "كلية الطب البيطري",
+          "file": "packs/college_courses_beni_suef_veterinary.json",
+          "departments": 1,
+          "courses": 78,
+          "size": 37107,
+          "sha": "27676ed4d6a3f1e7fb23f6d1c841fb03b3aef5d02ec345b2d4cec3c5e044262d"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_beni_suef_pharmacy.json",
+          "departments": 1,
+          "courses": 66,
+          "size": 107311,
+          "sha": "b8ced1b25a5a475ec4c61f614de99b2887468615c3012b6745a9b35a18a523a6"
+        },
+        {
+          "college": "media",
+          "college_name": "كلية الإعلام",
+          "file": "packs/college_courses_beni_suef_media.json",
+          "departments": 5,
+          "courses": 44,
+          "size": 28974,
+          "sha": "f4cc28dbdff5e68a761183a582feb50357e78a47a414935fdc8f6f2bd08cd287"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_beni_suef_science.json",
+          "departments": 16,
+          "courses": 1252,
+          "size": 1255153,
+          "sha": "d4234b5697bc0ff32eef92a6289eee3d4de265e6702b1f9f083a3170bd84774b"
+        }
+      ]
+    },
+    {
+      "university": "helwan",
+      "university_name": "جامعة حلوان",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة بحلوان",
+          "file": "packs/college_courses_helwan_engineering.json",
+          "departments": 10,
+          "courses": 429,
+          "size": 209537,
+          "sha": "e5cf35a492a13bf2c655c66fb41f2e5157f4965498a3c3c8536742acc0e3751f"
+        }
+      ]
+    },
+    {
+      "university": "suez_canal",
+      "university_name": "جامعة قناة السويس",
+      "colleges": [
+        {
+          "college": "computers",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_suez_canal_computers.json",
+          "departments": 1,
+          "courses": 51,
+          "size": 211351,
+          "sha": "456393bf5469dd6332790b439b1d64791af5e50d5701911abcbac3fd7b91d5b9"
+        },
+        {
+          "college": "medicine",
+          "college_name": "كلية الطب",
+          "file": "packs/college_courses_suez_medicine.json",
+          "departments": 1,
+          "courses": 24,
+          "size": 113938,
+          "sha": "20a634bcd7916e843a0754bd4ad9d75196555b697bdbe671921276ef3ee26e68"
+        },
+        {
+          "college": "veterinary",
+          "college_name": "كلية الطب البيطري",
+          "file": "packs/college_courses_suez_veterinary.json",
+          "departments": 1,
+          "courses": 56,
+          "size": 255583,
+          "sha": "e12898d1896bd003307baf0747d4c57934344c0fdfe16a6f751de85dd4aa18dd"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_suez_pharmacy.json",
+          "departments": 2,
+          "courses": 85,
+          "size": 313816,
+          "sha": "1afe38fff68fed5332ac19b5d876b3b34dba40827fee014c608e96d60dac88bd"
+        },
+        {
+          "college": "physical_therapy",
+          "college_name": "كلية العلاج الطبيعي",
+          "file": "packs/college_courses_suez_physical_therapy.json",
+          "departments": 1,
+          "courses": 40,
+          "size": 151300,
+          "sha": "1cacb2c71964509405802f043bb42663f573868f22792a3f3466bc54b66de26e"
+        }
+      ]
+    },
+    {
+      "university": "sohag",
+      "university_name": "جامعة سوهاج",
+      "colleges": [
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_sohag_science.json",
+          "departments": 1,
+          "courses": 324,
+          "size": 932167,
+          "sha": "2afb39f797fdd00bfce4b287aee261ee61ac8b289be06c23dd74377cd4d06eb3"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_sohag_engineering.json",
+          "departments": 6,
+          "courses": 259,
+          "size": 1405117,
+          "sha": "8aa1eafc06b28ab0730d818dc2b1f174f5f43f935c03599c55adcf045d0b1a98"
+        },
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_sohag_education.json",
+          "departments": 22,
+          "courses": 1540,
+          "size": 4869630,
+          "sha": "0b40b758e593d539da5c25f3b0b98813edfcf4c54c0739cf543f17786c4d71f2"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_sohag_arts.json",
+          "departments": 10,
+          "courses": 604,
+          "size": 1594414,
+          "sha": "263ceaf33db215ecf1425c316f546c33ff97fed01db29176b143480a0ceeb4d9"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_sohag_pharmacy.json",
+          "departments": 11,
+          "courses": 75,
+          "size": 192366,
+          "sha": "ca7368a7684d555441b2466ed1f1073069acbc424da02dfb7a4470309bd71160"
+        },
+        {
+          "college": "physical_education",
+          "college_name": "كلية التربية الرياضية",
+          "file": "packs/college_courses_sohag_physical_education.json",
+          "departments": 4,
+          "courses": 112,
+          "size": 245718,
+          "sha": "dfab92d8a57b9cad2b988219909b2b6e713508808b7c71c4d535d4132dd9d702"
+        },
+        {
+          "college": "technology_education",
+          "college_name": "كلية التكنولوجيا والتعليم الصناعي",
+          "file": "packs/college_courses_sohag_technology_education.json",
+          "departments": 1,
+          "courses": 232,
+          "size": 551747,
+          "sha": "3c417266fc71ac9e10922e3fad44cf11d5d9b801f680e17551c1d16d99a4cdc9"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الأسنان",
+          "file": "packs/college_courses_sohag_dentistry.json",
+          "departments": 1,
+          "courses": 82,
+          "size": 152307,
+          "sha": "e57c670cc87997e94ff27e67cb7dfc62787a39c2816864b17144048fbb7f5d77"
+        },
+        {
+          "college": "specific_education",
+          "college_name": "كلية التربية النوعية",
+          "file": "packs/college_courses_sohag_specific_education.json",
+          "departments": 1,
+          "courses": 163,
+          "size": 313331,
+          "sha": "875bbd663ef4f73af87748010ec05e2d485e4b9f4f6179d22cf812cd5e689b9e"
+        }
+      ]
+    },
+    {
+      "university": "south_valley",
+      "university_name": "جامعة جنوب الوادي",
+      "colleges": [
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_south_valley_computers_information.json",
+          "departments": 1,
+          "courses": 109,
+          "size": 196548,
+          "sha": "c475c0eed8ea9b9a49382e665df9248c947000ca773d604852f3e04205017c06"
+        },
+        {
+          "college": "clinical_pharmacy",
+          "college_name": "الصيدلة الإكلينيكية (PharmD)",
+          "file": "packs/college_courses_south_valley_clinical_pharmacy.json",
+          "departments": 1,
+          "courses": 69,
+          "size": 104975,
+          "sha": "671cca1936d8add81178a354ddcf4838e1485a885e7a3b1a81631579c1e9f6a0"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_south_valley_law.json",
+          "departments": 1,
+          "courses": 41,
+          "size": 68543,
+          "sha": "1313c4be5331d10422e733a4d37834065851d17ce7f3f472aa2ed5037a590f8b"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_south_valley_agriculture.json",
+          "departments": 1,
+          "courses": 44,
+          "size": 70803,
+          "sha": "3a5f3f0b05f6655c06d16356ebdd1accfdf7ed3752bf046ffa0e304b72fb0350"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_south_valley_pharmacy.json",
+          "departments": 1,
+          "courses": 75,
+          "size": 123626,
+          "sha": "d10ad9d39a3ad40fa5eba1ff790a50affd4fd10437b1fb28b6690392cb947986"
+        }
+      ]
+    },
+    {
+      "university": "ain_shams",
+      "university_name": "جامعة عين شمس",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_ain_shams_pharmacy.json",
+          "departments": 1,
+          "courses": 67,
+          "size": 92670,
+          "sha": "ae5ca30c38fbff826bde7e0f11e56eb1cb2768a9a1a801b816b187b2a37b2736"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_ain_shams_computers_information.json",
+          "departments": 3,
+          "courses": 197,
+          "size": 283330,
+          "sha": "d08fba91c05aa8d00dad6d39599deaafbcacf7cdc1a73fed2b73246190f23b26"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_ain_shams_engineering.json",
+          "departments": 1,
+          "courses": 116,
+          "size": 343595,
+          "sha": "7e8ae56d9116f596b2d059b3e6a9ece2c4b3377b2dece74b5b1a2c7c8b088e11"
+        }
+      ]
+    },
+    {
+      "university": "mansoura",
+      "university_name": "جامعة المنصورة",
+      "colleges": [
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_mansoura_science.json",
+          "departments": 1,
+          "courses": 227,
+          "size": 813975,
+          "sha": "7bb8e22dd8836adcc66ece141509b9199513c5414c67d7851ba579b42d2ab3b3"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_mansoura_engineering.json",
+          "departments": 1,
+          "courses": 208,
+          "size": 732494,
+          "sha": "923c954d8456f8d2bc86166affdc50990e2f9bf58999e059d0804286386a4a77"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_mansoura_computers_information.json",
+          "departments": 1,
+          "courses": 41,
+          "size": 122276,
+          "sha": "492999c5a75db711982ea4948721e1fcb2e99dca03de8e62149d29048596d1af"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_mansoura_pharmacy.json",
+          "departments": 1,
+          "courses": 44,
+          "size": 122044,
+          "sha": "d5127f63962adf819189b4b7aeba85898930b67e2341299eb89356255b140b75"
+        }
+      ]
+    },
+    {
+      "university": "minia",
+      "university_name": "جامعة المنيا",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_minia_pharmacy.json",
+          "departments": 1,
+          "courses": 68,
+          "size": 83917,
+          "sha": "f4951acef4180300f1976ddbf882806d4c4bbd4c216946095bce516937465378"
+        }
+      ]
+    },
+    {
+      "university": "nub",
+      "university_name": "جامعة النهضة",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_nub_engineering.json",
+          "departments": 5,
+          "courses": 239,
+          "size": 294028,
+          "sha": "6a5dc6178dabb4989363d8eea7764ede37511a150eca53eddc76e4d6ead9f99f"
+        },
+        {
+          "college": "computers",
+          "college_name": "كلية علوم الحاسب",
+          "file": "packs/college_courses_nub_computers.json",
+          "departments": 4,
+          "courses": 155,
+          "size": 202363,
+          "sha": "8ad475fd9fd788ea1d2a11f53f6b59fa7fd6bc5061d7410119b73138eb60055a"
+        },
+        {
+          "college": "media",
+          "college_name": "كلية الإعلام والعلاقات العامة",
+          "file": "packs/college_courses_nub_media.json",
+          "departments": 1,
+          "courses": 52,
+          "size": 71388,
+          "sha": "b3f8328abfcda878be230cf02c867b0d770fb67240ae111b2f216900c18de88b"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الأسنان",
+          "file": "packs/college_courses_nub_dentistry.json",
+          "departments": 1,
+          "courses": 66,
+          "size": 97661,
+          "sha": "ad1b2b8980af0adad2ad5e47cddf2013f9a2de6716692a325bdf18899dfb198c"
+        }
+      ]
+    },
+    {
+      "university": "o6u",
+      "university_name": "جامعة أكتوبر ٦",
+      "colleges": [
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_o6u_education.json",
+          "departments": 20,
+          "courses": 369,
+          "size": 431244,
+          "sha": "85dadf509395958c5ab256ef769e5f342f3db93b5587da90c7d7f85771727d50"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_o6u_pharmacy.json",
+          "departments": 2,
+          "courses": 138,
+          "size": 149919,
+          "sha": "1b42d7954eac4ecaa0c35ec8f383b838bcdbc21dd4e92628ad64c181d180f1ca"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_o6u_engineering.json",
+          "departments": 1,
+          "courses": 190,
+          "size": 229281,
+          "sha": "2aec587122885a0903293ce17deed1de672eab829b4d304d7d1025d0c0e41d15"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الفم والأسنان",
+          "file": "packs/college_courses_o6u_dentistry.json",
+          "departments": 1,
+          "courses": 74,
+          "size": 76693,
+          "sha": "6862203b16d34e5989d791fcb424f8f68efa38ba2ff36b9ebfa13eb62b298cb1"
+        },
+        {
+          "college": "nursing",
+          "college_name": "كلية التمريض",
+          "file": "packs/college_courses_o6u_nursing.json",
+          "departments": 1,
+          "courses": 64,
+          "size": 86177,
+          "sha": "7c6a9c243476d588e8b8e559367c1f4119dcd5ae86810b4b4050e78c044537f0"
+        }
+      ]
+    },
+    {
+      "university": "bue",
+      "university_name": "الجامعة البريطانية في مصر",
+      "colleges": [
+        {
+          "college": "energy_environmental_engineering",
+          "college_name": "كلية هندسة الطاقة والبيئة",
+          "file": "packs/college_courses_bue_energy_environmental_engineering.json",
+          "departments": 1,
+          "courses": 232,
+          "size": 292626,
+          "sha": "9d6b138b21a5dbf91f08d6a7bcca19dff40161d1136fc520e8d0d5dec560e88e"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_bue_pharmacy.json",
+          "departments": 1,
+          "courses": 61,
+          "size": 76324,
+          "sha": "45fd9bf4f69d07eb0974c7da214b99563dbb51038faca31c182279667aa9f2f3"
+        }
+      ]
+    },
+    {
+      "university": "kfs",
+      "university_name": "جامعة كفر الشيخ",
+      "colleges": [
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_kfs_education.json",
+          "departments": 24,
+          "courses": 552,
+          "size": 2017011,
+          "sha": "39a24d560b1b98fec4e85d54e03615767532cfd864b74665dbde5260b2887653"
+        },
+        {
+          "college": "fisheries",
+          "college_name": "كلية علوم الثروة السمكية والمصائد",
+          "file": "packs/college_courses_kfs_fisheries.json",
+          "departments": 1,
+          "courses": 63,
+          "size": 211904,
+          "sha": "325606dbd5a06ff1bdb05b9e3153bda8e595d0cff1a195f7f24b7d476bce06be"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_kfs_computers_information.json",
+          "departments": 1,
+          "courses": 66,
+          "size": 217158,
+          "sha": "b0f757160b4eea9b02df1bd798a48d3c4a8eee9dacf6faf4ec2eb824a544465e"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_kfs_pharmacy.json",
+          "departments": 1,
+          "courses": 105,
+          "size": 128257,
+          "sha": "4f00e9832fb042e985cc8c813ed464fe7661de32996de228accabc64bb9faa9e"
+        }
+      ]
+    },
+    {
+      "university": "zu",
+      "university_name": "جامعة الزقازيق",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_zu_engineering.json",
+          "departments": 4,
+          "courses": 174,
+          "size": 609354,
+          "sha": "dbc3dae63166b5d92a0c37af539ef3e3343253728a96e051591a179361672fe0"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_zu_agriculture.json",
+          "departments": 1,
+          "courses": 199,
+          "size": 667570,
+          "sha": "e1523b12fe5ac793e90be25a83969259c6b33c507a8ef8d75178e78020a9b325"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_zu_computers_information.json",
+          "departments": 8,
+          "courses": 229,
+          "size": 726178,
+          "sha": "c6aa14914ac2e129603ff9a4d68d37a03eb02a82c5dde46e7875ff1fc396122f"
+        }
+      ]
+    },
+    {
+      "university": "menoufia",
+      "university_name": "جامعة المنوفية",
+      "colleges": [
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_menoufia_science.json",
+          "departments": 22,
+          "courses": 1481,
+          "size": 1080222,
+          "sha": "18d09c877fe54f472b8ad02a6a67e3b11b207291fa346fb0de18950e625bbfd5"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_menoufia_law.json",
+          "departments": 4,
+          "courses": 43,
+          "size": 36129,
+          "sha": "a2016af26d6b4da91dec1c13e7864c0a379b2032c1a6346eb6a347e7b3c30d3d"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_menoufia_engineering.json",
+          "departments": 1,
+          "courses": 74,
+          "size": 92914,
+          "sha": "35c79db84cfc837df5a90befee1f9a1a7915236ce667a15cd9c2c4ce37ebe2b6"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_menoufia_arts.json",
+          "departments": 8,
+          "courses": 594,
+          "size": 477530,
+          "sha": "b22cce560a1370074ab5a4519d6d0b75d7c65ae4b5d7b41c26748d003ddacb15"
+        }
+      ]
+    },
+    {
+      "university": "sinai",
+      "university_name": "جامعة سيناء",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_sinai_pharmacy.json",
+          "departments": 1,
+          "courses": 61,
+          "size": 74458,
+          "sha": "0d39b9c11a4b70ebe50424ee1436059691834f58f5611b9b50154355f2d1e60b"
+        }
+      ]
+    },
+    {
+      "university": "suez",
+      "university_name": "جامعة السويس",
+      "colleges": [
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_suez_computers_information.json",
+          "departments": 2,
+          "courses": 152,
+          "size": 256049,
+          "sha": "18b1457dc0c787518f20b0104affdb5f16c54781afc50bf75826813a87873c96"
+        }
+      ]
+    },
+    {
+      "university": "buc",
+      "university_name": "جامعة بدر بالقاهرة",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_buc_pharmacy.json",
+          "departments": 1,
+          "courses": 101,
+          "size": 114838,
+          "sha": "aba5daa2a901874f6a5bfc3a5676d7dac32c062f69068ad646e11b78dc5b69a5"
+        },
+        {
+          "college": "languages_translation",
+          "college_name": "كلية اللغات والترجمة",
+          "file": "packs/college_courses_buc_languages_translation.json",
+          "departments": 1,
+          "courses": 44,
+          "size": 52964,
+          "sha": "117586ce658d3c575602777d6fcb9a812d946c8b6ab55e46365e247834099f66"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_buc_engineering.json",
+          "departments": 8,
+          "courses": 275,
+          "size": 318311,
+          "sha": "4fe437e988bf06c44a17e909945de76e4c4e97f2b476d72bc8bfae8e75d11438"
+        }
+      ]
+    },
+    {
+      "university": "eru",
+      "university_name": "الجامعة المصرية الروسية",
+      "colleges": [
+        {
+          "college": "management_technology",
+          "college_name": "كلية الإدارة والتكنولوجيا المهنية",
+          "file": "packs/college_courses_eru_management_technology.json",
+          "departments": 1,
+          "courses": 55,
+          "size": 69397,
+          "sha": "b3e63911c73dd91f412438d98027bb9a2c59133fb3f21a0fadddcd09ed615f58"
+        }
+      ]
+    },
+    {
+      "university": "et5",
+      "university_name": "المعهد العالي للهندسة والتكنولوجيا — التجمع الخامس",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "الهندسة",
+          "file": "packs/college_courses_et5_engineering.json",
+          "departments": 2,
+          "courses": 102,
+          "size": 127228,
+          "sha": "e8b5595b348fad721bd5aad980224e79f820efe3d1dc8a3e2a491e7cf4bf0294"
+        }
+      ]
+    },
+    {
+      "university": "sva",
+      "university_name": "معهد الوادي العالي للهندسة والتكنولوجيا",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "الهندسة",
+          "file": "packs/college_courses_sva_engineering.json",
+          "departments": 1,
+          "courses": 97,
+          "size": 116855,
+          "sha": "b4e2a9fff9d6467c63aae479ad9cde830c143fa17022e0800140d8e80b7d9e17"
+        }
+      ]
+    },
+    {
+      "university": "horus",
+      "university_name": "جامعة حورس",
+      "colleges": [
+        {
+          "college": "computers_ai",
+          "college_name": "كلية الحاسبات والذكاء الاصطناعي",
+          "file": "packs/college_courses_horus_computers_ai.json",
+          "departments": 1,
+          "courses": 145,
+          "size": 165160,
+          "sha": "e9faa38faf60a9ef4abd22afbc84142ba8115b0d954a9b9fd605647ca787e6b1"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الفم والأسنان",
+          "file": "packs/college_courses_horus_dentistry.json",
+          "departments": 1,
+          "courses": 77,
+          "size": 88603,
+          "sha": "f53d4962e09ca9d91bcb44683c9011ecbcff47029fabc3411ab71b3adaf1c94a"
+        }
+      ]
+    },
+    {
+      "university": "pua",
+      "university_name": "جامعة فاروس بالإسكندرية",
+      "colleges": [
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الفم والأسنان",
+          "file": "packs/college_courses_pua_dentistry.json",
+          "departments": 1,
+          "courses": 64,
+          "size": 86219,
+          "sha": "d2626fd92baa8b71ba0f50c1d30fbd5bfeef9dded2668c9f792366cb71aecc13"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_pua_pharmacy.json",
+          "departments": 1,
+          "courses": 71,
+          "size": 84985,
+          "sha": "2e133341c4249dd7edf0daa1f102eecc281215b2264a0256fd2e76679365c79e"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_pua_engineering.json",
+          "departments": 1,
+          "courses": 73,
+          "size": 89351,
+          "sha": "0ff2445509dd1a54ab9259e8cb06cdf22d951f44a8401d689a63dafb14264ace"
+        },
+        {
+          "college": "languages_translation",
+          "college_name": "كلية اللغات والترجمة",
+          "file": "packs/college_courses_pua_languages_translation.json",
+          "departments": 1,
+          "courses": 100,
+          "size": 102584,
+          "sha": "2d1827cbd8e15ba2c90cbdc189f33e04576f413a54614c784643ad3801983d92"
+        }
+      ]
+    },
+    {
+      "university": "delta",
+      "university_name": "جامعة الدلتا للعلوم والتكنولوجيا",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_delta_pharmacy.json",
+          "departments": 1,
+          "courses": 80,
+          "size": 89410,
+          "sha": "6fb294c09b56f5807a4d6922347ccb8577665aeacba73c4b11eae9bed909576d"
+        }
+      ]
+    },
+    {
+      "university": "sphinx",
+      "university_name": "جامعة سفنكس",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_sphinx_engineering.json",
+          "departments": 1,
+          "courses": 77,
+          "size": 95891,
+          "sha": "ef19dd11768f308b5a29e3852f68bd3c5c5bc579a78a7c81e01a14ea7a1e8e2d"
+        }
+      ]
+    },
+    {
+      "university": "aou",
+      "university_name": "الجامعة العربية المفتوحة",
+      "colleges": [
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_aou_education.json",
+          "departments": 1,
+          "courses": 81,
+          "size": 100814,
+          "sha": "dc8b9e9f6b86c67b1a22d3fffd7535ce92e07874cba3ad3b590cf3d14fe29687"
+        }
+      ]
+    },
+    {
+      "university": "miu",
+      "university_name": "جامعة مصر الدولية",
+      "colleges": [
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الفم والأسنان",
+          "file": "packs/college_courses_miu_dentistry.json",
+          "departments": 1,
+          "courses": 80,
+          "size": 93250,
+          "sha": "f53ddcc842489f639765cca622632e79ebff34a15882fe6ce80d398968208785"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_miu_pharmacy.json",
+          "departments": 1,
+          "courses": 91,
+          "size": 90833,
+          "sha": "b917da6d337a120964421f17764b79d63331e36a4873d84a28a2c5ab0ccd3b39"
+        },
+        {
+          "college": "business",
+          "college_name": "كلية إدارة الأعمال",
+          "file": "packs/college_courses_miu_business.json",
+          "departments": 1,
+          "courses": 181,
+          "size": 184501,
+          "sha": "19f5f0e7b704adbb1d5e45be0ff1255adbc20ffa031937d4c9a430d1bdecd090"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_miu_engineering.json",
+          "departments": 1,
+          "courses": 99,
+          "size": 103116,
+          "sha": "7cd783116a9c3c7c94e632c4e3d15f16548245e43ea705b2d4357d9d209affba"
+        },
+        {
+          "college": "electronics_communication",
+          "college_name": "كلية الإلكترونيات والاتصالات",
+          "file": "packs/college_courses_miu_electronics_communication.json",
+          "departments": 1,
+          "courses": 93,
+          "size": 94690,
+          "sha": "c7547729c6b89b54ea8e3b2e2b1e5730495f711d04692acd042bf2dc331d50ce"
+        }
+      ]
+    },
+    {
+      "university": "fue",
+      "university_name": "جامعة المستقبل",
+      "colleges": [
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الفم والأسنان",
+          "file": "packs/college_courses_fue_dentistry.json",
+          "departments": 1,
+          "courses": 67,
+          "size": 71833,
+          "sha": "45f11f1175c378a8d83f1baa75ad51bb0e25b685eece1d80cf410fa0ea6d5670"
+        },
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_fue_pharmacy.json",
+          "departments": 1,
+          "courses": 93,
+          "size": 97047,
+          "sha": "1b2608923f741c4a120da779786bc1bdc33cdcea417a051f19b014c8c255b952"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة والتكنولوجيا",
+          "file": "packs/college_courses_fue_engineering.json",
+          "departments": 1,
+          "courses": 201,
+          "size": 207890,
+          "sha": "5cb2504988afac590b71d4d4d1e08af7f79b03135b43fb109777e32ca52eb690"
+        },
+        {
+          "college": "computers_it",
+          "college_name": "كلية الحاسبات وتكنولوجيا المعلومات",
+          "file": "packs/college_courses_fue_computers_it.json",
+          "departments": 1,
+          "courses": 88,
+          "size": 91648,
+          "sha": "4dd2197d9c2b1053003379416be9d7b65a2929b6e1513aeddef7986d04bdcce9"
+        },
+        {
+          "college": "economics_political_science",
+          "college_name": "كلية الاقتصاد والعلوم السياسية",
+          "file": "packs/college_courses_fue_economics_political_science.json",
+          "departments": 1,
+          "courses": 75,
+          "size": 78568,
+          "sha": "bec231dc7c97f70f492aa4daed587ff0e87fb51d726dbe21c7fb3dfb9b2cb7b0"
+        },
+        {
+          "college": "commerce_business",
+          "college_name": "كلية التجارة وإدارة الأعمال",
+          "file": "packs/college_courses_fue_commerce_business.json",
+          "departments": 1,
+          "courses": 67,
+          "size": 69770,
+          "sha": "79d0d70a0c8f4c9e1cf8196e8ffaa7d93903212da45a14572c72bd5530aaaddd"
+        }
+      ]
+    },
+    {
+      "university": "ecu",
+      "university_name": "الجامعة المصرية الصينية",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة وتكنولوجيا الدواء",
+          "file": "packs/college_courses_ecu_pharmacy.json",
+          "departments": 1,
+          "courses": 69,
+          "size": 84306,
+          "sha": "6cf8bb7c27b735ee41a35f83be6d4244fae69680983767b720fb9735ed8a8118"
+        }
+      ]
+    },
+    {
+      "university": "tnu",
+      "university_name": "جامعة طنطا الأهلية",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_tnu_engineering.json",
+          "departments": 1,
+          "courses": 84,
+          "size": 87314,
+          "sha": "0106eeb0c656e5c567c2a0beb904c7d2b06fb9e0bb2267c9a60e7eab2a45d0c1"
+        },
+        {
+          "college": "computer_science",
+          "college_name": "كلية الحاسبات وعلوم البيانات",
+          "file": "packs/college_courses_tnu_computer_science.json",
+          "departments": 1,
+          "courses": 75,
+          "size": 83136,
+          "sha": "6767edd3f76fb3a83bfd0309d1e544639a48b1edce84b971033c586a9accf933"
+        },
+        {
+          "college": "artificial_intelligence",
+          "college_name": "كلية الذكاء الاصطناعي",
+          "file": "packs/college_courses_tnu_artificial_intelligence.json",
+          "departments": 1,
+          "courses": 83,
+          "size": 86342,
+          "sha": "379f4badeae6180888825db15f482d73618cf0b993e5ebcd5dbd3883b6e4fb0d"
+        }
+      ]
+    },
+    {
+      "university": "auc",
+      "university_name": "الجامعة الأمريكية بالقاهرة",
+      "colleges": [
+        {
+          "college": "all_schools",
+          "college_name": "كل الكليات (كتالوج المقررات)",
+          "file": "packs/college_courses_auc_all_schools.json",
+          "departments": 1,
+          "courses": 2122,
+          "size": 2290389,
+          "sha": "e77a9a58e195ea76281f245fd1ca5b291d5d8d27b1f3753696e1d04dd0c823c4"
+        }
+      ]
+    },
+    {
+      "university": "bnu",
+      "university_name": "جامعة بنها الأهلية",
+      "colleges": [
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_bnu_engineering.json",
+          "departments": 1,
+          "courses": 322,
+          "size": 373979,
+          "sha": "0737790e5487c943585caab513a7b026ca005515478fffbd40fbbc06f314c151"
+        },
+        {
+          "college": "computers_ai",
+          "college_name": "كلية الحاسبات والذكاء الاصطناعي",
+          "file": "packs/college_courses_bnu_computers_ai.json",
+          "departments": 1,
+          "courses": 208,
+          "size": 239717,
+          "sha": "6068b38932bc45dddefa5e36e34f11dc74d273f96a341e205162dc20a5641073"
+        }
+      ]
+    },
+    {
+      "university": "ngu",
+      "university_name": "جامعة نيو جيزة",
+      "colleges": [
+        {
+          "college": "information_technology",
+          "college_name": "مدرسة تكنولوجيا المعلومات",
+          "file": "packs/college_courses_ngu_information_technology.json",
+          "departments": 1,
+          "courses": 108,
+          "size": 115382,
+          "sha": "8c8d9383c0986398d127b1271f061a636c470329facbbe6572f3bb17704e1d11"
+        }
+      ]
+    },
+    {
+      "university": "nv",
+      "university_name": "جامعة وادي النيل",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_nv_pharmacy.json",
+          "departments": 1,
+          "courses": 66,
+          "size": 68934,
+          "sha": "3a3c0a7a6b64c5d7b9a9b078a17245618451b1aafc1497beb1cbb857022549d7"
+        }
+      ]
+    },
+    {
+      "university": "uec",
+      "university_name": "جامعة شرق العاصمة",
+      "colleges": [
+        {
+          "college": "computer_science",
+          "college_name": "قسم علوم الحاسب",
+          "file": "packs/college_courses_uec_computer_science.json",
+          "departments": 1,
+          "courses": 47,
+          "size": 49495,
+          "sha": "6c974a742689bd2ef8ccab3d7f3f7ba2b017cd423259e3cd170edfffca4e55b0"
+        },
+        {
+          "college": "physical_therapy",
+          "college_name": "قسم العلاج الطبيعي",
+          "file": "packs/college_courses_uec_physical_therapy.json",
+          "departments": 1,
+          "courses": 54,
+          "size": 51902,
+          "sha": "919d5ed91db87b5e515bc7cd2a4ff6656380dfb64b1c4c7e878e42f4c2c4743b"
+        },
+        {
+          "college": "medicine",
+          "college_name": "قسم الطب",
+          "file": "packs/college_courses_uec_medicine.json",
+          "departments": 1,
+          "courses": 24,
+          "size": 23564,
+          "sha": "9bfa4b1261bc8d7ecd910175c1fefc52aa916298a8386f9a4279d5b7c341140b"
+        },
+        {
+          "college": "business_economics",
+          "college_name": "قسم إدارة الأعمال والاقتصاد",
+          "file": "packs/college_courses_uec_business_economics.json",
+          "departments": 1,
+          "courses": 20,
+          "size": 20205,
+          "sha": "07f7f24f32d06e1d39b5ae57062bad77ded6e02bcd54b2662c4665884c95fc56"
+        }
+      ]
+    },
+    {
+      "university": "aiu",
+      "university_name": "جامعة العلمين الدولية",
+      "colleges": [
+        {
+          "college": "pharmacy",
+          "college_name": "كلية الصيدلة",
+          "file": "packs/college_courses_aiu_pharmacy.json",
+          "departments": 1,
+          "courses": 71,
+          "size": 201849,
+          "sha": "8c873b6fc907ad892731d6899155ff850cff0989e862b2c8b43b5001580c63ae"
+        }
+      ]
+    }
+  ]
+}
