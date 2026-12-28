@@ -23348,24 +23348,24 @@
      "name": "كلية الزراعة",
      "site": "https://agr.alexu.edu.eg/",
      "years": 4,
-     "status": "partial",
+     "status": "official",
      "plan": [
       "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
       "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx"
      ],
-     "plans_url": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
-     "plans_note": "صفحات مقررات رسمية على موقع الكلية (جداول HTML) — المستويان الأول والثاني",
-     "coverage_note": "63 مقرر من جداول رسمية للمستويين الأول والثاني (برنامج الإنتاج النباتي + برنامج الهندسة الزراعية)، بكود وساعات نظرية/تطبيقية وساعات معتمدة. المستويان الثالث والرابع صفحاتهم على الموقع بدون جداول نصية.",
+     "plans_url": "http://agr.p.alexu.edu.eg/courses-of-various-programs.aspx",
+     "plans_note": "صفحات مقررات رسمية على موقع الكلية (جداول HTML) — المستويات 1 إلى 4 لكل البرامج",
+     "coverage_note": "561 مقرر من جداول رسمية على موقع الكلية: المستويان 1–2 (الشعبة الأساسية + شعبة الهندسة الزراعية) والمستويان 3–4 لثمانية برامج (إنتاج نباتي، إنتاج حيواني، علوم الأغذية، وقاية النبات، التقنية الحيوية، العلوم الاقتصادية والإجتماعية الزراعية، الهندسة الزراعية، الأراضي والمياه). كل مقرر بكود واسم عربي وساعات نظرية/تطبيقية وساعات معتمدة ومتطلب سابق. الترم مذكور صريح في صفحات المستويين 1–2؛ صفحات المستويين 3–4 مش بتقسّم بالترم فاتسجل unspecified.",
      "programs": [
       {
-       "id": "إنتاج-نباتي",
-       "name": "برنامج إنتاج نباتي",
+       "id": "شعبة-أساسية",
+       "name": "الشعبة الأساسية (مستوى 1–2)",
        "groups": [
         {
          "id": "lالأول-t1",
          "name": "المستوى الأول — الفصل الدراسي الأول",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "03101",
@@ -23381,7 +23381,7 @@
           },
           {
            "code": "04102",
-           "name": "مبادئ علم الاقتصاد المنزلي",
+           "name": "مبادئ علم الاقتصاد &nbsp;المنزلي",
            "status": "none",
            "note": "مفيش منشور",
            "credits": 2,
@@ -23450,25 +23450,14 @@
             "practical": 0
            },
            "term": "t1"
-          },
-          {
-           "code": "30100*",
-           "name": "حقوق الإنسان",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 2,
-            "practical": 0
-           },
-           "term": "t1"
           }
          ]
         },
         {
-         "id": "lالأول-t2",
+         "id": "lالأول-t21",
          "name": "المستوى الأول — الفصل الدراسي الثاني",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "03102",
@@ -23541,25 +23530,14 @@
             "practical": 2
            },
            "term": "t2"
-          },
-          {
-           "code": "30110*",
-           "name": "لغة إنجليزية - مستوي أول",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 2,
-            "practical": 2
-           },
-           "term": "t2"
           }
          ]
         },
         {
          "id": "lالثاني-t1",
          "name": "المستوى الثاني — الفصل الدراسي الأول",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "02201",
@@ -23571,7 +23549,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "08201",
@@ -23583,7 +23561,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "09201",
@@ -23595,7 +23573,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "14201",
@@ -23607,7 +23585,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "19201",
@@ -23619,15 +23597,15 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           }
          ]
         },
         {
-         "id": "lالثاني-t2",
+         "id": "lالثاني-t21",
          "name": "المستوى الثاني — الفصل الدراسي الثاني",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "07201",
@@ -23676,7 +23654,15 @@
             "practical": 0
            },
            "term": "t2"
-          },
+          }
+         ]
+        },
+        {
+         "id": "lالثاني-t22",
+         "name": "المستوى الثاني — الفصل الدراسي الثاني",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
           {
            "code": "01201",
            "name": "الاتصال الإرشادي الزراعي",
@@ -23760,31 +23746,20 @@
             "practical": 4
            },
            "term": "t2"
-          },
-          {
-           "code": "30231*",
-           "name": "نشاط طلابي",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 0,
-            "practical": 0
-           },
-           "term": "t2"
           }
          ]
         }
        ]
       },
       {
-       "id": "هندسة-زراعية",
-       "name": "برنامج هندسة زراعية",
+       "id": "هندسة-زراعية-أساسي",
+       "name": "شعبة الهندسة الزراعية (مستوى 1–2)",
        "groups": [
         {
          "id": "lالأول-t1",
          "name": "المستوى الأول — الفصل الدراسي الأول",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "05103",
@@ -23869,25 +23844,14 @@
             "practical": 0
            },
            "term": "t1"
-          },
-          {
-           "code": "30100*",
-           "name": "حقوق الإنسان",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 2,
-            "practical": 0
-           },
-           "term": "t1"
           }
          ]
         },
         {
-         "id": "lالأول-t2",
+         "id": "lالأول-t21",
          "name": "المستوى الأول — الفصل الدراسي الثاني",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "05102",
@@ -23960,25 +23924,14 @@
             "practical": 2
            },
            "term": "t2"
-          },
-          {
-           "code": "30110*",
-           "name": "لغة إنجليزية – مستوي أول",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 2,
-            "practical": 2
-           },
-           "term": "t2"
           }
          ]
         },
         {
          "id": "lالثاني-t1",
          "name": "المستوى الثاني — الفصل الدراسي الأول",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "05203",
@@ -23990,7 +23943,7 @@
             "theory": 2,
             "practical": 0
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "05211",
@@ -24002,7 +23955,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "05213",
@@ -24014,7 +23967,7 @@
             "theory": 0,
             "practical": 4
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "05215",
@@ -24026,7 +23979,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "14201",
@@ -24038,7 +23991,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "19201",
@@ -24050,7 +24003,7 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           },
           {
            "code": "32203",
@@ -24062,15 +24015,15 @@
             "theory": 2,
             "practical": 2
            },
-           "term": "t2"
+           "term": "t1"
           }
          ]
         },
         {
-         "id": "lالثاني-t2",
+         "id": "lالثاني-t21",
          "name": "المستوى الثاني — الفصل الدراسي الثاني",
-         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
-         "complete": false,
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9.aspx",
+         "complete": true,
          "subjects": [
           {
            "code": "03201",
@@ -24157,19 +24110,8 @@
            "term": "t2"
           },
           {
-           "code": "30201*",
-           "name": "نشاط طلابي",
-           "status": "none",
-           "note": "مفيش منشور",
-           "hours": {
-            "theory": 2,
-            "practical": 0
-           },
-           "term": "t2"
-          },
-          {
            "code": "30220",
-           "name": "تدريب ميداني",
+           "name": "تدريب&nbsp; ميداني",
            "status": "none",
            "note": "مفيش منشور",
            "credits": 2,
@@ -24182,6 +24124,6566 @@
          ]
         }
        ]
+      },
+      {
+       "id": "إنتاج-نباتي",
+       "name": "برنامج الإنتاج النباتي (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A-1.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "02306",
+           "name": "زراعة وتنمية الأشجار الخشبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12305",
+           "name": "إنتاج محاصيل الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13306",
+           "name": "النباتات الطبية والعطرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13308",
+           "name": "أساسيات إنتاج الزهور ونباتات الزينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13311",
+           "name": "المشاتل والصوب التجارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16301",
+           "name": "إكثار أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16302",
+           "name": "إنتاج فاكهة المناطق الحارة وشبة الحارة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16303",
+           "name": "فاكهة المناطق المعتدلة والباردة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17307",
+           "name": "أساسيات مكافحة الآفات والمكافحة المتكاملة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19301",
+           "name": "إنتاج محاصيل الحقل المصرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19302",
+           "name": "أساسيات تربية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "31320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A-1.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05394",
+           "name": "أساسيات الهندسة الزراعية والمساحة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07307",
+           "name": "فسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14313",
+           "name": "استصلاح الأراضي والري والصرف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14314",
+           "name": "خصوبة الأراضي وتغذية النباتات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19307",
+           "name": "أسس الإحصاء وتصميم التجارب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "21405",
+           "name": "التقنية الحيوية وتطبيقاتها في مجال البساتين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "02416",
+           "name": "صفات الأخشاب والصناعات الخشبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12409",
+           "name": "الزراعات المحمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13402",
+           "name": "تصميم وتنسيق الحدائق",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "31401",
+           "name": "فسيولوجيا المحاصيل الحقلية والبستانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "12401",
+           "name": "تقسيم محاصيل الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12402",
+           "name": "فسيولوجيا الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12403",
+           "name": "تربية الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12404",
+           "name": "إنتاج بذور محاصيل الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12405",
+           "name": "إنتاج خضر عضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12406",
+           "name": "محاصيل الخضر الشتوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12407",
+           "name": "محاصيل الخضر الصيفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12408",
+           "name": "تجهيز وتداول وتخزين محاصيل الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12410",
+           "name": "التكنولوجيا الحديثة لري وتسميد الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "13401",
+           "name": "تربية الزهور ونباتات الزينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13403",
+           "name": "تنسيق الزهور والتنسيق الداخلي بالنباتات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13404",
+           "name": "تنسيق المدن والقرى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13405",
+           "name": "مجموعات الزهور ونباتات الزينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13407",
+           "name": "نباتات الزينة الاقتصادية والتصديرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13410",
+           "name": "أشجار وشجيرات ونخيل الزينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "16304",
+           "name": "إنتاج الزيتون والنخيل والتين والعنب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16401",
+           "name": "فسيولوجي أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16402",
+           "name": "الموالح",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16403",
+           "name": "العنب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16405",
+           "name": "فسيولوجي ثمار الفاكهة وتخزينها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16406",
+           "name": "تربية أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16408",
+           "name": "طرق تقليم أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16410",
+           "name": "الإنتاج العضوي لمحاصيل الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16411",
+           "name": "موضوعات مختارة في مجال الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified4",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "02401",
+           "name": "الخواص الطبيعية والميكانيكية للأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02402",
+           "name": "تركيب الأخشاب وأساسيات التعرف عليها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02403",
+           "name": "فسيولوجيا الأشجار الخشبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02404",
+           "name": "حفظ الأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02405",
+           "name": "التركيب فوق الدقيق لأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02406",
+           "name": "إدارة المشاتل وزراعة الأشجار",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02407",
+           "name": "بيئة وأراضي الغابات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02408",
+           "name": "تنمية واستثمار الأشجار الخشبية والغابات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02409",
+           "name": "أمراض وحشرات الغابات والأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02410",
+           "name": "تجفيف وإنتاج الأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02411",
+           "name": "وراثة الغابات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02412",
+           "name": "التصوير الجوي للغابات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02413",
+           "name": "قياسات الأشجار ومبادئ المعاينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02414",
+           "name": "تقنية صناعات ومنتجات الأخشاب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "02415",
+           "name": "إدارة الغابات والمراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified5",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "19401",
+           "name": "موضوعات في تربية المحاصيل الحقلية الهامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19402",
+           "name": "إنتاج وجودة محاصيل العلف والمراعي في الأراضي الصحراوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19403",
+           "name": "تقنية جودة الحبوب والبقول الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19404",
+           "name": "إنتاج وتقنية جودة الألياف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19405",
+           "name": "بيولوجيا ومقاومة الحشائش",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19406",
+           "name": "أسس بيئة محاصيل الحقل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19407",
+           "name": "تركيب وتقسيم نباتات محاصيل الحقل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19408",
+           "name": "فسيولوجيا محاصيل الحقل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19409",
+           "name": "إنتاج محاصيل الحبوب والبقول",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19410",
+           "name": "أسس التقنية الحيوية وتطبيقاتها في تحسين المحاصيل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19411",
+           "name": "استزراع الصحراء والمناطق الجافة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19412",
+           "name": "إنتاج وجودة التقاوي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19413",
+           "name": "إنتاج المحاصيل غير التقليدية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19414",
+           "name": "إدارة المراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19415",
+           "name": "فسيولوجيا الاجهادات البيئية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified6",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05440",
+           "name": "هندسة الآلات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05470",
+           "name": "تخطيط وتصميم نظم الري",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15420",
+           "name": "الكيمياء الحيوية النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "إنتاج-حيواني",
+       "name": "برنامج الإنتاج الحيواني (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "08301",
+           "name": "أساسيات فسيولوجيا الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08302",
+           "name": "أساسيات تغذية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08303",
+           "name": "أساسيات إنتاج وتربية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09301",
+           "name": "أساسيات تربية الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09302",
+           "name": "أساسيات تغذية الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09303",
+           "name": "أساسيات فسيولوجيا الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "32307",
+           "name": "أسس الإحصاء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "32320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03303",
+           "name": "اقتصاديات مزارع الإنتاج الحيواني والسمكي والداجني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03310",
+           "name": "إدارة الأعمال الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05397",
+           "name": "هندسة مباني وأدوات الإنتاج الحيواني والسمكي والدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19306",
+           "name": "محاصيل أعلاف الحيوان والدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20306",
+           "name": "وراثة الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified2",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "08305",
+           "name": "تغذية وأعلاف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08308",
+           "name": "الأيض وتغذية الحيوانات المزرعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08309",
+           "name": "أساسيات كيمياء وتغذية الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified3",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "09304",
+           "name": "منتجات الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09305",
+           "name": "إدارة مزارع الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09306",
+           "name": "التطورات الحديثة في علوم الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "08439",
+           "name": "صحة الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08445",
+           "name": "أساسيات إنتاج ورعاية الأسماك",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09418",
+           "name": "مزارع أمهات دجاج اللحم والتسمين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09419",
+           "name": "صحة الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30410",
+           "name": "لغة انجليزية - مستوى ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "32405",
+           "name": "التقنية الحيوية وتطبيقاتها في مجال الإنتاج الحيواني والداجني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "01415",
+           "name": "التعليم الإرشادي في مجال الإنتاج الحيواني والسمكي والداجني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03418",
+           "name": "دراسات الجدوى للمشروعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11406",
+           "name": "آفات الحيوانات المزرعية والداجنة وطرق مكافحتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15422",
+           "name": "تكنولوجيا الأغذية الحيوانية والسمكية والداجنية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33455",
+           "name": "المواصفات القياسية والتشريعات للأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "08401",
+           "name": "تكوين العلائق وتغذية الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08408",
+           "name": "المزارع والمشاريع الحيوانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08409",
+           "name": "مصادر البروتينات والطاقة في تغذية الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08412",
+           "name": "التقنيات الحديثة في تغذية الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08413",
+           "name": "تربية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08414",
+           "name": "إنتاج حيوان اللبن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08415",
+           "name": "إنتاج &#160;حيوان اللحم والذبائح والقطعيات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08416",
+           "name": "إنتاج الأغنام والماعز",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08417",
+           "name": "إنتاج وتربية الحيوان في المناطق الصحراوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08419",
+           "name": "فسيولوجيا الغدد الصماء والجهاز العصبي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08420",
+           "name": "أساسيات فسيولوجيا الهضم والتمثيل الغذائي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08421",
+           "name": "أقلمة الحيوانات الصحراوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08422",
+           "name": "فسيولوجيا التناسل والتلقيح الصناعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08424",
+           "name": "أساسيات فسيولوجيا الدم وسوائل الجسم",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08425",
+           "name": "فسيولوجيا النمو وإفراز اللبن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "09404",
+           "name": "وراثة الصفات الوصفية والكمية في الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09406",
+           "name": "التحسين الوراثي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09407",
+           "name": "مواد العلف والأعلاف غير التقليدية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09408",
+           "name": "الإضافات غير الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09410",
+           "name": "فسيولوجيا البيئة والإنتاج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09411",
+           "name": "فسيولوجيا الإنتاج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09412",
+           "name": "فسيولوجيا التمثيل الغذائي ونمو الأجنة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09413",
+           "name": "إنتاج الحمام والسمان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09414",
+           "name": "الطيور المائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09415",
+           "name": "إنتاج الأرانب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09416",
+           "name": "إنتاج الرومي والنعام",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09417",
+           "name": "إنتاج البيض والتفريخ",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09420",
+           "name": "المزارع والمشاريع الداجنيه",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09421",
+           "name": "التربية لإنتاج البيض",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09422",
+           "name": "تقنية إنتاج البيض واللحم",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "علوم-أغذية",
+       "name": "برنامج علوم الأغذية (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "06302",
+           "name": "تقنية اللبن السائل ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06303",
+           "name": "ميكروبيولوجيا الألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06304",
+           "name": "كيمياء اللبن ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06305",
+           "name": "الجبن والألبان المتخمرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15306",
+           "name": "كيمياء الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15307",
+           "name": "تحليل الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15317",
+           "name": "تقنية حفظ الغذاء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03305",
+           "name": "الرياضة والإحصاء الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03327",
+           "name": "اقتصاديات تسويق منتجات الصناعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03329",
+           "name": "اقتصاديات التصنيع الغذائي ودراسة الجدوى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05391",
+           "name": "هندسة عمليات التصنيع الغذائي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08414",
+           "name": "إنتاج حيوان اللبن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08415",
+           "name": "إنتاج حيوان اللحم والذبائح والقطعيات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17304",
+           "name": "كيمياء فيزيائية متقدمة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17306",
+           "name": "كيمياء عضوية متقدمة (أ)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17316",
+           "name": "كيمياء تحليلية وطبيعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19307",
+           "name": "أسس الإحصاء وتصميم التجارب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "23455",
+           "name": "الخواص الطبيعية للمواد الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "23458",
+           "name": "ألآت ومعدات خطوط الإنتاج في الصناعات الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "06401",
+           "name": "التحليل الكيميائي للألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15412",
+           "name": "تغذية الإنسان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15413",
+           "name": "ميكروبيولوجيا الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15415",
+           "name": "مراقبة جودة الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "33451",
+           "name": "القواعد الصحية لمصانع الأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33452",
+           "name": "الخواص الحسية والطبيعية للأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33453",
+           "name": "مضافات الأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33454",
+           "name": "مواد التعبئة والتغليف للأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33455",
+           "name": "المواصفات القياسية والتشريعات للأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "33456",
+           "name": "سلامة الأغذية والألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "06402",
+           "name": "المنتجات الدهنيه والمثلوجات اللبنية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06403",
+           "name": "التحليل الميكروبيولوجي للألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06404",
+           "name": "التقنية الحيوية للألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06405",
+           "name": "المنتجات اللبنيـة الوظيفيـة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06406",
+           "name": "الجـبن المعامـل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06407",
+           "name": "نواتـج اللبـن الثانويـة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06408",
+           "name": "مضافات الأغذية في الصناعات اللبنية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06409",
+           "name": "القواعـد الصحية لمصانع الألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06410",
+           "name": "مراقبة الجودة والمواصفات القياسية للألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06411",
+           "name": "إفـراز وإنتـاج اللبـن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06412",
+           "name": "تقنية الألبان المجـففة والمكثفـة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06413",
+           "name": "مواد التعبئة والتغليف في المنتجات اللبنيـة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06414",
+           "name": "الخواص الحسية والطبيعية للألبان ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06415",
+           "name": "السموم الميكروبية والملوثات البيئية في اللبن ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06498",
+           "name": "موضوعات مختارة في مجال الألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-for-students-of-food-science-program.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "15401",
+           "name": "تقنية الحفظ والتبريد والتجميد والتجفيف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15402",
+           "name": "تقنية حفظ الأغذية بالحرارة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15403",
+           "name": "تداول وتخزين الغذاء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15404",
+           "name": "تقنية الحبوب ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15405",
+           "name": "سلامة الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15406",
+           "name": "الأغذية ذات الأصل الحيواني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15407",
+           "name": "تقنية الأسماك ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15408",
+           "name": "تقنية صناعة الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15409",
+           "name": "تقنية السكر ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15410",
+           "name": "تقنية الزيوت والدهون ومنتجاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15411",
+           "name": "تخمرات صناعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15414",
+           "name": "موضوعات مختارة في الكيمياء الحيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15417",
+           "name": "كيمياء حيوية البروتينات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15418",
+           "name": "أساسيات الأنزيمات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15419",
+           "name": "أساسيات الأحماض النووية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "وقاية-نبات",
+       "name": "برنامج وقاية النبات (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "07301",
+           "name": "أمراض النبات (عام)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07307",
+           "name": "فسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11301",
+           "name": "أساسيات علم الشكل الظاهري وتقسيم الحشرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11302",
+           "name": "فسيولوجيا وبيئة الحشرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17302",
+           "name": "مبيدات الآفات الحشرية والحيوانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17303",
+           "name": "مبيدات الآفات النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17307",
+           "name": "أساسيات مكافحة الآفات والمكافحة المتكاملة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03305",
+           "name": "الرياضة والإحصاء الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19307",
+           "name": "أسس الإحصاء وتصميم التجارب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20302",
+           "name": "بيولوجيا الخلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified2",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "07303",
+           "name": "طرق دراسة أمراض النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07304",
+           "name": "أساسيات أمراض النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07309",
+           "name": "تشريح النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11311",
+           "name": "حيوان زراعي اقتصادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11312",
+           "name": "فسيولوجي حيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11313",
+           "name": "الاكاروسات الاقتصادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17304",
+           "name": "كيمياء فيزيائية متقدمة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17305",
+           "name": "كيمياء عضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17316",
+           "name": "كيمياء تحليلية وطبيعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "07417",
+           "name": "أمراض ما بعد الحصاد والتسويق والتصدير",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11401",
+           "name": "علم الحشرات الاقتصادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30410",
+           "name": "لغة انجليزية - مستوى&#160; ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34405",
+           "name": "التقنية الحيوية وتطبيقاتها في مجال وقاية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34498",
+           "name": "موضوعات مختارة في مجال وقاية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34499",
+           "name": "بحث في مجال وقاية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03419",
+           "name": "اقتصاديات إدارة الأعمال الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10408",
+           "name": "التقنية الحيوية لمقاومة الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14417",
+           "name": "أرصاد جوية زراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19401",
+           "name": "تربية محاصيل الحقل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19420",
+           "name": "بيولوجيا ومقاومة الحشائش في المراعي والمناطق الصحراوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "22449",
+           "name": "آلات مقاومة الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "07402",
+           "name": "أمراض المحاصيل البستانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07403",
+           "name": "أمراض محاصيل الحقل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07404",
+           "name": "أمراض نباتات الزهور والزينة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07405",
+           "name": "تشخيص الأمراض النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07406",
+           "name": "أمـراض البـذور",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07407",
+           "name": "أمراض النبات الفيروسية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07408",
+           "name": "أمراض النبات النيماتودية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07409",
+           "name": "أمراض النبات غير الطفيلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07410",
+           "name": "أساسيات مقاومة أمراض النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07411",
+           "name": "أمراض النباتات الطبية والعطرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07412",
+           "name": "التلوث الميكروبي للبيئة النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07414",
+           "name": "المقاومة الحيوية للأمراض النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07415",
+           "name": "النباتات السامة والسموم الميكروبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07416",
+           "name": "التكشف الوبائي والتنبؤ بحدوث الأمراض النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07418",
+           "name": "الكائنات الحية الدقيقة النافعة واستخداماتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "11402",
+           "name": "آفات المحاصيل البستانية ونحل العسل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11403",
+           "name": "آفات المحاصيل الحقلية والأشجار الخشبية وطرق مكافحتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11404",
+           "name": "آفات منتجات الألبان والمواد الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11407",
+           "name": "المكافحة البيولوجية للآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11408",
+           "name": "إدارة مكافحة الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11409",
+           "name": "تربية نحل العسل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11410",
+           "name": "الأهمية الطبية لمنتجات نحل العسل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11411",
+           "name": "الملقحات الحشرية للمحاصيل الحقلية والبستانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11412",
+           "name": "تربية ديدان الحرير",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11413",
+           "name": "المشروعات الصغيرة للنحل والحرير",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11414",
+           "name": "الآفات الحشرية والحيوانية للحبوب والمواد المخزونة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11415",
+           "name": "الحشرات الناقلة للممرضات النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11416",
+           "name": "الحشرات الطبية والبيطرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11417",
+           "name": "علم الأجنة الحيوانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11418",
+           "name": "سلوك الحشرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified4",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-plant-protection.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "17304",
+           "name": "كيمياء فيزيائية متقدمة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17306",
+           "name": "كيمياء عضوية متقدمة (أ)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17313",
+           "name": "كيمياء مبيدات النيماتودا",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17315",
+           "name": "كيمياء عضوية متقدمة (ب)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17316",
+           "name": "كيمياء تحليلية وطبيعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17402",
+           "name": "كيمياء مبيدات الفطريات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17403",
+           "name": "كيمياء مبيدات الحشائش",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17405",
+           "name": "التأثير السام لمبيدات الآفات الحشرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17406",
+           "name": "تحليل مبيدات الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17407",
+           "name": "أسس التقييم الحيوي للمبيدات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17408",
+           "name": "كيمياء تحليلية متقدمة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17409",
+           "name": "كيمياء تجهيز المبيدات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17498",
+           "name": "موضوعات مختارة في مجال المبيدات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17499",
+           "name": "بحث في مجال مبيدات الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34403",
+           "name": "آفات البساتين وطرق مكافحتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "تقنية-حيوية",
+       "name": "برنامج التقنية الحيوية (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-biotechnology.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "10301",
+           "name": "التقنية الحيوية للأحياء الدقيقة (أ)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10302",
+           "name": "زراعة الخلايا والأنسجة النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20302",
+           "name": "بيولوجيا الخلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20304",
+           "name": "مقدمة في الوراثة الجزيئية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20305",
+           "name": "وراثة سيتولوجية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "34301",
+           "name": "الآفات الزراعية وطرق مكافحتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "35307",
+           "name": "إحصاء بيولوجي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "35320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-biotechnology.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03412",
+           "name": "اقتصاديات المشروعات الصغيرة والحرفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06303",
+           "name": "ميكروبيولوجيا اللبن ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07301",
+           "name": "أمراض النبات (عام)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07307",
+           "name": "فسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08303",
+           "name": "أساسيات إنتاج وتربية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08309",
+           "name": "أساسيات كيمياء وتغذية الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11303",
+           "name": "الآفات الحشرية ونحل العسل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12409",
+           "name": "الزراعات المحمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15416",
+           "name": "كيمياء الأحماض النووية والإنزيمات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15417",
+           "name": "كيمياء حيوية البروتينات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17302",
+           "name": "مبيدات الآفات الحشرية والحيوانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17307",
+           "name": "أساسيات مكافحة الآفات والمكافحة المتكاملة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19302",
+           "name": "أساسيات تربية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19419",
+           "name": "إنتاج وجودة المحاصيل الصناعية الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "21306",
+           "name": "مشاتل انتاج وأكثار النباتات البستانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-biotechnology.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "10401",
+           "name": "التقنية الحيوية للأحياء الدقيقة (ب)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20401",
+           "name": "الهندسة الوراثية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20404",
+           "name": "الوراثة الكمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30410",
+           "name": "لغة انجليزية- مستوى ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "35405",
+           "name": "التقنية الحيوية وتطبيقاتها الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "35406",
+           "name": "الجينومات والبصمة الوراثية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-biotechnology.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "10402",
+           "name": "تطبيقات التقنية الحيوية لتحسين المحاصيل الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10403",
+           "name": "تطبيقات التقنية الحيوية في الإنتاج الحيواني والسمكي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10404",
+           "name": "تطبيقات التقنية الحيوية في الإنزيمات وعلوم الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10405",
+           "name": "تطبيقات التقنية الحيوية في حماية البيئة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10407",
+           "name": "المكتبة الجينومية والحفاظ على الأصول الوراثية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10408",
+           "name": "التقنية الحيوية لمقاومة الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10409",
+           "name": "البيولوجيا الجزيئية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10410",
+           "name": "طرق في التقنية الحيوية والتطبيقات لإنتاج الطاقة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10411",
+           "name": "الزراعة العضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "10413",
+           "name": "المناعة الوراثية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-biotechnology.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "20402",
+           "name": "التقنية الحيوية وتطبيقاتها في مجال الوراثة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20403",
+           "name": "وراثة الإنسان والمجتمع",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20406",
+           "name": "الوراثة الجزيئية والتعبير الجيني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20407",
+           "name": "وراثة عشائر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20409",
+           "name": "السمية الوراثية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20412",
+           "name": "المعلوماتية الحيوية وتحليل الجينوم",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20413",
+           "name": "الوراثة والتمثيل الغذائي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20414",
+           "name": "وراثة الكائنات الدقيقة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20415",
+           "name": "الأصول الوراثية والطفرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "20416",
+           "name": "أساسيات الجينومكس",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "اقتصاد-زراعي",
+       "name": "برنامج العلوم الاقتصادية والإجتماعية الزراعية (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-plant-production.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "01301",
+           "name": "الطرق والمعينات التعليمية الإرشادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01302",
+           "name": "أساسيات تعليم الكبار",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03312",
+           "name": "اقتصاديات التسويق الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03325",
+           "name": "التمويل والائتمان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04302",
+           "name": "الأسرة والبيئة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04303",
+           "name": "التغذية ورعاية الأسرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04304",
+           "name": "ترشيد وإدارة تسويق المنتجات النسيجية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18302",
+           "name": "المؤسسات الاجتماعية الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18306",
+           "name": "تنمية المجتمعات الريفية والمستحدثة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18309",
+           "name": "تجميع وتحليل البيانات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "36320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-plant-production.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05394",
+           "name": "أساسيات الهندسة الزراعية والمساحة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "06303",
+           "name": "ميكروبيولوجيا اللبن ومنتجاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07301",
+           "name": "أمراض النبات (عام)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "08303",
+           "name": "أساسيات إنتاج وتربية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "09301",
+           "name": "أساسيات تربية الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11303",
+           "name": "الآفات الحشرية ونحل العسل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12409",
+           "name": "الزراعات المحمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13407",
+           "name": "نباتات الزينة الاقتصادية والتصديرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14313",
+           "name": "استصلاح الأراضي والري والصرف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16301",
+           "name": "إكثار أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "17302",
+           "name": "مبيدات الآفات الحشرية والحيوانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19301",
+           "name": "إنتاج محاصيل الحقل المصرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "01400",
+           "name": "البرامج والمشروعات الإرشادية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03415",
+           "name": "مبادئ المحاسبة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03418",
+           "name": "دراسات الجدوى للمشروعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04410",
+           "name": "التطبيق الإرشادي للأمن والسلامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18403",
+           "name": "تحليل المشاكل الاجتماعية والبيئية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30410",
+           "name": "لغة انجليزية - مستوى ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "36498",
+           "name": "موضوعات مختارة في مجال العلوم الاقتصادية والاجتماعية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "36499",
+           "name": "بحث في مجال العلوم الاقتصادية والاجتماعية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05440",
+           "name": "هندسة الآلات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "11405",
+           "name": "آفات المنزل والحديقة وطرق مكافحتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "15412",
+           "name": "تغذية الإنسان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "01401",
+           "name": "سيكولوجية التعليم الإرشادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01402",
+           "name": "تنمية الموارد البشرية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01403",
+           "name": "القيادة في العمل الإرشادي الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01404",
+           "name": "التدريب في العمل الإرشادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01405",
+           "name": "مبادئ الصحافة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01406",
+           "name": "نشر المبتكرات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01407",
+           "name": "أساسيات إدارة العمل الإرشادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01408",
+           "name": "الإرشاد الزراعي والتنمية الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01409",
+           "name": "التصوير الفوتوغرافي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01410",
+           "name": "المناهج الإرشادية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01411",
+           "name": "المعارض الإرشادية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01412",
+           "name": "الوسائل التعبيرية التحريرية والشفاهية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01413",
+           "name": "موضوعات مختارة في مجال التعليم الإرشادي الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "01414",
+           "name": "بحث في مجال التعليم الإرشادي الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "&#160;",
+           "hours": {
+            "theory": "&#160;",
+            "practical": "&#160;"
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03401",
+           "name": "تاريخ الفكر الاقتصادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03402",
+           "name": "الأقتصاد الرياضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03403",
+           "name": "الإحصاء الاقتصادي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03404",
+           "name": "اقتصاديات استخدام الموارد الأرضية والمائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03405",
+           "name": "إدارة الأعمال الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03406",
+           "name": "اقتصاديات الإنتاج الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03407",
+           "name": "اقتصاديات التصنيع الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03408",
+           "name": "اقتصاديات الميكنة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03409",
+           "name": "اقتصاديات الاستهلاك",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03410",
+           "name": "اقتصاديات الإنتاج الحيواني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03411",
+           "name": "السياسة والتنمية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03412",
+           "name": "اقتصاديات المشروعات الصغيرة والحرفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03413",
+           "name": "العمالة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03414",
+           "name": "التعاون الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "03416",
+           "name": "القوانين والتشريعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified4",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "04401",
+           "name": "إدارة الأعمال المنزلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04402",
+           "name": "تعليم الكبار في الاقتصاد المنزلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04403",
+           "name": "التصميم الداخلي وتأثيث المسكن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04404",
+           "name": "مؤسسات رعاية الأسرة والطفولة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04405",
+           "name": "تقييم الحالة التغذوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04406",
+           "name": "تصميم وتنفيذ ملابس",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04407",
+           "name": "ترشيد الاستهلاك الأسرى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04408",
+           "name": "الإرشاد الاقتصادي المنزلي التطبيقي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04409",
+           "name": "تركيبات الأمن والسلامة بالمباني السكنية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04411",
+           "name": "العلاقات الأسرية وتوجيه وتنشئة الأبناء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04412",
+           "name": "تكنولوجيا النسيج والملابس",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04413",
+           "name": "الطهي التجريبي وتقييم الأغذية كيميائياً وصحياً",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04414",
+           "name": "الاقتصاد المنزلي وتنمية المجتمع",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04415",
+           "name": "الاقتصاد المنزلي وإدارة الأزمات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "04416",
+           "name": "ثقافة التغيير في الاقتصاد المنزلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified5",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-economics-and-social-agricultural.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "18301",
+           "name": "المجتمع الريفي والتنمية الاقتصادية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18303",
+           "name": "التحليل الديموجرافي للمجتمع الريفي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18304",
+           "name": "التدرج الاجتماعي الطبقي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18305",
+           "name": "النظريات الاجتماعية المعاصرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18307",
+           "name": "تنمية وإعداد القادة المحليين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18308",
+           "name": "علم النفس الاجتماعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18310",
+           "name": "المجتمعات الريفية المقارنة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18311",
+           "name": "ديناميكيات التغير الاجتماعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18401",
+           "name": "تخطيط وتقييم برامج التنمية الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18402",
+           "name": "النظريات الاجتماعية وتطبيقاتها الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18404",
+           "name": "تحليل المنظمات والمؤسسات الاجتماعية الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18405",
+           "name": "تاريخ الفكر الاجتماعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18406",
+           "name": "السياسة الاجتماعية الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18407",
+           "name": "الإحصاء الاجتماعي وتطبيقاته",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "18409",
+           "name": "حوار في علم المجتمع الريفي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "هندسة-زراعية",
+       "name": "برنامج الهندسة الزراعية (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05311",
+           "name": "الديناميكا الحرارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05313",
+           "name": "ميكانيكا الموانع",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05317",
+           "name": "تصميم آلات (أ)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05340",
+           "name": "هندسة القوى الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19307",
+           "name": "أسس الإحصاء وتصميم التجارب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30310",
+           "name": "لغة إنجليزية - مستوى ثاني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-third-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05312",
+           "name": "ألآت الاحتراق الداخلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05314",
+           "name": "هيدروليكا المضخات والقنوات المكشوفة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05315",
+           "name": "نظرية الآلات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05316",
+           "name": "أسس القياس والتحكم",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05318",
+           "name": "تصميم ألآت (ب)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05319",
+           "name": "خرسانة مسلحة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05382",
+           "name": "الأسس الهندسية للاستزراع السمكي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05383",
+           "name": "الطاقة المتجددة في الزراعة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05384",
+           "name": "الطاقة الحيوية واستخدامها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05385",
+           "name": "النظم الحرارية للطاقة الشمسية وتطبيقاتها الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05387",
+           "name": "البرمجة باستخدام الحاسب الآلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05388",
+           "name": "مبادئ طاقة الرياح وتطبيقاتها الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05400",
+           "name": "تصميم وتخطيط مشروع التخرج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05401",
+           "name": "مشروع التخرج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05440",
+           "name": "هندسة الآلات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05450",
+           "name": "هندسة تصنيع المنتجات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05460",
+           "name": "هندسة المنشآت الزراعية والتحكم البيئي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05470",
+           "name": "تخطيط وتصميم نظم الري",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30410",
+           "name": "لغة انجليزية - مستوى ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "05486",
+           "name": "أسس ترشيد وإدارة استخدام الطاقة في الإنتاج الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05487",
+           "name": "تطبيقات الحاسب الآلي في الهندسة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05489",
+           "name": "ميكنة نظم الاستزراع المائي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05490",
+           "name": "هندسة النظم الحيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "22442",
+           "name": "هندسة الآلات الزراعية (أ)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "22443",
+           "name": "هندسة الآلات الزراعية (ب)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "22444",
+           "name": "هندسة معدات استصلاح الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "22445",
+           "name": "صيانة وتشغيل الآلات والقوى الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified3",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "23451",
+           "name": "هندسة حفظ الأغذية بالمعاملة الحرارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "23452",
+           "name": "هندسة حفظ وتخزين الغذاء بخفض المحتوى الرطوبة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "23453",
+           "name": "هندسة حفظ وتداول الغذاء بخفض درجة الحرارة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified4",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "24461",
+           "name": "تصميم المنشآت الخراسانية والمعدنية والخشبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "24462",
+           "name": "هندسة البيوت المحمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "24463",
+           "name": "تخطيط المناطق والمنشآت الريفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified5",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-program-for-students-of-agricultural-engineering.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "25470",
+           "name": "هندسة الري والصرف الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "25474",
+           "name": "أنظمة الري بالتنقيط والميكرو",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "25478",
+           "name": "نظم ري الحدائق والمسطحات الخضراء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "أراضي-مياه",
+       "name": "برنامج الأراضي والمياه (مستوى 3–4)",
+       "groups": [
+        {
+         "id": "lالثالث-unspecified",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "14301",
+           "name": "نشوء وتقسيم الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14302",
+           "name": "الكيمياء البيئية للأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14303",
+           "name": "الفيزياء البيئية للأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14304",
+           "name": "الميكروبيولوجيا البيئية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14305",
+           "name": "أساسيات تغذية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14306",
+           "name": "أساسيات نظم المعلومات الجغرافية والاستشعار عن بعد",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14307",
+           "name": "الري والصرف الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14320",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30310",
+           "name": "لغة إنجليزية – مستوى ثاني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified1",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "14310",
+           "name": "حصر وتقييم الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14311",
+           "name": "تطبيقات الأرصاد الجوية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14312",
+           "name": "صخور ومعادن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالثالث-unspecified2",
+         "name": "المستوى الثالث",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-third-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "03315",
+           "name": "اقتصاديات الأراضي الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05313",
+           "name": "ميكانيكا الموائع",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05394",
+           "name": "أساسيات الهندسة الزراعية والمساحة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "07307",
+           "name": "فسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19301",
+           "name": "إنتاج محاصيل الحقل المصرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "19307",
+           "name": "أسس الإحصاء وتصميم التجارب",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "14401",
+           "name": "الت-حليلات المعملية للأراضي والمياه والنبات والأسمدة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 0,
+            "practical": 6
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14402",
+           "name": "إدارة الموارد المائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14403",
+           "name": "تلوث الأراضي والمياه ومعالجتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14404",
+           "name": "تقنيات الأسمدة والتسميد",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14405",
+           "name": "إدارة الموارد الأرضية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14406",
+           "name": "الزراعة العضوية والحيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "30310",
+           "name": "لغة إنجليزية – مستوى ثالث",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 0,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified1",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "04418",
+           "name": "دراسات الجدوى للمشروعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05406",
+           "name": "آلات استصلاح الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "05470",
+           "name": "تخطيط وتصميم نظم الري",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12305",
+           "name": "إنتاج محاصيل الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "12409",
+           "name": "الزراعات المحمية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13402",
+           "name": "تصميم وتنسيق الحدائق",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "13407",
+           "name": "نباتات الزينة الاقتصادية والتصديرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "16401",
+           "name": "فسيولوجي أشجار الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        },
+        {
+         "id": "lالرابع-unspecified2",
+         "name": "المستوى الرابع",
+         "source": "http://agr.p.alexu.edu.eg/decisions-of-the-fourth-level-of-the-students-in-the-program-of-land-and-water.aspx",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "14407",
+           "name": "إدارة المخلفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14408",
+           "name": "خواص الغرويات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14409",
+           "name": "ري وتسميد المحاصيل الحقلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14410",
+           "name": "ري وتسميد المحاصيل البستانية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14411",
+           "name": "هيدرولوجيا المياه الجوفية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14412",
+           "name": "جودة المياه للزراعة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14413",
+           "name": "تقييم الأثر البيئي للمشروعات الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14414",
+           "name": "الزراعات الملحية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14415",
+           "name": "الآثار البيئية للتغيرات المناخية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14416",
+           "name": "خصوبة الأراضي وإدارتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          },
+          {
+           "code": "14498",
+           "name": "دراسات خاصة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           },
+           "term": "unspecified"
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -24190,7 +30692,7 @@
     "colleges_total": 2,
     "colleges_with_subjects": 2,
     "colleges_blocked": 0,
-    "subjects": 309
+    "subjects": 807
    }
   },
   {
@@ -41991,19 +48493,19 @@
   "colleges_total": 64,
   "colleges_with_subjects": 23,
   "colleges_blocked": 41,
-  "subjects_total": 3596,
+  "subjects_total": 4094,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 3596,
+  "subjects_total": 4094,
   "colleges_total": 64,
   "colleges_with_subjects": 23,
   "colleges_blocked": 41,
   "subjects_damietta": 515,
   "subjects_cairo": 218,
   "subjects_tanta": 1033,
-  "subjects_alexandria": 309,
+  "subjects_alexandria": 807,
   "subjects_benha": 508,
   "subjects_assiut": 216,
   "subjects_fayoum": 258,
