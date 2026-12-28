@@ -25520,12 +25520,84 @@
        ]
       }
      ]
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://agr.aun.edu.eg/",
+     "status": "blocked",
+     "plan": [
+      "https://aun.edu.eg/agriculture/sites/default/files/pdf/2025/credit-hours-%20system2023.pdf"
+     ],
+     "plans_url": "https://aun.edu.eg/agriculture/sites/default/files/pdf/2025/credit-hours-%20system2023.pdf",
+     "plans_note": "لائحة الساعات المعتمدة 2023 (79 صفحة) — فيها جداول مقررات كاملة، بس نص الـPDF بيفقد حروف الألف/الهمزة عند الاستخراج («الزمات» بدل «الأزمات»)، فالأسماء مش قابلة للنشر بدون تشويه.",
+     "programs": []
+    },
+    {
+     "id": "specific-education",
+     "name": "كلية التربية النوعية",
+     "site": "https://www.aun.edu.eg/specific-education/",
+     "status": "blocked",
+     "plan": [
+      "https://www.aun.edu.eg/specific-education/sites/default/files/pdf/bylaw.pdf"
+     ],
+     "plans_url": "https://www.aun.edu.eg/specific-education/sites/default/files/pdf/bylaw.pdf",
+     "plans_note": "لائحة داخلية 2020 (115 صفحة) — نفس مشكلة فقدان الحروف في استخراج النص العربي.",
+     "programs": []
+    },
+    {
+     "id": "engineering",
+     "name": "كلية الهندسة",
+     "site": "https://www.aun.edu.eg/engineering/",
+     "status": "blocked",
+     "plan": [
+      "https://aun.edu.eg/student/sites/default/files/Faculty%20of%20Engineering%20handbook.pdf"
+     ],
+     "plans_url": "https://aun.edu.eg/student/sites/default/files/Faculty%20of%20Engineering%20handbook.pdf",
+     "plans_note": "دليل كلية الهندسة (115 صفحة) — نص عربي بيفقد حروف، مفيش أكواد مقررات إنجليزي.",
+     "programs": []
+    },
+    {
+     "id": "childhood",
+     "name": "كلية رياض الأطفال",
+     "site": "https://www.aun.edu.eg/childhood/",
+     "status": "blocked",
+     "plan": [
+      "https://www.aun.edu.eg/childhood/sites/default/files/undergraduate.pdf"
+     ],
+     "plans_url": "https://www.aun.edu.eg/childhood/sites/default/files/undergraduate.pdf",
+     "plans_note": "لائحة البكالوريوس (66 صفحة) — جزء من النص بترميز خط قديم غير مقروء.",
+     "programs": []
+    },
+    {
+     "id": "medicine",
+     "name": "كلية الطب",
+     "site": "https://aun.edu.eg/medicine/",
+     "status": "blocked",
+     "plan": [
+      "https://aun.edu.eg/medicine/sites/default/files/undergraduate/Undergraduate%20Bylaw.pdf"
+     ],
+     "plans_url": "https://aun.edu.eg/medicine/sites/default/files/undergraduate/Undergraduate%20Bylaw.pdf",
+     "plans_note": "لائحة البكالوريوس (30 صفحة) — مواد لائحية بدون جدول مقررات كامل قابل للاستخراج.",
+     "programs": []
+    },
+    {
+     "id": "science",
+     "name": "كلية العلوم",
+     "site": "https://www.aun.edu.eg/science/",
+     "status": "blocked",
+     "plan": [
+      "https://serverdell.aun.edu.eg/science/sites/default/files/pdf/Sector/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D8%A92021.pdf"
+     ],
+     "plans_url": "https://serverdell.aun.edu.eg/science/sites/default/files/pdf/Sector/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D8%A92021.pdf",
+     "plans_note": "لائحة 2021 بنظام الساعات المعتمدة — نص عربي بيفقد حروف عند الاستخراج.",
+     "programs": []
     }
    ],
    "progress": {
-    "colleges_total": 1,
+    "colleges_total": 7,
     "colleges_with_subjects": 1,
-    "colleges_blocked": 0,
+    "colleges_blocked": 6,
     "subjects": 164
    }
   }
@@ -25553,18 +25625,18 @@
   }
  ],
  "progress": {
-  "colleges_total": 53,
+  "colleges_total": 59,
   "colleges_with_subjects": 15,
-  "colleges_blocked": 38,
+  "colleges_blocked": 44,
   "subjects_total": 2241,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
   "subjects_total": 2241,
-  "colleges_total": 53,
+  "colleges_total": 59,
   "colleges_with_subjects": 15,
-  "colleges_blocked": 38,
+  "colleges_blocked": 44,
   "subjects_damietta": 104,
   "subjects_cairo": 218,
   "subjects_tanta": 1033,
