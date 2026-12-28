@@ -1,16 +1,16 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-28",
  "university": "ain_shams",
  "university_name": "جامعة عين شمس",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات — جامعة عين شمس",
- "note": "مقررات برنامج الحوسبة العلمية (Scientific Computing) بكلية الحاسبات والمعلومات: الكود والاسم والساعات المعتمدة.",
- "coverage_note": "المصدر: ملف البرنامج على cis.asu.edu.eg (برنامج الحوسبة العلمية، ٤ مستويات). استُخرج 72 مقررًا. ملاحظة: ملخص البرنامج في نفس الملف يقول ١٤٠ ساعة معتمدة و٤٥ مقررًا، والعدد الأكبر هنا جاي من إن جداول المقررات الاختيارية مذكورة كقوائم منفصلة بنفس الصيغة. حدود: (١) الساعات الأسبوعية مش مربوطة بكل صف. (٢) الملف كبير وأداة الجلب بتقطع عند ٥٠ ألف حرف، بس جداول المقررات كلها قبل نقطة القطع. (٣) باقي برامج الكلية (علوم الحاسب، نظم المعلومات…) في ملفات تانية مش متغطية هنا.",
+ "note": "مقررات برنامجين بكلية الحاسبات والمعلومات: الحوسبة العلمية وعلوم الحاسب — كود واسم إنجليزي وساعات معتمدة.",
+ "coverage_note": "المصدر: ملفا البرنامجين على cis.asu.edu.eg. الحوسبة العلمية: 72 مقررًا (ملخص البرنامج يقول ١٤٠ ساعة و٤٥ مقررًا؛ الزيادة من جداول الاختياري المذكورة كقوائم). علوم الحاسب: 53 مقررًا (اللائحة تقول ١١٩ ساعة إجبارية + الاختياري). حدود: (١) الساعات الأسبوعية مش مربوطة بكل صف. (٢) الجلب بيقطع عند ٥٠ ألف حرف، وجداول المقررات كلها قبل نقطة القطع في الملفين. (٣) باقي برامج الكلية مش متغطية.",
  "counts": {
-  "own_source": 72,
+  "own_source": 125,
   "shared_source": 0,
-  "total": 72
+  "total": 125
  },
  "programs": [
   {
@@ -2241,6 +2241,1660 @@
        "heading": "المصدر",
        "lines": [
         "المصدر: برنامج الحوسبة العلمية — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/OhyDVPe4dagU88j5.pdf",
+        "الكود: STU150",
+        "اسم المقرر: Selected Uni. Topic (3)"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "علوم الحاسب (Computer Science)",
+   "program_type": "برنامج بكالوريوس",
+   "note": "مقررات البرنامج كما في الملف.",
+   "counts": {
+    "own_source": 53,
+    "shared_source": 0
+   },
+   "courses": [
+    {
+     "title": "Physics I",
+     "code": "BSC121",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC121",
+        "اسم المقرر: Physics I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Calculus I",
+     "code": "BSC122",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC122",
+        "اسم المقرر: Calculus I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Statistics",
+     "code": "BSC123",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC123",
+        "اسم المقرر: Statistics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Calculus II",
+     "code": "BSC125",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC125",
+        "اسم المقرر: Calculus II"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Physics II",
+     "code": "BSC126",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC126",
+        "اسم المقرر: Physics II"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Discrete Mathematics",
+     "code": "BSC221",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC221",
+        "اسم المقرر: Discrete Mathematics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Linear Algebra",
+     "code": "BSC225",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: BSC225",
+        "اسم المقرر: Linear Algebra"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Introduction to Computer Sciences",
+     "code": "CHW160",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CHW160",
+        "اسم المقرر: Introduction to Computer Sciences"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Electronics",
+     "code": "CIS124",
+     "credits": 4,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS124",
+        "اسم المقرر: Electronics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 4 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Structured Programming",
+     "code": "CIS150",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS150",
+        "اسم المقرر: Structured Programming"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Introduction to Computer Sciences",
+     "code": "CIS160",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS160",
+        "اسم المقرر: Introduction to Computer Sciences"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Organization & Architecture",
+     "code": "CIS220",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS220",
+        "اسم المقرر: Computer Organization & Architecture"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Operations Research",
+     "code": "CIS230",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS230",
+        "اسم المقرر: Operations Research"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Statistical Analysis",
+     "code": "CIS240",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS240",
+        "اسم المقرر: Statistical Analysis"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Artificial Intelligence",
+     "code": "CIS243",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS243",
+        "اسم المقرر: Artificial Intelligence"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Object-Oriented Programming",
+     "code": "CIS250",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS250",
+        "اسم المقرر: Object-Oriented Programming"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Logic Design",
+     "code": "CIS260",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS260",
+        "اسم المقرر: Logic Design"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Data Structures",
+     "code": "CIS270",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS270",
+        "اسم المقرر: Data Structures"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Database Management Systems",
+     "code": "CIS280",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS280",
+        "اسم المقرر: Database Management Systems"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "System Analysis & Design",
+     "code": "CIS290",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS290",
+        "اسم المقرر: System Analysis & Design"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Analysis & Design of Algorithms",
+     "code": "CIS340",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS340",
+        "اسم المقرر: Analysis & Design of Algorithms"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Operating Systems",
+     "code": "CIS353",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS353",
+        "اسم المقرر: Operating Systems"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Networks",
+     "code": "CIS365",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS365",
+        "اسم المقرر: Computer Networks"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Engineering",
+     "code": "CIS380",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CIS380",
+        "اسم المقرر: Software Engineering"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Distributed Computing",
+     "code": "CSC310",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC310",
+        "اسم المقرر: Distributed Computing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pattern Recognition",
+     "code": "CSC330",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC330",
+        "اسم المقرر: Pattern Recognition"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Natural Language Processing",
+     "code": "CSC340",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC340",
+        "اسم المقرر: Natural Language Processing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Concepts of Programming Language",
+     "code": "CSC350",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC350",
+        "اسم المقرر: Concepts of Programming Language"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Compiler Theory",
+     "code": "CSC360",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC360",
+        "اسم المقرر: Compiler Theory"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Neural Networks and Deep Learning",
+     "code": "CSC410",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC410",
+        "اسم المقرر: Neural Networks and Deep Learning"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Theory of Computation",
+     "code": "CSC420",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC420",
+        "اسم المقرر: Theory of Computation"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Image Processing",
+     "code": "CSC425",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC425",
+        "اسم المقرر: Image Processing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Speech Processing",
+     "code": "CSC460",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC460",
+        "اسم المقرر: Speech Processing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Internet of Things (IoT)",
+     "code": "CSC470",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: CSC470",
+        "اسم المقرر: Internet of Things (IoT)"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "English Language I",
+     "code": "HUM110",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: HUM110",
+        "اسم المقرر: English Language I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Report Writing",
+     "code": "HUM113",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: HUM113",
+        "اسم المقرر: Report Writing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Human Rights &Combating Corruption",
+     "code": "HUM119",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: HUM119",
+        "اسم المقرر: Human Rights &Combating Corruption"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Data Mining",
+     "code": "INF311",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: INF311",
+        "اسم المقرر: Data Mining"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cloud Computing",
+     "code": "INF412",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: INF412",
+        "اسم المقرر: Cloud Computing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Human-Computer",
+     "code": "INF416",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: INF416",
+        "اسم المقرر: Human-Computer"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cyber Security",
+     "code": "INF423",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: INF423",
+        "اسم المقرر: Cyber Security"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Quality",
+     "code": "INF426",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: INF426",
+        "اسم المقرر: Software Quality"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Project",
+     "code": "PRO400",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: PRO400",
+        "اسم المقرر: Project"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Graphics",
+     "code": "SCO311",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: SCO311",
+        "اسم المقرر: Computer Graphics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Animation",
+     "code": "SCO436",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: SCO436",
+        "اسم المقرر: Computer Animation"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Topic 1",
+     "code": "STC310",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STC310",
+        "اسم المقرر: Selected Topic 1"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Topic 2",
+     "code": "STC320",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STC320",
+        "اسم المقرر: Selected Topic 2"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Topic 3",
+     "code": "STC330",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STC330",
+        "اسم المقرر: Selected Topic 3"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Topic 4",
+     "code": "STC340",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STC340",
+        "اسم المقرر: Selected Topic 4"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Topic (5)",
+     "code": "STC350",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STC350",
+        "اسم المقرر: Selected Topic (5)"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Uni. Topic (1)",
+     "code": "STU130",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STU130",
+        "اسم المقرر: Selected Uni. Topic (1)"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Uni. Topic (2)",
+     "code": "STU140",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+        "الكود: STU140",
+        "اسم المقرر: Selected Uni. Topic (2)"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2 كما في عمود Credit Hours.",
+        "الساعات الأسبوعية غير مربوطة بكل صف في الطبقة النصية."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Selected Uni. Topic (3)",
+     "code": "STU150",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملف مقسّم مستويات (Level 1-4) بس الطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج علوم الحاسب — كلية الحاسبات والمعلومات، جامعة عين شمس: https://cis.asu.edu.eg/storage/uploads/mediacenter/2024/DxnMFgSMO2NdrsGL.pdf",
         "الكود: STU150",
         "اسم المقرر: Selected Uni. Topic (3)"
        ]
