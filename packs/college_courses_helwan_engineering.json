@@ -5,16 +5,865 @@
  "university_name": "جامعة حلوان",
  "college": "engineering",
  "college_name": "كلية الهندسة بحلوان",
- "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
+ "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية، وبرنامج هندسة القوى والوقاية الكهربية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
  "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، اتصالات ومعلومات، قوى وآلات، قوى ووقاية، حيوية طبية) ملفاتها PDF بطبقة نص بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
  "counts": {
-  "departments": 3,
-  "courses": 79,
-  "t1": 39,
-  "t2": 40,
+  "departments": 4,
+  "courses": 123,
+  "t1": 56,
+  "t2": 67,
   "unspecified": 0
  },
  "departments": [
+  {
+   "id": "power_protection",
+   "name": "برنامج هندسة القوى والوقاية الكهربية",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 44,
+    "t1": 17,
+    "t2": 27,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "GEN0010",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Industrial Chemistry",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0004",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics (1)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0008",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Physics (1)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0006",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mechanics (1)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0011",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Computer Technology",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0003",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Technical English",
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0005",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics (2)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0009",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Physics (2)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0007",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mechanics (2)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN0012",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Human",
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "MEC0001",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Technology",
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1901",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics (3)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1902",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Civil Engineering",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1903",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Writing",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "MEC1901",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Thermodynamics",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW1901",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electromagnetic Fields",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW1902",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electrical Technology",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1904",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics (4)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW1903",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electrical Circuits (1)",
+     "year": 1,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1905",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Statistics",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1906",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Economy",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1907",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Projects Management",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN1908",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Presentation Skills",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN2901",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "GEN2903",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Marketing",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW2903",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power Stations",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW2905",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Programming",
+     "year": 2,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3904",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power Electronics",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "ELC3901",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Signal Processing",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3905",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systems",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3909",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "PLC And SCADA",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3910",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "High Voltage Engineering",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3911",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Seminar",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3912",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power Quality",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW3913",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Distribution",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4907",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Graduation Project (1)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4908",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Relaying",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4909",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systems",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4911",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Operation and Control of Renewable Energy Systems",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4912",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power System Troubleshooting and Maintenances",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4913",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Advanced Drive Systems",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4914",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Smart Grid Protection",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4915",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power system operation and control",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    },
+    {
+     "code": "POW4916",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Power System Computer Aided Analysis",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/brnamj-wqayt-mjm-9elec.pdf",
+     "source_page": null
+    }
+   ]
+  },
   {
    "id": "prep",
    "name": "الفرقة الإعدادية — هندسة عامة",
