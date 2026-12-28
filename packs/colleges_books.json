@@ -13896,13 +13896,399 @@
      "id": "medicine",
      "name": "كلية الطب",
      "site": "https://med.tanta.edu.eg/",
-     "status": "blocked",
+     "status": "partial",
      "plans_url": "https://med.tanta.edu.eg/files/law_2023.pdf",
-     "plans_note": "لائحة بكالوريوس الطب والجراحة ٢٠٢٣ بنظام النقاط المعتمدة (٣٨ صفحة) — الجداول لسه مش مستخرجة.",
-     "programs": [],
+     "plans_note": "لائحة بكالوريوس الطب والجراحة 2023 (نظام النقاط المعتمدة) — جدول المقررات بالكود والنقاط",
+     "programs": [
+      {
+       "id": "mbbch",
+       "name": "برنامج بكالوريوس الطب والجراحة (2023)",
+       "groups": [
+        {
+         "id": "y1",
+         "name": "المرحلة الأولى",
+         "source": "https://med.tanta.edu.eg/files/law_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "BSS-113",
+           "name": "المهارات المهنية الطبية 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "BSS-114",
+           "name": "المهارات السريرية المبكرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "MED-101",
+           "name": "أساسيات تركيب جسم الإنسان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-102",
+           "name": "أساسيات وظائف جسم الإنسان والكيمياء الحيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 7.5
+          },
+          {
+           "code": "MED-103",
+           "name": "علم الجينات الأساسية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "MED-104",
+           "name": "العلوم السلوكية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "MED-105",
+           "name": "المصطلحات الطبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "MED-109",
+           "name": "أساسيات الأمراض والعلاج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-110",
+           "name": "أساسيات الأمراض المعدية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "MED-111",
+           "name": "العدوى و الجهاز المناعى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "MED-112",
+           "name": "الدم والجهاز الليمفاوى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "UNI-107",
+           "name": "اللغة الإنجليزية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "UNI-108",
+           "name": "قضايا مجتمعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.0
+          },
+          {
+           "code": "E-106",
+           "name": "مقرر إختيارى 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          }
+         ]
+        },
+        {
+         "id": "y2",
+         "name": "المرحلة الثانية",
+         "source": "https://med.tanta.edu.eg/files/law_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MED-201",
+           "name": "الجهاز الحركي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-202",
+           "name": "الجهاز الدوري",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 7.5
+          },
+          {
+           "code": "MED-203",
+           "name": "الجهاز التنفسى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 7.5
+          },
+          {
+           "code": "MED-204",
+           "name": "الجهاز البولى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "MED-205",
+           "name": "العلوم العصبية والحواس المميزة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-206",
+           "name": "الجهاز الغددى والتكاثر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-207",
+           "name": "الجهاز الهضمى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "E-208",
+           "name": "مقرر اختيارى 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          }
+         ]
+        },
+        {
+         "id": "y3",
+         "name": "المرحلة الثالثة",
+         "source": "https://med.tanta.edu.eg/files/law_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "BSS-305",
+           "name": "أساسيات مهارات التواصل 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2.0
+          },
+          {
+           "code": "MED-301",
+           "name": "التغذية والأيض",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4.5
+          },
+          {
+           "code": "MED-302",
+           "name": "الأمراض المعدية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-303",
+           "name": "طرق البحث العلمى والطب القائم على الدليل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4.5
+          },
+          {
+           "code": "MED-304",
+           "name": "الطب الشرعي والأخلاقيات الطبية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 7.5
+          },
+          {
+           "code": "MED-306",
+           "name": "طب المجتمع",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "MED-307",
+           "name": "طب العيون",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 9.0
+          },
+          {
+           "code": "MED-308",
+           "name": "الأنف والأذن والحنجرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 6.0
+          },
+          {
+           "code": "MED-309",
+           "name": "السموم الإكلينيكية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4.5
+          },
+          {
+           "code": "MED-310",
+           "name": "سلامة المرضى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "E-311",
+           "name": "مقرر اختيارى 3",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          }
+         ]
+        },
+        {
+         "id": "y4",
+         "name": "المرحلة الرابعة",
+         "source": "https://med.tanta.edu.eg/files/law_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MED-401",
+           "name": "الباطنة (1) العامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 18.0
+          },
+          {
+           "code": "MED-402",
+           "name": "الباطنة (2) الخاصة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 18.0
+          },
+          {
+           "code": "MED-403",
+           "name": "طب الأطفال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 16.5
+          },
+          {
+           "code": "MED-404",
+           "name": "طب الأسرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4.5
+          },
+          {
+           "code": "MED-405",
+           "name": "طب المسنين والعلاج الملطف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "MED-406",
+           "name": "علاج الأورام",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "MED-407",
+           "name": "الطب التشخيصى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          }
+         ]
+        },
+        {
+         "id": "y5",
+         "name": "المرحلة الخامسة",
+         "source": "https://med.tanta.edu.eg/files/law_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "BSS-504",
+           "name": "المهارات الإكلينيكية المتقدمة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "BSS-507",
+           "name": "المهارات المهنية الطبية 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "BSS-508",
+           "name": "مهارات التواصل 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1.5
+          },
+          {
+           "code": "MED-501",
+           "name": "الجراحة (1) العامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 24.0
+          },
+          {
+           "code": "MED-502",
+           "name": "طب الطوارىء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "MED-503",
+           "name": "الوبائيات الإكلينيكية والإحصاء الحيوي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3.0
+          },
+          {
+           "code": "MED-505",
+           "name": "الجراحة (2) الخاصة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 15.0
+          },
+          {
+           "code": "MED-506",
+           "name": "التوليد وأمراض النساء (سريرى)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 15.0
+          }
+         ]
+        }
+       ]
+      }
+     ],
      "plan": [
       "https://med.tanta.edu.eg/files/law_2023.pdf"
-     ]
+     ],
+     "years": 5,
+     "coverage_note": "٤٨ مقرر بكود ونقاط معتمدة من جدول اللائحة الرسمية 2023 (المراحل الخمس). أسماء المقررات اتصحّحت من ترميز PDF مقلوب (لا → ال)؛ النصوص مطابقة للائحة.",
+     "data_quality": "names_repaired_from_broken_encoding"
     },
     {
      "id": "dentistry",
@@ -14400,7 +14786,7 @@
      "site": "https://nur.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://nur.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "plans_note": "خطة الدراسة ٥ صفحات بس، والأسماء العربية مقطوعة عند حد الصفحة — مش قابلة للنشر.",
      "programs": []
     },
     {
@@ -14419,13 +14805,416 @@
      "id": "agriculture",
      "name": "كلية الزراعة",
      "site": "https://agr.tanta.edu.eg/",
-     "status": "blocked",
+     "status": "partial",
      "plans_url": "https://agr.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3.pdf",
-     "plans_note": "لائحة البكالوريوس الرسمية (٨٤ صفحة). النص العربي مستخرج بترميز مقلوب (لا → ال) فجداول المقررات مش مسجلة لسه.",
-     "programs": [],
+     "plans_note": "لائحة البكالوريوس الرسمية (٨٤ صفحة) — جدول المقررات الإجبارية للمستويين الأول والثاني",
+     "programs": [
+      {
+       "id": "bsc-agri",
+       "name": "برنامج بكالوريوس العلوم الزراعية",
+       "groups": [
+        {
+         "id": "l1-l2",
+         "name": "المستويان الأول والثاني — مقررات إجبارية",
+         "source": "https://agr.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "نبز-111",
+           "name": "نبات زراعي عام",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-113",
+           "name": "حيوان زراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أقز-111",
+           "name": "أساسيات االجتماع والمجتمع الريفي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 0
+           }
+          },
+          {
+           "code": "أرض-112",
+           "name": "فيزياء وأرصاد جوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-116",
+           "name": "كيمياء غير عضوية وتحليلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أقز-131",
+           "name": "مبادئ اقتصاد عام",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أنح-133",
+           "name": "أساسيات الإنتاج الحيواني والداجنى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-133",
+           "name": "حشرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-131",
+           "name": "كيمياء عضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "محص-136",
+           "name": "مبادئ الإحصاء الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "عتغ-311",
+           "name": "كيمياء حيوية زراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "بسن-313",
+           "name": "أساسيات بساتين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أنح-313",
+           "name": "رعاية وتربية حيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "محص-311",
+           "name": "أساسيات محاصيل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "نبز-312",
+           "name": "ميكروبيولوجيا عامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أرض-331",
+           "name": "أساسيات علم الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أنح-333",
+           "name": "تغذية حيوان ودواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "محص-333",
+           "name": "أساسيات تربية النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "نبز-331",
+           "name": "فسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "ورث-332",
+           "name": "أساسيات علم الوراثة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "عتغ-336",
+           "name": "أساسيات علوم وتكنولوجيا الألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "ورث-311",
+           "name": "تكنولوجيا حيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "بسن-313",
+           "name": "إنتاج خضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "محص-313",
+           "name": "إنتاج المحاصيل الحقلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أرض-311",
+           "name": "تغذية نبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "بسن-331",
+           "name": "نباتات الزينة وتنسيق الحدائق",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "نبز-333",
+           "name": "أمراض نبات عام",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "عتغ-333",
+           "name": "تكنولوجيا الصناعات الغذائية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-331",
+           "name": "مبيدات الآفات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "عتغ-111",
+           "name": "مراقبة جودة علوم الأغذية (الألبان واللحوم والأسماك)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أنح-113",
+           "name": "إنتاج دواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أقز-113",
+           "name": "تسويق زراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "أقز-133",
+           "name": "إرشاد زراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "بسن-133",
+           "name": "إنتاج فاكهه",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          },
+          {
+           "code": "وقن-131",
+           "name": "إستخدام النانو تكنولوجي في المجال الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 3,
+            "practical": 3
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ],
      "plan": [
       "https://agr.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3.pdf"
-     ]
+     ],
+     "years": 4,
+     "coverage_note": "٣٥ مقرر إجباري للمستويين الأول والثاني (كود + ساعات نظرية/عملية/معتمدة) من جدول اللائحة. باقي اللائحة نصوص لائحية مش جداول مقررات، فمفيش مقررات للفرقتين التالتة والرابعة منشورة كجدول.",
+     "data_quality": "names_repaired_from_broken_encoding"
     },
     {
      "id": "computers",
@@ -14433,7 +15222,7 @@
      "site": "https://ci.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://ci.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "plans_note": "مفيش لائحة منشورة كملف على موقع الكلية.",
      "programs": []
     },
     {
@@ -14454,7 +15243,7 @@
      "site": "https://edu.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://edu.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "plans_note": "اللائحة المنشورة إنجليزي ومواد لائحية بس (٢٨ صفحة) — مفيش أي جدول مقررات.",
      "programs": []
     },
     {
@@ -14463,7 +15252,7 @@
      "site": "https://phy.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://phy.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "plans_note": "المنشور دليل دراسات عليا مش لائحة بكالوريوس.",
      "programs": []
     },
     {
@@ -14484,20 +15273,406 @@
      "site": "https://com.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://com.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "plans_note": "نص اللائحة المنشورة مشفّر بالكامل (حروف عربية غير مقروءة) — مفيش استخراج ممكن.",
      "programs": []
     },
     {
      "id": "arts",
      "name": "كلية الآداب",
      "site": "https://art.tanta.edu.eg/",
-     "status": "blocked",
+     "status": "partial",
      "plans_url": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
-     "plans_note": "قائمة مقررات قسم اللغة العربية (٤ صفحات). باقي الأقسام لوائحها مش منشورة كملفات.",
-     "programs": [],
+     "plans_note": "مقررات قسم اللغة العربية (٤ صفحات) — خطة ٤ فرق × ترمين بالكود",
+     "programs": [
+      {
+       "id": "arabic",
+       "name": "برنامج اللغة العربية — قسم اللغة العربية",
+       "groups": [
+        {
+         "id": "y1t1",
+         "name": "الفرقة الأولى — الترم الأول",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA11",
+           "name": "الأدب الجاهلي",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA14",
+           "name": "التحرير العربي",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA15",
+           "name": "تاريخ النقد والبلاغة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA16",
+           "name": "جغرافية شبه الجزيرة العربية وتاريخها",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA13",
+           "name": "علوم القرآن الكريم",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA12",
+           "name": "نحو وصرف",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y1t2",
+         "name": "الفرقة الأولى — الترم الثاني",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA17",
+           "name": "أدب صدر الإسلام",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA19",
+           "name": "تدريبات نحوية وصرفية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA18",
+           "name": "علم البديع",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA112",
+           "name": "لغة أوروبية حديثة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA110",
+           "name": "مدخل إلى علم اللغة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA111",
+           "name": "مصادر التراث العربي",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y2t1",
+         "name": "الفرقة الثانية — الترم الأول",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA21",
+           "name": "أدب العصر العباسي الأول",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA23",
+           "name": "العروض والقافية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA26",
+           "name": "اللغة الفارسية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA27",
+           "name": "اللغة العبرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA22",
+           "name": "النحو والصرف",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA26",
+           "name": "تاريخ الدولة العربية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA24",
+           "name": "علم البيان",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA25",
+           "name": "فلسفة إسلامية",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y2t2",
+         "name": "الفرقة الثانية — الترم الثاني",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA28",
+           "name": "أدب العصر العباسي الثاني",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA212",
+           "name": "النقد العربي حتى نهاية القرن الرابع الهجري",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA211",
+           "name": "علم الأصوات",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA214",
+           "name": "لغة أوروبية حديثة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA210",
+           "name": "موسيقى الشعر",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y3t1",
+         "name": "الفرقة الثالثة — الترم الأول",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA31",
+           "name": "أدب المغرب والأندلس",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA37",
+           "name": "الحضارة الإسلامية في العصر العباسي والأندلسي",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA35",
+           "name": "اللغة الفارسية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA34",
+           "name": "علم الدلالة والمعاجم",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA33",
+           "name": "علم المعاني",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA36",
+           "name": "فلسفة الجمال",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA35",
+           "name": "لغة عبرية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA32",
+           "name": "نحو وصرف",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y3t2",
+         "name": "الفرقة الثالثة — الترم الثاني",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA38",
+           "name": "أدب العصور المتتابعة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA212",
+           "name": "النقد العربي في القرنين الخامس والسادس",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA310",
+           "name": "تدريبات نحوية وصرفية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA312",
+           "name": "علم اجتماع اللغة والأدب",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA39",
+           "name": "علوم الحديث ونصوصه",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA313",
+           "name": "نصوص أوروبية وترجمة",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y4t1",
+         "name": "الفرقة الرابعة — الترم الأول",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA42",
+           "name": "الأدب المقارن",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA41",
+           "name": "الشعر العربي الحديث",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA45",
+           "name": "الفكر الإسلامي المعاصر",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA44",
+           "name": "بلاغة عربية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA46",
+           "name": "لغة شرقية (عبري)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA46",
+           "name": "لغة شرقية (فارسي)",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA43",
+           "name": "نحو وصرف",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        },
+        {
+         "id": "y4t2",
+         "name": "الفرقة الرابعة — الترم الثاني",
+         "source": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "AA47",
+           "name": "النثر العربي الحديث",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA411",
+           "name": "تحليل النصوص",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA410",
+           "name": "تدريبات نحوية وصرفية",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA49",
+           "name": "فقه اللغة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA412",
+           "name": "نصوص أوروبية وترجمة",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "AA48",
+           "name": "نقد حديث",
+           "status": "none",
+           "note": "مفيش منشور"
+          }
+         ]
+        }
+       ]
+      }
+     ],
      "plan": [
       "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf"
-     ]
+     ],
+     "years": 4,
+     "coverage_note": "٥٢ مقرر لقسم اللغة العربية بس (خطة كاملة ٤ فرق). باقي أقسام الآداب لوائحها مش منشورة كملفات على الموقع. الأسماء اتراجعت يدويًا بعد تصليح ترميز الـPDF.",
+     "data_quality": "names_verified_manual"
     },
     {
      "id": "law",
@@ -14505,7 +15680,7 @@
      "site": "https://law.tanta.edu.eg/",
      "status": "blocked",
      "plans_url": "https://law.tanta.edu.eg/files/course.pdf",
-     "plans_note": "مقررات برنامج الحقوق (٥ صفحات) — أسماء المقررات بس من غير أكواد ولا ساعات معتمدة.",
+     "plans_note": "الملف المنشور مقررات دبلومات الدراسات العليا (خاص/عام/شريعة/جنائية…) مش لائحة بكالوريوس — مفيش مقررات بكالوريوس منشورة.",
      "programs": [],
      "plan": [
       "https://law.tanta.edu.eg/files/course.pdf"
@@ -14514,9 +15689,9 @@
    ],
    "progress": {
     "colleges_total": 15,
-    "colleges_with_subjects": 3,
-    "colleges_blocked": 12,
-    "subjects": 898
+    "colleges_with_subjects": 6,
+    "colleges_blocked": 9,
+    "subjects": 1033
    }
   },
   {
@@ -20625,20 +21800,20 @@
  ],
  "progress": {
   "colleges_total": 52,
-  "colleges_with_subjects": 11,
-  "colleges_blocked": 41,
-  "subjects_total": 1730,
+  "colleges_with_subjects": 14,
+  "colleges_blocked": 38,
+  "subjects_total": 1865,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 1730,
+  "subjects_total": 1865,
   "colleges_total": 52,
-  "colleges_with_subjects": 11,
-  "colleges_blocked": 41,
+  "colleges_with_subjects": 14,
+  "colleges_blocked": 38,
   "subjects_damietta": 104,
   "subjects_cairo": 218,
-  "subjects_tanta": 898,
+  "subjects_tanta": 1033,
   "subjects_alexandria": 246,
   "subjects_benha": 264
  }
