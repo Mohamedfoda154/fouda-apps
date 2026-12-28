@@ -1,24 +1,24 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-28",
  "university": "kfs",
  "university_name": "جامعة كفر الشيخ",
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة كفر الشيخ",
- "note": "مقررات كلية الصيدلة: الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 70 مقررًا، مجموع 168 ساعة معتمدة. حدود: (١) الفصل غير مربوط بكل صف. (٢) الجداول اتقرأت بـpdfplumber لأن pdftotext كان بيقطّع أسماء المقررات.",
+ "note": "مقررات كلية الصيدلة (البرنامجان): الكود والاسم الإنجليزي والساعات المعتمدة.",
+ "coverage_note": "المصدر: ملفا لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 105 مقررًا موحّدًا بدون تكرار (٧٠ + ٦٩، بينهم ٣٤ مشتركين)، مجموع 256 ساعة. حدود: (١) الفصل غير مربوط بكل صف. (٢) البرنامجان موحّدان في قائمة واحدة لأن حدود البرنامجين مش موثوقة بعد الاستخراج. (٣) الجداول اتقرأت بـpdfplumber.",
  "counts": {
-  "own_source": 70,
+  "own_source": 105,
   "shared_source": 0,
-  "total": 70
+  "total": 105
  },
  "programs": [
   {
-   "name": "الصيدلة (PharmD)",
+   "name": "برامج كلية الصيدلة (قائمة موحّدة)",
    "program_type": "بكالوريوس/دكتور صيدلي",
-   "note": "مقررات البرنامج كما في الخطة.",
+   "note": "مقررات البرنامجين كما في الملفين.",
    "counts": {
-    "own_source": 70,
+    "own_source": 105,
     "shared_source": 0
    },
    "courses": [
@@ -33,13 +33,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD101",
         "اسم المقرر: Medical Terminology"
        ]
@@ -64,13 +64,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD202",
         "اسم المقرر: Anatomy& Histology"
        ]
@@ -95,13 +95,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD203",
         "اسم المقرر: Psychology"
        ]
@@ -126,13 +126,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD304",
         "اسم المقرر: Physiology I"
        ]
@@ -157,13 +157,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD405",
         "اسم المقرر: Physiology II"
        ]
@@ -188,15 +188,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD406",
         "اسم المقرر: Pathology and Pathophysiology"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "First Aid and Basic Life Support (BLS)",
+     "code": "MD607",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: MD607",
+        "اسم المقرر: First Aid and Basic Life Support (BLS)"
        ]
       },
       {
@@ -219,13 +250,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MD907",
         "اسم المقرر: First Aid"
        ]
@@ -250,13 +281,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: MS101",
         "اسم المقرر: Mathematics"
        ]
@@ -281,13 +312,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP006",
         "اسم المقرر: Entrepreneurship"
        ]
@@ -312,13 +343,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP007",
         "اسم المقرر: Professional Ethics"
        ]
@@ -343,13 +374,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP101",
         "اسم المقرر: Information Technology"
        ]
@@ -374,15 +405,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP302",
         "اسم المقرر: Scientific Writing"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 1.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Scientific writing and Communication skills",
+     "code": "NP402",
+     "credits": 1,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: NP402",
+        "اسم المقرر: Scientific writing and Communication skills"
        ]
       },
       {
@@ -405,13 +467,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP403",
         "اسم المقرر: Communication skills"
        ]
@@ -436,13 +498,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP704",
         "اسم المقرر: Pharmaceutical Legislations and Regulatory"
        ]
@@ -451,6 +513,68 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 1.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacy Legislation and practice ethics",
+     "code": "NP803",
+     "credits": 1,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: NP803",
+        "اسم المقرر: Pharmacy Legislation and practice ethics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 1.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Marketing &Pharmacoecon omics",
+     "code": "NP904",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: NP904",
+        "اسم المقرر: Marketing &Pharmacoecon omics"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -467,13 +591,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: NP905",
         "اسم المقرر: Marketing & Pharmacoeconomi cs"
        ]
@@ -498,13 +622,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PA005",
         "اسم المقرر: Quality Control of Pharmaceuticals"
        ]
@@ -529,13 +653,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PA101",
         "اسم المقرر: Pharmaceutical Analytical Chemistry I"
        ]
@@ -560,13 +684,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PA202",
         "اسم المقرر: Pharmaceutical Analytical Chemistry II"
        ]
@@ -591,13 +715,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PA303",
         "اسم المقرر: Pharmaceutical Analytical Chemistry III"
        ]
@@ -622,15 +746,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PA404",
         "اسم المقرر: Instrumental Analysis"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Quality Control of Pharmaceuticals",
+     "code": "PA704",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PA704",
+        "اسم المقرر: Quality Control of Pharmaceuticals"
        ]
       },
       {
@@ -653,13 +808,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PB201",
         "اسم المقرر: Cell Biology"
        ]
@@ -668,6 +823,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biochemistry I",
+     "code": "PB302",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PB302",
+        "اسم المقرر: Biochemistry I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -684,15 +870,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PB402",
         "اسم المقرر: Biochemistry I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biochemistry II",
+     "code": "PB403",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PB403",
+        "اسم المقرر: Biochemistry II"
        ]
       },
       {
@@ -715,13 +932,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PB503",
         "اسم المقرر: Biochemistry II"
        ]
@@ -746,13 +963,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PB704",
         "اسم المقرر: Clinical Biochemistry"
        ]
@@ -761,6 +978,68 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Biochemistry",
+     "code": "PB804",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PB804",
+        "اسم المقرر: Clinical Biochemistry"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Nutrition",
+     "code": "PB905",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PB905",
+        "اسم المقرر: Clinical Nutrition"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -777,13 +1056,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC101",
         "اسم المقرر: Pharmaceutical Organic Chemistry I"
        ]
@@ -808,13 +1087,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC202",
         "اسم المقرر: Pharmaceutical Organic Chemistry II"
        ]
@@ -839,13 +1118,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC303",
         "اسم المقرر: Pharmaceutical Organic Chemistry II"
        ]
@@ -870,13 +1149,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC504",
         "اسم المقرر: Medicinal Chemistry I"
        ]
@@ -901,15 +1180,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC605",
         "اسم المقرر: Medicinal Chemistry II"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Chemistry-I",
+     "code": "PC704",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PC704",
+        "اسم المقرر: Medicinal Chemistry-I"
        ]
       },
       {
@@ -932,13 +1242,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC706",
         "اسم المقرر: Medicinal Chemistry III"
        ]
@@ -947,6 +1257,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medicinal Chemistry-II",
+     "code": "PC805",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PC805",
+        "اسم المقرر: Medicinal Chemistry-II"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -963,13 +1304,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PC807",
         "اسم المقرر: Drug Design"
        ]
@@ -994,13 +1335,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG101",
         "اسم المقرر: Medicinal Plants"
        ]
@@ -1025,13 +1366,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG202",
         "اسم المقرر: Pharmacognosy I"
        ]
@@ -1056,13 +1397,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG303",
         "اسم المقرر: Pharmacognosy II"
        ]
@@ -1087,13 +1428,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG504",
         "اسم المقرر: Phytochemistry I"
        ]
@@ -1118,13 +1459,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG605",
         "اسم المقرر: Phytochemistry II"
        ]
@@ -1149,13 +1490,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG706",
         "اسم المقرر: Applied & Forensic Pharmacognosy"
        ]
@@ -1164,6 +1505,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phytotherapy",
+     "code": "PG906",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PG906",
+        "اسم المقرر: Phytotherapy"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -1180,13 +1552,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PG907",
         "اسم المقرر: Phytotherapy and Aromatherapy"
        ]
@@ -1211,13 +1583,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM401",
         "اسم المقرر: General Microbiology and Genetics"
        ]
@@ -1242,13 +1614,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM402",
         "اسم المقرر: Immunology"
        ]
@@ -1273,15 +1645,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM503",
         "اسم المقرر: Pharmaceutical Microbiology"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Parasitology& Virology",
+     "code": "PM504",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PM504",
+        "اسم المقرر: Parasitology& Virology"
        ]
       },
       {
@@ -1304,13 +1707,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM604",
         "اسم المقرر: Parasitology and Virology"
        ]
@@ -1335,13 +1738,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM705",
         "اسم المقرر: Medical Microbiology"
        ]
@@ -1350,6 +1753,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Public Health and Preventive Medicine",
+     "code": "PM806",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PM806",
+        "اسم المقرر: Public Health and Preventive Medicine"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -1366,13 +1800,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM906",
         "اسم المقرر: Biotechnology"
        ]
@@ -1397,13 +1831,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PM907",
         "اسم المقرر: Public Health"
        ]
@@ -1412,6 +1846,68 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Basic Pharmacology",
+     "code": "PO301",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO301",
+        "اسم المقرر: Basic Pharmacology"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology –I",
+     "code": "PO402",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO402",
+        "اسم المقرر: Pharmacology –I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -1428,13 +1924,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO501",
         "اسم المقرر: Biostatistics"
        ]
@@ -1459,15 +1955,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO502",
         "اسم المقرر: Pharmacology I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology-II",
+     "code": "PO503",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO503",
+        "اسم المقرر: Pharmacology-II"
        ]
       },
       {
@@ -1490,15 +2017,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO603",
         "اسم المقرر: Pharmacology II"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pharmacology- III",
+     "code": "PO604",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO604",
+        "اسم المقرر: Pharmacology- III"
        ]
       },
       {
@@ -1521,13 +2079,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO704",
         "اسم المقرر: Pharmacology III"
        ]
@@ -1536,6 +2094,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Drug Information",
+     "code": "PO705",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO705",
+        "اسم المقرر: Drug Information"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -1552,13 +2141,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO805",
         "اسم المقرر: Drug Information"
        ]
@@ -1583,15 +2172,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PO806",
         "اسم المقرر: Basic & Clinical Toxicology"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Basic & clinical Toxicology",
+     "code": "PO906",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PO906",
+        "اسم المقرر: Basic & clinical Toxicology"
        ]
       },
       {
@@ -1614,13 +2234,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP005",
         "اسم المقرر: Drug interaction"
        ]
@@ -1645,13 +2265,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP006",
         "اسم المقرر: Clinical Pharmacy II & Pharmacotherapeu tics"
        ]
@@ -1676,13 +2296,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP007",
         "اسم المقرر: Clinical Research, Pharmacoepidemiology and & Pharmacovigilance"
        ]
@@ -1691,6 +2311,316 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Critical Care Patients",
+     "code": "PP008",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP008",
+        "اسم المقرر: Management of Critical Care Patients"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Dermatological, Reproductive and Musculoskeletal Diseases",
+     "code": "PP009",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP009",
+        "اسم المقرر: Management of Dermatological, Reproductive and Musculoskeletal Diseases"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Pediatric Diseases",
+     "code": "PP010",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP010",
+        "اسم المقرر: Management of Pediatric Diseases"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Cardiovascular Diseases",
+     "code": "PP011",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP011",
+        "اسم المقرر: Management of Cardiovascular Diseases"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Gastrointestinal Diseases",
+     "code": "PP012",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP012",
+        "اسم المقرر: Management of Gastrointestinal Diseases"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Respiratory Diseases",
+     "code": "PP013",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP013",
+        "اسم المقرر: Management of Respiratory Diseases"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Research and Pharmacovigilan ce",
+     "code": "PP014",
+     "credits": 1,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP014",
+        "اسم المقرر: Clinical Research and Pharmacovigilan ce"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 1.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Community Pharmacy Practice",
+     "code": "PP501",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP501",
+        "اسم المقرر: Community Pharmacy Practice"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hospital Pharmacy",
+     "code": "PP602",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP602",
+        "اسم المقرر: Hospital Pharmacy"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Pharmacy Practice",
+     "code": "PP603",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP603",
+        "اسم المقرر: Clinical Pharmacy Practice"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -1707,13 +2637,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP801",
         "اسم المقرر: Clinical Pharmacokinetics"
        ]
@@ -1738,13 +2668,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP802",
         "اسم المقرر: Hospital Pharmacy"
        ]
@@ -1769,15 +2699,108 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP803",
         "اسم المقرر: Community Pharmacy Practice"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Endocrine and Renal Disorders",
+     "code": "PP804",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP804",
+        "اسم المقرر: Management of Endocrine and Renal Disorders"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Oncological Diseases and Radiopharmacy",
+     "code": "PP805",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP805",
+        "اسم المقرر: Management of Oncological Diseases and Radiopharmacy"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clinical Pharmacokinetic s",
+     "code": "PP806",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP806",
+        "اسم المقرر: Clinical Pharmacokinetic s"
        ]
       },
       {
@@ -1800,15 +2823,46 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PP904",
         "اسم المقرر: Clinical pharmacy I"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Management of Neuropsychiatric Diseases",
+     "code": "PP907",
+     "credits": 3,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PP907",
+        "اسم المقرر: Management of Neuropsychiatric Diseases"
        ]
       },
       {
@@ -1831,13 +2885,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT011",
         "اسم المقرر: Advanced Drug Delivery Systems"
        ]
@@ -1862,13 +2916,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT101",
         "اسم المقرر: Pharmacy Orientation"
        ]
@@ -1893,13 +2947,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT202",
         "اسم المقرر: Physical Pharmacy"
        ]
@@ -1924,13 +2978,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT303",
         "اسم المقرر: Pharmaceutics I"
        ]
@@ -1955,13 +3009,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT404",
         "اسم المقرر: Pharmaceutics II"
        ]
@@ -1986,13 +3040,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT505",
         "اسم المقرر: Pharmaceutics III"
        ]
@@ -2017,13 +3071,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT606",
         "اسم المقرر: Biopharmaceutics and Pharmacokinetics"
        ]
@@ -2048,13 +3102,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT607",
         "اسم المقرر: Pharmaceutics IV"
        ]
@@ -2063,6 +3117,37 @@
        "heading": "المراجعة",
        "lines": [
         "الساعات المعتمدة: 3.",
+        "الاسم إنجليزي كما في الملف."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Advanced Drug Delivery Systems",
+     "code": "PT707",
+     "credits": 2,
+     "contact_hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
+        "الكود: PT707",
+        "اسم المقرر: Advanced Drug Delivery Systems"
+       ]
+      },
+      {
+       "heading": "المراجعة",
+       "lines": [
+        "الساعات المعتمدة: 2.",
         "الاسم إنجليزي كما في الملف."
        ]
       }
@@ -2079,13 +3164,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT708",
         "اسم المقرر: Pharmaceutical Technology I"
        ]
@@ -2110,13 +3195,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT809",
         "اسم المقرر: Pharmaceutical Technology II"
        ]
@@ -2141,13 +3226,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: PT910",
         "اسم المقرر: Good Manufacturing Practice"
        ]
@@ -2172,13 +3257,13 @@
      },
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف يعرض الخطة بفصول (Semester 1/2)، والطبقة النصية مش مربوطة بكل صف.",
-     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
        "heading": "المصدر",
        "lines": [
-        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf",
+        "المصدر: لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ: https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf و https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
         "الكود: UR101",
         "اسم المقرر: Human Rights and Fighting Corruption (UR)"
        ]
