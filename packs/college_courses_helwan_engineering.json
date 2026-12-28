@@ -6,12 +6,12 @@
  "college": "engineering",
  "college_name": "كلية الهندسة بحلوان",
  "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية، وبرنامج هندسة القوى والوقاية الكهربية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
- "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، اتصالات ومعلومات، قوى وآلات، قوى ووقاية، حيوية طبية) ملفاتها PDF بطبقة نص بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
+ "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، اتصالات ومعلومات، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
  "counts": {
-  "departments": 4,
-  "courses": 123,
-  "t1": 56,
-  "t2": 67,
+  "departments": 5,
+  "courses": 172,
+  "t1": 81,
+  "t2": 91,
   "unspecified": 0
  },
  "departments": [
@@ -2322,6 +2322,901 @@
      "requirement": "إجباري",
      "description": null,
      "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    }
+   ]
+  },
+  {
+   "id": "biomedical",
+   "name": "برنامج الهندسة الطبية والحيوية",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 49,
+    "t1": 25,
+    "t2": 24,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "GEN1601",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics (3)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 3,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1602",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Thermodynamics",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1603",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Chemical Engineering",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1604",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Human Biology and Physiology",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "POW1605",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electrical Engineering",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1606",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Technical English",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1607",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics 4",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 3,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1608",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biophysics",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1609",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Solid Mechanics",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "ELC1610",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Basic Electronics",
+     "year": 1,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1611",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Ethics",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN1612",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Fluid Mechanics",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN2601",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mathematics 5",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "ELC2602",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Circuits",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "MEC2603",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Economics",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN2604",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biochemistry",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN2605",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Human Anatomy",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "CSE2606",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Data structures in healthcare Delivery",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "ELC2607",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Measurement and Measurement Devices",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "MEC2608",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Stress Analysis",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "ELC2609",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Advanced Electronics",
+     "year": 2,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO2610",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Microprocessor- Based Medical Applications",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "CSE2611",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Databases In Healthcare Delivery",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "GEN2612",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Environmental Engineering",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3601",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Statistics",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3602",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Bio Medical Instrumentation (1)",
+     "year": 3,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 4,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3603",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Medical Pattern recognition",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3604",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biomechanics",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر",
+     "name_ar": null,
+     "name_en": "elective course",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ 100 في المصدر هي درجة المقرر مش ساعات معتمدة",
+     "name_ar": null,
+     "name_en": "Field training",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3607",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systems Dynamics and Control",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3608",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biomedical Instrumentation (2)",
+     "year": 3,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 4,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3609",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biomedical Signal Processing",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO3610",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Medical laser",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "MEC3611",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Project Management",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر",
+     "name_ar": null,
+     "name_en": "elective course (2)",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4601",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biomedical image processing",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4602",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "medical imaging systems(1)",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4603",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biomedical Modeling and Simulation",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4604",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Hospital design",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر",
+     "name_ar": null,
+     "name_en": "elective course (3)",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ 100 في المصدر هي درجة المقرر مش ساعات معتمدة",
+     "name_ar": null,
+     "name_en": "Field training",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر",
+     "name_ar": null,
+     "name_en": "Graduation project",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "ELC4608",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Control Systems",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4609",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Medical Imaging Systems(2)",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4610",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Advanced Statistics",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4611",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Clinical Engineering",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر",
+     "name_ar": null,
+     "name_en": "Elective Course (4)",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    },
+    {
+     "code": "BIO4615",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Graduation Project",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
     }
    ]
   }
