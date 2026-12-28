@@ -18507,13 +18507,792 @@
        "name_ar": "تحليلات الوسائط الإعلامية"
       }
      ]
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://agr.alexu.edu.eg/",
+     "years": 4,
+     "status": "partial",
+     "plan": [
+      "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+      "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx"
+     ],
+     "plans_url": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+     "plans_note": "صفحات مقررات رسمية على موقع الكلية (جداول HTML) — المستويان الأول والثاني",
+     "coverage_note": "63 مقرر من جداول رسمية للمستويين الأول والثاني (برنامج الإنتاج النباتي + برنامج الهندسة الزراعية)، بكود وساعات نظرية/تطبيقية وساعات معتمدة. المستويان الثالث والرابع صفحاتهم على الموقع بدون جداول نصية.",
+     "programs": [
+      {
+       "id": "إنتاج-نباتي",
+       "name": "برنامج إنتاج نباتي",
+       "groups": [
+        {
+         "id": "lالأول-t1",
+         "name": "المستوى الأول — الفصل الدراسي الأول",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "03101",
+           "name": "مبادئ علم الاقتصاد",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0
+           }
+          },
+          {
+           "code": "04102",
+           "name": "مبادئ علم الاقتصاد المنزلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "05101",
+           "name": "أساسيات الرياضيات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "07101",
+           "name": "أساسيات علم النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "11101",
+           "name": "أساسيات علم الحيوان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "17101",
+           "name": "أساسيات الكيمياء الطبيعية وغير العضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "18102",
+           "name": "أساسيات علم المجتمع الريفي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "30100*",
+           "name": "حقوق الإنسان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالأول-t2",
+         "name": "المستوى الأول — الفصل الدراسي الثاني",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "03102",
+           "name": "مبادئ الاقتصاد الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "07102",
+           "name": "المملكة النباتية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "11102",
+           "name": "أساسيات علم الحشرات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "17102",
+           "name": "أساسيات الكيمياء العضوية العامة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "17103",
+           "name": "أساسيات الكيمياء التحليلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2
+           }
+          },
+          {
+           "code": "20101",
+           "name": "أساسيات علم الوراثة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "30110*",
+           "name": "لغة إنجليزية - مستوي أول",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالثاني-t1",
+         "name": "المستوى الثاني — الفصل الدراسي الأول",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "02201",
+           "name": "أساسيات علم الغابات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "08201",
+           "name": "أساسيات رعاية الحيوان الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "09201",
+           "name": "أساسيات إنتاج الدواجن",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "14201",
+           "name": "أساسيات علم الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "19201",
+           "name": "أساسيات إنتاج المحاصيل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالثاني-t2",
+         "name": "المستوى الثاني — الفصل الدراسي الثاني",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الإنتاج-النباتي.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "07201",
+           "name": "علم الأحياء الدقيقة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "15201",
+           "name": "مبادئ الكيمياء الحيوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "33202",
+           "name": "علم الأحياء الدقيقة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "33203",
+           "name": "مبادئ الكيمياء الحيوية الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "01201",
+           "name": "الاتصال الإرشادي الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "06201",
+           "name": "أساسيات علم الألبان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "12201",
+           "name": "أساسيات إنتاج الخضر",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "13201",
+           "name": "نباتات الزينة وتنسيق الحدائق",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "15202",
+           "name": "أساسيات تصنيع وحفظ الأغذية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "16201",
+           "name": "أساسيات إنتاج الفاكهة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "30220",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           }
+          },
+          {
+           "code": "30231*",
+           "name": "نشاط طلابي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 0,
+            "practical": 0
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "هندسة-زراعية",
+       "name": "برنامج هندسة زراعية",
+       "groups": [
+        {
+         "id": "lالأول-t1",
+         "name": "المستوى الأول — الفصل الدراسي الأول",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "05103",
+           "name": "الجبر والتفاضل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "05105",
+           "name": "خواص المادة والطاقة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05111",
+           "name": "رسم هندسي (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           }
+          },
+          {
+           "code": "05115",
+           "name": "نظم البرمجيات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05121",
+           "name": "مقدمة في الهندسة الزراعية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "17105",
+           "name": "أساسيات الكيمياء العضوية وغير العضوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "18102",
+           "name": "أساسيات علم المجتمع الريفي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "30100*",
+           "name": "حقوق الإنسان",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالأول-t2",
+         "name": "المستوى الأول — الفصل الدراسي الثاني",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "05102",
+           "name": "الكهربية والمغناطيسية والضوء",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05104",
+           "name": "الهندسة التحليلية والتكامل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "05108",
+           "name": "الإستاتيكا والديناميكا",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05112",
+           "name": "رسم هندسي (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           }
+          },
+          {
+           "code": "05114",
+           "name": "هندسة الإنتاج",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4
+           }
+          },
+          {
+           "code": "07104",
+           "name": "أساسيات وفسيولوجيا النبات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "30110*",
+           "name": "لغة إنجليزية – مستوي أول",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالثاني-t1",
+         "name": "المستوى الثاني — الفصل الدراسي الأول",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "05203",
+           "name": "أساسيات نظرية الدوال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "05211",
+           "name": "مبادئ الهندسة الكهربائية وتطبيقاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05213",
+           "name": "رسم الماكينات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           }
+          },
+          {
+           "code": "05215",
+           "name": "نظرية الإنشاءات وتحليل الاجهادات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "14201",
+           "name": "أساسيات علم الأراضي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "19201",
+           "name": "أساسيات إنتاج المحاصيل",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "32203",
+           "name": "أساسيات الإنتاج الحيواني والسمكي والداجني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "lالثاني-t2",
+         "name": "المستوى الثاني — الفصل الدراسي الثاني",
+         "source": "http://agr.p.alexu.edu.eg/مقررات-المستوى-الأول-لطلاب-برنامج-الهندسة-الزراعية.aspx",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "03201",
+           "name": "مبادئ الاقتصاد والاقتصاد الزراعي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05204",
+           "name": "المعادلات التفاضلية والتكاملية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "05212",
+           "name": "مبادئ الهندسة الإلكترونية وتطبيقاتها",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05214",
+           "name": "المساحة المستوية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05216",
+           "name": "خواص واختبار المواد",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "05218",
+           "name": "انتقال الحرارة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "21203",
+           "name": "أساسيات إنتاج البساتين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2
+           }
+          },
+          {
+           "code": "30201*",
+           "name": "نشاط طلابي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0
+           }
+          },
+          {
+           "code": "30220",
+           "name": "تدريب ميداني",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 4
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "progress": {
-    "colleges_total": 1,
-    "colleges_with_subjects": 1,
+    "colleges_total": 2,
+    "colleges_with_subjects": 2,
     "colleges_blocked": 0,
-    "subjects": 246
+    "subjects": 309
    }
   },
   {
@@ -25928,22 +26707,22 @@
   }
  ],
  "progress": {
-  "colleges_total": 60,
-  "colleges_with_subjects": 16,
+  "colleges_total": 61,
+  "colleges_with_subjects": 17,
   "colleges_blocked": 44,
-  "subjects_total": 2273,
+  "subjects_total": 2336,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 2273,
-  "colleges_total": 60,
-  "colleges_with_subjects": 16,
+  "subjects_total": 2336,
+  "colleges_total": 61,
+  "colleges_with_subjects": 17,
   "colleges_blocked": 44,
   "subjects_damietta": 104,
   "subjects_cairo": 218,
   "subjects_tanta": 1033,
-  "subjects_alexandria": 246,
+  "subjects_alexandria": 309,
   "subjects_benha": 508,
   "subjects_assiut": 164
  }
