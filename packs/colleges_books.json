@@ -1212,7 +1212,8 @@
    "progress": {
     "colleges_total": 14,
     "colleges_with_subjects": 4,
-    "colleges_blocked": 10
+    "colleges_blocked": 10,
+    "subjects": 104
    }
   },
   {
@@ -3322,7 +3323,26 @@
      "status": "blocked",
      "plans_url": "http://artsportal.cu.edu.eg/",
      "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
-     "programs": []
+     "programs": [],
+     "departments_official": [
+      "Arabic Language and Literature",
+      "Oriental Language and Literature",
+      "English Language and Literature",
+      "French Language and Literature",
+      "German Language and Literature",
+      "Classical Language and Literature",
+      "Spanish Language and Literature",
+      "Japanese Language and Literature",
+      "Chinese Language and Literature",
+      "History",
+      "Geography",
+      "Philosophy",
+      "Psychology",
+      "Sociology",
+      "Library, Archives and Information Science"
+     ],
+     "departments_source": "https://cu.edu.eg/userfiles/Humanities%20Sector%20-%20undergrad.pdf",
+     "departments_note": "أسماء الأقسام الرسمية بالإنجليزي زي الملف؛ الترجمة العربية مش منشورة في المصدر."
     },
     {
      "id": "alsun",
@@ -3740,7 +3760,8 @@
    "progress": {
     "colleges_total": 21,
     "colleges_with_subjects": 2,
-    "colleges_blocked": 19
+    "colleges_blocked": 19,
+    "subjects": 218
    }
   },
   {
@@ -13876,18 +13897,502 @@
      "name": "كلية الطب",
      "site": "https://med.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://med.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://med.tanta.edu.eg/files/law_2023.pdf",
+     "plans_note": "لائحة بكالوريوس الطب والجراحة ٢٠٢٣ بنظام النقاط المعتمدة (٣٨ صفحة) — الجداول لسه مش مستخرجة.",
+     "programs": [],
+     "plan": [
+      "https://med.tanta.edu.eg/files/law_2023.pdf"
+     ]
     },
     {
      "id": "dentistry",
      "name": "كلية طب الأسنان",
      "site": "https://dent.tanta.edu.eg/",
-     "status": "blocked",
-     "plans_url": "https://dent.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "status": "partial",
+     "plans_url": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+     "plans_note": "اللائحة الداخلية الرسمية (قرار وزاري ٩٩٨ لسنة ٢٠١١) — جداول الساعات الأسبوعية نظرية/عملي",
+     "programs": [
+      {
+       "id": "bds",
+       "name": "برنامج بكالوريوس طب وجراحة الأسنان",
+       "groups": [
+        {
+         "id": "pre",
+         "name": "السنة التمهيدية (Pre-Dental Year)",
+         "source": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "",
+           "name": "Chemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Physics (including basics of statistics)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Zoology & Genetics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "General Anatomy & General Histology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 4,
+            "practical": 4,
+            "weekly_total": 8
+           }
+          },
+          {
+           "code": "",
+           "name": "Dental Morphology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 3,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Basics of Dental Biomaterials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "weekly_total": 1
+           }
+          },
+          {
+           "code": "",
+           "name": "English language & Medical Terminology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "weekly_total": 2
+           }
+          },
+          {
+           "code": "",
+           "name": "Computer",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "weekly_total": 2
+           }
+          },
+          {
+           "code": "",
+           "name": "Human Rights",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "weekly_total": 2
+           }
+          }
+         ]
+        },
+        {
+         "id": "y1",
+         "name": "الفرقة الأولى",
+         "source": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "",
+           "name": "Oral Biology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "General Pathology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Biochemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "General Physiology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 4,
+            "practical": 2,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Special Anatomy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Dental Biomaterials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "General Microbiology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          }
+         ]
+        },
+        {
+         "id": "y2",
+         "name": "الفرقة الثانية",
+         "source": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "",
+           "name": "Oral Biology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 3,
+            "practical": 3,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Conservative Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 4,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Crown & Bridge",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 6,
+            "weekly_total": 8
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Prosthetic Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 6,
+            "weekly_total": 8
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Orthodontics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Pedodontics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "Pharmacology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "weekly_total": 3
+           }
+          }
+         ]
+        },
+        {
+         "id": "y3",
+         "name": "الفرقة الثالثة",
+         "source": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "",
+           "name": "Internal Medicine, Dermatology & Venereology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 3,
+            "practical": 3,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "General Surgery, ENT & Ophthalmology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Oral Surgery & Anesthesia",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Conservative Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 3,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Crown & Bridges",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 3,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Technology of Endodontics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "Methods of Diagnosis and Radiology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "weekly_total": 4
+           }
+          },
+          {
+           "code": "",
+           "name": "Prosthetic Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 3,
+            "weekly_total": 5
+           }
+          },
+          {
+           "code": "",
+           "name": "Pedodontics, Oral Health & Preventive Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 3,
+            "weekly_total": 5
+           }
+          },
+          {
+           "code": "",
+           "name": "Orthodontics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          }
+         ]
+        },
+        {
+         "id": "y4",
+         "name": "الفرقة الرابعة",
+         "source": "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "",
+           "name": "Conservative Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 4,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Crown & Bridges",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 4,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Endodontics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "weekly_total": 3
+           }
+          },
+          {
+           "code": "",
+           "name": "Oral, Maxillofacial & Plastic Surgery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 3,
+            "practical": 3,
+            "weekly_total": 6
+           }
+          },
+          {
+           "code": "",
+           "name": "Oral Medicine & Periodontology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 4,
+            "practical": 4,
+            "weekly_total": 8
+           }
+          },
+          {
+           "code": "",
+           "name": "Prosthetic Dentistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "hours": {
+            "theory": 2,
+            "practical": 6,
+            "weekly_total": 8
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "years": 5,
+     "plan": [
+      "https://dent.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%83%D9%84%D9%8A%D8%A9%20%D8%B7%D8%A8%20%D8%A3%D8%B3%D9%86%D8%A7%D9%86%20(1).pdf"
+     ],
+     "coverage_note": "٣٩ مقرر من جداول الساعات الرسمية (سنة تمهيدية + ٤ فرق). اللائحة مش منشورة بالكودات ولا بالساعات المعتمدة — الساعات أسبوعية (نظري/عملي)."
     },
     {
      "id": "nursing",
@@ -13903,18 +14408,24 @@
      "name": "كلية الهندسة",
      "site": "https://eng.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://eng.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://eng.tanta.edu.eg/files/new-bylaw2022.pdf",
+     "plans_note": "لائحة ٢٠٢٢ (٩.٩ ميجا) — الملف صور مش نص، محتاج OCR.",
+     "programs": [],
+     "plan": [
+      "https://eng.tanta.edu.eg/files/new-bylaw2022.pdf"
+     ]
     },
     {
      "id": "agriculture",
      "name": "كلية الزراعة",
      "site": "https://agr.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://agr.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://agr.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3.pdf",
+     "plans_note": "لائحة البكالوريوس الرسمية (٨٤ صفحة). النص العربي مستخرج بترميز مقلوب (لا → ال) فجداول المقررات مش مسجلة لسه.",
+     "programs": [],
+     "plan": [
+      "https://agr.tanta.edu.eg/files/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3.pdf"
+     ]
     },
     {
      "id": "computers",
@@ -13930,9 +14441,12 @@
      "name": "كلية الفنون التطبيقية",
      "site": "https://app-arts.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://app-arts.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://app-arts.tanta.edu.eg/files/des-plan.pdf",
+     "plans_note": "خطة دراسة الفنون التطبيقية (١٠ صفحات) — نصها مكسور الترميز.",
+     "programs": [],
+     "plan": [
+      "https://app-arts.tanta.edu.eg/files/des-plan.pdf"
+     ]
     },
     {
      "id": "education",
@@ -13957,9 +14471,12 @@
      "name": "كلية التربية النوعية",
      "site": "https://spe.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://spe.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://spe.tanta.edu.eg/Files/Byloaw_1.pdf",
+     "plans_note": "لائحة التربية النوعية الرسمية (١٥٤ صفحة) — الجداول لسه مش مستخرجة.",
+     "programs": [],
+     "plan": [
+      "https://spe.tanta.edu.eg/Files/Byloaw_1.pdf"
+     ]
     },
     {
      "id": "commerce",
@@ -13975,24 +14492,31 @@
      "name": "كلية الآداب",
      "site": "https://art.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://art.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf",
+     "plans_note": "قائمة مقررات قسم اللغة العربية (٤ صفحات). باقي الأقسام لوائحها مش منشورة كملفات.",
+     "programs": [],
+     "plan": [
+      "https://art.tanta.edu.eg/depart_arabic/files/arabic_cor.pdf"
+     ]
     },
     {
      "id": "law",
      "name": "كلية الحقوق",
      "site": "https://law.tanta.edu.eg/",
      "status": "blocked",
-     "plans_url": "https://law.tanta.edu.eg/",
-     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
-     "programs": []
+     "plans_url": "https://law.tanta.edu.eg/files/course.pdf",
+     "plans_note": "مقررات برنامج الحقوق (٥ صفحات) — أسماء المقررات بس من غير أكواد ولا ساعات معتمدة.",
+     "programs": [],
+     "plan": [
+      "https://law.tanta.edu.eg/files/course.pdf"
+     ]
     }
    ],
    "progress": {
     "colleges_total": 15,
-    "colleges_with_subjects": 2,
-    "colleges_blocked": 13
+    "colleges_with_subjects": 3,
+    "colleges_blocked": 12,
+    "subjects": 898
    }
   },
   {
@@ -16813,7 +17337,3267 @@
    "progress": {
     "colleges_total": 1,
     "colleges_with_subjects": 1,
-    "colleges_blocked": 0
+    "colleges_blocked": 0,
+    "subjects": 246
+   }
+  },
+  {
+   "id": "benha",
+   "name": "جامعة بنها",
+   "type": "government",
+   "city": "بنها",
+   "colleges": [
+    {
+     "id": "engineering",
+     "name": "كلية الهندسة",
+     "site": "https://feng.bu.edu.eg/",
+     "years": 5,
+     "status": "partial",
+     "plan": [
+      "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf"
+     ],
+     "plans_url": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+     "plans_note": "لائحة الساعات المعتمدة ٢٠٢٣ (إنجليزي، ٥٥١ صفحة)",
+     "coverage_note": "٢٦٤ مقرر رسمي بكود واسم وساعات معتمدة (Credit Hours) من دليل المقررات. اللائحة منشورة كأوصاف مقررات؛ توزيع المقررات على البرامج والفرق موجود كصور مش نص، فالمجموعات متقسمة بكود المقرر (GEN/BAS/ELE/MEC/CIV/ARC) مش باسم البرنامج.",
+     "programs": [
+      {
+       "id": "courses-catalog",
+       "name": "دليل مقررات كلية الهندسة (لائحة ٢٠٢٣)",
+       "groups": [
+        {
+         "id": "code-gen",
+         "name": "مقررات بأكواد GEN",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "GEN101",
+           "name": "Societal Issues",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN102",
+           "name": "Professional Ethics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN900",
+           "name": "Principles of Entrepreneurship and Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN901",
+           "name": "Communication and Presentation Skills",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN902",
+           "name": "Leadership skills",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN903",
+           "name": "Human Resources Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN904",
+           "name": "History of Science, Engineering and Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN905",
+           "name": "Skills Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN906",
+           "name": "Occupational Psychology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "GEN907",
+           "name": "Introduction to Economics and Accounting",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-bas",
+         "name": "مقررات بأكواد BAS",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "BAS010",
+           "name": "Differential Calculus and Algebra",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS011",
+           "name": "Physics of Materials and Electricity",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "BAS012",
+           "name": "Engineering Chemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "BAS013",
+           "name": "Statics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS110",
+           "name": "Differential Equations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS111",
+           "name": "Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS210",
+           "name": "Probability and Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS014",
+           "name": "Integral Calculus and Analytical Geometry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS015",
+           "name": "Physics of Light and Magnetism",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "BAS016",
+           "name": "Dynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS112",
+           "name": "Solid State and Nano Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "BAS113",
+           "name": "Geology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "BAS121",
+           "name": "Material Science",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-ele",
+         "name": "مقررات بأكواد ELE",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "ELE100",
+           "name": "Electrical Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE195",
+           "name": "Fundamentals of Electrical Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE199",
+           "name": "Electrical Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE295",
+           "name": "Electrical Power Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE299",
+           "name": "Fundamentals of Electronic Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE395",
+           "name": "Electrical Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE399",
+           "name": "Power Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE491",
+           "name": "Power System Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE492",
+           "name": "Power System Protection",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE203",
+           "name": "Field Training (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE303",
+           "name": "Field Training (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE403",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE404",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 6
+           }
+          },
+          {
+           "code": "ELE111",
+           "name": "Principles of Electrical Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE112",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE113",
+           "name": "Logic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE114",
+           "name": "Electrical Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE115",
+           "name": "Elements of Semiconductors",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE116",
+           "name": "Electrical Measurements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE131",
+           "name": "Signals and Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE211",
+           "name": "Electrical Testing (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE212",
+           "name": "Electronic and Digital Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE221",
+           "name": "DC Machines and Transformers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE222",
+           "name": "Electric Power Systems (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE280",
+           "name": "Analog Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE223",
+           "name": "AC Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE231",
+           "name": "Automatic Control (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE213",
+           "name": "Electromagnetic Fields",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE224",
+           "name": "Electric Power Systems (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE321",
+           "name": "Electrical Testing (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE322",
+           "name": "High Voltage Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE331",
+           "name": "Automatic Control (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE323",
+           "name": "Power Electronics (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE332",
+           "name": "PLC and Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE380",
+           "name": "Digital Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE333",
+           "name": "Digital Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE334",
+           "name": "Microcontrollers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE324",
+           "name": "Electric Drive Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE325",
+           "name": "Power Electronics (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE381",
+           "name": "Industrial Communication Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE421",
+           "name": "Electrical Testing (3)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE431",
+           "name": "Robotics Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE422",
+           "name": "Power System Protection",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE432",
+           "name": "Intelligent Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE461",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE462",
+           "name": "Smart Grid",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE463",
+           "name": "Power System Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE464",
+           "name": "Mobile Robots and Machine Vision",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE465",
+           "name": "Industrial Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE411",
+           "name": "Management of Energy Resources",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE412",
+           "name": "Environmental Impacts of Electric Energy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE413",
+           "name": "Electrical Safety",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE414",
+           "name": "Selected Topics in Electrical Engineering Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE471",
+           "name": "Electric Power Plants",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE472",
+           "name": "Power Distribution Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE473",
+           "name": "Utilization of Electric Energy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE474",
+           "name": "Renewable Energy Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE475",
+           "name": "Power Electronics Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE476",
+           "name": "Special Electrical Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE477",
+           "name": "Electrical Drive Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE478",
+           "name": "High Voltage Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE109",
+           "name": "Power, Mechanical and Electrical Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE201",
+           "name": "Field Training (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE301",
+           "name": "Field Training (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE401",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE402",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 6
+           }
+          },
+          {
+           "code": "ELE141",
+           "name": "Principles of Electrical Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE142",
+           "name": "Elements of Semiconductors",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE151",
+           "name": "Structure Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE152",
+           "name": "Logic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE143",
+           "name": "Electrical Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE144",
+           "name": "Electronic Circuits (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE153",
+           "name": "Object Oriented Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE145",
+           "name": "Signals and Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE251",
+           "name": "Computer Organization",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE241",
+           "name": "Electronic Circuits (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE242",
+           "name": "Electromagnetic Fields",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE252",
+           "name": "Information Security",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE243",
+           "name": "Analog Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE253",
+           "name": "Data Structure and Algorithms",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE244",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE245",
+           "name": "Electrical Measurements and instrumentation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE352",
+           "name": "Operating Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE353",
+           "name": "Database Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE341",
+           "name": "Digital Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE354",
+           "name": "Artificial Intelligence Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE351",
+           "name": "Embedded Systems and IoT",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE342",
+           "name": "Mobile Communication",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE441",
+           "name": "Data communication and Networking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE442",
+           "name": "Robotic Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE443",
+           "name": "Information Theory and Coding",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE444",
+           "name": "Selective Topics in Communications and Computer Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE445",
+           "name": "System Analysis and Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE343",
+           "name": "Electromagnetic Waves",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE344",
+           "name": "Antennas and Waves Propagation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE345",
+           "name": "Satellite Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE346",
+           "name": "Microwave Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE355",
+           "name": "Computer Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE356",
+           "name": "Compilers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE357",
+           "name": "Machine Learning Algorithms",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE358",
+           "name": "Cryptography and Network Security",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ELE480",
+           "name": "Optical Communication Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE481",
+           "name": "Digital Control Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE482",
+           "name": "Acoustic Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE484",
+           "name": "Advanced Topics in wireless Communication",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE485",
+           "name": "Radar Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE486",
+           "name": "Modern Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE487",
+           "name": "RF Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE488",
+           "name": "Modeling and Simulations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE489",
+           "name": "Neural Networks and Deep Learning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE490",
+           "name": "Computer Graphics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE493",
+           "name": "Data Mining",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE494",
+           "name": "Mobile Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE495",
+           "name": "Big Data Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE496",
+           "name": "Web Development",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE497",
+           "name": "Digital Image Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE498",
+           "name": "Microprocessor",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "ELE499",
+           "name": "Digital Systems Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-mec",
+         "name": "مقررات بأكواد MEC",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "MEC010",
+           "name": "Engineering Drawing (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC011",
+           "name": "Engineering Drawing (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC012",
+           "name": "Principles of Manufacturing Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC200",
+           "name": "Field Training (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC300",
+           "name": "Field Training (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC400",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC401",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 6
+           }
+          },
+          {
+           "code": "MEC151",
+           "name": "Fundamentals of ISE",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC110",
+           "name": "Computer-aided mechanical drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC111",
+           "name": "Manufacturing technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC121",
+           "name": "Thermo-fluids Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC122",
+           "name": "Advanced manufacturing technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC120",
+           "name": "Operation Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC210",
+           "name": "Theory of measurements and its applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC211",
+           "name": "Theory of machines and principles of mechanical design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC212",
+           "name": "Manufacturing systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC213",
+           "name": "Programming using MATLAB",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC220",
+           "name": "Product design and development",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC221",
+           "name": "Advanced Programming Techniques in MATLAB",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC222",
+           "name": "Computer-aided design and manufacturing (CAD/CAM)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC223",
+           "name": "Inspection and Quality Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC224",
+           "name": "Theory of mechanical vibration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC351",
+           "name": "Advanced operation research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC301",
+           "name": "Principles of Automatic Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC352",
+           "name": "Production Planning and Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC353",
+           "name": "Health, Safety, and Environmental Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC354",
+           "name": "Advanced quality assurance and control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC355",
+           "name": "Planning and management of maintenance operations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC320",
+           "name": "Robotic Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC321",
+           "name": "Statistical analysis and design of experiments",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC356",
+           "name": "Inventory control & Material Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC357",
+           "name": "Industrial projects planning and management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC358",
+           "name": "Advanced Engineering Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC451",
+           "name": "Ergonomics and work design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC452",
+           "name": "Productivity and Efficiency Analysis and Improvements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC453",
+           "name": "Facilities planning and design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC454",
+           "name": "Simulation of production systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC455",
+           "name": "Feasibility Study for Industrial Projects",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC456",
+           "name": "Logistics and supply chains management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC461",
+           "name": "Reverse engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC464",
+           "name": "Advanced numerical controlled machines programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC463",
+           "name": "Robots programming and artificial intelligence",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC468",
+           "name": "Decision support systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC465",
+           "name": "Selected topics in industrial systems engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC466",
+           "name": "Risk analysis and management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC462",
+           "name": "Materials handling systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC467",
+           "name": "Fault analysis in industrial systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC131",
+           "name": "Thermodynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC132",
+           "name": "Material Science",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC133",
+           "name": "Computer Aided Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC134",
+           "name": "Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC135",
+           "name": "Mechanics of Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC136",
+           "name": "Applied Thermodynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC231",
+           "name": "Heat & Mass Transfer (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC232",
+           "name": "Applied Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC233",
+           "name": "Mechanical Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC271",
+           "name": "Measurements & Instrumentation Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC234",
+           "name": "Heat & Mass Transfer (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC272",
+           "name": "Fundamentals of Fuel Cells",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC235",
+           "name": "Vibration and Dynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC371",
+           "name": "Bioenergy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC372",
+           "name": "Energy and Conservation Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC373",
+           "name": "Solar Energy Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC374",
+           "name": "Control of Electro/Mechanical Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC375",
+           "name": "Solar Cells Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC376",
+           "name": "Wind Energy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "MEC472",
+           "name": "Power Stations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC433",
+           "name": "Energy Storage & Transmission",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC471",
+           "name": "Energy Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC481",
+           "name": "Predictive Maintenance Planning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC482",
+           "name": "Uninterruptable Power Supply System",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC483",
+           "name": "Applications of PLC/SCADA in Power System",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC484",
+           "name": "Hybrid Vehicle Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC493",
+           "name": "Building Automation System",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC494",
+           "name": "Sustainable Energy Utilization",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC495",
+           "name": "Sea Water Desalination",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC496",
+           "name": "Turbomachinery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC497",
+           "name": "Computer Applications in Electro/Mechanical Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "MEC100",
+           "name": "Thermo-fluid Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-civ",
+         "name": "مقررات بأكواد CIV",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "CIV200",
+           "name": "Field Training (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV300",
+           "name": "Field Training (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV400",
+           "name": "Graduation Project (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV401",
+           "name": "Graduation Project (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 6
+           }
+          },
+          {
+           "code": "CIV121",
+           "name": "Structural Analysis (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV112",
+           "name": "Civil Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV221",
+           "name": "Structural Analysis (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV211",
+           "name": "Geotechnical Engineering (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV222",
+           "name": "Concrete Structures (1)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV223",
+           "name": "Construction Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV212",
+           "name": "Geographical Information Systems (GIS)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CIV231",
+           "name": "Construction Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV224",
+           "name": "Concrete Structures (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV213",
+           "name": "Hydraulics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV321",
+           "name": "Maintenance, Repair and Rehabilitation of Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV311",
+           "name": "Geotechnical Engineering (2)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV312",
+           "name": "Highways Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV322",
+           "name": "Steel Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV313",
+           "name": "Sanitary Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV431",
+           "name": "Project Cost Accounting and Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV422",
+           "name": "Design and Construction of Tanks and Surface of Revolution",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV432",
+           "name": "Contracts and Claims in Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV421",
+           "name": "Construction Site Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV433",
+           "name": "Environmental Impact During Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV461",
+           "name": "Site Planning and Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV462",
+           "name": "Decision and Risk Management in Construction Projects",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV463",
+           "name": "Sustainability in Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV464",
+           "name": "Building Information Modeling (BIM)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV441",
+           "name": "Design and Construction of Transportation and Traffic Facilities",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV442",
+           "name": "Design and Construction of Piles and Sheet Piles",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV443",
+           "name": "Treatment Plants Design and Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV444",
+           "name": "Design, Planning and Construction of Railway",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV445",
+           "name": "Design and Construction of Pipe Networks and Irrigation Work",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV446",
+           "name": "Harbor Engineering & Shore Protection and Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV451",
+           "name": "Advanced Reinforced Concrete Structures Design and Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV452",
+           "name": "Design and Construction of Steel Frames and Connections",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV453",
+           "name": "Analysis Using Computer Programs",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CIV454",
+           "name": "Concrete Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-arc",
+         "name": "مقررات بأكواد ARC",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "ARC111",
+           "name": "Introduction to Building Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ARC211",
+           "name": "Architectural Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ARC311",
+           "name": "Architectural Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ARC321",
+           "name": "Specification, Shop Drawing and Execution Documents",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 4,
+            "lab": 0
+           }
+          },
+          {
+           "code": "ARC421",
+           "name": "Architectural, Technical and Sanitary Installations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          }
+         ]
+        },
+        {
+         "id": "code-ce4",
+         "name": "مقررات بأكواد CE4",
+         "source": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "CE443",
+           "name": "Adaptive Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "progress": {
+    "colleges_total": 1,
+    "colleges_with_subjects": 1,
+    "colleges_blocked": 0,
+    "subjects": 264
    }
   }
  ],
@@ -16840,20 +20624,22 @@
   }
  ],
  "progress": {
-  "colleges_total": 51,
-  "colleges_with_subjects": 9,
-  "colleges_blocked": 42,
+  "colleges_total": 52,
+  "colleges_with_subjects": 11,
+  "colleges_blocked": 41,
+  "subjects_total": 1730,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
+  "subjects_total": 1730,
+  "colleges_total": 52,
+  "colleges_with_subjects": 11,
+  "colleges_blocked": 41,
   "subjects_damietta": 104,
   "subjects_cairo": 218,
-  "subjects_tanta": 859,
+  "subjects_tanta": 898,
   "subjects_alexandria": 246,
-  "subjects_total": 1427,
-  "colleges_total": 51,
-  "colleges_with_subjects": 9,
-  "colleges_blocked": 42
+  "subjects_benha": 264
  }
 }
