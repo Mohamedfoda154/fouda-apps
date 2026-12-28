@@ -6,13 +6,13 @@
  "college": "science",
  "college_name": "كلية العلوم",
  "note": "لائحة كلية العلوم — جامعة القاهرة ٢٠٢٦ (نظام الساعات المعتمدة، ١٤٦ ساعة معتمدة، أربعة مستويات): خطة الدراسة لكل قسم مع توصيف المقررات المنقول من اللائحة الإنجليزية الرسمية.",
- "coverage_note": "المصدر: https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf (١٥٣ صفحة، طبقة نص كاملة). النسخة العربية مسح ضوئي. التغطية: عشرة أقسام (رياضيات، فيزياء، كيمياء، نبات، حيوان، جيولوجيا، حشرات، فلك وأرصاد، فيزياء حيوية، جيوفيزياء) — جداول المستويات ٢–٤ لكل قسم وتوصيف مقرراته. المستوى الأول متطلبات جامعة/كلية (ص١٠) مش في جداول الأقسام. الأسماء إنجليزية زي المصدر وname_ar فاضي. المقررات الاختيارية مسجلة إجباري (عمود Elective مش مقروء آليًا). ساعات المحاضرة/التمرين/المعمل لسه مش مربوطة. جداول خمس أقسام (نبات، حيوان، جيولوجيا، فيزياء حيوية، جيوفيزياء) بتنسيق مختلف وطلع منها عدد قليل — محتاجة ضبط تاني، والأعداد الحقيقية أكبر.",
+ "coverage_note": "المصدر: https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf (١٥٣ صفحة، طبقة نص كاملة). النسخة العربية مسح ضوئي. التغطية: عشرة أقسام (رياضيات، فيزياء، كيمياء، نبات، حيوان، جيولوجيا، حشرات، فلك وأرصاد، فيزياء حيوية، جيوفيزياء) — جداول المستويات ٢–٤ لكل قسم وتوصيف مقرراته. المستوى الأول متطلبات جامعة/كلية (ص١٠) مش في جداول الأقسام. الأسماء إنجليزية زي المصدر وname_ar فاضي. المقررات الاختيارية مسجلة إجباري (عمود Elective مش مقروء آليًا). ساعات المحاضرة/التمرين/المعمل لسه مش مربوطة. كل مقرر في الملف عنده اسم وتوصيف من اللائحة (٥٠٣ مقرر، ٤٩٨ توصيف) — الصفوف اللي اسم مقررها مش في سطر الكود اتشالت بدل ما تتسجل باسم فاضي. قسمين لسه صفر: الفيزياء الحيوية والجيوفيزياء (جداولهم وتوصيفهم بتنسيق مختلف) — محتاجين جولة تانية.",
  "counts": {
   "departments": 10,
-  "courses": 531,
-  "t1": 322,
-  "t2": 209,
-  "with_description": 447
+  "courses": 503,
+  "t1": 304,
+  "t2": 199,
+  "with_description": 498
  },
  "departments": [
   {
@@ -20,10 +20,10 @@
    "name": "قسم الرياضيات",
    "department_type": "قسم",
    "counts": {
-    "courses": 106,
-    "t1": 49,
+    "courses": 112,
+    "t1": 55,
     "t2": 57,
-    "with_description": 102
+    "with_description": 110
    },
    "courses": [
     {
@@ -123,6 +123,26 @@
      "requirement": "إجباري",
      "description": "- -20 3-D space, vectors, addition of vectors, scalar product of vectors, length of a vector, cartesian and vector equations in 3-D, equation of plane, equation of straight line, spherical polar coordinates and cylindrical coordinates, examples of surfaces, functions of two variables, limit of functions defined on a region, functions of three variables and their limits, partial derivatives, calculation of partial derivatives, continuity of functions in more than one variable, higher-order partial derivatives, Taylor’s theorem for functions of two variables, maxima and minima, saddle points, integrals depending on a parameter, multiple integrals, improper integrals and methods for their evaluation, line integrals, double and triple integrals, integration by substitution, applications.",
      "description_page": 20,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 14
+    },
+    {
+     "code": "Math 232",
+     "name_ar": null,
+     "name_en": "PRINCIPLES OF MATHEMATICAL ANALYSIS",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Math 231. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Improper integrals, convergence and uniform convergence, tests of uniform convergence and conditions for improper integrals, sequences of numbers, convergence and Cauchy’s condition, limit points and subsequences, Bolzano-Weierstrass theorem, continuity and sequences, uniform convergence, series of numbers and convergence tests, sequences and series of functions, pointwise convergence and uniform convergence, Weierstrass theorem, power series, relation between convergence and differentiation and integration, Taylor’s and Maclaurin’s series, Fourier series.",
+     "description_page": 21,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 14
     },
@@ -407,6 +427,26 @@
      "source_page": 15
     },
     {
+     "code": "Comp 305",
+     "name_ar": null,
+     "name_en": "ALGORITHMS DESIGN AND ANALYSIS",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "comp 202. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Basic algorithmic analysis: Asymptotic analysis of upper average complexity, bounds; best, average, and worst case behaviors. Fundamental algorithmic strategies: Brute-force; greedy; divide and conquer; backtracking; branch and bound; numerical approximation. Fundamental data structures: trees and graphs. Introduction to language translation. P and NP algorithms classes.",
+     "description_page": 30,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 15
+    },
+    {
      "code": "Comp 307",
      "name_ar": null,
      "name_en": "DATABASE SYSTEMS",
@@ -447,6 +487,26 @@
      "source_page": 15
     },
     {
+     "code": "Comp 316",
+     "name_ar": null,
+     "name_en": "FILE ORGANIZATION AND PROCESSING",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "comp 202. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Fundamental file processing operations. Secondary storage. Data compression. Sequential and random storage. Blocking and buffering. Indexed Files. B+ tree. Hashing. File structures on CD- ROM.",
+     "description_page": 31,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 15
+    },
+    {
      "code": "Math 132",
      "name_ar": null,
      "name_en": "CALCULUS AND ANALYTICAL GEOMETRY (2)",
@@ -482,6 +542,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "The Propositional Calculus: Truth-functional operations, propositional connectives, statement forms, parentheses, truth tables, tautologies and contradictions, logical implication and equivalence, some general facts about tautologies (substitution, replacement, duality,...), adequate systems of connectives, normal form (disjunctive and conjunctive normal forms), switching circuits and simplification of circuits, an axiom system for the Propositional Calculus, the Deduction Theorem, some provabler formulas (theorems) and derived rules, completeness theorems. First order Logic: Quantifiers, formulas, free and bound occurences of variables, interpretations, satisfiability and truth-models, some consequences of the notions of truth and satisfiability.",
+     "description_page": 22,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 15
+    },
+    {
+     "code": "Math 305",
+     "name_ar": null,
+     "name_en": "MATHEMATICAL LOGIC AND BOOLEAN ALGEBRA (1)",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Orders (partial, linear), well orders and induction, recursion and induction, some examples of recursive definitions in Computer Science, lattices, distributive lattices and examples, abstract Boolean algebras, Boolean rings, equivalence of Boolean rings and Boolean algebras, informal remarks and formal languages, propositional logic and Boolean algebras, truth assignments, switching circuits, adequate set of connectives, disjunctive normal forms.",
      "description_page": 22,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 15
@@ -667,6 +747,26 @@
      "source_page": 15
     },
     {
+     "code": "Math 373",
+     "name_ar": null,
+     "name_en": "ELECTROMAGNETISM AND RELATIVITY (1)",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Math 272. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Vector analysis: Parametric equations of a curve, scalar line integral, vector line integral, parametric equations of a surface, scalar surface integral, gradient vector, Green’s theorem, divergence of a vector, Stokes’s theorem, curl of a vector, conservative vector fields, lamellar and solenoidal vector fields, second Green’s theorem, curvilinear coordinates, Electrostatic field, boundary-value problems in Electrostatics, images, solutions of Laplace’s and Poisson’s equations, Dielectrics: Multipole expansion, microscopic and macroscopic Electrostatics, boundary conditions, polarization, energy of a dielectric, Magnetostatics, Steady currents.",
+     "description_page": 25,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 15
+    },
+    {
      "code": "Stat 301",
      "name_ar": null,
      "name_en": "STOCHASTIC PROCESSES (1)",
@@ -703,26 +803,6 @@
      "requirement": "إجباري",
      "description": "Types of hypotheses, types of errors, critical regrion, certain best tests, Neyman-Pearson theorem, uniformly most powerful tests, likelihood ratio test, conditional tests and confidence interval.",
      "description_page": 34,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 15
-    },
-    {
-     "code": "Stat 321",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 15
     },
@@ -842,6 +922,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "First order theories: Properties of first order theories, the Deduction Theorem, completeness theorems, some additional metatheorems, rule C (arbitrary act of Choice), Prenex Normal Form, Formal Number Theory: An axiom system, induction, equality, replacement, addition, multiplication, order, formal calculation, Gödel's theorem.",
+     "description_page": 22,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 16
+    },
+    {
+     "code": "Math 306",
+     "name_ar": null,
+     "name_en": "MATHEMATICAL LOGIC AND BOOLEAN ALGEBRA (2)",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Math 305. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "- -22 Algebraic concepts like homomorphisms, subalgebras, isomorphism theorems in Boolean algebras, ideals and filters, Zorn’s Lemma and ultrafilters, some topological concepts like open sets, closed sets, completions of Boolean algebras, Stone’s representation theorem, equivalence of Stone’s representation theorem and completeness (and compactness) of Propositional Logic, applications in Computer Science, combinatorial networks, networks and Boolean expressions, simplifying Boolean expressions using Karnaugh maps, simplifying Boolean expressions using the Quine-McCluskey method.",
      "description_page": 22,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 16
@@ -1007,26 +1107,6 @@
      "source_page": 16
     },
     {
-     "code": "Math 373",
-     "name_ar": null,
-     "name_en": "ELECTROMAGNETISM AND RELATIVITY (1)",
-     "year": 3,
-     "term": "t2",
-     "credits": 2,
-     "prerequisite": "Math 272. Offered in fall.",
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": "Vector analysis: Parametric equations of a curve, scalar line integral, vector line integral, parametric equations of a surface, scalar surface integral, gradient vector, Green’s theorem, divergence of a vector, Stokes’s theorem, curl of a vector, conservative vector fields, lamellar and solenoidal vector fields, second Green’s theorem, curvilinear coordinates, Electrostatic field, boundary-value problems in Electrostatics, images, solutions of Laplace’s and Poisson’s equations, Dielectrics: Multipole expansion, microscopic and macroscopic Electrostatics, boundary conditions, polarization, energy of a dielectric, Magnetostatics, Steady currents.",
-     "description_page": 25,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 16
-    },
-    {
      "code": "Stat 303",
      "name_ar": null,
      "name_en": "REGRESSION ANALYSIS",
@@ -1147,26 +1227,6 @@
      "source_page": 16
     },
     {
-     "code": "Comp 305",
-     "name_ar": null,
-     "name_en": "ALGORITHMS DESIGN AND ANALYSIS",
-     "year": 4,
-     "term": "t1",
-     "credits": 2,
-     "prerequisite": "comp 202. Offered in fall.",
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": "Basic algorithmic analysis: Asymptotic analysis of upper average complexity, bounds; best, average, and worst case behaviors. Fundamental algorithmic strategies: Brute-force; greedy; divide and conquer; backtracking; branch and bound; numerical approximation. Fundamental data structures: trees and graphs. Introduction to language translation. P and NP algorithms classes.",
-     "description_page": 30,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 17
-    },
-    {
      "code": "Comp 401",
      "name_ar": null,
      "name_en": "COMPUTER NETWORKS",
@@ -1223,6 +1283,26 @@
      "requirement": "إجباري",
      "description": "Heuristic and algorithmic techniques in problem solving. Knowledge representation, Selected topics from natural language processing, automatic theorem proving, game playing, pattern recognition, and other current topics in artificial intelligence. Introduction to PROLOG (or LISP).",
      "description_page": 31,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 17
+    },
+    {
+     "code": "Comp 416",
+     "name_ar": null,
+     "name_en": "PROGRAMMING OF BIOLOGICAL SYSTEMS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "comp 100. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Number systems. Algorithms and flowcharts. Expressions and statements. Control structures: if statement (logical connectives, logical expressions, and formulas), loops. Functions and library functions. Recursions. Arrays. Pointers and strings. Structures. Structured programming, Introduction to object-oriented program design. Object Oriented Design Techniques, Object relationships with single and multiple inheritances. Basic I/O with streams, User interface design, Applications in biological systems (selected by instructor).",
+     "description_page": 32,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 17
     },
@@ -1347,6 +1427,26 @@
      "source_page": 17
     },
     {
+     "code": "Math 451",
+     "name_ar": null,
+     "name_en": "NUMERICAL SOLUTION OF PARTIAL DIFFERENTIAL EQUATIONS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Math 351. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Introduction to finite difference formulae: descriptive treatment of elliptic, parabolic and hyperbolic equations, Parabolic equations: Explicit scheme, Crank-Nicholson implicit scheme, finite differences in cylindrical and in spherical polar coordinates, Convergence, stability and consistency: stability, descriptive treatment, stability of Crank-Nicholson method, stability of three or more time-level difference equations, Hyperbolic equations and characteristics: rectangular mesh for 1st order equations, discontinuities and finite differences, method of characteristics, Elliptic equations and symmetric iterative methods: Finite differences in polar coordinates, convergence of iterative methods. Solution of partial differential equations using software packages.",
+     "description_page": 27,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 17
+    },
+    {
      "code": "Math 471",
      "name_ar": null,
      "name_en": "QUANTUM MECHANICS (1)",
@@ -1422,6 +1522,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Introduction and problem formulation, variational approach to optimization, optimal open-loop solution, computational considerations, 2-point boundary-value problems, constrained optimization, time-optimal problem, optimization of continuous systems, optimal closed-loop control.",
+     "description_page": 29,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 17
+    },
+    {
+     "code": "Math 493",
+     "name_ar": null,
+     "name_en": "SELECTED TOPICS IN MATHEMATICS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Determined by instructor. COMPUTER SCIENCE",
      "description_page": 29,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 17
@@ -1787,6 +1907,26 @@
      "source_page": 18
     },
     {
+     "code": "Math 452",
+     "name_ar": null,
+     "name_en": "NUMERICAL SOLUTION OF INTEGRAL EQUATIONS",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Math 351. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Numerical solution of Fredholm integral equations: Collection method, Young’s method, expansion methods (Elliot, Scraton, Elgendi, Galerkin), Numerical solution of Fredholm integral equations with singular kernels: Contour method, fast Galerkin method, Error analysis, Solution of integral equations using software packages.",
+     "description_page": 27,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 18
+    },
+    {
      "code": "Math 472",
      "name_ar": null,
      "name_en": "QUANTUM MECHANICS (2)",
@@ -1923,26 +2063,6 @@
      "requirement": "إجباري",
      "description": "Partcipating students continue the wok on the project topic selected by groups of students according to their area of interest and the advistor approval. Participants give an oval presentation of the main results achieved. After criticism and suggestions, they submit a written report.",
      "description_page": 29,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 18
-    },
-    {
-     "code": "Math 494",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 18
     },
@@ -2153,112 +2273,12 @@
    "name": "قسم الفيزياء",
    "department_type": "قسم",
    "counts": {
-    "courses": 53,
-    "t1": 37,
-    "t2": 16,
-    "with_description": 33
+    "courses": 36,
+    "t1": 26,
+    "t2": 10,
+    "with_description": 36
    },
    "courses": [
-    {
-     "code": "Phys 101",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 102",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 201",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 202",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 221",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
     {
      "code": "Phys 222",
      "name_ar": null,
@@ -2296,66 +2316,6 @@
      "requirement": "إجباري",
      "description": "Forced oscillation and resonance, coupled oscillators and normal modes, Fourier series, the equation of wave motion, waves in strings, waves in membranes, electromagnetic waves, radiation, longitudinal oscillations, sound waves, waves in liquids, travelling waves, signals, wave packets and group velocity, two and three dimensional waves, polarization, interference and diffraction, holography. X-ray crystallography. - -40 Phys 231 ELECTROMAGNETISM (1) (2. cr.) Differential and integral vector calculus, curvilinear coordinates, electrostatics, electrostatic Field and its properties, electric potential, work and energy in electrostatics, Laplace’s equation and uniqueness theorems, the method of images, separation of variables, multipole expansion, electrostatic field in matter, magnetostatics, the Lorentz force law, the Biot-Savart law, properties of the magnetic field, magnetic vector potential, magnetostatic fields in matter. Phys 232 ELECTROMAGNETISM (2) (.2.cr. + 1cr.2Lab.) Electrodynamics, electromotive force, Faraday's law, Maxwell's equations, potential formulation of electrodynamics, energy and momentum in electrodynamics, electromagnetic waves, the wave equation, electromagnetic waves in nonconducting media, electromagnetic waves in conductors, dispersion, electromagnetic radiation, dipole radiation from a point charge, radiation reaction, relativistic electrodynamics .",
      "description_page": 40,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 231",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 232",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 235",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 37
     },
@@ -2440,46 +2400,6 @@
      "source_page": 37
     },
     {
-     "code": "Phys 234",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
-     "code": "Phys 242",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 37
-    },
-    {
      "code": "Phys 247",
      "name_ar": null,
      "name_en": "COMPUTER SCIENCE",
@@ -2518,46 +2438,6 @@
      "description_page": 42,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 37
-    },
-    {
-     "code": "Phys 301",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 38
-    },
-    {
-     "code": "Phys 302",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 38
     },
     {
      "code": "Phys 345",
@@ -2640,46 +2520,6 @@
      "source_page": 38
     },
     {
-     "code": "Phys 363",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 38
-    },
-    {
-     "code": "Phys 371",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 38
-    },
-    {
      "code": "Phys 381",
      "name_ar": null,
      "name_en": "NUCLEAR PHYSICS (1)",
@@ -2700,6 +2540,26 @@
      "source_page": 38
     },
     {
+     "code": "Phys 390",
+     "name_ar": null,
+     "name_en": "INTRODUCTION TO ELECTRONIC CIRCUIT ANALYSIS",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "prerequisite": "Phys 261. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Basic circuit elements, Ohm's law, Kirchoff's laws, simple resistive circuits, dependent sources, Ideal operational amplifier, nodal voltage analysis, mesh- current analysis, source transformation, thevenin and norton equivalent, maximum power transfer, superposition, first order systems, natural and forced responses, step response, second order systems, sinusoidal steady state analysis, phasors, complex and reactive power, three-phase circuits, frequency responses, two-port networks, analogue electronics: p-n junctions, bipolar junction transistor, field effect transistor, metal oxide semiconductor, field effect transistor. Single stage amplifiers, biasing, computer aided design of analog circuits, differential amplifiers, models of transistors, standard amplifiers, differential and - -44 multistage transistor amplifiers, operational amplifiers, feedback amplifiers, integrated circuits, current mode amplifiers, power amplifiers, multiplier structures, oscillators, switched capacitor circuits, modeling and analysis of noise in amplifiers.",
+     "description_page": 44,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 38
+    },
+    {
      "code": "Phys 392",
      "name_ar": null,
      "name_en": "ENVIRONMENTAL PHYSICS (1)",
@@ -2715,6 +2575,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Heat transfer, thermal radiation, solar energy and its technology, molecular absorption of electromagnetic waves, the earth's thermal environment and the Greenhouse effect, fluctuations in the earths climate and orbital parameters, effects of nuclear explosions, water, water vapour, and humiditity, density, pressure and temperature profile of the atmosphere, wet and dry adiabatic lapse rates, dispersal of air pollutants, pollutants detection and control.",
+     "description_page": 45,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 38
+    },
+    {
+     "code": "Phys 394",
+     "name_ar": null,
+     "name_en": "VACUUM TECHNOLOGY AND INSTRUMENTATION",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Phys 102. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Vacuum pumps, vacuum materials, vacuum systems assembly techniques, design and performance of Vacuum systems, measurements in vacuum: leak detection, pressure measurements, residual gas analysis.",
      "description_page": 45,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 38
@@ -2776,26 +2656,6 @@
      "requirement": "إجباري",
      "description": "Interacting systems: cluster expansions, Van der Waal's gas, and mean-field theory, the hydrodynamic limit and classical field theories, phase transitions and broken symmetries, universality, correlation functions, scaling theory, the renormalization approach to collective phenomena, dynamic critical behavior, random systems.",
      "description_page": 43,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 38
-    },
-    {
-     "code": "Phys 391",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 38
     },
@@ -2920,66 +2780,6 @@
      "source_page": 39
     },
     {
-     "code": "Phys 401",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "Phys 402",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "Phys 443",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
      "code": "Phys 444",
      "name_ar": null,
      "name_en": "GROUP THEORY",
@@ -3020,6 +2820,46 @@
      "source_page": 39
     },
     {
+     "code": "Phys 461",
+     "name_ar": null,
+     "name_en": "RELATIVISTIC QUANTUM MECHANICS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Phys 372. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Klein Gordan equation for integral spin-particles, probability density and interpretation for negative probability. Dirac equation for half-integral spin-particles, Dirac matrices: derivation of spin, covariant form, matrices, solutions for free particles, hole theory, Lorentz transformation of Dirac wave functions, transformation properties of charge, complete set of Dirac matrices, bilinear covariants, relativistic theory of e-e- scattering. e+ - e- interactions. pair production process in the presence of a nucleus . - -46 Phys465 QUANTUM ELECTRONICS AND LASER SPECTROSCOPY (2.cr.) Fundamental processes in lasers and their applications to studying physical properties of atoms and molecules, Interaction of classical and quantum systems with electromagnetic radiation, The physics of two-level atoms, laser oscillations, techniques in nonlinear, spectroscopy, stimulated Raman effect , free induction decay , optical nutation , photon echoes and CARS . Phys 473 INTRODDUCTION TO CONDENSED MATTER PHYSICS (2.cr.) Introduction: emergent properties in macroscopic systems, broken symmetries, order parameters, and generalized rigidities. Interatomic forces in solids: metallic bond, ion bond, covalent bond, hydrogen bond, electrons in solids: Drude model, Sommerfeld model: elementary band theory, classification of metals, insulators, and semiconductors, magnetism: dia, para, ferro, ferri magnetism, magnetic anisotropy and domains, superconductivity: BCS theory, phonon mediated electron pairing, spontaneously broken gauge symmetry, vortex matter, quantum Hall effects: integer and fractional, double layer QHE, topological spin textures, localization: Mott transition, anderson transitions, weak localization, soft matter: polymers, membranes, emulsions, foams,-- etc. generalized rigidity and topological defects. applications.",
+     "description_page": 46,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 39
+    },
+    {
+     "code": "Phys 475",
+     "name_ar": null,
+     "name_en": "THIN FILM PRINCIPLES AND TECHNOLOY",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Phys 371. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Thin-film technology, film formation and structure, evaporation, deposition, epitaxy, chemical vapor deposition, physical vapor deposition, mechanical properties of thin films, electrical and magnetic properties of thin films, optical properties of thin films, analysis of thin films.",
+     "description_page": 47,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 39
+    },
+    {
      "code": "Phys 495",
      "name_ar": null,
      "name_en": "LOW – TEMPERATURE PHYSICS",
@@ -3035,6 +2875,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Production of low temperatures. Liquifiers. Cryostat design and cryogenics. Superconductivity. Superfluidity",
+     "description_page": 47,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 39
+    },
+    {
+     "code": "Phys 496",
+     "name_ar": null,
+     "name_en": "OPTICAL COMMUNICATION SYSTEMS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Phys 235. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Overview of optical communication systems, review of optics, characteristics of optical fibers, optical wave guides, review of digital communications, optical sources and transmitters, optical detectors and receivers, optical amplifiers, noise and detection, dispersion in optical communication systems, optical link design. - -47",
      "description_page": 47,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 39
@@ -3056,66 +2916,6 @@
      "requirement": "إجباري",
      "description": "Participating students continue the work on the project topic selected by groups of students according to their area of interest and the advisor’s approval. Participants give an oral presentation of the main results achieved. After criticism and suggestions, they submit a written report. ========== - -48",
      "description_page": 48,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "S 422",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "Phys 473",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "Phys 475",
-     "name_ar": null,
-     "name_en": "THIN FILM PRINCIPLES AND TECHNOLOY",
-     "year": 4,
-     "term": "t2",
-     "credits": 2,
-     "prerequisite": "Phys 371. Offered in spring.",
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": "Thin-film technology, film formation and structure, evaporation, deposition, epitaxy, chemical vapor deposition, physical vapor deposition, mechanical properties of thin films, electrical and magnetic properties of thin films, optical properties of thin films, analysis of thin films.",
-     "description_page": 47,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 39
     },
@@ -3155,26 +2955,6 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Introduction: occurrence of plasmas in nature, definition of plasma, concept of temperature, debye’s shielding, the plasma parameter, applications of plasma in physics, single-particle motions in electric, magnetic or electromagnetic fields (both static and time–varying), summary of guiding center drifts and adiabatic invariants, plasmas as fluids, waves in plasma, diffusion and resistivity",
-     "description_page": 47,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 39
-    },
-    {
-     "code": "Phys 496",
-     "name_ar": null,
-     "name_en": "OPTICAL COMMUNICATION SYSTEMS",
-     "year": 4,
-     "term": "t2",
-     "credits": 2,
-     "prerequisite": "Phys 235. Offered in spring.",
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": "Overview of optical communication systems, review of optics, characteristics of optical fibers, optical wave guides, review of digital communications, optical sources and transmitters, optical detectors and receivers, optical amplifiers, noise and detection, dispersion in optical communication systems, optical link design. - -47",
      "description_page": 47,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 39
@@ -3226,32 +3006,12 @@
    "name": "قسم الكيمياء",
    "department_type": "قسم",
    "counts": {
-    "courses": 46,
-    "t1": 32,
-    "t2": 14,
-    "with_description": 36
+    "courses": 53,
+    "t1": 36,
+    "t2": 17,
+    "with_description": 53
    },
    "courses": [
-    {
-     "code": "B 210",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
     {
      "code": "Chem 101",
      "name_ar": null,
@@ -3333,6 +3093,26 @@
      "source_page": 50
     },
     {
+     "code": "Chem 231",
+     "name_ar": null,
+     "name_en": "CHEMISTRY OF REPRESENTATIVE ELEMENTS (s,p-Block)",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 101. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Some Aspects of Structure and Bonding in Main Group Chemisrty, The chemistry of hydrogen, The group 1 (alkali metals) elements: Lithium, Sodium, Potassium Rubidium, caesium and francium, the group 2 elements: beryllium, magnesium, calcium, strontium, barium and radium, the group 13 elements: boron, aluminum, gallium, indium and thallium, the group 14 elements: carbon, silicon, germanium, tin and lead, the group 15 elements: nitrogen, phosphorus, arsenic, antimony and bismuth, the group 16 elements: oxygen, sulfur, selenium, tellurium and polonium, the group 17 elements: fluorine, chlorine, bromine, iodine and astatine, the group 18 elements: helium, neon, argon, krypton, xenon, and radon.",
+     "description_page": 59,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 50
+    },
+    {
      "code": "Chem 241",
      "name_ar": null,
      "name_en": "BASIC ORGANIC CHEMISTRY (1)",
@@ -3348,6 +3128,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Electronic effects (resonance, inductive, steric and Hyper-conjugation), substitution and elimination reactions (SN2, SN1, Sni, E2, E1 and E1cB), the chemistry of alcohols, phenols and ethers and related sulfur compounds (nomenclature, structure, acid and base properties of alcohol, synthesis), reactions of alcohols: formation of esters, halides, alkoxides-oxidation reactions of ethers: cleavage by strong acids-protecting groups for alcohols, reactions of thiols and sulfides: displacement reactions, reduction, oxidation, carbonyl chemistry: nomenclature, synthesis. reactions:(addition reactions, addition-elimination reaction, reactions at the -position, condensation reactions, carboxylic acids (nomenclature, structure, acidity and basicity, synthesis), reactions, formation of acid derivatives, decarboxylation, formation of alkyl bromides (hunsdiecker reaction) reactivity of - position, reactions of aromatic nucleus of phenols, derivatives of carboxylic acids: acid halides, acid anhydrides, acid amides, nitriles and esters (nomenclature, synthesis and reactions), amines (structure, acid and base properties of amines, synthesis), reactions: alkylation, addition to carbonyl groups, elimination reaction, formation and reactivity of diazonium, compounds, reactivity of aromatic nucleus. Practical: identification of organic compounds part I.",
+     "description_page": 60,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 50
+    },
+    {
+     "code": "Chem 242",
+     "name_ar": null,
+     "name_en": "BASIC ORGANIC CHEMISTRY (2)",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 102. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "- -60 Substitution reactions of aromatic compounds: electrophilic aromatic substitution: the friedel-crafts (alkylation & acylation), nitrosation, nitration, halogenation, sulfonation, disubstituted benzenes: Ortho, Meta and Para substitution, inductive effects in aromatic substitution, orientation and reactivity. poly-substitution of aromatic compounds and synthesis of multiply substituted benzenes, nucleophilic aromatic substitution reactions. Chemistry of polynuclear aromatic hydrocarbons (naphthalene, anthracene, phenanthrene).",
      "description_page": 60,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 50
@@ -3369,66 +3169,6 @@
      "requirement": "إجباري",
      "description": "Introduction: Stereochemistry of Carbon acyclic compounds: Optical isomerism, Optical isomerism due to asymmetric carbon atom, Optical isomerism in compounds containing no asymmetric carbon atom, Racemic modification, Properties of racemic modification, Resolution or separation of racemic modification, Asymmetrical synthesis, Stereochemistry and reaction mechanism, Configurational isomerism, Synthesis of optically active compounds. Stereochemistry of Nitrogen compounds: Optical isomerism in nitrogen compounds, Geometrical isomerism in nitrogen compounds, Stereochemistry of each of Sulfur, Phosphorus and arsenic compounds.",
      "description_page": 61,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
-    {
-     "code": "Stat 221",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
-    {
-     "code": "Z 211",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
-    {
-     "code": "Z 212",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 50
     },
@@ -3489,46 +3229,6 @@
      "requirement": "إجباري",
      "description": "Amino acids Peptides and Proteins: Classification and Nomenclature of amino acids, Configuration of amino acids, Acid-base properties of amino acids, Isoelctric point, Separation of amino acids, Resolution of racemic mixtures of amino acids, Peptide bonds and disulfide bonds, Some biologically important peptides, strategy of peptide bond synthesis: N-protection and C- activation, Automated peptide synthesis, Protein structure, Determining the primary structure of proteins, Secondary structure of proteins, Tertiary structure of proteins, Quaternary structure of proteins, Protein denaturation, Classification of proteins. Structure of Nucleosides, Nucleotides and Nucleic acids. Practical: part I .",
      "description_page": 61,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
-    {
-     "code": "Phys 101",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 50
-    },
-    {
-     "code": "Stat 222",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 50
     },
@@ -3648,6 +3348,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Quantum chemistry: origin and wave–nature of particles, postulates of quantum mechanics, particle in a box, the H-atom- the heluim and many electron atoms born, oppenheimer approximation - energy levels of hormo and hetero–diatomic molecules, spectroscopy: origin and principles - overlapping transition and broadening of spectral lines– rotational and vibrational spectroscopy. term symbol - lasers - ESR and NMR.",
+     "description_page": 56,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 51
+    },
+    {
+     "code": "Chem 317",
+     "name_ar": null,
+     "name_en": "CHEMICL KINETICS ND DYNAMIC ELECTROCHEMISTRY",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 215. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Reaction kinetics: reaction rates (order and molecularity), rate laws, theoreis of reactio rates, temperature depednce of rate constants, catalysis, enzyme catalyzed reactions. Dynamic electrochemistry: irreversible electrode processes, overpotential (concept, types and measurement), electrolysis and deomposition potential, passivity of metals, polarography, deposition of metals and alloys, bioelectrochemical systems, battaries.",
      "description_page": 56,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 51
@@ -3893,6 +3613,86 @@
      "source_page": 52
     },
     {
+     "code": "Chem 413",
+     "name_ar": null,
+     "name_en": "CHEMISTRY OF THE SOLID STATE",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 211. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "The growth and forms of crytals, X-ray crystallography, semiconductors, liquid crystals, nonstoichiometric compounds, crystallinity in polymes, point defects, linear defects, dislocations, band theory of solids, cohesive energy in solids, selective reaction for solids, point defect model, super conductivity.",
+     "description_page": 56,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
+     "code": "Chem 414",
+     "name_ar": null,
+     "name_en": "APPLIED PHYSICAL CHEMISTRY",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 313. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Catalysis: Introduction to catalysis, classification of catalysis (homogeneous and heterogeneous catalysis), acid-base catalysis, mechanism of acid-base catalysis, effect of solvents on rate constant of noncatalytic and catalytic reactions, ionic reactions: primary and secondary salt effects, heterogeneous catalysis: theories of heterogeneous catalysis, (intermediate compounds theory, bodenstein and fink theory, langmuir theory, taylor theory, active site theory, multiple theory, burk - -56 and balandin theory. Electronic theory of catalysis and of holes/metal theory, resonance bond theory and (polyni) theory of semiconductors. Metallurgy: different types of phase diagrams, eutectic mixtures, chemical compounds, solid solutions, methods for studying metallic structures, iron-carbon phase diagrams and phase transformations occurring in the iron-carbon system, heat treatment of steels, chemical heat treatment of steels, minor constituents and alloying elements in steels.",
+     "description_page": 56,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
+     "code": "Chem 421",
+     "name_ar": null,
+     "name_en": "INSTRUMENTAL METHODS OF ANALYSIS (3)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Chem 321. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Atomic spectrometry based on flame and electrothermal atomization, Atomic emission spectrometry based on plasma arc and spark atomization, Chemiluminscence spectrometry, polarimetry, optical rotatory dispersion and circular dichrosim.",
+     "description_page": 58,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
+     "code": "Chem 431",
+     "name_ar": null,
+     "name_en": "ORGANOMETALLIC COMPOUNDS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Classification of organometallic compounds, the metal- carbon bond: Ionic bond-sigma covalent bond-electron deficient bond. Delocalized bond- dative bond (sigma donor-pi acceptor), organometallic compounds of non-transition elements and transition elements with ligand having different functional groups. Preparation, structure characterization and reactivity. Organometallic compounds in catalysis: the homogeneous hydrogenation of alkene, polymerization of alkene.",
+     "description_page": 60,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
      "code": "Chem 432",
      "name_ar": null,
      "name_en": "BIOINORGANIC CHEMISTRY",
@@ -3909,6 +3709,46 @@
      "requirement": "إجباري",
      "description": "Bio coordination chemistry & complex equilibrium, mixed ligands, stability of bioinorganic mixed ligands complexes and methods of their detection, therapeutic uses of coordination compounds (metal nucleic acid interactions), metalloporphyrin, chlorophyl, heme protein (hemoglobins, myglobins, cytochromes & enzymes), metals in medicine and their management, some important applications.",
      "description_page": 60,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
+     "code": "Chem 441",
+     "name_ar": null,
+     "name_en": "PETROLEUM AND PETROCHEMICALS",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Introduction: Origin, Occurrence, Recovery, Classification, Composition, Evaluation, Fractionation, Identification, Asphaltic Constituents, Refining Chemistry, Refining: Distillation, Thermal Cracking, Catalytic Cracking, Hydroprocessing, Product Improvement, Treatment Processes, Gas Cleaning, Products, Petrochemicals: Chemicals from Paraffins, Olefins, Aromatics and Natural Gas. - -62",
+     "description_page": 62,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 52
+    },
+    {
+     "code": "Chem 442",
+     "name_ar": null,
+     "name_en": "ENVIRONMENTAL ORGANIC CHEMISTRY",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Introduction: Chemistry-past, The cost of the waste, The greening of Chemistry, Principle of Sustainable and Green Chemistry, Chemistry and the Environment, Green Chemistry and Sustainable Development, Life-cycle Assessment: a Toll for Identification of More Sustainable Products and Processes, Industrial Processes using Solid Acid Catalyst, Micelle-templated Silicas in Green Chemistry, Green Biocatalytic Processes, Green catalysts for Industry (introduction, Supported reagents, Envirocates, Advantage of Envirocates, Activation of Envirocates, General methods for using Envirocates ), Sonochemistry: Introduction, Sonochemistry in Chemical Synthesis, Ultrasound in Electrochemistry, Ultrasound in Environmental Protection and waste control, Application of Microwaves for Environmentally Benign Organic Chemistry.",
+     "description_page": 63,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 52
     },
@@ -3933,12 +3773,12 @@
      "source_page": 52
     },
     {
-     "code": "Chem 481",
+     "code": "Chem 482",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "PRACTICAL ORGANIC CHEMISTRY",
      "year": 4,
      "term": "t1",
-     "credits": null,
+     "credits": 2,
      "prerequisite": null,
      "hours": {
       "lecture": null,
@@ -3947,28 +3787,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 52
-    },
-    {
-     "code": "Chem 485",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Isolation and extraction of Natural products, Multi-step synthesis.",
+     "description_page": 62,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 52
     },
@@ -4008,6 +3828,46 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Symmetry operations & symmetry elements, point groups & character tables, applications of symmetry, matrix representation.",
+     "description_page": 57,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 53
+    },
+    {
+     "code": "Chem 417",
+     "name_ar": null,
+     "name_en": "ADVANCED COURSE IN POLYMER CHEMISTRY",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Chem 315. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Kinetics of free radical polymerization, introduction, steady-state approximation (assumption), rate of polymerization, average degree of polymerization and molecular weight, distribution of molecular weight chain transfer, dependence of the degree of polymerization on temperature, absolute propagation and termination rate constants, copolymerization. Kinetics of ionic polymerization, difference between ionic and free radical polymerizations, cationic polymerization, anionic polymerization, living polymerization and block copolymers. Ziegler-Natta coordination polymerization, Ziegler-Natta catalysts, stereochemistry of polymerization. Morphology, glass transitions, and polymer crystallinity, morphological changes in polymers, characteristics of the viscoelastic state, the glass transition temperature, detection of glass transitions, crystallinity of polymers, influence of crystallinity on physical properties.",
+     "description_page": 57,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 53
+    },
+    {
+     "code": "Chem 418",
+     "name_ar": null,
+     "name_en": "SPECIAL TOPICS IN POLYMER SCIENCE",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Chem 315. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "X-ray diffraction of polymers, electroactive polymers, biomedical applications of synthetic polymers, polymer liquid crystals, polymer degradation and stabilization. ANALYTICAL CHEMISTRY",
      "description_page": 57,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 53
@@ -4073,6 +3933,46 @@
      "source_page": 53
     },
     {
+     "code": "Chem 433",
+     "name_ar": null,
+     "name_en": "INORGANIC REACTION MECHANISMS",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Reaction mechanisms of substitution reactions, the general mechanism of squar planar substitution complexes of Pt (II) and other d metal lons, substitution of octahedral complexes, replacement of coordinated water solvolysis or hydrolysis, electron transfer reactions, key ideas concerning electron transfer, outer sphere electron transfer reactions, inner sphere electron transfer, two- electron transfers, synthesis of coordination compounds using electron transfer reactions, enantiomer synthesis, linkage isomer synthesis, molecular rearrangements and reactions of coordinated ligands, molecular rearrangements, four-coordinated complexes, six-coordinated complexes, reactions at coordinated ligands, trans effect and lablization.",
+     "description_page": 60,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 53
+    },
+    {
+     "code": "Chem 434",
+     "name_ar": null,
+     "name_en": "ROLE OF ORGANOMETALLIC COMPOUNDS IN CATALYSIS",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "The role of organametalic chemistry in catalysis, general principles, properties of catalysts, homogeneous catalysis, heterogeneous catalysis. ORGANIC CHEMISTRY",
+     "description_page": 60,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 53
+    },
+    {
      "code": "Chem 444",
      "name_ar": null,
      "name_en": "CHEMISTRY OF NUCLEIC ACIDS",
@@ -4088,6 +3988,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Nucleosides, Nucleotides and Nucleic acids: Nucleosides and Nucleotides, ATP: The carrier of chemical energy, Three mechanism for phosphoryl transfer reactions, The “High-Energy” Character of phosphoanhydride bonds, Kinetic stability of ATP in the cell, Other important nucleotide, The nucleic acids, Helical forms of DNA, Biosynthesis of DNA: Replication, Biosynthesis of messenger RNA: Transcription, Ribosomal RNA and Transfer RNA, Biosynthesis of proteins, Determining of the base sequence of DNA, Laboratory synthesis of DNA, Rational Drug Design.",
+     "description_page": 63,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 53
+    },
+    {
+     "code": "Chem 445",
+     "name_ar": null,
+     "name_en": "SPECIAL TOPICS IN ORGANIC CHEMISTRY",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "More about Multistep Organic Chemistry: Functional group introduction, Removal and Interconversion, Restrosynthetic analysis. Disconnections, Restrosynthetic analysis of deoxygenated compounds, More about protecting group, Control of Stereochemistry, Selected examples of synthesis.",
      "description_page": 63,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 53
@@ -4113,13 +4033,13 @@
      "source_page": 53
     },
     {
-     "code": "Chem 483",
+     "code": "Chem 447",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "COLOUR CHEMISTRY (DYES AND PIGMENTS)",
      "year": 4,
      "term": "t2",
-     "credits": null,
-     "prerequisite": null,
+     "credits": 2,
+     "prerequisite": "Biochem 253, Biochem 359, Biochem 360. Offered in spring.",
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -4127,18 +4047,18 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Introduction (Classification of Colorants, History of dyes and pigment), Color of Organic compounds, Polyene and Polymethine Dyes, Di- and Triarylmethine Dyes and their Aza Analogues, Aza [18] annulenes, Nitro and Nitroso dyes, Azo Dyes and Pigments, Carbonyl Dyes and pigments, Sulfur Dyes Fluorescent Brighteners, Application of Dyes Organic Pigments, Photo-Thermal- and Electrochemical reactions of Dyes & Pigments, Dyes in Biochemistry, Biology, Medicine and Analytical Chemistry, Ecology and Toxicology of Dyes & Pigments. BIOCHEMISTRY Biochem. 253 BASIC BIOCHEMISTRY (2 cr.). Classification of carbohydrates, The D and L notation, Configuration of the Aldoses, Configuration of the Ketoses, Osazone formation, Cyclic structure of monosaccharides: Hemiacetal formation, - -63 Stability of Glucose, Formation of Glycosides, Disaccharides and polysaccharides. Fatty acids, Waxes, Triacylglycerols, Lipoproteins. Amino acids Peptides and Proteins: Classification and Nomenclature of amino acids, Configuration of amino acids, Acid-base properties of amino acids, Isoelctric point, Separation of amino acids, Some biologically important, Strategy of peptide bond synthesis: N-protection and C-activation, Protein structure, Determining the primary structure of proteins, Secondary structure of proteins, Tertiary structure of proteins, Quaternary structure of proteins, Protein denaturation, Classification of proteins. Structure of Nucleosides, Nucleotides and Nucleic acids. Biochem. 351 METABOLISM OF CARBOHYDRATES, FATTY ACIDS AND LIPIDS (2 cr.). Metabolism of Carbohydrates: Molecular properties of mono, di and poly saccharids, Carbohydrates digestion and absorption, Glycolysis, Endogenous and Exogenous sources of energy, Multifunctional aspects of citric acid cycle, Interrelationships between citric acid cycle & amino acids, Uronic acid pathway, Biphasic capacity of pentose phosphate pathway, Glycogen metabolism, Regulation of Carbohydrates metabolism, Metabolism of other sugars. Metabolism of Fatty acids and lipids: Molecular properties of lipids, Enzymatic digestion, absorption and transport of lipids, Fatty acid oxidation, Ketone Bodies, Fatty acid biosynthesis, Metabolism of unsaturated fatty acids, Regulation of fatty acid metabolism, Cholesterol & Steroid metabolism, Bile acids synthesis and functions, Lipoprotein and lipid membrane, Phospholipids metabolism, Glycolipids. Biochem. 352 METABOLISM OF AMINO ACIDS AND PROTEINS (2 cr. + 1 cr. Lab.). Molecular properties of amino acid, protein structure and function, Protein digestion and absorption, Intracellular protein degradation, Amino acid deamination, Nitrogen balance, The urea cycle, Breakdown of amino acids, Amino acid biosynthesis, Protein biosynthesis, Other products of amino acid. Practical: Paper chromatography: Separation of different amino acids. Separation of different monoscharides. Tissue chemistry: Determination of Creatinine, Determination of Proteins, Determination of Calcium, Determination of Glycogen, Determination of Phosphors. Estimation of casein in milk, Estimation of lactose in milk. Biochem. 353 METABOLISM OF NUCLEOTIDES AND NUCLEIC ACIDS (2 cr.). Molecular properties of purine & pyrimidine nucleotide (ATP, GTP, CTP, TTP, UTP), Biochemical function of nucleotides, Biosynthesis of purine & pyrimidine ribonucleotides in the living cells, Formation of deoxyribonucleotides, Nucleoside &nucleotide degradation, DNA structure and function, DNA and RNA relationship. Biochem. 354 VITAMINS AND INORGANIC METABOLISM (2 cr.). Classification of vitamins, Biosynthesis and intermediary metabolism of some Vitamins, Mobilization and circulation of vitamins, Detection of deficiency in man (vitamin A, D, E, K, C &Bcomplex (B1, B2, B6, B12, folic acid, pantothenic & biotin, Metabolism of calcium, phosphate & sulphur, Metabolism of iron, & manganese, Metabolism of sodium, potassium, chloride, etc….. Trace elements, Hormone regulating mineral metabolism. Biochem. 355 ENZYMOLOGY (1) (2 cr. + 1 cr. Lab). General properties of enzymes:-enzyme nomenclature, enzyme specificity, Activation energy & enzymatic reaction coordinate, Structure & catalytic function of enzymes, Preparation & purification of enzymes, Classification of enzymes: oxidoreductases, transferases, hydrolases, lyases, Isomerases, ligases, Structure &function of coenzymes, Methods of enzyme assays, Catalytic mechanism of enzymes: acid-base catalysis, covalent catalysis. - -64 Practical: Preparation of different types of physiological buffers, Estimation of some enzymes, Salivary amylase, Pepsin, Trypsin, Catalase, Estimation of vitamin C, Urine report, Estimation of Uric Acid in Urine, Estimation of Ammonia in Urine, Estimation of Chloride in Urine. Biochem. 356 BIOLOGICAL FUNCTION AND BODY FLUIDS (2 cr.). The biological function of the liver and metabolic pathways operating in this vital organ, The metabolic pathways operating in the kidneys, The metabolic pathways of the heart and its importance, The biological and biochemical pathways in the brain, Laboratory assessment of trace metal status, Measurement of hormone and related analytes, Biochemical analysis of electrolytes, Biochemical assessment of liver transaminases, Biochemical analysis of bilirubins, Clinical laboratory diagnosis of kidney and urinary tract disorders, Blood composition: erythrocytes, lecukocytes & platelets, Blood groups & blood coagulation factors, Composition of blood plasma, Urine: physical prop. Chemical composition, pathogenic constituents, and microscopic examination of urinary sediments, Composition of milk, milk-clotting, Factor influence milk secretion, Extravascular body fluids: cerebrospinal fluid, lymph, gastric juice, peritoneal fluid, pleural effusion, sweat, saliva, tear fluid, cervical … etc Biochem. 357 ENDOCRINOLOGY (2 cr.). The organization of the mammalian endocrine system, Mechanism of hormone action, Regulation of hormone secretion, Hormone receptors, endocrine disorders, Biosynthesis, functions, deficiency & diseases of some hormones related to certain endocrine glands, Measurement of hormone and related analytes, somatostatint (SS)-thyrotropin - releasing hormone (TRH), Gonadotropin - releasing hormone (GnRH), luteinizing hormone (LH), corticotrpin-releasing hormone (LHRH), growth hormone-releasing hormone(GHRH), growth hormone- inhibiting hormone (GHIH),thyroid-stimulating hormone (TSH), prolactin(PRL), growthhormone(GH), follicle-stimulating hormone(FSH), β- Lipotropin (β-LPH), corticotropin (ACTH), vasopressin (ADH),α-melanocyte-stimulating hormone (α- MSH), insulin, adrenaline & noradrenaline. Biochem. 358 CHEMISTRY OF IMMUNE SYSTEM (2 cr.). Immune system: the Cellular basis of immunity, organization of the immune system, The functional properties of antibodies, the structure of antibodies, The generation of antibody diversity, Principles of immunochemical techniques, Antigen-antibody binding, General immunoglobulin structure, Properties of Immunoglobulin clases(IgA, IgG, IgM, IgD, IgE), Structure and function of specific immunoglobulins, Molecular differences in epitope structure, The immune response system: exposure to an antigenic substance, the lymphoid system, cells involved in the immune response, events in the induction of the immune response, intracellular events occurring during cell maturation, phases of the humoral immune response, Immuno assay of biomolecules, Methods for analysis of immunoglobulins, Auto immune diseases. Biochem. 359 METABOLISM OF MACROMOLECULES (2 cr.) Molecular properties of mono, di and poly saccharids, Carbohydrates digestion and absorption, Glycolysis, Endogenous and Exogenous sources of energy, Multifunctional aspects of citric acid cycle, Glycogen metabolism, Regulation of Carbohydrates metabolism. Molecular properties of lipids, Enzymatic digestion, absorption and transport of lipids, Fatty acid oxidation, Fatty acid biosynthesis, Metabolism of unsaturated fatty acids, Regulation of fatty acid metabolism. Molecular properties of amino acid, protein structure and function, Protein digestion and absorption, Intracellular protein degradation, Amino acid deamination, Nitrogen balance, The urea cycle. Biochem 360 BODY FLUIDS (2 cr.) The biological function of the liver and metabolic pathways operating in this vital organ: Blood composition: erythrocytes, lecukocytes & platelets, Blood groups & blood coagulation factors, - -65 Composition of blood plasma, Urine: physical prop. Chemical composition, pathogenic constituents, and microscopic examination of urinary sediments, Composition of milk, milk-clotting, Factor influence milk secretion, Extravascular body fluids: cerebrospinal fluid, lymph, gastric juice, peritoneal fluid, pleural effusion, sweat, saliva, tear fluid, cervical … etc Biochem. 451 DNA TECHNOLOGY (2 cr.). DNA as genetic material, Structure of DNA and RNA, Bacterial restriction/modification system, DNA modifying enzymes, Introduction to Prokaryotic DNA replication, Prokaryotic DNA replication, cont, Introduction to bacteria, Extrachromosomal elements, plasmids, selectable markers, Central Dogma, genetic code, Gene and operon, lac operon, CAP site, lac operon, cont. DNA footprinting. Biochem. 452 PHOTOCHEMISTRY & PHOTOBIOLOGY (2 cr.). Light interaction with tissue: photothermal, photoablative & photochemical (photoadition, photoisomerization, photofragmentation & photooxidation), Photosensitization: effect on biological substrates: Nucleic acids, proteins, fatty acids. Etc …., photochemotherapy: PUVA treatment, photobiological and photochemical aspects, mechanism of action on the molecular level of the cell, side effects, photodynamic therapy (PDT): types, mechanism of action on molecular and cellular level, types of photosensitizers, photothermal sensitization (PTT), Phototherapy. Biochem. 453 NOVEL DRUG DISCOVERY (2 cr.). Antibiotics & other drugs: Introduction to Antibiotics, Major Antibiotic Classes and Modes of Action, Antibiotics that Act on Bacterial Cell Wall Biosynthesis, Antibiotics that Block Bacterial Protein Synthesis, Antibiotics that Block DNA Replication and Repair, Producer Strain Immunity vs. Acquired Resistance, Aminocyclitol-aminoglycoside antibiotics, Use of radioactive intermediates to study aminocyclitol-aminoglycoside antibiotics, Anti-bacterial drugs: bacterostatic and bacterosidel, Anti- fungus drugs; anti-viral drugs; and anti-metabolite drugs, Chemistry and Mode of Action of antibiotics, Genetics and Biochemistry of Antibiotic Production, Peptide and peptide-Derived Antibiotics, Beta-Lactam Antibiotics. Biochem. 454 ENZYMOLOGY PART (2) (2 cr.). Regulation of enzyme activity, Activator and inhibitor of enzymes: competitive inhibition, uncompetitive inhibition, mixed inhibition, Enzyme kinetics-immobilization of enzymes, Mechanism of enzymes &isoenzymes, Methods of separation of isoenzymes, Lysozymes, Gene–enzyme relatioships, gene cloning of enzymes, restriction endonucleases, Enzyme utility in biotechnology. Biochem. 455 CANCER BIOLOGY (2 cr.). Some important definitions, Cell cycle of normal and abnormal cells, Cell kinetics, Endogenous causes of cancer, Exogenous causes of cancer, Treatment of cancer by radiotherapy and chemotherapy, Tumor markers and its clinical utility in human cancer. Biochem. 456 CLINICAL BIOCHEMISTRY (2 cr.). Disorders of Carbohydrate metabolism, glucose homeostasis, hormonal regulation of glucose, hypoergiycemia, diabetes mellitus. types complication, laboratory diagnosis, fructosamine, glycated hemoglobin hypoglycemia, treatment, Disorders of plasma lipids and lipoproteins. distribution of Lipoproteins in the body, separation, chemical structure of lipoprote ins hyperliproteinaemia, & hypolipoproteinaemia, Tumor Markers characterestics of ideal tumor markers, classification, clinical application, specific tumor markers, methods for measurement, Disorders of Iron ,porphyrin and hemoglobin, iron deficiency, causes, Iron poisoning, treatment, poiphyrin & heme synthesis, hemoglobin and its derivatives, methods for hemoglobin measurement, abnormal derivative of hemoglobin, Disorders of purine metabolism. Plasma urates, hyperuricaemia, gout, types, diagnosis, treatment, laboratory methods for measeument of uric acid, Clinical enzymology. - -66 transaminasis, sources, clinical significance lactate dehydrogenore & its isoenzymes, changes in certain diseases creation kinase, alkaline phosphates, gamma glutamyl transferase, 5 -nucleotides, glucose 6 phosphate dehydrogenase. Complete blood picture: Hb conc. Total leucocytic count, differential count, Haematocrite, Red blood cells count, Platelets count & blood indices, Calcium homeostasis. Biochem. 457 BIOTECHNOLOGY (2 cr.). An introduction to biotechnology, Substrates for biotechnology, Genetics and biotechnology, Bioprocess and fermentation technology, Enzyme technology, Biological fuel generation, Single cell protein, Biotechnology and medicine, Environmental biotechnology, Food and beverage biotechnology, Safety in biotechnology. Biochem. 458 GENETIC ENGINEERING AND GENE THERAPY (2 cr.). Gene cloning and application of gene cloning in medical fields, pharmaceutical and agriculture, Genetic immunization, The flow of genetic information, Sequence analysis of the human genome “Sick & health“ gene, Genes that cause disease, Genetic diagnosis, Genetic screening, Treatment of genetic disease. Biochem. 459 PROTEOMICS & BIOINFORMATICS (2 cr.). 2 D Gel Electrophoresis, Moldi-ToF, Protein arrays, Application of bioinformatics for protein structure determination. Biochem 460 APPLIED CLINICAL BIOCHEMISTRY (2 cr.) Disorders of Carbohydrate metabolism, glucose homeostasis, hormonal regulation of glucose, hypoergiycemia, diabetes mellitus. types complication, laboratory diagnosis, fructosamine , glycated hemoglobin hypoglycemia, treatment. Disorders of plasma lipids and lipoproteins. distribution of lipoproteins in the body, separation, chemical structure of lipoproteins hyperliproteinaemia. & hypolipoproteinaemia. Tumor Markers. characterestics of ideal tumor markers, classification, clinical application, specific tumor m‘zirkers, methods for measurement. Disorders of Iron ,porphyrin and hemoglobin, iron deficiency, cc/uses, Iron poisoning, treatment, poiphyrin & heme synthesis, hemoglobin cmnd its derivatives, methods for hemoglobin measurement., abnormal derivative of hemoglobin. Disorders of purine metabolism. Plasma urates, hyperuricaemia, gout, types, diagnosis, treatment, laboratory methods for measeument of uric acid. Calcium homeostasis. Biochem. 491 ESTIMATION OF SOME ENZYMES & ELECTROLYTES IN BLOOD (2 cr.). Estimation of AST, Estimation of ALT, Estimation of GGT, Estimation of Alpha-Amylase, Estimation of Sodium, Estimation of Potassium, Estimation of Calcium, Estimation of Magnesium, Estimation of Chloride, Estimation of Vitamin C. Biochem. 492 ESTIMATION OF SOME METABOLITES IN BLOOD (2 cr.). Estimation of total protein, Estimation of albumin, Estimation of cholesterol, Estimation of triglycerids, Estimation of HDL & LDL cholesterol, Estimation of Urea, Estimation of Creatinine, Estimation of Uric Acid, Complete blood picture. ========== - -67",
+     "description_page": 63,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 53
     },
     {
-     "code": "Chem 486",
+     "code": "Chem 484",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "PRACTICAL ORGANIC CHEMISTRY",
      "year": 4,
      "term": "t2",
-     "credits": null,
+     "credits": 2,
      "prerequisite": null,
      "hours": {
       "lecture": null,
@@ -4147,8 +4067,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Synthesis of Dye stuffs and polymeric compounds, Synthesis of some Drugs.",
+     "description_page": 62,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 53
     }
@@ -4159,9 +4079,9 @@
    "name": "قسم النبات",
    "department_type": "قسم",
    "counts": {
-    "courses": 47,
-    "t1": 31,
-    "t2": 16,
+    "courses": 45,
+    "t1": 30,
+    "t2": 15,
     "with_description": 45
    },
    "courses": [
@@ -4966,26 +4886,6 @@
      "source_page": 70
     },
     {
-     "code": "N 483",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 70
-    },
-    {
      "code": "B 413",
      "name_ar": null,
      "name_en": "MICROBIAL TOXINS",
@@ -5084,26 +4984,6 @@
      "description_page": 79,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 70
-    },
-    {
-     "code": "Stat 422",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 70
     }
    ]
   },
@@ -5112,52 +4992,12 @@
    "name": "قسم الحيوان",
    "department_type": "قسم",
    "counts": {
-    "courses": 38,
-    "t1": 25,
-    "t2": 13,
-    "with_description": 31
+    "courses": 32,
+    "t1": 23,
+    "t2": 9,
+    "with_description": 32
    },
    "courses": [
-    {
-     "code": "Bio 101",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 80
-    },
-    {
-     "code": "Bio 102",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 80
-    },
     {
      "code": "Z 101",
      "name_ar": null,
@@ -5355,66 +5195,6 @@
      "requirement": "إجباري",
      "description": "Ecology in relation to other branches, the physical environment, the living environment, periodic changes in communities, ecological succession, the distribution of plants and animals (topographic barriers, dispersal), geographic distribution (faunal & zoogeographic distribution, geologic distribution), climatic gradients in plants and animals (e.g. *size of animals in relation to temperature, *number of species and individuals, *size of body extremities, *number of vertebrae: fishes that live at low temperatures tend to have more vertebrae than do fishes of warmer waters; unbalance in animal numbers), biological clocks (photoperiodism), ecological strategies, habitats and adaptations, ecological design, biodiversity, conservation, pollution, Practical: The study of aquatic habitat, the study of physical factors (temp, light….), chemical analysis of water: estimation of pH of a water sample, determination of salinity of water, determination of dissolved oxygen in water, determination of free carbon dioxide (acidity) in water, determination of alkalinity in water, determination of hardness degree in water, determination of calcium in water, determination of primary productivity of aquatic habitat. The study of terrestrial habitat: study of climatic factors (temp, light, humidity), mechanical analysis of soil (sieve analysis), determination of chlorides in soil, determination of organic carbon in soil, determination of glycogen in fish tissue, Air pollution, Egyptian fauna, Fish, Amphibia, Reptilia, Aves, Mammals.",
      "description_page": 88,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 80
-    },
-    {
-     "code": "B 210",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 80
-    },
-    {
-     "code": "G 222",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 80
-    },
-    {
-     "code": "Met 218",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 80
     },
@@ -5619,13 +5399,13 @@
      "source_page": 81
     },
     {
-     "code": "Z 400",
+     "code": "Z 411",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "MOLECULAR BIOLOGY",
      "year": 3,
      "term": "t2",
-     "credits": null,
-     "prerequisite": null,
+     "credits": 2,
+     "prerequisite": "Z311. Offered in fall.",
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -5633,8 +5413,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Introduction: DNA replication/organization, Control of DNA replication, Genome structure, Gene regulation in prokaryotes and eukaryotes, The process by which the genetic information is stored, replicated and expressed in living organisms (Central Dogma of Molecular Biology): - -92 Most eukaryotic genes are mosaics of introns and exons, The role of RNA in coding and transferring the genetic information, RNA processing, Splicing and alternative splicing, Epigenetic phenomena, DNA Technology: Gene manipulation, Cloning essentials, Restriction enzymes, Cloning vectors, Construction of genomic and cDNA libraries, Library screening strategies, DNA sequence, Oligonucleotide synthesis and use, Hybridization, PCR technology, Expression of cloned genes. Practical: Introduction to good laboratory practices: How to use correct procedures to store, handle, and dispose of biological, chemical, radioactive, sharps and glass materials/waste. Select sterilization/decontamination procedures: biological contamination, nucleic acid contamination. Preparation and properties of media and reagents used in molecular biology. Preparation of standard operating procedure for each technique. Recombinant DNA methodology and preparation of genomic library, Isolation of genomic DNA, isolation of plasmid DNA, restriction endonuclease digestion of plasmid and genomic DNA, DNA vector-insert ligation, agarose gel electrphoresis, Bacterial transformation, gene cloning, Antibody screening of genomic libraries, Working with mRNA, isolation of RNA, selection of poly (A)+ RNA by different methods, Introduction to PCR, PCR: An overview, Primer design, Components and conditions for PCR optimization, PCR programing, Research applications of PCR.",
+     "description_page": 92,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 81
     },
@@ -5759,26 +5539,6 @@
      "source_page": 81
     },
     {
-     "code": "Stat 422",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 81
-    },
-    {
      "code": "Z 456",
      "name_ar": null,
      "name_en": "TOXICOLOGY",
@@ -5885,72 +5645,12 @@
    "name": "قسم الجيولوجيا",
    "department_type": "قسم",
    "counts": {
-    "courses": 71,
-    "t1": 52,
-    "t2": 19,
-    "with_description": 66
+    "courses": 73,
+    "t1": 51,
+    "t2": 22,
+    "with_description": 73
    },
    "courses": [
-    {
-     "code": "Chem 221",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 99
-    },
-    {
-     "code": "Chem 241",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 99
-    },
-    {
-     "code": "Chem 441",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 99
-    },
     {
      "code": "G 101",
      "name_ar": null,
@@ -6172,6 +5872,26 @@
      "source_page": 99
     },
     {
+     "code": "G 210",
+     "name_ar": null,
+     "name_en": ". GEOMORPHOLOGY & PHOTOGEOLOGY",
+     "year": 2,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "G 201. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Relief of the earth geomorphic agents and processes geomorphic processes endogenic processes streams and valleys desert, karst definition, karst process and hydrology, glaciers geomorphology statistical and applied geomorphology, types of aerial photographs errors in flying reference information, geometrical parameters, geomorphological interpretation, structural interpretation, lithological interpretation application of photogeology introduction to remote sensing. Applications on the geological and photogeological maps.",
+     "description_page": 103,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 99
+    },
+    {
      "code": "G 211",
      "name_ar": null,
      "name_en": ". FIELD TRAINING (1)",
@@ -6188,26 +5908,6 @@
      "requirement": "إجباري",
      "description": "Planning a field project, field equipments, safety, field notebook, field observations, sedimentary rocks, field relations, Igneous rocks field relations, metamorphic rocks field relations, preparation of field reports, training on mapping, compass survey.",
      "description_page": 103,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 99
-    },
-    {
-     "code": "Z 201",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 99
     },
@@ -6712,6 +6412,26 @@
      "source_page": 100
     },
     {
+     "code": "G 316",
+     "name_ar": null,
+     "name_en": ". PRINCIPLES OF ENGINEERING GEOLOGY",
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "prerequisite": "G 313. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Scope of engineering geology, investigation of the suitability and characteristics of sites as they affect the planning. Engineering geological maps, same engineering geological aspects of roads, bridges, coastal works, dams of tunnels. Measurements of stress and strain, physical properties of rocks and soils, instrumentation: mechanical properties of soil and rock material. - 105 -",
+     "description_page": 105,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 100
+    },
+    {
      "code": "G 318",
      "name_ar": null,
      "name_en": ". VOLCANOLOGY",
@@ -6792,6 +6512,26 @@
      "source_page": 100
     },
     {
+     "code": "G 401",
+     "name_ar": null,
+     "name_en": ". PHANEROZOIC GEOLOGY OF EGYPT (1)",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "G 204. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "General outlines, geomorphic units mountainous areas, pediplains, plateaus, depressions, great sand sea, old river system, paleodelta, nile valley, nile delta, coastal area, phanerozoic, paleozoic, mesozoic, cenozoic. - 106 -",
+     "description_page": 106,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 101
+    },
+    {
      "code": "G 402",
      "name_ar": null,
      "name_en": ". GEOTECTONICS",
@@ -6867,6 +6607,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Water cycle, evapotranspiration infiltration and runoff, aquifer properties, aquifer parameters, equilibrium and non equilibrium methods, leaky aquifer, sea water intrusion, safe yield, underground water movement effect on quality, relationship of water quality to geologic conditions, water quality. composition of ground water, underground water exploration using seismic and electric methods, hydrogeochemistry of contaminants, applications of lsotopes in hydrogeology.",
+     "description_page": 107,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 101
+    },
+    {
+     "code": "G 406",
+     "name_ar": null,
+     "name_en": ". PHANEROZOIC GEOLOGY OF EGYPT (2)",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "G 401. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Basin analysis and economic potentiality: western desert, eastern desert, nile delta, red sea, gulf of suez and gulf of aqaba rifts, sinai",
      "description_page": 107,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 101
@@ -6987,6 +6747,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Sedimentary basins and their hydrocarbon potentialities, basin modeling and geohistory, evolving play concepts and analogues, develop is prospects for exploration, risk analyses and economics, reserve calculation and development plans, giant oil and gas occurrences exploration in Egypt .",
+     "description_page": 108,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 101
+    },
+    {
+     "code": "G 413",
+     "name_ar": null,
+     "name_en": ". ENGINEERING GEOLOGY",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "G 316. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Introduction, engineering properties of soil and rocks, soil mechanics, site investigation and civil engineering, rock masses, engineering problems related to dams and land-sliding.",
      "description_page": 108,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 101
@@ -7152,26 +6932,6 @@
      "source_page": 101
     },
     {
-     "code": "Geo 416",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 101
-    },
-    {
      "code": "G 420",
      "name_ar": null,
      "name_en": "VOLCANICLASTICS",
@@ -7292,6 +7052,46 @@
      "source_page": 101
     },
     {
+     "code": "G 432",
+     "name_ar": null,
+     "name_en": "Petroleum and Subsurface Geology",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Introduction, commercial accumulations and critical risk, evolution of petroleum, exploration techniques, properties and composition of hydrocarbon, origin, digenesis of organic matter, maturation, migration, reservoirs, sedimentary basins and their hydrocarbon potentialities, hydrocarbons exploration in Egypt, main hydrocarbon provinces. risk analyses and economics, reserve calculation and development plans, giant oil and gas occurrences exploration in Egypt. subsurface structural maps, wireline log cross sections, preparation and uses of thickness maps, qualitative interpretation of logging diagrams, radioactivity well logging, geologic application of drilling time parameter, geologic application of drill-stem test data, criteria for subsurface faulting, analysis of sedimentary basins. - 109 -",
+     "description_page": 109,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 101
+    },
+    {
+     "code": "G 434",
+     "name_ar": null,
+     "name_en": "Geology of Egypt and Economic Ore Deposits",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Tectonic framework of Egypt, basement complex in Egypt, geology of selected areas in Egypt (Western Desert- Delta- Red Sea- Gulf of Suez- and Sinai), geological eras (Distribution of Egypt), mineral identification, ore mineral textures, paragenesis and paragenetic sequences, ore mineral assemblages, preparation of polished samples, mineral identification, ore mineral textures, paragenesis and paragenetic sequences, ore mineral assemblages.",
+     "description_page": 110,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 101
+    },
+    {
      "code": "G 436",
      "name_ar": null,
      "name_en": "Hydrogeology",
@@ -7318,10 +7118,10 @@
    "name": "قسم علم الحشرات",
    "department_type": "قسم",
    "counts": {
-    "courses": 19,
-    "t1": 12,
+    "courses": 20,
+    "t1": 13,
     "t2": 7,
-    "with_description": 16
+    "with_description": 20
    },
    "courses": [
     {
@@ -7385,6 +7185,26 @@
      "source_page": 112
     },
     {
+     "code": "Ent 215",
+     "name_ar": null,
+     "name_en": "INSECT EMBRYOLOGY, DEVELOPMENT, AND METAMORPHOSIS",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": "Ent 102. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Embryogenesis: Histogenesis (Blastoderm formation. Germ band formation. Gastrulation. Envelopes). Organogeny (formation of organs and systems derived from ectoderm, mesoderm, and endoderm). Morphogenesis. Control of embryogenesis. Hatching (Stimuli of hatching. Mechanisms of hatching). Growth of immatures (Growth of body. Rate. Molting. Control). Development of adult (Hemi-, and holometabolus insects). Development of adult external features (Appendages. Epidermis). Development of internal adult organs. Control of matamorphosis. Adult emergence (Mechanism. Timing. Control). post-imaginal development.",
+     "description_page": 115,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 112
+    },
+    {
      "code": "Ent 216",
      "name_ar": null,
      "name_en": "INSECT INTERRELATIONS IN THE BIOSPHERE",
@@ -7425,13 +7245,13 @@
      "source_page": 112
     },
     {
-     "code": "Ent 281",
+     "code": "Ent 321",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "INSECT TAXONOMY AND CLASSIFICATION",
      "year": 2,
      "term": "t2",
-     "credits": null,
-     "prerequisite": null,
+     "credits": 2,
+     "prerequisite": "Ent 102. Offered in fall.",
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -7439,8 +7259,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Introduction. Taxonomy: Linnean hierarchy. Species concept. Other kinds of species. Variety. Subspecies. Subgenus. Description. Lectotype designation. Taxonomic characters. Some latin abbreviations. Zoological nomenclature. Some rules of nomenclature. Classification: Arthropod diversity and morphological characteristics. Class Insecta. Subclass Apterygota (4 orders). Subclass Pterygota (Divison Exopterygota, 15 orders. Division Endopterygota, 8 orders).",
+     "description_page": 115,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 112
     },
@@ -7505,13 +7325,13 @@
      "source_page": 112
     },
     {
-     "code": "Ent 321",
+     "code": "Ent 371",
      "name_ar": null,
-     "name_en": "INSECT TAXONOMY AND CLASSIFICATION",
+     "name_en": "PATHOGENS, EPIDEMIOLOGY, AND PARASITOLOGICAL DIAGNOSIS",
      "year": 3,
-     "term": "t2",
+     "term": "t1",
      "credits": 2,
-     "prerequisite": "Ent 102. Offered in fall.",
+     "prerequisite": null,
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -7519,8 +7339,28 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": "Introduction. Taxonomy: Linnean hierarchy. Species concept. Other kinds of species. Variety. Subspecies. Subgenus. Description. Lectotype designation. Taxonomic characters. Some latin abbreviations. Zoological nomenclature. Some rules of nomenclature. Classification: Arthropod diversity and morphological characteristics. Class Insecta. Subclass Apterygota (4 orders). Subclass Pterygota (Divison Exopterygota, 15 orders. Division Endopterygota, 8 orders).",
-     "description_page": 115,
+     "description": "Groups of microbial pathogens to human, animals, and plants. Host-parasite relationshiphs. General properties of viruses. Arthropod-borne viruses. Bacterial cell characteristics. Major groups of bacteria. Mycoplasma, spirochetes, and rickettsia. Fungi structures and groups. Infection and epidemiology of selected pathogens causing indigenous diseases in Egypt. Cultivation of microorganisms. Laboratory diagnosis of microbial pathogens.",
+     "description_page": 116,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 112
+    },
+    {
+     "code": "Ent 372",
+     "name_ar": null,
+     "name_en": "PARASITOLOGY, EPIDEMIOLOGY, AND PARASITIC DIAGNOSIS",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Parasites of human, animals, plants, and insects. Characteristics, biology, infection, and epidemiology of parasitic protozoans, worms and insects, of common occurrence in Egypt. Protozoa: Rhizopodea, Telosporea, Toxoplasmea, and Ciliatea. Platyhelminthes: Trematoda, and Cestoidea. Nematoda: Aphasmidia, and Phasmidia. Parasitic insects. Laboratory diagnosis of parasitic infections.",
+     "description_page": 116,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 112
     },
@@ -7563,26 +7403,6 @@
      "description_page": 117,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 112
-    },
-    {
-     "code": "Ent 400",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 113
     },
     {
      "code": "Ent 451",
@@ -7665,26 +7485,6 @@
      "source_page": 113
     },
     {
-     "code": "Stat 422",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 113
-    },
-    {
      "code": "Ent 465",
      "name_ar": null,
      "name_en": "TOXICOLOGY, AND POLLUTION",
@@ -7703,6 +7503,26 @@
      "description_page": 118,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 113
+    },
+    {
+     "code": "Ent 466",
+     "name_ar": null,
+     "name_en": "ENVIRONMENTAL RESIDUALS AND POLLUTANTS",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Ent. 462. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Pollutants. Routes of the hazardous xenobiotics into, and fate in, living organisms and ecosystems. Metabolism and effect of hazardous xenobiotics on living organisms (Physiological effects. Biochemical effects. Interactive effects). Biomarkers. Effects of hazardous xenobiotics on populations and communities: Changes in population density. Evolution of resistance. Changes in communities and ecosystems. Biomarkers in populations.",
+     "description_page": 118,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 113
     }
    ]
   },
@@ -7711,10 +7531,10 @@
    "name": "قسم الفلك والأرصاد الجوية",
    "department_type": "قسم",
    "counts": {
-    "courses": 139,
-    "t1": 77,
+    "courses": 132,
+    "t1": 70,
     "t2": 62,
-    "with_description": 118
+    "with_description": 129
    },
    "courses": [
     {
@@ -7858,13 +7678,13 @@
      "source_page": 120
     },
     {
-     "code": "Math 211",
+     "code": "A 216",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "ASTRONOMICAL EQUIPMENTS AND OBSERVATIONAL ANALYSIS",
      "year": 2,
      "term": "t1",
-     "credits": null,
-     "prerequisite": null,
+     "credits": 2,
+     "prerequisite": "A 201. Offered in spring.",
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -7872,48 +7692,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Math 231",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Math 241",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "Optical telescopes, radio telescope, detectors, photometers, IR and X-ray telescopes, space observatories.",
+     "description_page": 125,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 120
     },
@@ -8054,106 +7834,6 @@
      "requirement": "إجباري",
      "description": "Thermodynamics of moist air, thermodynamic diagrams; hydrostatics and stability, formation of cloud droplets and precipitation elements.",
      "description_page": 133,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Phys 201",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Phys 202",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Phys 221",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Phys 241",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 120
-    },
-    {
-     "code": "Phys 261",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 120
     },
@@ -8498,6 +8178,26 @@
      "source_page": 121
     },
     {
+     "code": "Met 305",
+     "name_ar": null,
+     "name_en": "APPLICATIONS ON ATMOSPHERIC PHYSICS AND DYNAMICS (2)",
+     "year": 3,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "Met. 204. Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Problems and selected applications. Calculations of some meteorological fields from the data of the weather charts.",
+     "description_page": 134,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 121
+    },
+    {
      "code": "Met 311",
      "name_ar": null,
      "name_en": "ATMOSPHERIC DYNAMICS (2)",
@@ -8554,86 +8254,6 @@
      "requirement": "إجباري",
      "description": "General circulation, baroclincity and jet stream, air masses, fronts, and cyclones, monsoons and tropical cyclones.",
      "description_page": 134,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 121
-    },
-    {
-     "code": "Phys 301",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 121
-    },
-    {
-     "code": "Phys 342",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 121
-    },
-    {
-     "code": "Phys 351",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 121
-    },
-    {
-     "code": "Phys 424",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 121
     },
@@ -8813,6 +8433,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Eclipses , planet, asteroids, comets, stellar motion and distances",
+     "description_page": 126,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 122
+    },
+    {
+     "code": "A 306",
+     "name_ar": null,
+     "name_en": "ASTRONOMICAL APPLICATIONS ON THE COMPUTER (1)",
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Analysis of astronomical data using computer",
      "description_page": 126,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 122
@@ -9018,6 +8658,26 @@
      "source_page": 122
     },
     {
+     "code": "Met 318",
+     "name_ar": null,
+     "name_en": "RADIATION AND SATELLITE METEOROLOGY",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Met. 313 . Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Basic definitions, radiative heating, topics in skylight polarization ; atmospheric optics and visual range, satellite application in meteorology, physics of clouds and precipitation.",
+     "description_page": 134,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 122
+    },
+    {
      "code": "Met 320",
      "name_ar": null,
      "name_en": "ENERGY AND ENVIRONMENT",
@@ -9033,6 +8693,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Air and water pollution mechanisms, population growth, solar energy, wind and Renewal energy, Environmental Laws.",
+     "description_page": 134,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 122
+    },
+    {
+     "code": "Met 322",
+     "name_ar": null,
+     "name_en": "CLIMATOLOGY AND CLIMATE CHANGE",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": "Met. 315. Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Climate classification. Climate factors, concept of climate change, feedbacks, simple climate model, concept of GCM. - 134 -",
      "description_page": 134,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 122
@@ -9058,66 +8738,6 @@
      "source_page": 122
     },
     {
-     "code": "Phys 352",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 122
-    },
-    {
-     "code": "Phys 362",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 122
-    },
-    {
-     "code": "S 302",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 122
-    },
-    {
      "code": "S 304",
      "name_ar": null,
      "name_en": "ORBITAL CALCULATIONS (2)",
@@ -9138,13 +8758,13 @@
      "source_page": 122
     },
     {
-     "code": "S 306",
+     "code": "S 312",
      "name_ar": null,
-     "name_en": null,
+     "name_en": "SPACE MISSION ANALYSIS AND DESIGN",
      "year": 3,
      "term": "t2",
-     "credits": null,
-     "prerequisite": null,
+     "credits": 2,
+     "prerequisite": "S 311 . Offered in spring.",
      "hours": {
       "lecture": null,
       "tutorial": null,
@@ -9152,48 +8772,8 @@
      },
      "hours_verified": false,
      "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 122
-    },
-    {
-     "code": "S 308",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 122
-    },
-    {
-     "code": "S 310",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
+     "description": "The process, characterization, evaluation, requirements, definition, geometry, orbit and constellation design, environmental considerations.",
+     "description_page": 130,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 122
     },
@@ -9256,6 +8836,26 @@
      "description_page": 131,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 122
+    },
+    {
+     "code": "A 401",
+     "name_ar": null,
+     "name_en": "ASTRONOMICAL APPLICATIONS ON THE COMPUTER (2)",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": "A 306 . Offered in fall.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Determination and analysis of spectral type on computer.",
+     "description_page": 127,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 123
     },
     {
      "code": "A 403",
@@ -9478,6 +9078,26 @@
      "source_page": 123
     },
     {
+     "code": "Met 401",
+     "name_ar": null,
+     "name_en": "METEOROLOGICAL APPLICATION AND TECHNIQUES BY COMPUTERS (1)",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Numerical integration, advection methods, solving DE, analytical and numerical solutions, stability analysis, objective analysis, simple barotropic model.",
+     "description_page": 135,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 123
+    },
+    {
      "code": "Met 403",
      "name_ar": null,
      "name_en": "APPLICATIONS IN AIR POLLUTION",
@@ -9493,6 +9113,26 @@
      "hours_verified": false,
      "requirement": "إجباري",
      "description": "Objectives of stack design, Dispersion models, turbulence and mixing process and receptors, model outputs.",
+     "description_page": 135,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 123
+    },
+    {
+     "code": "Met 405",
+     "name_ar": null,
+     "name_en": "METEOROLOGICAL APPLICATION AND TECHNIQUES BY COMPUTERS (2)",
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Numerical integration, advection methods, solving DE, analytical and numerical solutions, stability analysis, objective analysis, simple baroclinic model.",
      "description_page": 135,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 123
@@ -9856,6 +9496,26 @@
      "description_page": 132,
      "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
      "source_page": 123
+    },
+    {
+     "code": "A 402",
+     "name_ar": null,
+     "name_en": "ASTRONOMICAL APPLICATIONS ON THE COMPUTER (3)",
+     "year": 4,
+     "term": "t2",
+     "credits": 1,
+     "prerequisite": "A 401 . Offered in spring.",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "Analysis and calculations of image of galaxies",
+     "description_page": 127,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 124
     },
     {
      "code": "A 406",
@@ -10238,6 +9898,26 @@
      "source_page": 124
     },
     {
+     "code": "Met 422",
+     "name_ar": null,
+     "name_en": "ESSAY IN ADVANCED TOPICS METEOROLOGY",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "prerequisite": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": "======== - 136 -",
+     "description_page": 136,
+     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
+     "source_page": 124
+    },
+    {
      "code": "S 402",
      "name_ar": null,
      "name_en": "ANALYSIS OF ARTIFICIAL SATELLITE PICTURES (1)",
@@ -10504,266 +10184,24 @@
    "name": "قسم الفيزياء الحيوية",
    "department_type": "قسم",
    "counts": {
-    "courses": 8,
-    "t1": 6,
-    "t2": 2,
+    "courses": 0,
+    "t1": 0,
+    "t2": 0,
     "with_description": 0
    },
-   "courses": [
-    {
-     "code": "B 210",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 137
-    },
-    {
-     "code": "Chem 242",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 137
-    },
-    {
-     "code": "Z 213",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 137
-    },
-    {
-     "code": "Chem 251",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 137
-    },
-    {
-     "code": "Chem 252",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 137
-    },
-    {
-     "code": "Med 312",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 138
-    },
-    {
-     "code": "Stat 321",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 138
-    },
-    {
-     "code": "Z 353",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 138
-    }
-   ]
+   "courses": []
   },
   {
    "id": "geophysics",
    "name": "قسم الجيوفيزياء",
    "department_type": "قسم",
    "counts": {
-    "courses": 4,
-    "t1": 1,
-    "t2": 3,
+    "courses": 0,
+    "t1": 0,
+    "t2": 0,
     "with_description": 0
    },
-   "courses": [
-    {
-     "code": "G 224",
-     "name_ar": null,
-     "name_en": null,
-     "year": 2,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 147
-    },
-    {
-     "code": "Phys 424",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t1",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 148
-    },
-    {
-     "code": "G 324",
-     "name_ar": null,
-     "name_en": null,
-     "year": 3,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 148
-    },
-    {
-     "code": "G 436",
-     "name_ar": null,
-     "name_en": null,
-     "year": 4,
-     "term": "t2",
-     "credits": null,
-     "prerequisite": null,
-     "hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "hours_verified": false,
-     "requirement": "إجباري",
-     "description": null,
-     "description_page": null,
-     "source": "https://www.science-cairo.com/Downloads/Science-Cairo-Regulations-2026/Science-Cairo-Regulations-2026-In-English.pdf",
-     "source_page": 149
-    }
-   ]
+   "courses": []
   }
  ]
 }
