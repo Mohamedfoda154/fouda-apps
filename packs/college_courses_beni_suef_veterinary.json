@@ -1,0 +1,1436 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "beni_suef",
+ "university_name": "جامعة بني سويف",
+ "college": "veterinary",
+ "college_name": "كلية الطب البيطري",
+ "note": "خطة الدراسة الرسمية لكلية الطب البيطري — جداول (1) إلى (10) للفرق الخمسة (فصل أول/ثاني) من اللائحة الداخلية للكلية. اللائحة بتعطي ساعات أسبوعية (نظري/عملي) ودرجات، ومفيش ساعات معتمدة في الجداول، فحقل credits فاضي.",
+ "coverage_note": "المصدر: اللائحة الداخلية لكلية الطب البيطري جامعة بني سويف المنشورة على موقع الكلية (vet.bsu.edu.eg) — الملف 54 صفحة: الجداول ص15-24، والتوصيف الإنجليزي للمقررات ص31-54. أسماء المقررات الإنجليزية منقولة من عمود الاسم الإنجليزي في الجداول وبتظهر مختصرة/مبعترة الترتيب في بعض الصفوف لأن الخلية مقسومة على أكتر من سطر في الـPDF (مثال «Basics Veterinary Medical Terminology»). عمود الاسم العربي في الـPDF بترميز قديم غير قابل للاستخراج الآمن فاتسجل name_ar فاضي. التحقق: مجموع الساعات الأسبوعية (نظري/عملي) لكل جدول طابق إجمالي المصدر في 9 جداول من 10؛ جدول (6) إجمالي المصدر فيه 15 ساعة نظري والصفوف بتجمع 14 — تناقض في المصدر نفسه ومسجّل زي ما هو. المقررات الاختيارية (3 مقررات اختيارية × 6 ساعات) مذكورة في نص اللائحة مش في الجداول فمش مسجّلة كمقررات.",
+ "counts": {
+  "departments": 1,
+  "courses": 78,
+  "t1": 33,
+  "t2": 45,
+  "unspecified": 0
+ },
+ "departments": [
+  {
+   "id": "veterinary",
+   "name": "كلية الطب البيطري",
+   "department_type": "كلية",
+   "counts": {
+    "courses": 78,
+    "t1": 33,
+    "t2": 45,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "ANE:1101",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Anatomy and Embryology General",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "HIS:1102",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Histology General",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BST:1103",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biostatistics",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BIO:1104",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biology",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHS:1105",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biophysics",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "CHM:1106",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "General Chemistry",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "VMT:1107",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Basics Veterinary Medical Terminology",
+     "year": 1,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ANE:1208",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Anatomy and Embryology Special",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "HIS:1209",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Histology Part",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BIC:1210",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Basic Biochemistry",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHY:1211",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Physiology General",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "GEN:1212",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Genetics And Genetic Engineering",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "EPV:1213",
+     "code_note": "الكود مطبوع في الجدول «EP V:1213» وقسم التوصيف بيسميه VEP:1213",
+     "name_ar": null,
+     "name_en": "Veterinary Economies and Projects Management",
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ANC:2114",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Comparative Anatomy Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "HIS:2115",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Histology Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BIM:2116",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biochemistry Metabolism",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHY:2117",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systematic Physiology",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ABM:2118",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal and Poultry Behavior and Management",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "APR:2119",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal Poultry and Fish Production Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ANC:2220",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Comparative Anatomy Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BIC:2221",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Biochemistry and Body Fluids",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHY:2222",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Physiology",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ABM:2223",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal Poultry and Fish Production Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "APR:2224",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal Poultry and Fish Production Part",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MOL:2225",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Molecular Biology",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "EVR:2226",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Ethics Veterinary Practice and Research",
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAT:3127",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Pathology Genera",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BMI:3128",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Bacteriology Mycology General and Immunology",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAR:3129",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Parasitology Part",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHA:3130",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Pharmacology Part",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "NUT:3131",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Basics Nutrition",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "VIR:3132",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Virology General",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "COM:1133",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Applied uses computer",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAT:3234",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systematic Pathology",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "BMI:3235",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Bacteriology and Mycology Special",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAR:3236",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Parasitology Part",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PHA:3237",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Pharmacology Part",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "NUT:3238",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Nutrition Special",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "VIR:3239",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Virology Special",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "EPD:3240",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Principles Epidemiology",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:3241",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Gynaecology Part",
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAT:4142",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Pathology Part and Postmortem Examination",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "IMD:4143",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Internal Medicine Part",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "SUR:4144",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Anaesthesa and Surgery General Part",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:4145",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Gynaecology Part",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "TFM:4146",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Toxicology and Forensic Medicine Part",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:4147",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Milk Safety and Technology",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "FDM:4148",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Fish Diseases and Management Part",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "CPA:4149",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Clinical Pathology",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 4
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "PAT:4250",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Pathology Part and postmortem",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "IMD:4251",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Internal Medicine Part",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "SUR:4252",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "General Surgery Part",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:4253",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Andrology Sire Selection and Abortion",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "TFM:4254",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Toxicology and Forensic Medicine",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:4255",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Milk Products Safety and Technology",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "FDM:4256",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Fish Diseases and Management Part",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "INF:4257",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Infectious Diseases Part",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:4258",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal By-Products",
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "AHY:5159",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Environmental Hygiene",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "IMD:5160",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Internal Medicine Part",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "SUR:5161",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Special Surgery and Radiology",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:5162",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Obstetrics",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:5163",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Safety and Technology Meat Poultry and Fish",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:5164",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Table Egg Edible Fat and Oil Safety and Technology",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "POD:5165",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Poultry Diseases Part",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "INF:5166",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Infectious Diseases Part",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "IMD:5167",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Application Endoscopy and Ultrasonography",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 0,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:5168",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Application Endoscopy and Ultrasonography",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 0,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ZOO:5169",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Zoonosis Part",
+     "year": 5,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "AHY:5270",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Animal Hygiene and Preventive Medicine",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "VIM:5271",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Veterinary Internal Medicine Part",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "SUR:5272",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Systematic Surgery",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "THR:5273",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Artificial Insemination Vitro Fertilization and",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "MST:5274",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Safety and Technology Meat Poultry and Fish",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 1,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "POD:5275",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Poultry Diseases Part",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "INF:5276",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Infectious Diseases Part",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "ZOO:5277",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Zoonoses Part",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    },
+    {
+     "code": "SUR:5278",
+     "code_note": "صف المصدر مش واضح في الساعات (نظري 0/عملي 2) — محتاج تأكيد بصري",
+     "name_ar": null,
+     "name_en": "Application Endoscopy and Ultrasonography Surgery",
+     "year": 5,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": 0,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+    }
+   ]
+  }
+ ]
+}
