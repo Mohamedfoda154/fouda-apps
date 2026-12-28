@@ -6,12 +6,12 @@
  "college": "engineering",
  "college_name": "كلية الهندسة بحلوان",
  "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية، وبرنامج هندسة القوى والوقاية الكهربية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
- "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. وأُضيف برنامج هندسة الاتصالات والمعلومات (8brnamj-hndst-alatsalat-walmlwmat.pdf) — إنجليزي أيضًا؛ جدوله عمودين (Term 1 و Term 2 جانب بعض) والأسماء اتجمّعت من خلايا مقسومة في الـPDF (مثل «Linear algebra» و«Microprocessors and microcontrollers») مع الحفاظ على صياغة المصدر، والأكواد والساعات منقولة كما هي. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note. أُضيف برنامج هندسة الميكاترونيات (mykatrwnks.pdf) — الفرقتان الثالثة والرابعة اتقرأوا بصريًا من صفحات الـPDF (جدول 8 وجدول 9)، والفرقتان الأولى والثانية من جداول قسم الهندسة الميكانيكية المشتركة (جدول 2 وجدول 3) اللي نفس المقررات موجودة في الشجرة (صفحة 5).",
+ "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. وأُضيف برنامج هندسة الاتصالات والمعلومات (8brnamj-hndst-alatsalat-walmlwmat.pdf) — إنجليزي أيضًا؛ جدوله عمودين (Term 1 و Term 2 جانب بعض) والأسماء اتجمّعت من خلايا مقسومة في الـPDF (مثل «Linear algebra» و«Microprocessors and microcontrollers») مع الحفاظ على صياغة المصدر، والأكواد والساعات منقولة كما هي. باقي برامج الكلية (حاسبات ونظم، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note. أُضيف برنامج هندسة الميكاترونيات (mykatrwnks.pdf) — الفرقتان الثالثة والرابعة اتقرأوا بصريًا من صفحات الـPDF (جدول 8 وجدول 9)، والفرقتان الأولى والثانية من جداول قسم الهندسة الميكانيكية المشتركة (جدول 2 وجدول 3) اللي نفس المقررات موجودة في الشجرة (صفحة 5). أُضيف برنامج هندسة الإلكترونيات والاتصالات (qsm-hndst-alalktrwnyat-walatsalat.pdf) — نسخة إنجليزية بطبقة نص سليمة، جداول 10-13 للفرق الأربعة، والترم t1/t2 صريح (First/Second Semester).",
  "counts": {
-  "departments": 7,
-  "courses": 271,
-  "t1": 130,
-  "t2": 141,
+  "departments": 8,
+  "courses": 322,
+  "t1": 157,
+  "t2": 165,
   "unspecified": 0
  },
  "departments": [
@@ -5025,6 +5025,937 @@
      "requirement": "إجباري",
      "description": null,
      "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/mykatrwnks.pdf"
+    }
+   ]
+  },
+  {
+   "id": "electronics_communications",
+   "name": "برنامج هندسة الإلكترونيات والاتصالات",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 51,
+    "t1": 27,
+    "t2": 24,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "GEN1401",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Mathematics (3)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1402",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Workshops",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "POW1403",
+     "code_note": "الاسم متبعتر في المصدر (Electric Analysis / Circuit) واتظبط ترتيبه",
+     "name_ar": null,
+     "name_en": "Electric Circuit Analysis",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN1404",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Labor Law",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1405",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Devices",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1406",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Signals and Systems",
+     "year": 1,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN1407",
+     "code_note": "الاسم متبعتر في المصدر (Engineering Mathematics / 2 )4() واتظبط",
+     "name_ar": null,
+     "name_en": "Engineering Mathematics (4)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1408",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Analog Electronics",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1409",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Introduction to Communications",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "CSE1410",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Computer Programming",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC1411",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Logic Circuits",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN1412",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Technical Writing",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN2401",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Numerical Analysis",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2402",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Signal Processing",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2403",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Circuits",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2404",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Field Theory",
+     "year": 2,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2405",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Communication Theory",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN2406",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Finance for Engineers",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود؛ نتيجة ناجح/راسب فقط",
+     "name_ar": null,
+     "name_en": "Summer Training",
+     "year": 2,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2407",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Communications",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN2408",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Probability Theory",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2409",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Systems",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2410",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electromagnetic Waves",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "POW2411",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electrical Machines",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC2412",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Measurements and Instrumentations",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC 3401 Antennas، ELC 3402 Microwave Engineering",
+     "name_ar": null,
+     "name_en": "Elective (1)",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3403",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Optoelectronics",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3404",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital Electronics",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "CSE3405",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Control Systems",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "MEC3406",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Project Management",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود؛ 100 درجة في المصدر",
+     "name_ar": null,
+     "name_en": "Field Training",
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3407",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Telecommunication Systems",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "GEN3408",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Presentation Skills",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3409",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Data Communication Systems",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3410",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Wireless Communications",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC 3411 Microprocessors and Microcontrollers، CSE 3412 Computer Interfacing",
+     "name_ar": null,
+     "name_en": "Elective (2)",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "MEC3413",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Economy",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC3414",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Optical Communications",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4401",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Computer Networks",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4402",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital System Design",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC4403 Wireless Networks and Planning، ELC4404 Medical Electronics، CSE 4405 Machine Learning، CSE4406 Digital Control Systems",
+     "name_ar": null,
+     "name_en": "Elective (3)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC 4407 VLSI، ELC 4408 Fault Tolerant Techniques، ELC 4409 Satellite Communication، CSE 4410 Modeling and Simulation",
+     "name_ar": null,
+     "name_en": "Elective (4)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4411",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Embedded Systems",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود؛ 100 درجة في المصدر",
+     "name_ar": null,
+     "name_en": "Field Training",
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4425",
+     "code_note": "المشروع بيستمر على الترمين بنفس الكود",
+     "name_ar": null,
+     "name_en": "Graduation Project",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4412",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Communication Networks",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4413",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Mobile Communication",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC 4414 MEMS، ELC 4415 Information and Network Security، ELC 4416 Photonic Microsystems، ELC 4417 Acoustics، ELC 4418 Radar Systems",
+     "name_ar": null,
+     "name_en": "Elective (5)",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر؛ القائمة: ELC 4419 Nano-Electronics، ELC 4420 Smart Antennas، ELC 4421 Smart Grids and Renewable Energy، ELC 4422 Selected Topics in Communications، ELC 4423 Selected Topics in Electronics",
+     "name_ar": null,
+     "name_en": "Elective (6)",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4424",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Information Theory",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
+    },
+    {
+     "code": "ELC4425",
+     "code_note": "المشروع بيستمر على الترمين بنفس الكود",
+     "name_ar": null,
+     "name_en": "Graduation Project",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/qsm-hndst-alalktrwnyat-walatsalat.pdf"
     }
    ]
   }
