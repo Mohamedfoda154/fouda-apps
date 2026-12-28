@@ -6,12 +6,12 @@
  "college": "engineering",
  "college_name": "كلية الهندسة بحلوان",
  "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية، وبرنامج هندسة القوى والوقاية الكهربية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
- "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، اتصالات ومعلومات، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
+ "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). أُضيف برنامج الهندسة الطبية والحيوية (biomedical-dep.pdf) — نسخة إنجليزية بطبقة نص سليمة، جدولين لكل سنة (First/Second term) فالترم t1/t2 صريح. وأُضيف برنامج هندسة الاتصالات والمعلومات (8brnamj-hndst-alatsalat-walmlwmat.pdf) — إنجليزي أيضًا؛ جدوله عمودين (Term 1 و Term 2 جانب بعض) والأسماء اتجمّعت من خلايا مقسومة في الـPDF (مثل «Linear algebra» و«Microprocessors and microcontrollers») مع الحفاظ على صياغة المصدر، والأكواد والساعات منقولة كما هي. باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، قوى وآلات) ملفاتها العربية PDF بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
  "counts": {
-  "departments": 5,
-  "courses": 172,
-  "t1": 81,
-  "t2": 91,
+  "departments": 6,
+  "courses": 226,
+  "t1": 108,
+  "t2": 118,
   "unspecified": 0
  },
  "departments": [
@@ -3217,6 +3217,991 @@
      "requirement": "إجباري",
      "description": null,
      "source": "https://engh.capu.edu.eg/media/attachments/2025/06/14/biomedical-dep.pdf"
+    }
+   ]
+  },
+  {
+   "id": "communications_information",
+   "name": "برنامج هندسة الاتصالات والمعلومات",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 54,
+    "t1": 27,
+    "t2": 27,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "GEN0801",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Math 1 (*)",
+     "year": 0,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0802",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Introduction to programming (*)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0803",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "English (*)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0804",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Chemistry (*)",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "MEC0805",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Engineering Drawing",
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 1,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0806",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Linear algebra (*)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0807",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Physics 1 (*)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "MEC0808",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Economics of Engineering (*)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0809",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Humanities (*)",
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN0810",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Italian Language (*)",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "MEC0811",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Production Engineering",
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN1801",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Math 2 (*)",
+     "year": 1,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN1802",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Physics 2 (*)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE1803",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Analogue electronic I",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "POW1804",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Circuit Theory (*)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN1805",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Human rights",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN1806",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Environmental studies",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE1807",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic systems and digital electronics (*)",
+     "year": 1,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE1808",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electromagnetic Fields and wave propagation (*)",
+     "year": 1,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN1809",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Basic Mechanics (*)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE1810",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Programming Techniques (*)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE1811",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Analogue electronic II",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN2801",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Probability (*)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2802",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Signal theory (*)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2803",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Data structures and algorithms (*)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN2804",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Complex analysis (*)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2805",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Computer architecture (*)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN2806",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Discrete math (*)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2807",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Microprocessors and microcontrollers",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2808",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Communication technologies (*)",
+     "year": 2,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE2809",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Electronic Measurement (*)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "GEN2810",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Technical writing (*)",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3801",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Control system design (*)",
+     "year": 3,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3802",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital communications",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3803",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Numerical methods (*)",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3804",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Data base (*)",
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective I-1",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3805",
+     "code_note": "عدد ساعات المعمل مش ظاهر في صف المصدر",
+     "name_ar": null,
+     "name_en": "Software engineering (*)",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3806",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Communication networks (*)",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3807",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Operating systems (*)",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3808",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Object oriented programming (*)",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE3809",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Antennas",
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective I-2",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE4801",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Digital signal processing",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-1",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE4802",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Information theory and coding",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-2",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE4803",
+     "code_note": null,
+     "name_ar": null,
+     "name_en": "Graduation Project I (*)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": 4
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-3",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-4",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-5",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-6",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "",
+     "code_note": "بدون كود في المصدر (خانة اختيارية)",
+     "name_ar": null,
+     "name_en": "Elective II-7",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
+    },
+    {
+     "code": "CIE4803",
+     "code_note": "الكود مكرر في المصدر لمشروع التخرج ١ و٢",
+     "name_ar": null,
+     "name_en": "Graduation Project II",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": 4
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/8brnamj-hndst-alatsalat-walmlwmat.pdf"
     }
    ]
   }
