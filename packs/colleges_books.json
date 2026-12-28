@@ -18529,12 +18529,2436 @@
      "years": 5,
      "status": "partial",
      "plan": [
+      "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
       "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf"
      ],
      "plans_url": "https://feng.bu.edu.eg/images/PDF/cr.hrs_bylaw_english_final_2.pdf",
-     "plans_note": "لائحة الساعات المعتمدة ٢٠٢٣ (إنجليزي، ٥٥١ صفحة)",
-     "coverage_note": "٢٦٤ مقرر رسمي بكود واسم وساعات معتمدة (Credit Hours) من دليل المقررات. اللائحة منشورة كأوصاف مقررات؛ توزيع المقررات على البرامج والفرق موجود كصور مش نص، فالمجموعات متقسمة بكود المقرر (GEN/BAS/ELE/MEC/CIV/ARC) مش باسم البرنامج.",
+     "plans_note": "اللائحة الداخلية الموحدة لبرامج الساعات المعتمدة 2023 (262 صفحة) — 4 برامج بجداول مقررات رسمية",
+     "coverage_note": "4 برامج ساعات معتمدة كاملة: Electromechanical (36 إجباري + 18 اختياري)، Construction Engineering & Management (35 + 18)، Infrastructures & Utilities (41 + 11)، Mechatronics (53 على 9 مستويات). كل مقرر بكود وساعات معتمدة ونظري/عملي من جداول اللائحة 2023. زيادة: كتالوج 264 مقرر للكلية (أكواد كل الأقسام). أقسام الهندسة التقليدية (مدني/ميكانيكا/كهرباء) خططها مش منشورة في اللائحة دي كجداول منفصلة.",
      "programs": [
+      {
+       "id": "electromechanical",
+       "name": "Electromechanical Engineering",
+       "groups": [
+        {
+         "id": "compulsory",
+         "name": "المقررات الإجبارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 101",
+           "name": "Engineering Differential Equations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "FRB 104",
+           "name": "Engineering Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 201",
+           "name": "Applied Engineering Probability and Mathematical Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 206",
+           "name": "Multiple Integrals & Complex Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 101",
+           "name": "Fluid Mechanics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 103",
+           "name": "Mechanics of Machinery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 105",
+           "name": "Electric Circuits Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "EMM 107",
+           "name": "Strength and properties of Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 109",
+           "name": "Thermodynamics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 102",
+           "name": "Fluid Mechanics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 104",
+           "name": "Manufacture Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "EME 106",
+           "name": "Electrical Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 108",
+           "name": "Measurements and Instrumentation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 110",
+           "name": "Solid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 112",
+           "name": "Thermodynamics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 201",
+           "name": "Logic Circuits and Micro processors",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "EMM 203",
+           "name": "Heat Transfer",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 205",
+           "name": "Projects Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 207",
+           "name": "Electrical Power Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 209",
+           "name": "Design of Machine Elements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "EMM 202",
+           "name": "Vibrations and System Dynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 204",
+           "name": "Plumbing Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 206",
+           "name": "Electronic Devices and Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 208",
+           "name": "Fluid Machinery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 210",
+           "name": "Electric Power Distribution Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "EMM 301",
+           "name": "Refrigeration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 303",
+           "name": "Air Conditioning Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 305",
+           "name": "Low Current Distribution Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 307",
+           "name": "Fire Fighting Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 309",
+           "name": "Combustion",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 302",
+           "name": "Refrigeration and AC Systems/Components",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 1
+           }
+          },
+          {
+           "code": "EME 304",
+           "name": "Automatic Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 390",
+           "name": "Senior Design Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 4
+           }
+          },
+          {
+           "code": "EMM 401",
+           "name": "Computer Applications in El/Mec System",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "EMM 403",
+           "name": "Process Control and Building",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 490",
+           "name": "Senior Design Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 4
+           }
+          }
+         ]
+        },
+        {
+         "id": "elective",
+         "name": "المقررات الاختيارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EMM 312",
+           "name": "Renewable Energy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 314",
+           "name": "Elevators and Escalators",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 316",
+           "name": "Solar Thermal and PV Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 322",
+           "name": "Advanced Industrial Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 324",
+           "name": "Electrical Protection",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 326",
+           "name": "Electrostatic and Electromagnetic Fields",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 332",
+           "name": "Internal Combustion Engines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 334",
+           "name": "Essentials of Energy Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 336",
+           "name": "Wind Energy System Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 411",
+           "name": "Cold Stores and Industrial Refrigeration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 413",
+           "name": "Automotive Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EMM 415",
+           "name": "Power Stations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 421",
+           "name": "Electro-Hydraulic Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 423",
+           "name": "Codes and Specifications of El/Mec Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 425",
+           "name": "Computer Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 431",
+           "name": "Modern Control System",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 433",
+           "name": "Power System Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "EME 435",
+           "name": "Electrical Drives",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "construction",
+       "name": "Construction Engineering and Management",
+       "groups": [
+        {
+         "id": "compulsory",
+         "name": "المقررات الإجبارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 101",
+           "name": "Engineering Differential Equations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "FRB 201",
+           "name": "Applied Engineering Probability and Mathematical Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 102",
+           "name": "Water Chemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 101",
+           "name": "Structural Analysis-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 103",
+           "name": "Properties and Testing of Construction Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 105",
+           "name": "Surveying for Engineers-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMA 107",
+           "name": "Basic Architectural Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 109",
+           "name": "Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 102",
+           "name": "Structural Analysis- 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 104",
+           "name": "Construction Materials and Concrete Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 106",
+           "name": "Construction Engineers Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CMC 108",
+           "name": "Surveying for engineers- 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMA 110",
+           "name": "Building Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 112",
+           "name": "Hydraulics for Construction Engineers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 201",
+           "name": "Hydrology and Water Resources",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 203",
+           "name": "Soil Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 205",
+           "name": "Design of Metallic Structures-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 207",
+           "name": "Design of R.C. Structures-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 202",
+           "name": "Transportation and Traffic Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 204",
+           "name": "Geotechnical Engineering & Foundations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 206",
+           "name": "Construction Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 208",
+           "name": "Design of R.C. Structures-2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMA 210",
+           "name": "Introduction to City Planning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMM 301",
+           "name": "Technical Installations in Buildings",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "CMC 303",
+           "name": "Methods and Equipments for Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 305",
+           "name": "Design and Construction of Foundations & Earth Retaining Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 307",
+           "name": "Cost Engineering & Quantity Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 309",
+           "name": "Quality Control & Inspection of Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 302",
+           "name": "Sanitary Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 304",
+           "name": "Construction and Site Safety",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 306",
+           "name": "Project Planning, Scheduling, and Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 308",
+           "name": "Senior Design Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 4
+           }
+          },
+          {
+           "code": "CMC 401",
+           "name": "Project Finance & Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "CMC 403",
+           "name": "Construction Project Specifications, Bids, and Contracts",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 405",
+           "name": "Senior Design Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 4
+           }
+          }
+         ]
+        },
+        {
+         "id": "elective",
+         "name": "المقررات الاختيارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CMA 311",
+           "name": "Building Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 313",
+           "name": "Highway Facilities",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 315",
+           "name": "Bridge Building Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 310",
+           "name": "Value Engineering in the Construction Industry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 312",
+           "name": "Engineering Economy",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 314",
+           "name": "Construction Quality Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 316",
+           "name": "Dynamic of Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 318",
+           "name": "Design of Metallic Structures-2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 320",
+           "name": "Prefabricated Water and Prestressed Concrete Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 407",
+           "name": "Engineering for a Sustainable Environment",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 409",
+           "name": "Environmental Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 411",
+           "name": "Special Topics in Structural Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 413",
+           "name": "Advanced Engineering Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMA 415",
+           "name": "Finishing Materials Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMA 417",
+           "name": "Principles and Approaches of Smart Cities",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "CMC 419",
+           "name": "Modeling and Simulation of Construction Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 421",
+           "name": "Geographic Information System GIS",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "CMC 423",
+           "name": "Modeling of structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "infrastructure",
+       "name": "Infrastructures and Utilities Engineering",
+       "groups": [
+        {
+         "id": "compulsory",
+         "name": "المقررات الإجبارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 001",
+           "name": "Analytical geometry & Linear Algebra",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "FRB 002",
+           "name": "Integration & Multivariable functions",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "FRB 101",
+           "name": "Engineering Differential Equations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "FRB 201",
+           "name": "Applied Engineering Probability and Mathematical Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 104",
+           "name": "Engineering Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 007",
+           "name": "Chemistry for Engineers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4,
+           "hours": {
+            "theory": 3,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 102",
+           "name": "Water Chemistry",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 103",
+           "name": "Environmental Pollution and Industrial Safety",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "FRB 005",
+           "name": "Waves and Heat",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "FRB 006",
+           "name": "Electricity and Magnetism",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 101",
+           "name": "Structural Analysis I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 103",
+           "name": "Properties and Testing of Construction Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "UIC 105",
+           "name": "Surveying 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 107",
+           "name": "CAD for Civil Engineers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "UIC 109",
+           "name": "Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "UIC 102",
+           "name": "Structural Analysis II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 104",
+           "name": "Construction Materials and Concrete Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 106",
+           "name": "Surveying 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 108",
+           "name": "Engineering Geology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 110",
+           "name": "Hydraulics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 0,
+            "lab": 1
+           }
+          },
+          {
+           "code": "UIC 201",
+           "name": "Transportation Planning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 203",
+           "name": "Design of R.C. Structures-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 205",
+           "name": "Environmental Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 207",
+           "name": "Hydrographic Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 209",
+           "name": "Soil Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 202",
+           "name": "Traffic Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 1
+           }
+          },
+          {
+           "code": "UIC 204",
+           "name": "Design of R.C. Structures-2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 206",
+           "name": "Water Supply Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 208",
+           "name": "Under-Ground Utility Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 210",
+           "name": "Geotechnical Engineering & Foundations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 301",
+           "name": "Computer Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 3
+           }
+          },
+          {
+           "code": "UIC 303",
+           "name": "Highway Engineering I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 1,
+            "lab": 2
+           }
+          },
+          {
+           "code": "UIC 305",
+           "name": "Design of Metallic Structures-1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 307",
+           "name": "Wastewater Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 309",
+           "name": "Design of Foundations and Earth Retaining Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 302",
+           "name": "Highway Engineering II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 304",
+           "name": "Water Distribution &Sewer System design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 306",
+           "name": "Ground Water Hydrology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 308",
+           "name": "Senior Design Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2,
+           "hours": {
+            "theory": 0,
+            "practical": 0,
+            "lab": 4
+           }
+          },
+          {
+           "code": "UIC 401",
+           "name": "Infrastructure Management &Financing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 403",
+           "name": "Senior Design Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 1,
+            "practical": 0,
+            "lab": 4
+           }
+          }
+         ]
+        },
+        {
+         "id": "elective",
+         "name": "المقررات الاختيارية",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "UIC 311",
+           "name": "Dynamic of Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 313",
+           "name": "Tunnels and Underground Structure",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 315",
+           "name": "Special Topics in Structural Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 310",
+           "name": "Photogrammetry by Drones",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 312",
+           "name": "Remote Sensing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 314",
+           "name": "GIS Applications in Civil infrastructure Projects",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 316",
+           "name": "Environmental Impact Assessment",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 318",
+           "name": "Sustainable Transportation and Highways Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 320",
+           "name": "Sustainable Environmental Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 411",
+           "name": "Cost Engineering & Quantity Surveying",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          },
+          {
+           "code": "UIC 413",
+           "name": "Project Planning, Scheduling, and Control",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3,
+           "hours": {
+            "theory": 2,
+            "practical": 2,
+            "lab": 0
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "mechatronics",
+       "name": "Mechatronics and Automation Engineering",
+       "groups": [
+        {
+         "id": "level-0-1",
+         "name": "المستوى 0-1",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 001",
+           "name": "Analytical geometry & Linear Algebra",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRB 003",
+           "name": "Statics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRB 007",
+           "name": "Chemistry for Engineers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "FRB 005",
+           "name": "Waves and Heat",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRM 009",
+           "name": "Engineering Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "UHS 101",
+           "name": "Foreign Language",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "UHS 102",
+           "name": "Information and Communication Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-0-2",
+         "name": "المستوى 0-2",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 002",
+           "name": "Integration & Multivariable functions",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRB 004",
+           "name": "Dynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRM 008",
+           "name": "Production Systems Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "FRB 006",
+           "name": "Electricity and Magnetism",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRM 010",
+           "name": "Engineering Drawing by Computer",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "FRE 012",
+           "name": "Computer Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "UHS 103",
+           "name": "Societal Issues",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-1-1",
+         "name": "المستوى 1-1",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 101",
+           "name": "Engineering Differential Equations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 101",
+           "name": "Fluid Mechanics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 103",
+           "name": "Kinematics of Machines",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 107",
+           "name": "Materials Science and Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 105",
+           "name": "Mechanics and Testing of Materials",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 101",
+           "name": "Electrical Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 109",
+           "name": "Computer Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-1-2",
+         "name": "المستوى 1-2",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 206",
+           "name": "Multiple Integrals & Complex Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 102",
+           "name": "Thermodynamics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 106",
+           "name": "Design of Machine Elements",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 104",
+           "name": "Measurement and Instrumentation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 108",
+           "name": "Manufacturing Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAE 102",
+           "name": "Electronic Devices and Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "UHS 104",
+           "name": "Professional Ethics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-2-1",
+         "name": "المستوى 2-1",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MAM 201",
+           "name": "Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 203",
+           "name": "Dynamic Modeling and Simulation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 205",
+           "name": "Fluid Power Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 207",
+           "name": "Mechanical Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 209",
+           "name": "Mechanical Vibrations",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 211",
+           "name": "Electric Machinery",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "level-2-2",
+         "name": "المستوى 2-2",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 104",
+           "name": "Engineering Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 204",
+           "name": "Introduction to Mechatronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 206",
+           "name": "Logic Circuits Design & Applications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 208",
+           "name": "Industrial Robots",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 202",
+           "name": "Automatic Control Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "FRB 103",
+           "name": "Environmental Pollution and Industrial Safety",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-3-1",
+         "name": "المستوى 3-1",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "FRB 201",
+           "name": "Applied Engineering Probability and Mathematical Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 301",
+           "name": "Design of Mechatronic Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 303",
+           "name": "Power Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 309",
+           "name": "Technical Reports",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          }
+         ]
+        },
+        {
+         "id": "level-3-2",
+         "name": "المستوى 3-2",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MAM 302",
+           "name": "CAD/CAM",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 304",
+           "name": "Microprocessors & Microcontrollers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 390",
+           "name": "Senior Design Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 306",
+           "name": "Engineering Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "level-4-1",
+         "name": "المستوى 4-1",
+         "source": "https://beng.bu.edu.eg/images/%D8%A7%D9%84%D8%AA%D8%B4%D9%8A%D9%8A%D8%AF/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9_%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC_%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9_%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D9%84%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%88%D8%B3_2023.pdf",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MAE 405",
+           "name": "Electric Drives",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 403",
+           "name": "Programmable Logic Controllers",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAE 401",
+           "name": "Artificial Intelligence",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MAM 490",
+           "name": "Senior Design Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MAM 445",
+           "name": "Computer Numerical Control (CNC)",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        }
+       ]
+      },
       {
        "id": "courses-catalog",
        "name": "دليل مقررات كلية الهندسة (لائحة ٢٠٢٣)",
@@ -21772,7 +24196,7 @@
     "colleges_total": 1,
     "colleges_with_subjects": 1,
     "colleges_blocked": 0,
-    "subjects": 264
+    "subjects": 476
    }
   }
  ],
@@ -21802,12 +24226,12 @@
   "colleges_total": 52,
   "colleges_with_subjects": 14,
   "colleges_blocked": 38,
-  "subjects_total": 1865,
+  "subjects_total": 2077,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 1865,
+  "subjects_total": 2077,
   "colleges_total": 52,
   "colleges_with_subjects": 14,
   "colleges_blocked": 38,
@@ -21815,6 +24239,6 @@
   "subjects_cairo": 218,
   "subjects_tanta": 1033,
   "subjects_alexandria": 246,
-  "subjects_benha": 264
+  "subjects_benha": 476
  }
 }
