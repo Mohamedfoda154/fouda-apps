@@ -1,0 +1,1860 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "beni-suef",
+ "university_name": "جامعة بني سويف",
+ "college": "engineering",
+ "college_name": "كلية الهندسة",
+ "note": "خطة الدراسة الرسمية لكلية الهندسة — جامعة بني سويف (اللائحة الداخلية لمرحلة البكالوريوس ٢٠٢١). الملف بيغطي البرنامجين اللي اللائحة بتنشر لهم جداول مقررات: الهندسة المدنية (الإنشائية) والهندسة المعمارية، بالإضافة للفرقة الإعدادية العامة. المقررات وأكوادها وأسماءها والفرقة والترم والساعات منقولة من جداول اللائحة نفسها (جداول ١، ٢–٥، ٧–١٠).",
+ "coverage_note": "المصدر: اللائحة الداخلية لمرحلة البكالوريوس ٢٠٢١ (٢٠١ صفحة، PDF بطبقة نص) — https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view — من صفحة لائحة البرنامج على موقع الكلية: https://www.bsu.edu.eg/Content.aspx?cat_id=16&section_id=13574 . اللائحة فيها برنامجين بس بجداول مقررات (مدني وإنشائي، ومعماري)؛ الميكانيكا والكهربية لسه «تحت التأسيس» ومفيش لهم جداول. المحتوى العلمي لكل مقرر موجود في اللائحة (قسم «محتوى المقررات العلمية») لكنه مش مستخرج في النسخة دي. الأسماء منقولة آليًا من طبقة النص، وبعض الكلمات فيها فواصل من تقسيم النص في الـPDF (زي «ال م ساح ة») اتصححت يدويًا لغالبها؛ الأكواد زي ما هي مطبوعة في اللائحة، بما فيها تكرار «ARC 141» مرتين في جدول الفرقة الأولى معمارية (زي ما هو في المصدر). عمود الساعات: محاضرة/تمارين/معمل (استوديو في المعماري)؛ الصفوف اللي فيها خلايا ناقصة في المصدر ممكن يكون عمود ساعات فيها مش متحقق.",
+ "counts": {
+  "programs": 3,
+  "courses": 106,
+  "t1": 53,
+  "t2": 52,
+  "unspecified": 1
+ },
+ "programs": [
+  {
+   "id": "prep",
+   "name": "الفرقة الإعدادية — هندسة عامة",
+   "program_type": "سنة إعدادية",
+   "counts": {
+    "courses": 14,
+    "t1": 7,
+    "t2": 7,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "PHM 011",
+     "name_ar": "جبر وتفاضل",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 021",
+     "name_ar": "الحرارة والخواص الميكانيكية للمادة",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 041",
+     "name_ar": "كيمياء هندسية",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "MDP 011",
+     "name_ar": "الرسم الهندسي",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 3,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 6,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "HUM X11",
+     "name_ar": "اللغة الانجليزية",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 1,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "HUM XE1",
+     "name_ar": "تاريخ الهندسة والتكنولوجيا",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 1,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 031",
+     "name_ar": "استاتيكا",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 012",
+     "name_ar": "هندسة تحليلية وتكامل",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 022",
+     "name_ar": "كهربية ومغناطيسية",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "PHM 032",
+     "name_ar": "ديناميكا الجسيم",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "MDP 021",
+     "name_ar": "هندسة الانتاج",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "ECE 062",
+     "name_ar": "مقدمة للبرمجة",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "HUM X51",
+     "name_ar": "نهر النيل والقضايا المعاصرة",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    },
+    {
+     "code": "HUM X42",
+     "name_ar": "قضايا المجتمع وحق وق الانسان",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 17
+    }
+   ]
+  },
+  {
+   "id": "civil",
+   "name": "برنامج الهندسة المدنية (الإنشائية)",
+   "program_type": "برنامج",
+   "counts": {
+    "courses": 46,
+    "t1": 23,
+    "t2": 22,
+    "unspecified": 1
+   },
+   "courses": [
+    {
+     "code": "PHM 111",
+     "name_ar": "الجبر الخطي والتكامل متعدد المتغيرات",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "PHM 131",
+     "name_ar": "ميكانيكا الأ جسام الجاسئة",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 111",
+     "name_ar": "تحليل إنشاءات (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 131",
+     "name_ar": "رسم مدني (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 4,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 7,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 121",
+     "name_ar": "المساحة (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 112",
+     "name_ar": "ميكانيكا إنشاءات (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 113",
+     "name_ar": "مقاومة وتكنولوجيا المواد(1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 122",
+     "name_ar": "الم ساح ة(2)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 114",
+     "name_ar": "جيولوجيا هندسية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "HUM X52",
+     "name_ar": "مهارات العرض والاتصال",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "PHM 113",
+     "name_ar": "الاحتمالات والإحصاء",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 22
+    },
+    {
+     "code": "CVE 211",
+     "name_ar": "تحليل الإنشاءات (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 212",
+     "name_ar": "مقاومة وتك نولوجيا المواد (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 231",
+     "name_ar": "ميك انيكا الموائع",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "EPM 211",
+     "name_ar": "الت ركيبات الكهربية ومعدات الإنشاء",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 3,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "ARC 211",
+     "name_ar": "تخطيط وإنشاء ومواصفات معمارية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "HUM 2E1",
+     "name_ar": "مقرر اختياري(1)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 3,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 213",
+     "name_ar": "ميكانيكا الإنشاءات (2)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 214",
+     "name_ar": "خرسانة مسلحة (1)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 221",
+     "name_ar": "هند سة الجيوماتكس",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 232",
+     "name_ar": "هندسة الري والصرف",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 215",
+     "name_ar": "إدارة مشروعات التشييد (1)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 23
+    },
+    {
+     "code": "CVE 311",
+     "name_ar": "تحليل الإنشاءات (3)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 312",
+     "name_ar": "خرسانة مسلحة (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 313",
+     "name_ar": "منشآت معدنية (1)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 331",
+     "name_ar": "الهندسة الهيدروليكية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 321",
+     "name_ar": "ميكانيكا التربة(1)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 322",
+     "name_ar": "تخطيط ال نقل وهندسة ال مرور",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 314",
+     "name_ar": "ميكانيكا الإنشاءات (3)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 315",
+     "name_ar": "خرسانة مسلحة (3)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 316",
+     "name_ar": "منشآت معدنية (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 332",
+     "name_ar": "تصميمات اعمال الري(1)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 323",
+     "name_ar": "ميكانيكا التربة (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 412",
+     "name_ar": "إدارة مشروعات التشييد(2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 24
+    },
+    {
+     "code": "CVE 411",
+     "name_ar": "خرسانة مسلح ة(4)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 421",
+     "name_ar": "هندسة الطرق والمطارات (1)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 422",
+     "name_ar": "أساسات(1)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 423",
+     "name_ar": "هندسة صحية وبيئية (1)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "HUM X41",
+     "name_ar": "أخالقيات المهنة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 4E1",
+     "name_ar": "مقرر اختياري(2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 424",
+     "name_ar": "اساسات(2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 90
+     },
+     "hours_verified": true,
+     "contact_hours": 92,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 431",
+     "name_ar": "تصميمات أعمال الري (2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 90
+     },
+     "hours_verified": true,
+     "contact_hours": 92,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "HUM X61",
+     "name_ar": "إقتصاد هندسي",
+     "name_en": null,
+     "year": 4,
+     "term": "unspecified",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 4E2",
+     "name_ar": "مقرر اختياري (3)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 4E3",
+     "name_ar": "مقرر اختياري (4)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 0,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    },
+    {
+     "code": "CVE 400",
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 4,
+      "tutorial": 0,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 25
+    }
+   ]
+  },
+  {
+   "id": "arch",
+   "name": "برنامج الهندسة المعمارية",
+   "program_type": "برنامج",
+   "counts": {
+    "courses": 46,
+    "t1": 23,
+    "t2": 23,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "ARC 111",
+     "name_ar": "التصميم المعماري والاظهار المعماري (١)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 3,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "contact_hours": 8,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 121",
+     "name_ar": "نظريات العمارة والتصميم (١)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 131",
+     "name_ar": "الانشاء ال معماري ومواد البناء (١)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "PHM 113",
+     "name_ar": "الاحتمالات واح صاء هندسية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 2,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "CVE 111",
+     "name_ar": "نظرية الإن شاءات وخواص المواد",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 2,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "HUM 1E1",
+     "name_ar": "مقرر اختيا ري (١)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 112",
+     "name_ar": "التصميم المعماري (٢)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 141",
+     "name_ar": "تاريخ العمارة (١)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 141",
+     "name_ar": "الرسم المعماري والمهارات البصرية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 132",
+     "name_ar": "الإنشاء ال معماري ومواد البناء (٢)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "HUM 1E2",
+     "name_ar": "مقرر اختيا ري (٢)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "CVE 112",
+     "name_ar": "المساحة ونظم المعلومات الجغ رافية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 34
+    },
+    {
+     "code": "ARC 213",
+     "name_ar": "التصميم المعماري (٣)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 6,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 222",
+     "name_ar": "نظريات العمارة والتصميم (٢)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 3,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "HUM 2E1",
+     "name_ar": "مقرر اختياري (٣)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 233",
+     "name_ar": "الانشاء المعماري وتكنولوجيا البناء (٣)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 271",
+     "name_ar": "تار يخ ونظريات التخطيط العمراني",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 3,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 261",
+     "name_ar": "التحكم البيئي والنظم البيئية المتكا ملة(١)",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 214",
+     "name_ar": "التصميم المعماري(٤)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 80
+     },
+     "hours_verified": true,
+     "contact_hours": 84,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 242",
+     "name_ar": "تاريخ العمارة (٢)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 281",
+     "name_ar": "مقدمه في التصميم العـمراني (١)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 234",
+     "name_ar": "الانشاء المعماري وتكنولوجيا ال بناء(٤)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 64,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "HUM X45",
+     "name_ar": "الدراسات الانسانية في العمارة",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 262",
+     "name_ar": "التحكم البيئي والنظم البيئية المتكاملة (٢)",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 63,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 35
+    },
+    {
+     "code": "ARC 315",
+     "name_ar": "التصميم المعماري (٥)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 6,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 323",
+     "name_ar": "نظريات العماره (٣)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 3,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 391",
+     "name_ar": "البناء (١)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 372",
+     "name_ar": "التخطيط العـمراني (١)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "CVE 313",
+     "name_ar": "الانشاءات المعدنية والخرسانه المسلحه",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 2,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "HUM 3E1",
+     "name_ar": "مقرر اختياري (٤)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 315",
+     "name_ar": "التصميم المعماري (٦)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 80
+     },
+     "hours_verified": true,
+     "contact_hours": 84,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 324",
+     "name_ar": "نظريات الع ماره (٤)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 392",
+     "name_ar": "التصميمات التنفيذية (٢)",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 2,
+      "lab": 70
+     },
+     "hours_verified": true,
+     "contact_hours": 73,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 382",
+     "name_ar": "تخطيط وتصميم المناطق السكنية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 2,
+      "lab": 50
+     },
+     "hours_verified": true,
+     "contact_hours": 53,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "CVE 314",
+     "name_ar": "الاساسات والتربة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 61,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 3E2",
+     "name_ar": "مقرر اختياري) ٥ (",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 36
+    },
+    {
+     "code": "ARC 400",
+     "name_ar": "مشروع التخرج (١)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "contact_hours": 6,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "HUM X38",
+     "name_ar": "الع قود والمواصفات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 4,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "ARC 4E1",
+     "name_ar": "مقرر اختياري (٦)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "contact_hours": null,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "ARC 4E2",
+     "name_ar": "مقرر اختياري (٧)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "HUM X73",
+     "name_ar": "الا ثر البيئي للمشروعات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "contact_hours": 5,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "ARC 401",
+     "name_ar": "مشروع التخرج (2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 4,
+      "lab": 0
+     },
+     "hours_verified": true,
+     "contact_hours": 6,
+     "type": "إجباري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "ARC 4E3",
+     "name_ar": "مقرر اختياري (٨)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 70
+     },
+     "hours_verified": true,
+     "contact_hours": 74,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "ARC 4E4",
+     "name_ar": "مقرر اختياري (٩)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": 70
+     },
+     "hours_verified": true,
+     "contact_hours": 74,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "HUM X32",
+     "name_ar": "إدا رة المشروعات",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 1,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 62,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    },
+    {
+     "code": "HUM X77",
+     "name_ar": "الم جتمع وقضايا المواطنة",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "hours": {
+      "lecture": 1,
+      "tutorial": 0,
+      "lab": 60
+     },
+     "hours_verified": true,
+     "contact_hours": 61,
+     "type": "اختياري",
+     "source": "https://drive.google.com/file/d/1gnHV5DW7u9zlk5WGwA2SCirhxnUx2myG/view",
+     "source_page": 37
+    }
+   ]
+  }
+ ]
+}
