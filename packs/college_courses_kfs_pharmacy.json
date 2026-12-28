@@ -6,7 +6,7 @@
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة كفر الشيخ",
  "note": "مقررات كلية الصيدلة (البرنامجان): الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "المصدر: ملفا لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 105 مقررًا موحّدًا بدون تكرار (٧٠ + ٦٩، بينهم ٣٤ مشتركين)، مجموع 256 ساعة. حدود: (١) الفصل غير مربوط بكل صف. (٢) البرنامجان موحّدان في قائمة واحدة لأن حدود البرنامجين مش موثوقة بعد الاستخراج. (٣) الجداول اتقرأت بـpdfplumber.",
+ "coverage_note": "المصدر: ملفا لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 105 مقررًا موحّدًا بدون تكرار (٧٠ + ٦٩، بينهم ٣٤ مشتركين)، مجموع 256 ساعة. حدود: (١) الفصل غير مربوط بكل صف. (٢) البرنامجان موحّدان في قائمة واحدة لأن حدود البرنامجين مش موثوقة بعد الاستخراج. (٣) الجداول اتقرأت بـpdfplumber. | تحديث: 69 مقرر من 105 اتضاف لهم المستوى والفصل (level/semester) من مواصفات البرنامج 2025؛ الباقي من غير مستوى وفصل لأنهم مش في ملف المواصفات.",
  "counts": {
   "own_source": 105,
   "shared_source": 0,
@@ -32,8 +32,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -51,7 +51,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Anatomy& Histology",
@@ -63,8 +65,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -82,7 +84,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Psychology",
@@ -94,8 +98,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -113,7 +117,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Physiology I",
@@ -125,8 +131,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -144,7 +150,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Physiology II",
@@ -156,8 +164,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -175,7 +183,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Pathology and Pathophysiology",
@@ -187,8 +197,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -206,7 +216,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "First Aid and Basic Life Support (BLS)",
@@ -218,8 +230,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -237,7 +249,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "First Aid",
@@ -280,8 +294,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -299,7 +313,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Entrepreneurship",
@@ -373,8 +389,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -392,7 +408,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Scientific Writing",
@@ -435,8 +453,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -454,7 +472,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Communication skills",
@@ -528,8 +548,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -547,7 +567,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Marketing &Pharmacoecon omics",
@@ -559,8 +581,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -578,7 +600,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Marketing & Pharmacoeconomi cs",
@@ -590,8 +614,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -609,7 +633,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Quality Control of Pharmaceuticals",
@@ -652,8 +678,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -671,7 +697,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutical Analytical Chemistry II",
@@ -683,8 +711,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -702,7 +730,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutical Analytical Chemistry III",
@@ -714,8 +744,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -733,7 +763,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Instrumental Analysis",
@@ -776,8 +808,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -795,7 +827,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Cell Biology",
@@ -807,8 +841,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -826,7 +860,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Biochemistry I",
@@ -838,8 +874,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -857,7 +893,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Biochemistry I",
@@ -900,8 +938,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -919,7 +957,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Biochemistry II",
@@ -993,8 +1033,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1012,7 +1052,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester2"
     },
     {
      "title": "Clinical Nutrition",
@@ -1024,8 +1066,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1043,7 +1085,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutical Organic Chemistry I",
@@ -1055,8 +1099,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1074,7 +1118,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutical Organic Chemistry II",
@@ -1086,8 +1132,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1105,7 +1151,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutical Organic Chemistry II",
@@ -1117,8 +1165,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1136,7 +1184,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Medicinal Chemistry I",
@@ -1210,8 +1260,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1229,7 +1279,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Medicinal Chemistry III",
@@ -1272,8 +1324,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1291,7 +1343,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Drug Design",
@@ -1334,8 +1388,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1353,7 +1407,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmacognosy I",
@@ -1365,8 +1421,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1384,7 +1440,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmacognosy II",
@@ -1396,8 +1454,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1415,7 +1473,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Phytochemistry I",
@@ -1427,8 +1487,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1446,7 +1506,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Phytochemistry II",
@@ -1458,8 +1520,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1477,7 +1539,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "Applied & Forensic Pharmacognosy",
@@ -1520,8 +1584,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1539,7 +1603,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Phytotherapy and Aromatherapy",
@@ -1582,8 +1648,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1601,7 +1667,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Immunology",
@@ -1613,8 +1681,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1632,7 +1700,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutical Microbiology",
@@ -1644,8 +1714,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1663,7 +1733,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Parasitology& Virology",
@@ -1675,8 +1747,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1694,7 +1766,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Parasitology and Virology",
@@ -1737,8 +1811,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1756,7 +1830,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Public Health and Preventive Medicine",
@@ -1768,8 +1844,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1787,7 +1863,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Biotechnology",
@@ -1830,8 +1908,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1849,7 +1927,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Basic Pharmacology",
@@ -1861,8 +1941,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1880,7 +1960,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmacology –I",
@@ -1892,8 +1974,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -1911,7 +1993,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Biostatistics",
@@ -1985,8 +2069,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2004,7 +2088,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmacology II",
@@ -2047,8 +2133,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2066,7 +2152,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmacology III",
@@ -2109,8 +2197,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2128,7 +2216,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Drug Information",
@@ -2202,8 +2292,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2221,7 +2311,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Drug interaction",
@@ -2326,8 +2418,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2345,7 +2437,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Dermatological, Reproductive and Musculoskeletal Diseases",
@@ -2357,8 +2451,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2376,7 +2470,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Pediatric Diseases",
@@ -2388,8 +2484,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2407,7 +2503,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Cardiovascular Diseases",
@@ -2419,8 +2517,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2438,7 +2536,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Gastrointestinal Diseases",
@@ -2450,8 +2550,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2469,7 +2569,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Respiratory Diseases",
@@ -2481,8 +2583,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2500,7 +2602,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Clinical Research and Pharmacovigilan ce",
@@ -2512,8 +2616,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2531,7 +2635,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 2"
     },
     {
      "title": "Community Pharmacy Practice",
@@ -2543,8 +2649,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2562,7 +2668,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Hospital Pharmacy",
@@ -2574,8 +2682,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2593,7 +2701,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "Clinical Pharmacy Practice",
@@ -2605,8 +2715,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2624,7 +2734,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "Clinical Pharmacokinetics",
@@ -2729,8 +2841,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2748,7 +2860,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Management of Oncological Diseases and Radiopharmacy",
@@ -2760,8 +2874,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2779,7 +2893,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Clinical Pharmacokinetic s",
@@ -2791,8 +2907,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2810,7 +2926,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 2"
     },
     {
      "title": "Clinical pharmacy I",
@@ -2853,8 +2971,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 5 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2872,7 +2990,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 5",
+     "semester": "Semester 1"
     },
     {
      "title": "Advanced Drug Delivery Systems",
@@ -2915,8 +3035,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2934,7 +3054,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     },
     {
      "title": "Physical Pharmacy",
@@ -2946,8 +3068,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2965,7 +3087,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutics I",
@@ -2977,8 +3101,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -2996,7 +3120,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutics II",
@@ -3008,8 +3134,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 2 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3027,7 +3153,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 2",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutics III",
@@ -3039,8 +3167,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3058,7 +3186,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 1"
     },
     {
      "title": "Biopharmaceutics and Pharmacokinetics",
@@ -3070,8 +3200,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 3 — Semester 2.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3089,7 +3219,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 3",
+     "semester": "Semester 2"
     },
     {
      "title": "Pharmaceutics IV",
@@ -3132,8 +3264,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3151,7 +3283,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutical Technology I",
@@ -3163,8 +3297,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 4 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3182,7 +3316,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 4",
+     "semester": "Semester 1"
     },
     {
      "title": "Pharmaceutical Technology II",
@@ -3256,8 +3392,8 @@
       "lab": null
      },
      "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملفان يعرضان الخطة بفصول، والطبقة النصية مش مربوطة بكل صف.",
+     "term_scope": "actual",
+     "term_evidence": "جدول البرنامج في مواصفات برنامج الصيدلة 2025 (كلية الصيدلة، جامعة كفر الشيخ) بيحدد المستوى والفصل لكل مقرر: Level 1 — Semester 1.",
      "source": "https://kfs.edu.eg/pharmacy/pdf/131202610131833.pdf ; https://kfs.edu.eg/pharmacy/pdf/131202610294242.pdf",
      "sections": [
       {
@@ -3275,7 +3411,9 @@
         "الاسم إنجليزي كما في الملف."
        ]
       }
-     ]
+     ],
+     "level": "Level 1",
+     "semester": "Semester 1"
     }
    ]
   }
