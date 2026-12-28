@@ -3355,10 +3355,341 @@
      "id": "masscomm",
      "name": "كلية الإعلام",
      "site": "http://masscomm.cu.edu.eg/",
-     "status": "blocked",
+     "status": "partial",
      "plans_url": "http://masscomm.cu.edu.eg/",
      "plans_note": "اللوائح مش منشورة كملفات — بتتفتح من صفحة الكلية",
-     "programs": []
+     "programs": [
+      {
+       "id": "masscomm-en",
+       "name": "Mass Communication English Program",
+       "source": "http://www.masscomm.cu.edu.eg/AdminDepartmentFiles/MassComm%201st%20&%202nd%20year%20courses(1).pdf",
+       "groups": [
+        {
+         "id": "g1",
+         "name": "مقررات البرنامج (المستويان الأول والثاني)",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "GEN100",
+           "name": "Arabic 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN200",
+           "name": "Arabic 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN101",
+           "name": "English 1",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN201",
+           "name": "English 2",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "UNV100",
+           "name": "Critical Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "UNV101",
+           "name": "Leading Business",
+           "status": "none",
+           "note": "مفيش منشور",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN102",
+           "name": "Introduction to Media",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN103",
+           "name": "Principles of Politics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN104",
+           "name": "Character of Egypt",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN105",
+           "name": "Modern &",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN106",
+           "name": "Geopolitics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "SOI100",
+           "name": "Societal Issues",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN108",
+           "name": "Modern Arabic",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN109",
+           "name": "Fine Arts",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "إجباري"
+          },
+          {
+           "code": "GEN202",
+           "name": "Introduction to Music",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN203",
+           "name": "Graphics",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN204",
+           "name": "Principles of",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN205",
+           "name": "Modern Global",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN206",
+           "name": "Sustainable",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN207",
+           "name": "Protocol & Ceremonies",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "2",
+           "kind": "اختياري"
+          },
+          {
+           "code": "GEN208",
+           "name": "Introduction to Cinema",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN209",
+           "name": "Introduction to Theatre",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN210",
+           "name": "Photo Culture in Media",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN211",
+           "name": "Introduction to Drama",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN212",
+           "name": "International Law &",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN213",
+           "name": "Public Health",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "GEN214",
+           "name": "Fundamentals of",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "DRJ200",
+           "name": "Introduction to Print &",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "TRP200",
+           "name": "Introduction to Audio",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "PRC200",
+           "name": "Introduction to PR",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "ADV200",
+           "name": "Introduction to",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "COM201",
+           "name": "Media Laws &",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "COM300",
+           "name": "Media Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "COM202",
+           "name": "Communication",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "COM203",
+           "name": "Writing for Mass",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "إجباري"
+          },
+          {
+           "code": "COM100",
+           "name": "Communication Skills",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM301",
+           "name": "International",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM302",
+           "name": "Digital Media",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM303",
+           "name": "Contemporary Media",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM304",
+           "name": "Introduction to Political",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM305",
+           "name": "Scientific Media",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM306",
+           "name": "Information &",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM307",
+           "name": "Social Media",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM308",
+           "name": "Public Opinion",
+           "status": "none",
+           "note": "مفيش منشور"
+          },
+          {
+           "code": "COM309",
+           "name": "Photography",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": "3",
+           "kind": "اختياري"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "coverage_note": "برنامج الإعلام الإنجليزي فقط (٤٥ مقرر بكود + عنوان إنجليزي رسمي + ساعات معتمدة). باقي برامج الكلية محتاجة ملفاتها."
     },
     {
      "id": "archaeology",
@@ -3408,8 +3739,8 @@
    ],
    "progress": {
     "colleges_total": 21,
-    "colleges_with_subjects": 1,
-    "colleges_blocked": 20
+    "colleges_with_subjects": 2,
+    "colleges_blocked": 19
    }
   },
   {
@@ -13539,12 +13870,129 @@
        ]
       }
      ]
+    },
+    {
+     "id": "medicine",
+     "name": "كلية الطب",
+     "site": "https://med.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://med.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "dentistry",
+     "name": "كلية طب الأسنان",
+     "site": "https://dent.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://dent.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "nursing",
+     "name": "كلية التمريض",
+     "site": "https://nur.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://nur.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "engineering",
+     "name": "كلية الهندسة",
+     "site": "https://eng.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://eng.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://agr.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://agr.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "computers",
+     "name": "كلية الحاسبات والمعلومات",
+     "site": "https://ci.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://ci.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "applied-arts",
+     "name": "كلية الفنون التطبيقية",
+     "site": "https://app-arts.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://app-arts.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "education",
+     "name": "كلية التربية",
+     "site": "https://edu.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://edu.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "sports",
+     "name": "كلية علوم الرياضة",
+     "site": "https://phy.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://phy.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "specific-education",
+     "name": "كلية التربية النوعية",
+     "site": "https://spe.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://spe.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "commerce",
+     "name": "كلية التجارة",
+     "site": "https://com.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://com.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "arts",
+     "name": "كلية الآداب",
+     "site": "https://art.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://art.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
+    },
+    {
+     "id": "law",
+     "name": "كلية الحقوق",
+     "site": "https://law.tanta.edu.eg/",
+     "status": "blocked",
+     "plans_url": "https://law.tanta.edu.eg/",
+     "plans_note": "اللوائح مش منشورة كملفات على الموقع — بتتفتح من صفحة الكلية",
+     "programs": []
     }
    ],
    "progress": {
-    "colleges_total": 2,
+    "colleges_total": 15,
     "colleges_with_subjects": 2,
-    "colleges_blocked": 0
+    "colleges_blocked": 13
    }
   }
  ],
@@ -13571,19 +14019,19 @@
   }
  ],
  "progress": {
-  "colleges_total": 37,
-  "colleges_with_subjects": 7,
-  "colleges_blocked": 30,
+  "colleges_total": 50,
+  "colleges_with_subjects": 8,
+  "colleges_blocked": 42,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
   "subjects_damietta": 104,
-  "subjects_cairo": 173,
+  "subjects_cairo": 218,
   "subjects_tanta": 859,
-  "subjects_total": 1136,
-  "colleges_total": 37,
-  "colleges_with_subjects": 7,
-  "colleges_blocked": 30
+  "subjects_total": 1181,
+  "colleges_total": 50,
+  "colleges_with_subjects": 8,
+  "colleges_blocked": 42
  }
 }
