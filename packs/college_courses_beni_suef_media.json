@@ -1,0 +1,871 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "beni_suef",
+ "university_name": "جامعة بني سويف",
+ "college": "media",
+ "college_name": "كلية الإعلام",
+ "note": "اللائحة المنشورة على موقع كلية الإعلام بجامعة بني سويف هي لائحة «شعبة الإعلام العام (باللغة الإنجليزية)» — مشروع لائحة منقولة عن لائحة كلية الإعلام جامعة القاهرة ومعتمدة بقرار وزاري 2005. النظام 132 ساعة معتمدة (24 مواد عامة + 45 متطلبات كلية + 18 تخصص + ساعات حرة/اختيارية أخرى)، والجداول فيها المستوى الدراسي فقط من غير تحديد فصل دراسي، فكل المقررات مسجّلة term = unspecified.",
+ "coverage_note": "المصدر: https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf (من صفحة الكلية https://www.bsu.edu.eg/Content.aspx?cat_id=21&section_id=17137). الملف 10 صفحات مسح ضوئي بدون طبقة نص، فاتقرأ بصريًا. ص6: المواد العامة (24 ساعة / 8 مقررات: إجباري COM100-COM103 + اختياري COM104-COM110 يختار منهم 4). ص7: متطلبات الكلية الإجبارية (45 ساعة / 15 مقررًا، COM113-COM402). ص8: القرار الوزاري رقم 1111 بتاريخ 2005/3/23 بإنشاء الشعبة واعتماد اللائحة. ص9-10: مواد التخصص الاختيارية (18 ساعة / 6 مقررات) في ثلاث مجموعات: الصحافة (JOR)، الإذاعة والتليفزيون (RTV)، الاتصالات التسويقية (MRK). التحقق: الساعات المعتمدة محسوبة من إجماليات المصدر المطبوعة (24/8 = 45/15 = 18/6 = 3 ساعات لكل مقرر) وطابقت كل صف. أعمدة الساعات الأسبوعية (نظري/تمارين/عملي) في المسح مشوّشة وغير مقروءة بثقة، فاتسجّل hours فاضي. تنبيهات: (1) اللائحة دي للشعبة الإنجليزية وليست اللائحة الأم للكلية بالعربي، وأصلها جامعة القاهرة 2005 — فمينفعش تتقارن بلوائح 2019/2021 الحديثة. (2) الأكواد في ص9-10 مطبوعة بمسافة بين الحروف والأرقام (JOR 321 / RTV 331 / MRK 341) زي ما هي. (3) في ص6 وص9-10 فيه صفوف الاسم العربي فيها مختلف عن الإنجليزي، واتسجل الاتنين زي المصدر مع ملاحظة على الصف.",
+ "counts": {
+  "departments": 5,
+  "courses": 44,
+  "t1": 0,
+  "t2": 0,
+  "unspecified": 44
+ },
+ "departments": [
+  {
+   "id": "general_requirements",
+   "name": "المواد العامة (24 ساعة معتمدة / 8 مقررات)",
+   "department_type": "requirements",
+   "courses": [
+    {
+     "code": "COM100",
+     "code_note": null,
+     "name_ar": "اللغة العربية (1)",
+     "name_en": "Arabic (1)",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM101",
+     "code_note": null,
+     "name_ar": "اللغة العربية (2)",
+     "name_en": "Arabic (2)",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM102",
+     "code_note": null,
+     "name_ar": "اللغة الإنجليزية (1)",
+     "name_en": "English (1)",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM103",
+     "code_note": null,
+     "name_ar": "اللغة الإنجليزية (2)",
+     "name_en": "English (2)",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM104",
+     "code_note": null,
+     "name_ar": "مقدمة إلى الحاسب الآلي",
+     "name_en": "Computer Essentials",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM105",
+     "code_note": null,
+     "name_ar": "الإعلام الجماهيري",
+     "name_en": "Business Communication",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM106",
+     "code_note": null,
+     "name_ar": "قضايا سياسية معاصرة",
+     "name_en": "Current Political Issues",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM107",
+     "code_note": null,
+     "name_ar": "مبادئ الاقتصاد",
+     "name_en": "Principles of Economics",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM108",
+     "code_note": null,
+     "name_ar": "المدخل الاجتماعي للإعلام",
+     "name_en": "Sociology of Communication",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM109",
+     "code_note": null,
+     "name_ar": "المدخل النفسي للإعلام",
+     "name_en": "Social Psychology of Communication",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM110",
+     "code_note": null,
+     "name_ar": "مبادئ التحليل الإحصائي",
+     "name_en": "Principles of Statistical Analysis",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري (يختار 4 مقررات من 7)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    }
+   ],
+   "counts": {
+    "courses": 11,
+    "credits_required": 24,
+    "credits_listed_total": 33
+   }
+  },
+  {
+   "id": "college_requirements",
+   "name": "متطلبات الكلية الإجبارية (45 ساعة معتمدة / 15 مقررًا)",
+   "department_type": "requirements",
+   "courses": [
+    {
+     "code": "COM113",
+     "code_note": null,
+     "name_ar": "مبادئ الاتصال",
+     "name_en": "Principles of Communication",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM114",
+     "code_note": null,
+     "name_ar": "مدخل إلى الصحافة",
+     "name_en": "Introduction to Journalism",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM115",
+     "code_note": null,
+     "name_ar": "مدخل إلى الإذاعة والتليفزيون",
+     "name_en": "Introduction to Radio and TV",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM116",
+     "code_note": null,
+     "name_ar": "مدخل إلى الاتصالات التسويقية",
+     "name_en": "Introduction to Marketing Comm.",
+     "year": 1,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM200",
+     "code_note": null,
+     "name_ar": "التصوير الفوتوغرافي",
+     "name_en": "Photojournalism",
+     "year": 2,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM201",
+     "code_note": null,
+     "name_ar": "الحاسب الآلي ومعالجة النصوص",
+     "name_en": "Wordprocessing",
+     "year": 2,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM202",
+     "code_note": null,
+     "name_ar": "مهارات الاتصال الشخصي",
+     "name_en": "Interpersonal Communication",
+     "year": 2,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM203",
+     "code_note": null,
+     "name_ar": "مناهج البحث الإعلامي",
+     "name_en": "Communication Research Methods",
+     "year": 2,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM204",
+     "code_note": null,
+     "name_ar": "الثقافة الإعلامية",
+     "name_en": "Media Literacy",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM205",
+     "code_note": null,
+     "name_ar": "الرأي العام",
+     "name_en": "Public Opinion",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM206",
+     "code_note": null,
+     "name_ar": "الإعلام والمجتمع",
+     "name_en": "Media and Society",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM301",
+     "code_note": null,
+     "name_ar": "الإعلام الدولي",
+     "name_en": "International Communication",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM302",
+     "code_note": null,
+     "name_ar": "نظريات الإعلام",
+     "name_en": "Theories of Communication",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM401",
+     "code_note": null,
+     "name_ar": "القوانين والتشريعات الإعلامية",
+     "name_en": "Media Laws and Regulations",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "COM402",
+     "code_note": null,
+     "name_ar": "التسويق الاجتماعي",
+     "name_en": "Social Marketing",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    }
+   ],
+   "counts": {
+    "courses": 15,
+    "credits_required": 45,
+    "credits_listed_total": 45
+   }
+  },
+  {
+   "id": "journalism",
+   "name": "تخصص الصحافة — المجموعة الأولى (18 ساعة / 6 مقررات)",
+   "department_type": "specialization",
+   "courses": [
+    {
+     "code": "JOR 321",
+     "code_note": null,
+     "name_ar": "تحرير الأخبار (بشقي)",
+     "name_en": "Advanced Newspaper Reporting",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "JOR 322",
+     "code_note": null,
+     "name_ar": "كتابة الصحافة (بشقي)",
+     "name_en": "Advanced Newspaper Writing",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "JOR 323",
+     "code_note": null,
+     "name_ar": "تحرير وإخراج المجلة",
+     "name_en": "Magazine Writing and Reporting",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "JOR 421",
+     "code_note": null,
+     "name_ar": "الترجمة الصحفية",
+     "name_en": "Press Translation",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "JOR 422",
+     "code_note": null,
+     "name_ar": "اقتصاديات وإدارة الصحف",
+     "name_en": "Newspaper Mang. and Economics",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "JOR 423",
+     "code_note": null,
+     "name_ar": "مناهج بحث في الصحافة",
+     "name_en": "Research Methods in Journalism",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    }
+   ],
+   "counts": {
+    "courses": 6,
+    "credits_required": 18,
+    "credits_listed_total": 18
+   }
+  },
+  {
+   "id": "radio_tv",
+   "name": "تخصص الإذاعة والتليفزيون — المجموعة الثانية (18 ساعة / 6 مقررات)",
+   "department_type": "specialization",
+   "courses": [
+    {
+     "code": "RTV 331",
+     "code_note": null,
+     "name_ar": "الإذاعة والتليفزيون الإخباري",
+     "name_en": "Broadcast Journalism",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "RTV 332",
+     "code_note": null,
+     "name_ar": "الإخراج الإذاعي والتليفزيوني",
+     "name_en": "Directing Radio and TV Programs",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "RTV 333",
+     "code_note": null,
+     "name_ar": "المونتاج الإذاعي والتليفزيوني",
+     "name_en": "Radio and TV Editing",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "RTV 431",
+     "code_note": null,
+     "name_ar": "الإنتاج الإذاعي والتليفزيوني",
+     "name_en": "Radio and TV Drama",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "RTV 432",
+     "code_note": null,
+     "name_ar": "الأداء الإذاعي والتليفزيوني",
+     "name_en": "Radio and TV Performance",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "RTV 433",
+     "code_note": null,
+     "name_ar": "مناهج بحث في الإذاعة والتليفزيون",
+     "name_en": "Radio & TV Research Methods",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    }
+   ],
+   "counts": {
+    "courses": 6,
+    "credits_required": 18,
+    "credits_listed_total": 18
+   }
+  },
+  {
+   "id": "marketing_communication",
+   "name": "تخصص الاتصالات التسويقية — المجموعة الثالثة (18 ساعة / 6 مقررات)",
+   "department_type": "specialization",
+   "courses": [
+    {
+     "code": "MRK 341",
+     "code_note": null,
+     "name_ar": "الاتصالات التسويقية المتكاملة",
+     "name_en": "Integrated Marketing Comm.",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "MRK 342",
+     "code_note": null,
+     "name_ar": "بحوث التسويق والإعلام",
+     "name_en": "Marketing and Media Research",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "MRK 343",
+     "code_note": null,
+     "name_ar": "سلوكيات المستهلك",
+     "name_en": "Consumer Behavior",
+     "year": 3,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "MRK 441",
+     "code_note": null,
+     "name_ar": "التسويق الدولي",
+     "name_en": "International Marketing",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "MRK 442",
+     "code_note": null,
+     "name_ar": "الاستراتيجيات الإبداعية والإعلامية",
+     "name_en": "Creative and Media Strategies",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    },
+    {
+     "code": "MRK 443",
+     "code_note": null,
+     "name_ar": "كتابة المواد العامة والإعلانات",
+     "name_en": "Writing for PR and Advertising",
+     "year": 4,
+     "term": "unspecified",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
+     "description": null,
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+    }
+   ],
+   "counts": {
+    "courses": 6,
+    "credits_required": 18,
+    "credits_listed_total": 18
+   }
+  }
+ ]
+}
