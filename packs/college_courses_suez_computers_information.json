@@ -5,12 +5,12 @@
  "university_name": "جامعة السويس",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات — جامعة السويس",
- "note": "مقررات كلية الحاسبات والمعلومات بجامعة السويس (لائحة ٢٠١٩): الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "المصدر: اللائحة الأكاديمية الداخلية لكلية الحاسبات والمعلومات — جامعة السويس (٢٠١٩). 109 مقررًا. حدود: (١) اللائحة بتعرض أقسام الكلية (منها الذكاء الاصطناعي) والطبقة النصية مفيهاش حدود برامج صريحة، فالمقررات في قائمة واحدة. (٢) الساعات الأسبوعية مش مطبوعة كأعمدة. (٣) ١٤ صف كان اسم المقرر فيهم على سطر منفصل واتضمّن من السطر المجاور.",
+ "note": "مقررات كلية الحاسبات والمعلومات بجامعة السويس (لائحة ٢٠١٩): الكود والاسم الإنجليزي والساعات المعتمدة. + برنامج هندسة البرمجيات (Software Engineering).",
+ "coverage_note": "المصدر: اللائحة الأكاديمية الداخلية لكلية الحاسبات والمعلومات — جامعة السويس (٢٠١٩). 109 مقررًا. حدود: (١) اللائحة بتعرض أقسام الكلية (منها الذكاء الاصطناعي) والطبقة النصية مفيهاش حدود برامج صريحة، فالمقررات في قائمة واحدة. (٢) الساعات الأسبوعية مش مطبوعة كأعمدة. (٣) ١٤ صف كان اسم المقرر فيهم على سطر منفصل واتضمّن من السطر المجاور. | إضافة: برنامج هندسة البرمجيات (43 مقرر) من ملف برنامج منفصل، بأكواده CSC/SEN/ISC، ومفيش تكرار مع مقررات اللائحة الأم. ناقص في البرنامج: المستوى/الفصل مش منسوب لكل صف، والمحتوى التفصيلي مش في الملف.",
  "counts": {
-  "own_source": 109,
+  "own_source": 152,
   "shared_source": 0,
-  "total": 109
+  "total": 152
  },
  "programs": [
   {
@@ -19,7 +19,8 @@
    "note": "قائمة مقررات الكلية.",
    "counts": {
     "own_source": 109,
-    "shared_source": 0
+    "shared_source": 0,
+    "total": 109
    },
    "courses": [
     {
@@ -3397,6 +3398,2512 @@
        "lines": [
         "الساعات المعتمدة: 3 كما في عمود الساعات.",
         "الساعات الأسبوعية غير مطبوعة كأعمدة في الطبقة النصية."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "برنامج هندسة البرمجيات (Software Engineering)",
+   "program_type": "bachelor",
+   "note": "برنامج منفصل عن مقررات اللائحة الأم؛ المصدر ملف برنامج هندسة البرمجيات بكلية الحاسبات والمعلومات جامعة السويس. 43 مقرر بأكواد CSC/SEN/ISC.",
+   "counts": {
+    "own_source": 43,
+    "shared_source": 0,
+    "total": 43
+   },
+   "courses": [
+    {
+     "title": "Software Engineering I — SEN201",
+     "code": "SEN201",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Engineering I — كود SEN201",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Engineering I",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN201 | Software Engineering I | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN201.",
+        "س: إيه اسم المقرر؟ ← ج: Software Engineering I.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC103."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC103)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Object Oriented Programming — CSC201",
+     "code": "CSC201",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Object Oriented Programming — كود CSC201",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Object Oriented Programming",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC201 | Object Oriented Programming | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC201.",
+        "س: إيه اسم المقرر؟ ← ج: Object Oriented Programming.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC103."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC103)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Web Design and Development — CSC203",
+     "code": "CSC203",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Web Design and Development — كود CSC203",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Web Design and Development",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC203 | Web Design and Development | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC203.",
+        "س: إيه اسم المقرر؟ ← ج: Web Design and Development.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC103."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC103)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Data Structures — CSC207",
+     "code": "CSC207",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Data Structures — كود CSC207",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Data Structures",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC207 | Data Structures | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC207.",
+        "س: إيه اسم المقرر؟ ← ج: Data Structures.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC103."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC103)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Database Systems — ISC202",
+     "code": "ISC202",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Database Systems — كود ISC202",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Database Systems",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«ISC202 | Database Systems | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: ISC202.",
+        "س: إيه اسم المقرر؟ ← ج: Database Systems.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC101."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC101)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Networks — CSC205",
+     "code": "CSC205",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Computer Networks — كود CSC205",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Computer Networks",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC205 | Computer Networks | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC205.",
+        "س: إيه اسم المقرر؟ ← ج: Computer Networks.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Engineering II — SEN202",
+     "code": "SEN202",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Engineering II — كود SEN202",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Engineering II",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN202 | Software Engineering II | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN202.",
+        "س: إيه اسم المقرر؟ ← ج: Software Engineering II.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN101."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN101)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Project Management — SEN203",
+     "code": "SEN203",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Project Management — كود SEN203",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Project Management",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN203 | Software Project Management | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN203.",
+        "س: إيه اسم المقرر؟ ← ج: Software Project Management.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN101."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN101)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Algorithms Analysis and Design — CSC204",
+     "code": "CSC204",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Algorithms Analysis and Design — كود CSC204",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Algorithms Analysis and Design",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC204 | Algorithms Analysis and Design | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC204.",
+        "س: إيه اسم المقرر؟ ← ج: Algorithms Analysis and Design.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC201."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC201)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Compiler Design — CSC206",
+     "code": "CSC206",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Compiler Design — كود CSC206",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Compiler Design",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC206 | Compiler Design | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC206.",
+        "س: إيه اسم المقرر؟ ← ج: Compiler Design.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Advanced Programming and Dynamic Languages — CSC401",
+     "code": "CSC401",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Advanced Programming and Dynamic Languages — كود CSC401",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Advanced Programming and Dynamic Languages",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC401 | Advanced Programming and Dynamic Languages | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC401.",
+        "س: إيه اسم المقرر؟ ← ج: Advanced Programming and Dynamic Languages.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC203."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC203)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Operating System — CSC303",
+     "code": "CSC303",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Operating System — كود CSC303",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Operating System",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC303 | Operating System | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC303.",
+        "س: إيه اسم المقرر؟ ← ج: Operating System.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Process Engineering — SEN301",
+     "code": "SEN301",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Process Engineering — كود SEN301",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Process Engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN301 | Software Process Engineering | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN301.",
+        "س: إيه اسم المقرر؟ ← ج: Software Process Engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Artificial Intelligence — CSC301",
+     "code": "CSC301",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Artificial Intelligence — كود CSC301",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Artificial Intelligence",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC301 | Artificial Intelligence | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC301.",
+        "س: إيه اسم المقرر؟ ← ج: Artificial Intelligence.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC204."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC204)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Security and Cryptography — CSC302",
+     "code": "CSC302",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Security and Cryptography — كود CSC302",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Security and Cryptography",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC302 | Security and Cryptography | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC302.",
+        "س: إيه اسم المقرر؟ ← ج: Security and Cryptography.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC204."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC204)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Mobile Application Development — CSC402",
+     "code": "CSC402",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Mobile Application Development — كود CSC402",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Mobile Application Development",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC402 | Mobile Application Development | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC402.",
+        "س: إيه اسم المقرر؟ ← ج: Mobile Application Development.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC203."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC203)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Requirements Engineering — SEN302",
+     "code": "SEN302",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Requirements Engineering — كود SEN302",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Requirements Engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN302 | Software Requirements Engineering | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN302.",
+        "س: إيه اسم المقرر؟ ← ج: Software Requirements Engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Human Computer Interaction — SEN303",
+     "code": "SEN303",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Human Computer Interaction — كود SEN303",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Human Computer Interaction",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN303 | Human Computer Interaction | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN303.",
+        "س: إيه اسم المقرر؟ ← ج: Human Computer Interaction.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Parallel Programming — CSC304",
+     "code": "CSC304",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Parallel Programming — كود CSC304",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Parallel Programming",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC304 | Parallel Programming | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC304.",
+        "س: إيه اسم المقرر؟ ← ج: Parallel Programming.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC205."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC205)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Simulation and Modelling — CSC305",
+     "code": "CSC305",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Simulation and Modelling — كود CSC305",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Simulation and Modelling",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC305 | Simulation and Modelling | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC305.",
+        "س: إيه اسم المقرر؟ ← ج: Simulation and Modelling.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC207."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC207)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Microprocessors and Assembly language — CSC306",
+     "code": "CSC306",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Microprocessors and Assembly language — كود CSC306",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Microprocessors and Assembly language",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC306 | Microprocessors and Assembly language | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC306.",
+        "س: إيه اسم المقرر؟ ← ج: Microprocessors and Assembly language.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Theory of Computation — CSC307",
+     "code": "CSC307",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Theory of Computation — كود CSC307",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Theory of Computation",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC307 | Theory of Computation | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC307.",
+        "س: إيه اسم المقرر؟ ← ج: Theory of Computation.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC204."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC204)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Embedded Systems — CSC308",
+     "code": "CSC308",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Embedded Systems — كود CSC308",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Embedded Systems",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC308 | Embedded Systems | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC308.",
+        "س: إيه اسم المقرر؟ ← ج: Embedded Systems.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC206."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC206)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Computer Graphics — CSC309",
+     "code": "CSC309",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Computer Graphics — كود CSC309",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Computer Graphics",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC309 | Computer Graphics | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC309.",
+        "س: إيه اسم المقرر؟ ← ج: Computer Graphics.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC207."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC207)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Advanced Database — CSC310",
+     "code": "CSC310",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Advanced Database — كود CSC310",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Advanced Database",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC310 | Advanced Database | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC310.",
+        "س: إيه اسم المقرر؟ ← ج: Advanced Database.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: ISC201."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (ISC201)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Verification and validation — SEN304",
+     "code": "SEN304",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Verification and validation — كود SEN304",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Verification and validation",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN304 | Software Verification and validation | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN304.",
+        "س: إيه اسم المقرر؟ ← ج: Software Verification and validation.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Quality Assurance — SEN305",
+     "code": "SEN305",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Quality Assurance — كود SEN305",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Quality Assurance",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN305 | Software Quality Assurance | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN305.",
+        "س: إيه اسم المقرر؟ ← ج: Software Quality Assurance.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Object-oriented software engineering — SEN306",
+     "code": "SEN306",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Object-oriented software engineering — كود SEN306",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Object-oriented software engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN306 | Object-oriented software engineering | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN306.",
+        "س: إيه اسم المقرر؟ ← ج: Object-oriented software engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: مفيش متطلب سابق مذكور."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (مفيش)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Design and Development — SEN307",
+     "code": "SEN307",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Design and Development — كود SEN307",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Design and Development",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN307 | Software Design and Development | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN307.",
+        "س: إيه اسم المقرر؟ ← ج: Software Design and Development.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: CSC201."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC201)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Architecture Engineering — SEN401",
+     "code": "SEN401",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Architecture Engineering — كود SEN401",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Architecture Engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN401 | Software Architecture Engineering | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN401.",
+        "س: إيه اسم المقرر؟ ← ج: Software Architecture Engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Project I — SEN409",
+     "code": "SEN409",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Project I — كود SEN409",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Project I",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN409 | Project I | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN409.",
+        "س: إيه اسم المقرر؟ ← ج: Project I.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: مفيش متطلب سابق مذكور."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (مفيش)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Component and Design Patterns — SEN402",
+     "code": "SEN402",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Component and Design Patterns — كود SEN402",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Component and Design Patterns",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN402 | Software Component and Design Patterns | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN402.",
+        "س: إيه اسم المقرر؟ ← ج: Software Component and Design Patterns.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN401."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN401)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Project II — SEN410",
+     "code": "SEN410",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Project II — كود SEN410",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Project II",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN410 | Project II | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN410.",
+        "س: إيه اسم المقرر؟ ← ج: Project II.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: مفيش متطلب سابق مذكور."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (مفيش)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Optimization Techniques — CSC403",
+     "code": "CSC403",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Optimization Techniques — كود CSC403",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Optimization Techniques",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC403 | Optimization Techniques | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC403.",
+        "س: إيه اسم المقرر؟ ← ج: Optimization Techniques.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC301."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC301)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Distributed systems — CSC404",
+     "code": "CSC404",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Distributed systems — كود CSC404",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Distributed systems",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC404 | Distributed systems | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC404.",
+        "س: إيه اسم المقرر؟ ← ج: Distributed systems.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC303."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC303)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Machine Learning — CSC405",
+     "code": "CSC405",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Machine Learning — كود CSC405",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Machine Learning",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC405 | Machine Learning | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC405.",
+        "س: إيه اسم المقرر؟ ← ج: Machine Learning.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC301."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC301)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Big Data and cloud computing — CSC406",
+     "code": "CSC406",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Big Data and cloud computing — كود CSC406",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Big Data and cloud computing",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC406 | Big Data and cloud computing | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC406.",
+        "س: إيه اسم المقرر؟ ← ج: Big Data and cloud computing.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC303."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC303)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Soft Computing — CSC407",
+     "code": "CSC407",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Soft Computing — كود CSC407",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Soft Computing",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC407 | Soft Computing | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC407.",
+        "س: إيه اسم المقرر؟ ← ج: Soft Computing.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC301."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC301)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Image Processing — CSC408",
+     "code": "CSC408",
+     "credits": 3,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Image Processing — كود CSC408",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Image Processing",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«CSC408 | Image Processing | 3 ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: CSC408.",
+        "س: إيه اسم المقرر؟ ← ج: Image Processing.",
+        "س: كام ساعة معتمدة؟ ← ج: 3.",
+        "س: المتطلب السابق؟ ← ج: CSC101."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر 3 ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (CSC101)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Software Agents Concepts and Design — SEN403",
+     "code": "SEN403",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Software Agents Concepts and Design — كود SEN403",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Software Agents Concepts and Design",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN403 | Software Agents Concepts and Design | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN403.",
+        "س: إيه اسم المقرر؟ ← ج: Software Agents Concepts and Design.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Service Oriented Computing — SEN404",
+     "code": "SEN404",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Service Oriented Computing — كود SEN404",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Service Oriented Computing",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN404 | Service Oriented Computing | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN404.",
+        "س: إيه اسم المقرر؟ ← ج: Service Oriented Computing.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Formal Methods in Software Engineering — SEN405",
+     "code": "SEN405",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Formal Methods in Software Engineering — كود SEN405",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Formal Methods in Software Engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN405 | Formal Methods in Software Engineering | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN405.",
+        "س: إيه اسم المقرر؟ ← ج: Formal Methods in Software Engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: SEN202."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (SEN202)، متذاكروش قبل كده."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Security in Software Engineering — SEN406",
+     "code": "SEN406",
+     "credits": null,
+     "contact_hours": null,
+     "source_kind": "own",
+     "term_scope": "unspecified",
+     "term_evidence": "جدول مقررات البرنامج؛ المستوى/الفصل مش منسوب لكل صف في الجزء المقروء.",
+     "source": "https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+     "sections": [
+      {
+       "heading": "المصدر",
+       "lines": [
+        "المصدر: برنامج هندسة البرمجيات (Software Engineering) — كلية الحاسبات والمعلومات، جامعة السويس.",
+        "ملف البرنامج: https://ci.suez.edu.eg/sites/default/files/files/Software%20engineering%20program.pdf",
+        "المقرر: Security in Software Engineering — كود SEN406",
+        "✅ الكود والاسم والساعات المعتمدة منقولين من جدول المقررات الرسمي."
+       ]
+      },
+      {
+       "heading": "المراجعة (المحاور والتعريفات والقوايم)",
+       "lines": [
+        "البرنامج بيعرض المقرر في جدول: Code / Course Title / Theoretical / Practical / Credit Hours / Marks / Prerequisite.",
+        "اسم المقرر: Security in Software Engineering",
+        "محاور وتعريفات تفصيلية للمحتوى: **مش في ملف البرنامج** — مش هنألف محتوى."
+       ]
+      },
+      {
+       "heading": "نص المصدر (منقول من الصفحات)",
+       "lines": [
+        "السطر من جدول المقررات:",
+        "«SEN406 | Security in Software Engineering | غير مقروءة ساعة معتمدة»"
+       ]
+      },
+      {
+       "heading": "أسئلة متوقعة (سؤال ← إجابة من نص المصدر)",
+       "lines": [
+        "س: إيه كود المقرر؟ ← ج: SEN406.",
+        "س: إيه اسم المقرر؟ ← ج: Security in Software Engineering.",
+        "س: كام ساعة معتمدة؟ ← ج: مش مقروءة.",
+        "س: المتطلب السابق؟ ← ج: مفيش متطلب سابق مذكور."
+       ]
+      },
+      {
+       "heading": "أوراق امتحانات سابقة",
+       "lines": [
+        "لا توجد أوراق امتحانات سابقة منشورة لهذا المقرر على صفحة الكلية."
+       ]
+      },
+      {
+       "heading": "نصيحة مذاكرة",
+       "lines": [
+        "المقرر  ساعة معتمدة — احسبه في خطتك على الوزن ده.",
+        "لو ليه متطلب سابق (مفيش)، متذاكروش قبل كده."
        ]
       }
      ]
