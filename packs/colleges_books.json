@@ -24198,6 +24198,1336 @@
     "colleges_blocked": 0,
     "subjects": 476
    }
+  },
+  {
+   "id": "assiut",
+   "name": "جامعة أسيوط",
+   "type": "government",
+   "city": "أسيوط",
+   "colleges": [
+    {
+     "id": "computers",
+     "name": "كلية الحاسبات والمعلومات",
+     "site": "https://www.aun.edu.eg/fci/",
+     "years": 4,
+     "status": "partial",
+     "plan": [
+      "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
+      "https://aun.edu.eg/fci/sites/default/files/pdf/students_affairs/Software_Engineering_2025.pdf"
+     ],
+     "plans_url": "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
+     "plans_note": "لوائح 2025 الرسمية (إنجليزي): البرنامج العام + هندسة البرمجيات",
+     "coverage_note": "164 مقرر بكود واسم وساعات معتمدة من لائحتي 2025 (البرنامج العام 103 + هندسة البرمجيات 61). اللائحة مش منشورة بتوزيع فرق/ترم، فالمجموعات متقسمة بكود المقرر (HUM/MATH/CS/IS/IT...).",
+     "programs": [
+      {
+       "id": "general",
+       "name": "برنامج عام (General Program)",
+       "groups": [
+        {
+         "id": "code-hum",
+         "name": "مقررات بأكواد HUM",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "HUM111",
+           "name": "English Language I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM112",
+           "name": "English Language II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM121",
+           "name": "Social Context of Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM122",
+           "name": "Intellectual Property",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM131",
+           "name": "Organizational Behavior",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM132",
+           "name": "Interpersonal Communication",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM133",
+           "name": "Computing Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM141",
+           "name": "Computer Law",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM142",
+           "name": "Privacy and Civil Liberties",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM151",
+           "name": "Hand Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM152",
+           "name": "History of Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM153",
+           "name": "Islamic Culture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM154",
+           "name": "Scientific Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM231",
+           "name": "Business Administration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM232",
+           "name": "Technical Writing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM241",
+           "name": "Computers and Ethics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM222",
+           "name": "English Language I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM223",
+           "name": "English Language II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-math",
+         "name": "مقررات بأكواد MATH",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MATH111",
+           "name": "Mathematics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH112",
+           "name": "Mathematics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH211",
+           "name": "Mathematics III",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH212",
+           "name": "Probability and Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MATH311",
+           "name": "Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH213",
+           "name": "Mathematics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MATH312",
+           "name": "Mathematics III",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-cs",
+         "name": "مقررات بأكواد CS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CS211",
+           "name": "Discrete Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS311",
+           "name": "Operation Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS312",
+           "name": "Simulation and Modeling",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS141",
+           "name": "Programming Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS241",
+           "name": "Object-Oriented Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS321",
+           "name": "Operating Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS341",
+           "name": "Visual Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS351",
+           "name": "Computer Graphics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS361",
+           "name": "Artificial Intelligence",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS391",
+           "name": "Software Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS382",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS481",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS482",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS352",
+           "name": "Image Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS421",
+           "name": "Advanced Operating Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS431",
+           "name": "Parallel Computation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS441",
+           "name": "Compiler Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS442",
+           "name": "Programming Language Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS451",
+           "name": "Computer Animation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS452",
+           "name": "Computer Vision",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS461",
+           "name": "Intelligent Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS462",
+           "name": "Machine Learning",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS463",
+           "name": "Pattern Recognition",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS471",
+           "name": "Introduction to Computer Security",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS472",
+           "name": "Cryptography",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS453",
+           "name": "Game Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CS512",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "CS513",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-phys",
+         "name": "مقررات بأكواد PHYS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHYS111",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "PHYS112",
+           "name": "Physics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-ee",
+         "name": "مقررات بأكواد EE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EE111",
+           "name": "Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "EE112",
+           "name": "Digital Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "EE211",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-is",
+         "name": "مقررات بأكواد IS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IS211",
+           "name": "Foundations of Information Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS212",
+           "name": "Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS231",
+           "name": "Systems Analysis and Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS221",
+           "name": "Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "IS352",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS451",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS452",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS411",
+           "name": "Advanced Database",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS412",
+           "name": "Distributed and Object Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS414",
+           "name": "Data Mining and Business",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS341",
+           "name": "Decision Support Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS413",
+           "name": "Web Information Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS453",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS417",
+           "name": "Multimedia Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IS562",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "IS563",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-it",
+         "name": "مقررات بأكواد IT",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IT111",
+           "name": "IT Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT251",
+           "name": "Data Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT351",
+           "name": "Computer Networks",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT371",
+           "name": "Web Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT361",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT461",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT462",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT431",
+           "name": "Wireless and Mobile Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT432",
+           "name": "Network Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT331",
+           "name": "Network Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT441",
+           "name": "Enterprise Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT471",
+           "name": "E-commerce",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT433",
+           "name": "Network Forensics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "IT572",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "IT573",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-mm",
+         "name": "مقررات بأكواد MM",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MM311",
+           "name": "Introduction to Multimedia Technology",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MM331",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MM431",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MM432",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MM411",
+           "name": "Virtual Reality",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "MM412",
+           "name": "Virtual Reality",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "MM422",
+           "name": "Principles of 2D Animation",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "MM542",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "MM543",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        },
+        {
+         "id": "code-ce",
+         "name": "مقررات بأكواد CE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CE221",
+           "name": "Computer Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CE421",
+           "name": "Advanced Computer Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          },
+          {
+           "code": "CE422",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 4
+          }
+         ]
+        },
+        {
+         "id": "code-phy",
+         "name": "مقررات بأكواد PHY",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHY212",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "PHY213",
+           "name": "Physics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "software-engineering",
+       "name": "هندسة البرمجيات (Software Engineering)",
+       "groups": [
+        {
+         "id": "code-cs",
+         "name": "مقررات بأكواد CS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CS141",
+           "name": "Programming Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS201",
+           "name": "Discrete Structures",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS211",
+           "name": "Data Structures and Algorithms",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS241",
+           "name": "Object-Oriented Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS321",
+           "name": "Operating Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS361",
+           "name": "Artificial Intelligence",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS311",
+           "name": "design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS381",
+           "name": "and Professional",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS341",
+           "name": "Visual Programming",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS301",
+           "name": "Operation Research",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS302",
+           "name": "Modeling",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CS471",
+           "name": "Introduction to Computer Security",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-it",
+         "name": "مقررات بأكواد IT",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IT101",
+           "name": "IT Fundamentals",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT251",
+           "name": "Data Communications",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT431",
+           "name": "Wireless and Mobile Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT451",
+           "name": "Network Analysis and Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IT472",
+           "name": "Web Applications Engineering",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-math",
+         "name": "مقررات بأكواد MATH",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "MATH101",
+           "name": "Mathematics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH102",
+           "name": "Mathematics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH202",
+           "name": "Probability and Statistics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "MATH201",
+           "name": "Mathematics III",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "MATH301",
+           "name": "Numerical Analysis",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-phys",
+         "name": "مقررات بأكواد PHYS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHYS101",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "PHYS102",
+           "name": "Physics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-ee",
+         "name": "مقررات بأكواد EE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "EE101",
+           "name": "Electronics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "EE102",
+           "name": "Digital Circuits",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "EE201",
+           "name": "Digital Signal Processing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-hum",
+         "name": "مقررات بأكواد HUM",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "HUM111",
+           "name": "English Language I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM121",
+           "name": "Social Context of Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM132",
+           "name": "Interpersonal Communication",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM112",
+           "name": "English Language II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM122",
+           "name": "Intellectual Property",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM131",
+           "name": "Organizational Behavior",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM133",
+           "name": "Computing Economics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM141",
+           "name": "Computer Law",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM142",
+           "name": "Privacy and Civil Liberties",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM151",
+           "name": "Hand Drawing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM152",
+           "name": "History of Computing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM153",
+           "name": "Islamic Culture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM154",
+           "name": "Scientific Thinking",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "HUM231",
+           "name": "Business Administration",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM232",
+           "name": "Technical Writing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "HUM241",
+           "name": "Computers and Ethics",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          }
+         ]
+        },
+        {
+         "id": "code-is",
+         "name": "مقررات بأكواد IS",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "IS212",
+           "name": "Databases",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS221",
+           "name": "Project Management",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          },
+          {
+           "code": "IS211",
+           "name": "File Organization",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "IS231",
+           "name": "Systems Analysis and Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-ce",
+         "name": "مقررات بأكواد CE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "CE221",
+           "name": "Computer Architecture",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "CE422",
+           "name": "Embedded Systems",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-se",
+         "name": "مقررات بأكواد SE",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "SE341",
+           "name": "Field Training",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE332",
+           "name": "Software Construction",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE333",
+           "name": "Agile Methods",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE422",
+           "name": "Software Quality Assurance and Testing",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE421",
+           "name": "Mining Software Engneering Data",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE432",
+           "name": "Capstone Project I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE433",
+           "name": "Capstone Project II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE431",
+           "name": "Mobile Software Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE434",
+           "name": "Embedded Systems Software Design",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          },
+          {
+           "code": "SE441",
+           "name": "Global Software Development",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 3
+          }
+         ]
+        },
+        {
+         "id": "code-phy",
+         "name": "مقررات بأكواد PHY",
+         "complete": true,
+         "subjects": [
+          {
+           "code": "PHY101",
+           "name": "Physics I",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 1
+          },
+          {
+           "code": "PHY102",
+           "name": "Physics II",
+           "status": "none",
+           "note": "مفيش منشور",
+           "credits": 2
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "progress": {
+    "colleges_total": 1,
+    "colleges_with_subjects": 1,
+    "colleges_blocked": 0,
+    "subjects": 164
+   }
   }
  ],
  "other_sources": [
@@ -24223,22 +25553,23 @@
   }
  ],
  "progress": {
-  "colleges_total": 52,
-  "colleges_with_subjects": 14,
+  "colleges_total": 53,
+  "colleges_with_subjects": 15,
   "colleges_blocked": 38,
-  "subjects_total": 2077,
+  "subjects_total": 2241,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 2077,
-  "colleges_total": 52,
-  "colleges_with_subjects": 14,
+  "subjects_total": 2241,
+  "colleges_total": 53,
+  "colleges_with_subjects": 15,
   "colleges_blocked": 38,
   "subjects_damietta": 104,
   "subjects_cairo": 218,
   "subjects_tanta": 1033,
   "subjects_alexandria": 246,
-  "subjects_benha": 476
+  "subjects_benha": 476,
+  "subjects_assiut": 164
  }
 }
