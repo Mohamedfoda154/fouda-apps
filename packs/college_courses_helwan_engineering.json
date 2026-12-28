@@ -1,0 +1,1480 @@
+{
+ "version": 1,
+ "updated": "2026-12-28",
+ "university": "helwan",
+ "university_name": "جامعة حلوان",
+ "college": "engineering",
+ "college_name": "كلية الهندسة بحلوان",
+ "note": "خطط الدراسة الرسمية لبرامج كلية الهندسة بحلوان المنشورة على موقع الكلية (engh.capu.edu.eg): الفرقة الإعدادية، وبرنامج هندسة الإنتاج، وبرنامج الهندسة الصناعية. الأكواد والأسماء والفرقة والترم والساعات منقولة من جداول «خطة الدراسة» الرسمية.",
+ "coverage_note": "المصدر: صفحات البرامج على https://engh.capu.edu.eg/programs/undergraduate-programs — ملفات الخطة الدراسية PDF لكل برنامج. البرامج اللي اتغطت: إعدادي (adady-eng.pdf)، هندسة الإنتاج (antaj.pdf)، الهندسة الصناعية (snayt.pdf). باقي برامج الكلية (إلكترونيات واتصالات، حاسبات ونظم، ميكاترونيك، اتصالات ومعلومات، قوى وآلات، قوى ووقاية، حيوية طبية) ملفاتها PDF بطبقة نص بترميز قديم بيطلع حروف مشوّهة عند الاستخراج الآلي، فاتأجلت للقراءة البصرية. التوصيف (محتوى المقررات) مش منشور في ملفات الخطة دي — الملفات فيها الجداول بس. الأكواد اللي فيها ٥ أرقام في المصدر ملتصقة بعمود ساعات ومسجلة زي ما هي مع code_note.",
+ "counts": {
+  "departments": 3,
+  "courses": 79,
+  "t1": 39,
+  "t2": 40,
+  "unspecified": 0
+ },
+ "departments": [
+  {
+   "id": "prep",
+   "name": "الفرقة الإعدادية — هندسة عامة",
+   "department_type": "سنة إعدادية",
+   "counts": {
+    "courses": 11,
+    "t1": 5,
+    "t2": 6,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "عام 0001",
+     "code_note": null,
+     "name_ar": "رياضيات (1)",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0002",
+     "code_note": null,
+     "name_ar": "فيزياء (1)",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0003",
+     "code_note": null,
+     "name_ar": "ميكانيكا",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 3,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0004",
+     "code_note": null,
+     "name_ar": "كيمياء",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "حاس 0005",
+     "code_note": null,
+     "name_ar": "حاسبات",
+     "name_en": null,
+     "year": 0,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0006",
+     "code_note": null,
+     "name_ar": "رياضيات(2)",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0007",
+     "code_note": null,
+     "name_ar": "فيزياء (2)",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0008",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «عام 00082» والأصل المرجّح «عام 0008».",
+     "name_ar": "رسم هندسى وإسقاط",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "مكن00 092",
+     "code_note": null,
+     "name_ar": "تكنولوجيا الإنتاج",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0010",
+     "code_note": null,
+     "name_ar": "لغة إنجليزية",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    },
+    {
+     "code": "عام 0011",
+     "code_note": null,
+     "name_ar": "حقوق الإنسان ومكافحة الفساد*",
+     "name_en": null,
+     "year": 0,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/adady-eng.pdf"
+    }
+   ]
+  },
+  {
+   "id": "production",
+   "name": "برنامج هندسة الإنتاج",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 35,
+    "t1": 17,
+    "t2": 18,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "عام 1001",
+     "code_note": null,
+     "name_ar": "رياضيات (3)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 1002",
+     "code_note": null,
+     "name_ar": "سباكة ولحام",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 5,
+     "hours": {
+      "lecture": 4,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "كهر 1003",
+     "code_note": null,
+     "name_ar": "هندسة كهربية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "عام 1004",
+     "code_note": null,
+     "name_ar": "تقارير فنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "عام 1005",
+     "code_note": null,
+     "name_ar": "رسم ميكانيكى",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "عام 1006",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «عام 10061» والأصل المرجّح «عام 1006».",
+     "name_ar": "رسم بمساعدة الحاسب",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 1007",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 10072» والأصل المرجّح «مكن 1007».",
+     "name_ar": "نظرية ماكينات (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "عام 1009",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «عام 10092» والأصل المرجّح «عام 1009».",
+     "name_ar": "ديناميكا حرارية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 1010",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 10102» والأصل المرجّح «مكن 1010».",
+     "name_ar": "احصاء",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن10 112",
+     "code_note": null,
+     "name_ar": "سلامة مهنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 2001",
+     "code_note": null,
+     "name_ar": "اقتصاد هندسى",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "إلك 2002",
+     "code_note": null,
+     "name_ar": "دوائر إلكترونية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 2003",
+     "code_note": null,
+     "name_ar": "ميكانيكا الموائع",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "حاس 2004",
+     "code_note": null,
+     "name_ar": "برمجة الحاسب 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 2007",
+     "code_note": null,
+     "name_ar": "إدارة مشروعات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 2008",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 20082» والأصل المرجّح «مكن 2008».",
+     "name_ar": "أجهزة القياس والقياسات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن31 012",
+     "code_note": null,
+     "name_ar": "تصميم أجزاء ماكينات",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 3102",
+     "code_note": null,
+     "name_ar": "بحوث عمليات",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 3103",
+     "code_note": null,
+     "name_ar": "تشغيل معادن",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 3104",
+     "code_note": null,
+     "name_ar": "هندسة مواد (2)",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 3109",
+     "code_note": null,
+     "name_ar": "تصميم ميكانيكى",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن31 102",
+     "code_note": null,
+     "name_ar": "منظومات",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 3111",
+     "code_note": null,
+     "name_ar": "تشكيل معادن",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "عام 3112",
+     "code_note": null,
+     "name_ar": "إنتقال حرارة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن31 132",
+     "code_note": null,
+     "name_ar": "إهتزازات ميكانيكية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن41 012",
+     "code_note": null,
+     "name_ar": "تخطيط وإدارة الصيانة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن41 022",
+     "code_note": null,
+     "name_ar": "التصميم والتصنيع بالحاسب",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن41 032",
+     "code_note": null,
+     "name_ar": "عمليات التشغيل المتقدمة",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن41 042",
+     "code_note": null,
+     "name_ar": "تصميم آلات الورش",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4108",
+     "code_note": null,
+     "name_ar": "هندسة مواد (3)",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4109",
+     "code_note": null,
+     "name_ar": "إدارة العمليات",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4110",
+     "code_note": null,
+     "name_ar": "أتمتة صناعية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4111",
+     "code_note": null,
+     "name_ar": "مناولة مواد",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4112",
+     "code_note": null,
+     "name_ar": "نظم التحكم الهيدروليكى والنيوماتيكى",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    },
+    {
+     "code": "مكن 4116",
+     "code_note": null,
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 4,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/antaj.pdf"
+    }
+   ]
+  },
+  {
+   "id": "industrial",
+   "name": "برنامج الهندسة الصناعية",
+   "department_type": "برنامج",
+   "counts": {
+    "courses": 33,
+    "t1": 17,
+    "t2": 16,
+    "unspecified": 0
+   },
+   "courses": [
+    {
+     "code": "عام 1001",
+     "code_note": null,
+     "name_ar": "رياضيات (3)",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 1002",
+     "code_note": null,
+     "name_ar": "سباكة ولحام",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 5,
+     "hours": {
+      "lecture": 4,
+      "tutorial": null,
+      "lab": 3
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "كهر 1003",
+     "code_note": null,
+     "name_ar": "هندسة كهربية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "عام 1004",
+     "code_note": null,
+     "name_ar": "تقارير فنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "عام 1005",
+     "code_note": null,
+     "name_ar": "رسم ميكانيكى",
+     "name_en": null,
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "عام 1006",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «عام 10061» والأصل المرجّح «عام 1006».",
+     "name_ar": "رسم بمساعدة الحاسب",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 1007",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 10072» والأصل المرجّح «مكن 1007».",
+     "name_ar": "نظرية ماكينات (1)",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "عام 1009",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «عام 10092» والأصل المرجّح «عام 1009».",
+     "name_ar": "ديناميكا حرارية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 1010",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 10102» والأصل المرجّح «مكن 1010».",
+     "name_ar": "احصاء",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن10 112",
+     "code_note": null,
+     "name_ar": "سلامة مهنية",
+     "name_en": null,
+     "year": 1,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 2001",
+     "code_note": null,
+     "name_ar": "اقتصاد هندسى",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "إلك 2002",
+     "code_note": null,
+     "name_ar": "دوائر إلكترونية",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 1,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 2003",
+     "code_note": null,
+     "name_ar": "ميكانيكا الموائع",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "حاس 2004",
+     "code_note": null,
+     "name_ar": "برمجة الحاسب 2",
+     "name_en": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "lecture": null,
+      "tutorial": 1,
+      "lab": 1
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 2007",
+     "code_note": null,
+     "name_ar": "إدارة مشروعات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 1,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 2008",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 20082» والأصل المرجّح «مكن 2008».",
+     "name_ar": "أجهزة القياس والقياسات",
+     "name_en": null,
+     "year": 2,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3201",
+     "code_note": null,
+     "name_ar": "منظومات الإنتاج",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": 2,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3202",
+     "code_note": null,
+     "name_ar": "بحوث عمليات(1) 2",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "lecture": null,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3203",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 32033» والأصل المرجّح «مكن 3203».",
+     "name_ar": "نظام العمل وتحسين الإنتاجية",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3204",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 32042» والأصل المرجّح «مكن 3204».",
+     "name_ar": "تصميم أجزاء ماكينات",
+     "name_en": null,
+     "year": 3,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3208",
+     "code_note": null,
+     "name_ar": "تكنولوجيا المعلومات في الهندسة الصناعية",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": null,
+      "lab": 2
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3209",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 32092» والأصل المرجّح «مكن 3209».",
+     "name_ar": "تخطيط وضبط الصيانة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3210",
+     "code_note": "الكود في المصدر ملتصق بعمود ساعات؛ المكتوب في الجدول «مكن 32102» والأصل المرجّح «مكن 3210».",
+     "name_ar": "هندسة وإدارة",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 3211",
+     "code_note": null,
+     "name_ar": "طرق التصنيع",
+     "name_en": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "lecture": 3,
+      "tutorial": 2,
+      "lab": null
+     },
+     "hours_verified": true,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن42 012",
+     "code_note": null,
+     "name_ar": "تصمبم وتطوير",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4202",
+     "code_note": null,
+     "name_ar": "تخطيط المصانع",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4203",
+     "code_note": null,
+     "name_ar": "بحوث عمليات(2)",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن42 042",
+     "code_note": null,
+     "name_ar": "محاكاة منظومات",
+     "name_en": null,
+     "year": 4,
+     "term": "t1",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4208",
+     "code_note": null,
+     "name_ar": "المنظومات الصناعية",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4209",
+     "code_note": null,
+     "name_ar": "البشريه",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن42 103",
+     "code_note": null,
+     "name_ar": "تخطيط وضبط",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4211",
+     "code_note": null,
+     "name_ar": "نظم التحكم الهيدروليكى والنيوماتيكى",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    },
+    {
+     "code": "مكن 4215",
+     "code_note": null,
+     "name_ar": "مشروع التخرج",
+     "name_en": null,
+     "year": 4,
+     "term": "t2",
+     "credits": null,
+     "hours": {
+      "lecture": null,
+      "tutorial": null,
+      "lab": null
+     },
+     "hours_verified": false,
+     "requirement": "إجباري",
+     "description": null,
+     "source": "https://engh.capu.edu.eg/media/attachments/2025/04/20/snayt.pdf"
+    }
+   ]
+  }
+ ]
+}
