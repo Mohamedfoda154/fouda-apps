@@ -24,14 +24,6 @@
                   "file": "KG 01_SB_Term_1_17-9-2025.pdf"
                 },
                 {
-                  "id": "kg1-sb-t2",
-                  "name": "كتاب الطالب — الترم الثاني",
-                  "lang": "ar",
-                  "url": "https://mtrl.azhar.gov.eg/education/KG_01_SB_Term2_13-11-2025.pdf",
-                  "size": 250684665,
-                  "file": "KG_01_SB_Term2_13-11-2025.pdf"
-                },
-                {
                   "id": "kg1-rays",
                   "name": "Rays of Wisdom KG 1",
                   "lang": "en",
@@ -80,6 +72,20 @@
                   "sha": "7a785e741b2c06edfbec3e3d5869bc86731eaa3c5aa56e31a56f6e0b7ddb699c"
                 }
               ]
+            },
+            {
+              "id": "t2",
+              "name": "الترم الثاني",
+              "subjects": [
+                {
+                  "id": "kg1-sb-t2",
+                  "name": "كتاب الطالب — الترم الثاني",
+                  "lang": "ar",
+                  "url": "https://mtrl.azhar.gov.eg/education/KG_01_SB_Term2_13-11-2025.pdf",
+                  "size": 250684665,
+                  "file": "KG_01_SB_Term2_13-11-2025.pdf"
+                }
+              ]
             }
           ]
         }
@@ -105,14 +111,6 @@
                   "url": "https://mtrl.azhar.gov.eg/education/sb/kg%2002_term1_17-9-2025.pdf",
                   "size": 208548736,
                   "file": "kg 02_term1_17-9-2025.pdf"
-                },
-                {
-                  "id": "kg2-sb-t2",
-                  "name": "كتاب الطالب — الترم الثاني",
-                  "lang": "ar",
-                  "url": "https://mtrl.azhar.gov.eg/education/newsc_2/kg%202_term2_SB.pdf",
-                  "size": 184182423,
-                  "file": "kg 2_term2_SB.pdf"
                 },
                 {
                   "id": "kg2-rays",
@@ -161,6 +159,20 @@
                   "file": "songs.json",
                   "kind": "content",
                   "sha": "7a785e741b2c06edfbec3e3d5869bc86731eaa3c5aa56e31a56f6e0b7ddb699c"
+                }
+              ]
+            },
+            {
+              "id": "t2",
+              "name": "الترم الثاني",
+              "subjects": [
+                {
+                  "id": "kg2-sb-t2",
+                  "name": "كتاب الطالب — الترم الثاني",
+                  "lang": "ar",
+                  "url": "https://mtrl.azhar.gov.eg/education/newsc_2/kg%202_term2_SB.pdf",
+                  "size": 184182423,
+                  "file": "kg 2_term2_SB.pdf"
                 }
               ]
             }
@@ -2630,6 +2642,20 @@
                   "file": "bughya_prep1_t1.pdf"
                 }
               ]
+            },
+            {
+              "id": "t2",
+              "name": "الترم الثاني",
+              "subjects": [
+                {
+                  "id": "prep1-azhar-arabic-t2",
+                  "name": "اللغة العربية — الفصل الدراسي الثاني",
+                  "url": "https://mtrl.azhar.gov.eg/education/books-2026/prep/%D8%B9%D8%B1%D8%A8%D9%8A1%20%D8%B9%20-%D8%AA2-.pdf",
+                  "size": 5616636,
+                  "pages": 191,
+                  "edition": "2026/2027"
+                }
+              ]
             }
           ]
         }
@@ -3115,6 +3141,20 @@
                   "file": "fiqh_shafii_prep2_t1.pdf"
                 }
               ]
+            },
+            {
+              "id": "t2",
+              "name": "الترم الثاني",
+              "subjects": [
+                {
+                  "id": "prep2-azhar-arabic-t2",
+                  "name": "اللغة العربية — الفصل الدراسي الثاني",
+                  "url": "https://mtrl.azhar.gov.eg/education/books-2026/prep/%D8%B9%D8%B1%D8%A8%D9%8A2%20%D8%B9%20-%D8%AA2-.pdf",
+                  "size": 4255201,
+                  "pages": 256,
+                  "edition": "2026/2027"
+                }
+              ]
             }
           ]
         }
@@ -3322,8 +3362,73 @@
                   "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Science_FR_Prp3_Tr1_2.pdf",
                   "size": 25245156,
                   "file": "Science_FR_Prp3_Tr1_2.pdf"
+                },
+                {
+                  "id": "prep3-arabic-ed2025",
+                  "name": "اللغة العربية — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Arabic_Prp3_Tr1_2.pdf",
+                  "size": 15346128,
+                  "pages": 122,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-christian-ed2025",
+                  "name": "التربية الدينية المسيحية — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Cristian_Prp3_Tr1_2.pdf",
+                  "size": 15258238,
+                  "pages": 94,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-islamic-ed2025",
+                  "name": "التربية الإسلامية — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Islamic_Prp3_Tr1_2.pdf",
+                  "size": 21247633,
+                  "pages": 138,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-math-ar-ed2025",
+                  "name": "الرياضيات — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Math_Ar_Prp3_Tr1_2.pdf",
+                  "size": 23795595,
+                  "pages": 174,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-math-en-ed2025",
+                  "name": "الرياضيات (لغات — إنجليزي) — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Math_En_Prp3_Tr1_2.pdf",
+                  "size": 87296574,
+                  "pages": 178,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-science-ar-ed2025",
+                  "name": "العلوم — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Science_AR_Prp3_Tr1_2.pdf",
+                  "size": 29722420,
+                  "pages": 150,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-science-en-ed2025",
+                  "name": "العلوم (إنجليزي) — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Science_EN_Prp3_Tr1_2.pdf",
+                  "size": 19367087,
+                  "pages": 148,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
+                },
+                {
+                  "id": "prep3-social-ed2025",
+                  "name": "الدراسات الاجتماعية — طبعة ٢٠٢٥/٢٠٢٦ — الترم مش مذكور على الغلاف",
+                  "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Prepratory/Prepratory3/Term2/StudentBook/Social_prp3_T1_2.pdf",
+                  "size": 28097411,
+                  "pages": 186,
+                  "note": "الترم مش مذكور على الغلاف؛ الملف من مجلد الترم الثاني الرسمي لموسم ٢٠٢٥/٢٠٢٦"
                 }
-              ]
+              ],
+              "coverage_note": "١٥ مادة حقيقية في تالتة إعدادي عام (٢١ اللي في الكتالوج = ١٥ مادة + ٦ نماذج امتحانات استرشادية ٢٠٢٠/٢٠٢١). مش موجودين رسميًا على مجلد الترم الثاني: الإعلام التربوي، اللغة الإنجليزية (لغة ثانية)، تكنولوجيا المعلومات والاتصالات، الرياضيات (فرنسي)، التربية المسرحية."
             }
           ]
         },
@@ -3534,6 +3639,20 @@
                   "url": "https://mtrl.azhar.gov.eg/education/books-2025/prep/prep3/%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9.pdf",
                   "size": 2939051,
                   "file": "culture_prep3_t1.pdf"
+                }
+              ]
+            },
+            {
+              "id": "t2",
+              "name": "الترم الثاني",
+              "subjects": [
+                {
+                  "id": "prep3-azhar-arabic-t2",
+                  "name": "اللغة العربية — الفصل الدراسي الثاني",
+                  "url": "https://mtrl.azhar.gov.eg/education/books-2026/prep/%D8%B9%D8%B1%D8%A8%D9%8A3%20%D8%B9%20-%D8%AA2-.pdf",
+                  "size": 5093372,
+                  "pages": 254,
+                  "edition": "2026/2027"
                 }
               ]
             }
