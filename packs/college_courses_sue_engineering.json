@@ -6,7 +6,7 @@
  "college": "engineering",
  "college_name": "كلية الهندسة — Faculty of Engineering",
  "note": "مقررات برامج كلية الهندسة بجامعة السلام من لوائح البرامج الرسمية 2026 (نظام الساعات المعتمدة، 8 فصول لكل برنامج/مسار).",
- "coverage_note": "المصدر: لوائح البرامج الرسمية على موقع الكلية (2026) — ملف PDF لكل برنامج، جدول لكل فصل بعنوان «Level n – Term m» وأعمدة Code / Course Title / CH / Pre-requisites / Lec / Tut / Lab / Total / ECTS / SWL. **المشمول: 7 برامج/مسارات** — Computer · Biomedical · Mechanical · Artificial Intelligence (مسارين: Machine Learning و Vision and Language) · Intelligent Systems (نفس المسارين). كل برنامج 8 فصول، ومجموع CH لكل فصل مطابق لصف «Total» المطبوع = 18 ساعة، والإجمالي 144. برنامج AI والنظم الذكية بيشتركوا في فصول المستويين 1 و2، والفصول 5–8 مختلفة بمسار — عشان كده كل مسار مسجل كبرنامج مستقل بمقرراته. **لسه مش مشمول:** Civil · Mechatronics (بارسر بيقرا صفوف زيادة فالمجموع بيطلع 36 و43 بدل 18 — محتاج تظبيط) · Architecture · Electrical (جداولهم مش بعنوان Level/Term) · Communication (الـPDF فيه فصلين بس مطبوعين). الاختيارية: اللائحة بتطبعها بأكواد ماسك (CSE*** · GEN*** · ENG*** · BME4** · MEE4**) أو من غير كود خالص؛ سُجلت `code` = null والكود المطبوع (لو موجود) محفوظ في العنوان. **تعارض في المصدر (مسجل مش متصلح):** في مساري AI والنظم الذكية اللائحة نفسها بتطبع `CSE341` مرتين في Term 5 بعنوانين مختلفين (Information Theory and Data compression · Optimization theory) و`CSE442`/`CSE443` مرتين في Term 7، و`CSE345` بعنوانين في مسار Vision and Language — سيبتهم زي المطبوع، والعناوين مختلفة فمفيش تعارض في العرض (وأي كود مكرر مش مشكلة في التطبيق، القايمة مصفوفة). المتطلب السابق مسجل بأكواد المقررات المطبوعة بس. صفر عنوان مادة مكرر جوه أي برنامج (فحص trim+lowercase).",
+ "coverage_note": "المصدر: لوائح البرامج الرسمية على موقع الكلية (2026) — ملف PDF لكل برنامج، جدول لكل فصل بعنوان «Level n – Term m» وأعمدة Code / Course Title / CH / Pre-requisites / Lec / Tut / Lab / Total / ECTS / SWL. **المشمول: 8 برامج/مسارات** — Computer · Biomedical · Mechanical · Civil · Artificial Intelligence (مسارين: Machine Learning و Vision and Language) · Intelligent Systems (نفس المسارين). كل برنامج 8 فصول، ومجموع CH لكل فصل مطابق لصف «Total» المطبوع = 18 ساعة، والإجمالي 144. برنامج AI والنظم الذكية بيشتركوا في فصول المستويين 1 و2، والفصول 5–8 مختلفة بمسار — عشان كده كل مسار مسجل كبرنامج مستقل بمقرراته. **لسه مش مشمول:** Mechatronics (بارسر بيقرا عمود ECTS بدل Cr.H. في فصلين فالمجموع بيطلع 43 و44 بدل 18 — محتاج تظبيط) · Architecture · Electrical (جداولهم مش بعنوان Level/Term) · Communication (الـPDF فيه فصلين بس مطبوعين). الاختيارية: اللائحة بتطبعها بأكواد ماسك (CSE*** · GEN*** · ENG*** · BME4** · MEE4**) أو من غير كود خالص؛ سُجلت `code` = null والكود المطبوع (لو موجود) محفوظ في العنوان. **تعارض في المصدر (مسجل مش متصلح):** في مساري AI والنظم الذكية اللائحة نفسها بتطبع `CSE341` مرتين في Term 5 بعنوانين مختلفين (Information Theory and Data compression · Optimization theory) و`CSE442`/`CSE443` مرتين في Term 7، و`CSE345` بعنوانين في مسار Vision and Language — سيبتهم زي المطبوع، والعناوين مختلفة فمفيش تعارض في العرض (وأي كود مكرر مش مشكلة في التطبيق، القايمة مصفوفة). المتطلب السابق مسجل بأكواد المقررات المطبوعة بس. صفر عنوان مادة مكرر جوه أي برنامج (فحص trim+lowercase) — وأي عنوان مكرر أصلاً في المصدر (زي «University Req. Elective Table (2-2)» المتكرر في برنامج Civil) اتضاف له رقم الترم عشان يبقى فريد.",
  "programs": [
   {
    "name": "هندسة الحاسبات — Computer Engineering",
@@ -200,7 +200,7 @@
     },
     {
      "title": "Digital Logic Design",
-     "code": null,
+     "code": "CSE211",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t3",
@@ -398,7 +398,7 @@
     },
     {
      "title": "Software Engineering",
-     "code": null,
+     "code": "CSE325",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t6",
@@ -409,7 +409,7 @@
     },
     {
      "title": "Control Engineering",
-     "code": null,
+     "code": "CSE332",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t6",
@@ -1194,7 +1194,7 @@
      "source_page": "لائحة البرنامج — Level 4 – Term 2"
     },
     {
-     "title": "Elective (2): Table 4.2",
+     "title": "Elective (2): Table 4.2 — BME4**",
      "code": null,
      "credits": 4,
      "source_kind": "own",
@@ -1205,7 +1205,7 @@
      "source_page": "لائحة البرنامج — Level 4 – Term 2"
     },
     {
-     "title": "Elective (3): Table 4.3",
+     "title": "Elective (3): Table 4.3 — BME4**",
      "code": null,
      "credits": 4,
      "source_kind": "own",
@@ -1850,6 +1850,616 @@
    ]
   },
   {
+   "name": "الهندسة المدنية — Civil Engineering",
+   "courses": [
+    {
+     "title": "Engineering Mathematics (1)",
+     "code": "BSC111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Engineering Physics (1)",
+     "code": "BSC121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Engineering Chemistry",
+     "code": "BSC131",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Engineering Mechanics (1) Statics",
+     "code": "ENG111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Engineering Drawing",
+     "code": "ENG121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Fundamentals of Computer Science and Digital Transformation",
+     "code": "GEN103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Contemporary Societal Issues",
+     "code": "GEN102",
+     "credits": 0,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "«Level 1 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 1"
+    },
+    {
+     "title": "Engineering Mathematics (2)",
+     "code": "BSC112",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "BSC111",
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "Engineering Physics (2)",
+     "code": "BSC122",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "BSC121",
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "Statistics and Probability Theory",
+     "code": "BSC113",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "Engineering Mechanics (2) Dynamics",
+     "code": "ENG112",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "ENG111",
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "Manufacturing and Production Technology",
+     "code": "ENG131",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "English",
+     "code": "GEN101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "College Req. Elective Table (2-4) : — ENG***",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "«Level 1 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 1 – Term 2"
+    },
+    {
+     "title": "Engineering Mathematics (3)",
+     "code": "BSC214",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "BSC112",
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Drawing using computer applications",
+     "code": "CEE221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "ENG121",
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Materials Science — ENG*23",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Structural Analysis (1)",
+     "code": "CEE211",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "ENG111",
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Fluid Mechanics",
+     "code": "CEE222",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "University Req. Elective Table (2-2) — GEN*** — t3",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Technical Writing and Presentation Skills",
+     "code": "GEN121",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t3",
+     "term_evidence": "«Level 2 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 1"
+    },
+    {
+     "title": "Applied Mathematics — BSC*13",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "BSC112",
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Engineering Surveying (1)",
+     "code": "CEE231",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Fundamentals of Environmental Engineering",
+     "code": "CEE232",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Hydraulics of Open Channels",
+     "code": "CEE223",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE222",
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Civil Engineering Materials",
+     "code": "CEE212",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "ENG*23",
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Structural Analysis (2) 1: The student performs Field :",
+     "code": "CEE213",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "«Level 2 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE211",
+     "source_page": "لائحة البرنامج — Level 2 – Term 2"
+    },
+    {
+     "title": "Engineering surveying (2)",
+     "code": "CEE331",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE231",
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Soil Mechanics",
+     "code": "CEE311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "ENG111",
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Road Engineering",
+     "code": "CEE332",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Reinforced Concrete Structures (1)",
+     "code": "CEE312",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE211 CEE212",
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Engineering Projects Management",
+     "code": "CEE313",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Architectural Construction and Electromechanical Installations",
+     "code": "CEE341",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "University Req. Elective Table (2-2) — GEN*** — t5",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "«Level 3 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 1"
+    },
+    {
+     "title": "Geotechnical Engineering",
+     "code": "CEE314",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE311",
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Steel Structures",
+     "code": "CEE315",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE211 CEE212",
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Reinforced Concrete Structures (2)",
+     "code": "CEE316",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE312",
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Sanitary and Environmental Engineering (1)",
+     "code": "CEE333",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE222",
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Irrigation and Drainage Engineering",
+     "code": "CEE321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE223",
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Artificial Intelligence Applications in Civil and Environmental Engineering",
+     "code": "CEE342",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Entrepreneurship and Project Management 2: The student performs Field : — GEN*03",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t6",
+     "term_evidence": "«Level 3 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 3 – Term 2"
+    },
+    {
+     "title": "Transportation and Traffic Engineering",
+     "code": "CEE431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Inspection and Quality Control",
+     "code": "CEE411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE212",
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Environmental Impact Assessment",
+     "code": "CEE432",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Sanitary and Environmental Engineering (2)",
+     "code": "CEE433",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE333",
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Elective (1) — CEE4**",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Solid Waste Management and Treatment",
+     "code": "CEE434",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Graduation Project (1) to the elective course Tables",
+     "code": "CEE451",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "«Level 4 – Term 1» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 1"
+    },
+    {
+     "title": "Drinking Water and Wastewater Networks",
+     "code": "CEE435",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE223",
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Elective course (2) — CEE4**",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Elective course (3) — CEE4**",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Elective course (4) — CEE4**",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Elective course (5) — CEE4**",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Elective course (6) — CEE4**",
+     "code": null,
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": null,
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    },
+    {
+     "title": "Graduation Project (2) to the elective course Tables :",
+     "code": "CEE452",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "«Level 4 – Term 2» مطبوع كعنوان جدول في لائحة البرنامج الرسمية (2026) — ومجموع ساعات الفصل مطابق لصف «Total» المطبوع.",
+     "source": "https://sue.edu.eg/wp-content/uploads/2026/10/engineering-bylaws-bylaw-civil.pdf",
+     "prerequisite": "CEE451",
+     "source_page": "لائحة البرنامج — Level 4 – Term 2"
+    }
+   ]
+  },
+  {
    "name": "الذكاء الاصطناعي — Artificial Intelligence — مسار Machine Learning",
    "courses": [
     {
@@ -2019,7 +2629,7 @@
     },
     {
      "title": "Structured Programming",
-     "code": null,
+     "code": "CSE221",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -2618,7 +3228,7 @@
     },
     {
      "title": "Structured Programming",
-     "code": null,
+     "code": "CSE221",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -3217,7 +3827,7 @@
     },
     {
      "title": "Structured Programming",
-     "code": null,
+     "code": "CSE221",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -3816,7 +4426,7 @@
     },
     {
      "title": "Structured Programming",
-     "code": null,
+     "code": "CSE221",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -4247,8 +4857,8 @@
   }
  ],
  "counts": {
-  "own_source": 382,
+  "own_source": 437,
   "shared_source": 0,
-  "total": 382
+  "total": 437
  }
 }
