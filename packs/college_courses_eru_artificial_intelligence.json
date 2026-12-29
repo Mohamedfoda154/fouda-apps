@@ -1,3485 +1,1422 @@
 {
- "version": 1,
- "updated": "2026-12-28",
  "university": "eru",
  "university_name": "الجامعة المصرية الروسية",
  "college": "artificial_intelligence",
- "college_name": "كلية الذكاء الاصطناعي — الجامعة المصرية الروسية",
- "note": "مقررات كلية الذكاء الاصطناعي بالجامعة المصرية الروسية: الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "المصدر: ملف COURSES المنشور على صفحة كلية الذكاء الاصطناعي بموقع الجامعة المصرية الروسية. 108 مقررًا بكود واسم إنجليزي وLectures/Lab-Tutorial/Credits.",
+ "college_name": "Faculty of Artificial Intelligence — Egyptian Russian University",
+ "version": 1,
+ "updated": "2026-12-29",
  "counts": {
-  "own_source": 108,
-  "shared_source": 0,
-  "total": 108
+  "programs": 5,
+  "courses": 113
  },
  "programs": [
   {
-   "name": "برامج كلية الذكاء الاصطناعي",
-   "program_type": "undergraduate",
-   "note": "قائمة المقررات منشورة PDF على موقع الجامعة.",
+   "name": "A: University Requirements",
+   "program_type": "curriculum_section",
    "counts": {
-    "own_source": 108,
-    "shared_source": 0,
-    "total": 108
+    "courses": 10
    },
+   "note": "المصدر يذكر إجمالي هذا القسم: 12 ساعة معتمدة.",
    "courses": [
-    {
-     "title": "Introduction to Artificial Intelligence",
-     "code": "AI201",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI201",
-        "اسم المقرر: Introduction to Artificial Intelligence"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Machine Learning",
-     "code": "AI301",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI301",
-        "اسم المقرر: Machine Learning"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Natural Language Processing",
-     "code": "AI302",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI302",
-        "اسم المقرر: Natural Language Processing"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Speech Recognition",
-     "code": "AI303",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI303",
-        "اسم المقرر: Speech Recognition"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computer vision",
-     "code": "AI304",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI304",
-        "اسم المقرر: Computer vision"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Pattern Recognition",
-     "code": "AI305",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI305",
-        "اسم المقرر: Pattern Recognition"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computational Perception",
-     "code": "AI306",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI306",
-        "اسم المقرر: Computational Perception"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computational Learning Theory",
-     "code": "AI307",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI307",
-        "اسم المقرر: Computational Learning Theory"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Language Modeling",
-     "code": "AI308",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI308",
-        "اسم المقرر: Language Modeling"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "User Models",
-     "code": "AI309",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI309",
-        "اسم المقرر: User Models"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Handwriting Recognition",
-     "code": "AI310",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI310",
-        "اسم المقرر: Handwriting Recognition"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Expert Systems",
-     "code": "AI311",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI311",
-        "اسم المقرر: Expert Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Architecture of Intelligence",
-     "code": "AI312",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI312",
-        "اسم المقرر: Architecture of Intelligence"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Intelligent Systems",
-     "code": "AI313",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI313",
-        "اسم المقرر: Intelligent Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Artificial Intelligence in Games",
-     "code": "AI314",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI314",
-        "اسم المقرر: Artificial Intelligence in Games"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Intelligent Algorithms",
-     "code": "AI401",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI401",
-        "اسم المقرر: Intelligent Algorithms"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computational Cognitive Systems",
-     "code": "AI402",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI402",
-        "اسم المقرر: Computational Cognitive Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Deep Learning",
-     "code": "AI403",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI403",
-        "اسم المقرر: Deep Learning"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Graduation Project 1",
-     "code": "AI404",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI404",
-        "اسم المقرر: Graduation Project 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Multi Agent Systems",
-     "code": "AI405",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI405",
-        "اسم المقرر: Multi Agent Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "AI Applications 2 2/- 3 AI401/",
-     "code": "AI406",
-     "credits": null,
-     "contact_hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI406",
-        "اسم المقرر: AI Applications 2 2/- 3 AI401/"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: None/None/None.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Graduation Project 2",
-     "code": "AI407",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI407",
-        "اسم المقرر: Graduation Project 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Cognitive Modeling",
-     "code": "AI408",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI408",
-        "اسم المقرر: Cognitive Modeling"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Cognitive Engineering",
-     "code": "AI409",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI409",
-        "اسم المقرر: Cognitive Engineering"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Cognitive Natural Networks",
-     "code": "AI410",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI410",
-        "اسم المقرر: Cognitive Natural Networks"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Language and Speech Technology",
-     "code": "AI411",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI411",
-        "اسم المقرر: Language and Speech Technology"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Statistical language Modeling",
-     "code": "AI412",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI412",
-        "اسم المقرر: Statistical language Modeling"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "AI for Robotics",
-     "code": "AI413",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI413",
-        "اسم المقرر: AI for Robotics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Intelligent Autonomous Robotics",
-     "code": "AI414",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI414",
-        "اسم المقرر: Intelligent Autonomous Robotics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Selected topics in AI (1)",
-     "code": "AI415",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI415",
-        "اسم المقرر: Selected topics in AI (1)"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Selected topics in AI (2)",
-     "code": "AI416",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: AI416",
-        "اسم المقرر: Selected topics in AI (2)"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Introduction to Computers Science",
-     "code": "CS101",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS101",
-        "اسم المقرر: Introduction to Computers Science"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Structured programming",
-     "code": "CS102",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS102",
-        "اسم المقرر: Structured programming"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Discrete Structure",
-     "code": "CS103",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS103",
-        "اسم المقرر: Discrete Structure"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Object Oriented Programming",
-     "code": "CS201",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS201",
-        "اسم المقرر: Object Oriented Programming"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Signal and System",
-     "code": "CS202",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS202",
-        "اسم المقرر: Signal and System"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Data Structures",
-     "code": "CS203",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS203",
-        "اسم المقرر: Data Structures"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Operating Systems",
-     "code": "CS204",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS204",
-        "اسم المقرر: Operating Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Algorithms",
-     "code": "CS205",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS205",
-        "اسم المقرر: Algorithms"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Operations Research",
-     "code": "CS301",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS301",
-        "اسم المقرر: Operations Research"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computer Architecture and Organization",
-     "code": "CS302",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 3,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS302",
-        "اسم المقرر: Computer Architecture and Organization"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 3/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Image Processing",
-     "code": "CS303",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS303",
-        "اسم المقرر: Image Processing"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Computer Graphics 2 2/- 3 MTH102/",
-     "code": "CS307",
-     "credits": null,
-     "contact_hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS307",
-        "اسم المقرر: Computer Graphics 2 2/- 3 MTH102/"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: None/None/None.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Embedded Systems",
-     "code": "CS309",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS309",
-        "اسم المقرر: Embedded Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Knowledge Representation and Reasoning",
-     "code": "CS403",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS403",
-        "اسم المقرر: Advanced Knowledge Representation and Reasoning"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Distributed Systems",
-     "code": "CS407",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: CS407",
-        "اسم المقرر: Distributed Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Data Mining& Big Data analysis",
-     "code": "DS301",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS301",
-        "اسم المقرر: Data Mining& Big Data analysis"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Fundamental of Data Science",
-     "code": "DS302",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS302",
-        "اسم المقرر: Fundamental of Data Science"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Exploratory Data Analysis",
-     "code": "DS303",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS303",
-        "اسم المقرر: Exploratory Data Analysis"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Data Visualization",
-     "code": "DS304",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS304",
-        "اسم المقرر: Data Visualization"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Fundamental of Simulation",
-     "code": "DS305",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS305",
-        "اسم المقرر: Fundamental of Simulation"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Database Systems",
-     "code": "DS306",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS306",
-        "اسم المقرر: Advanced Database Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Cloud computing",
-     "code": "DS307",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS307",
-        "اسم المقرر: Cloud computing"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Data Science Tools and",
-     "code": "DS308",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS308",
-        "اسم المقرر: Data Science Tools and"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Biostatistics",
-     "code": "DS309",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS309",
-        "اسم المقرر: Biostatistics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Big Data Analysis",
-     "code": "DS310",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS310",
-        "اسم المقرر: Advanced Big Data Analysis"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Statistics for Data Science",
-     "code": "DS311",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS311",
-        "اسم المقرر: Statistics for Data Science"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Decision support for Data",
-     "code": "DS312",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS312",
-        "اسم المقرر: Decision support for Data"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied Multivariate Analysis",
-     "code": "DS313",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS313",
-        "اسم المقرر: Applied Multivariate Analysis"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Feature Engineering",
-     "code": "DS401",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS401",
-        "اسم المقرر: Feature Engineering"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Machine Learning",
-     "code": "DS402",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS402",
-        "اسم المقرر: Advanced Machine Learning"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied data Science",
-     "code": "DS403",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS403",
-        "اسم المقرر: Applied data Science"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Social Media Analytics",
-     "code": "DS404",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS404",
-        "اسم المقرر: Social Media Analytics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Integrated Systems and Big Data Analytics",
-     "code": "DS405",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS405",
-        "اسم المقرر: Integrated Systems and Big Data Analytics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Graduation Project 1",
-     "code": "DS406",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS406",
-        "اسم المقرر: Graduation Project 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Graduation Project 2",
-     "code": "DS407",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS407",
-        "اسم المقرر: Graduation Project 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied Continuous Data for",
-     "code": "DS408",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS408",
-        "اسم المقرر: Applied Continuous Data for"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied Discrete Data for",
-     "code": "DS409",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS409",
-        "اسم المقرر: Applied Discrete Data for"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Text Analytics",
-     "code": "DS410",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS410",
-        "اسم المقرر: Text Analytics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied Time Series Capstone",
-     "code": "DS411",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS411",
-        "اسم المقرر: Applied Time Series Capstone"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Topics in Statistics",
-     "code": "DS412",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS412",
-        "اسم المقرر: Advanced Topics in Statistics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Applied Data Science and",
-     "code": "DS413",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS413",
-        "اسم المقرر: Applied Data Science and"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Advanced Techniques of High",
-     "code": "DS414",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS414",
-        "اسم المقرر: Advanced Techniques of High"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Web Mining",
-     "code": "DS415",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS415",
-        "اسم المقرر: Web Mining"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Multi-Objective Optimization",
-     "code": "DS416",
-     "credits": null,
-     "contact_hours": {
-      "lecture": null,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS416",
-        "اسم المقرر: Multi-Objective Optimization"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: None/None/None.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Selected topics in DS (1)",
-     "code": "DS417",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS417",
-        "اسم المقرر: Selected topics in DS (1)"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Selected topics in DS (2)",
-     "code": "DS418",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: DS418",
-        "اسم المقرر: Selected topics in DS (2)"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Electronics",
-     "code": "ELC101",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: ELC101",
-        "اسم المقرر: Electronics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Logic Design",
-     "code": "ELC201",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: ELC201",
-        "اسم المقرر: Logic Design"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
     {
      "title": "English language 1",
      "code": "HM001",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM001",
-        "اسم المقرر: English language 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory courses (10 Credit hours)"
     },
     {
      "title": "English language 2",
      "code": "HM002",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM002",
-        "اسم المقرر: English language 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "HM001",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory courses (10 Credit hours)"
     },
     {
      "title": "Human rights& anticorruption",
      "code": "HM003",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM003",
-        "اسم المقرر: Human rights& anticorruption"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory courses (10 Credit hours)"
     },
     {
      "title": "Russian language 1",
      "code": "HM004",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM004",
-        "اسم المقرر: Russian language 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory courses (10 Credit hours)"
     },
     {
      "title": "Russian language 2",
      "code": "HM005",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM005",
-        "اسم المقرر: Russian language 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "HM004",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory courses (10 Credit hours)"
     },
     {
      "title": "Scientific thinking",
      "code": "HM006",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM006",
-        "اسم المقرر: Scientific thinking"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
      "title": "Technical writing",
      "code": "HM007",
-     "credits": null,
-     "contact_hours": {
-      "lecture": 1,
-      "tutorial": 1,
-      "lab": null
-     },
-     "ects": null,
+     "credits": 1,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM007",
-        "اسم المقرر: Technical writing"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 1/1/None.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Scientific Research Methodology.",
+     "title": "Scientific Research Methodology",
      "code": "HM008",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM008",
-        "اسم المقرر: Scientific Research Methodology."
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
      "title": "History of Egypt",
      "code": "HM009",
-     "credits": null,
-     "contact_hours": {
-      "lecture": 1,
-      "tutorial": 1,
-      "lab": null
-     },
-     "ects": null,
+     "credits": 1,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM009",
-        "اسم المقرر: History of Egypt"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 1/1/None.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Russian Language3",
+     "title": "Russian Language3 B: Math & Basic Science (21 credit hours)",
      "code": "HM010",
      "credits": 2,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: HM010",
-        "اسم المقرر: Russian Language3"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/2.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
+     "prerequisite": "HM005",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    }
+   ]
+  },
+  {
+   "name": "B: Math & Basic Science",
+   "program_type": "curriculum_section",
+   "counts": {
+    "courses": 10
+   },
+   "note": "المصدر يذكر إجمالي هذا القسم: 21 ساعة معتمدة.",
+   "courses": [
     {
-     "title": "Fundamentals of Information Systems",
-     "code": "IS101",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS101",
-        "اسم المقرر: Fundamentals of Information Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Database Systems",
-     "code": "IS201",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS201",
-        "اسم المقرر: Database Systems"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "System Analysis and Design",
-     "code": "IS202",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS202",
-        "اسم المقرر: System Analysis and Design"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Information Retrieval and Web",
-     "code": "IS309",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS309",
-        "اسم المقرر: Information Retrieval and Web"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Business intelligence",
-     "code": "IS310",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS310",
-        "اسم المقرر: Business intelligence"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Business Analytics",
-     "code": "IS411",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: IS411",
-        "اسم المقرر: Business Analytics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Mathematics 1",
+     "title": "Mathematics 1 -/2",
      "code": "MTH101",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH101",
-        "اسم المقرر: Mathematics 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Linear Algebra",
+     "title": "Linear Algebra -/2",
      "code": "MTH102",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH102",
-        "اسم المقرر: Linear Algebra"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Mathematics 2",
+     "title": "Mathematics 2 2/-",
      "code": "MTH103",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH103",
-        "اسم المقرر: Mathematics 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "MTH101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Probability and Statistics 1",
+     "title": "Probability and Statistics 1 -/2",
      "code": "MTH104",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH104",
-        "اسم المقرر: Probability and Statistics 1"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "MTH101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Mathematics 3",
-     "code": "MTH201",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH201",
-        "اسم المقرر: Mathematics 3"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Probability and Statistics 2",
-     "code": "MTH202",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH202",
-        "اسم المقرر: Probability and Statistics 2"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Numerical Analysis",
-     "code": "MTH203",
-     "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
-     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: MTH203",
-        "اسم المقرر: Numerical Analysis"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Physics",
+     "title": "Physics 2/-",
      "code": "PH101",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: PH101",
-        "اسم المقرر: Physics"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Fundamental of Cognitive Interaction with Robots",
-     "code": "ROB302",
+     "title": "Electronics 2/-",
+     "code": "ELC101",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: ROB302",
-        "اسم المقرر: Fundamental of Cognitive Interaction with Robots"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "PH101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "Software Engineering",
+     "title": "Logic Design 2/-",
+     "code": "ELC201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "ELC101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Mathematics 3 2/-",
+     "code": "MTH201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH103",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Probability and Statistics 2 -/2",
+     "code": "MTH202",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH104",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Numerical Analysis -/2 C: Basic Computer Science (39 credit hours)",
+     "code": "MTH203",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    }
+   ]
+  },
+  {
+   "name": "C: Basic Computer Science",
+   "program_type": "curriculum_section",
+   "counts": {
+    "courses": 13
+   },
+   "note": "المصدر يذكر إجمالي هذا القسم: 39 ساعة معتمدة.",
+   "courses": [
+    {
+     "title": "Introduction to Computers 2/- Science",
+     "code": "CS101",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Fundamentals of Information 2/- Systems",
+     "code": "IS101",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Structured programming 2/-",
+     "code": "CS102",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Discrete Structure 2/-",
+     "code": "CS103",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "System Analysis and Design 2/-",
+     "code": "IS202",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Database Systems 2/-",
+     "code": "IS201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS101",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Object Oriented Programming 2/-",
+     "code": "CS201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Software Engineering 2/-",
      "code": "SW201",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: SW201",
-        "اسم المقرر: Software Engineering"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "CS102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
     },
     {
-     "title": "User Interface Design",
+     "title": "Signal and System -/2",
+     "code": "CS202",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH103",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Data Structures 2/-",
+     "code": "CS203",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Operating Systems 2/-",
+     "code": "CS204",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Algorithms 2/-",
+     "code": "CS205",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    },
+    {
+     "title": "Introduction to Artificial 2/- Intelligence",
+     "code": "AI201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective courses (2 Credit hours)"
+    }
+   ]
+  },
+  {
+   "name": "D: Artificial Intelligence Major Requirements",
+   "program_type": "curriculum_section",
+   "counts": {
+    "courses": 41
+   },
+   "note": "المصدر يذكر إجمالي هذا القسم: 69 ساعة معتمدة.",
+   "courses": [
+    {
+     "title": "User Interface Design 2/- --- Computer Architecture and",
      "code": "SW303",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: SW303",
-        "اسم المقرر: User Interface Design"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
     },
     {
-     "title": "Software Development for Mobile Devices",
+     "title": "Computer Architecture and 2/- Organization",
+     "code": "CS302",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "ELC201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Organization Machine Learning 2/-",
+     "code": "AI301",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Cloud computing 2/-",
+     "code": "DS307",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS204",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Natural Language Processing 2/-",
+     "code": "AI302",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Speech Recognition 2/-",
+     "code": "AI303",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Computer vision 2/-",
+     "code": "AI304",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Pattern Recognition 2/-",
+     "code": "AI305",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Computational Perception 2/-",
+     "code": "AI306",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Intelligent Algorithms 2/-",
+     "code": "AI401",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Computational Cognitive Systems 2/-",
+     "code": "AI402",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI306",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Deep Learning 2/-",
+     "code": "AI403",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Multi Agent Systems 2/-",
+     "code": "AI405",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI402",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "AI Applications 2/- /",
+     "code": "AI406",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI401, AI304",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Graduation Project 1 2/- ---",
+     "code": "AI404",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Graduation Project 2 2/-",
+     "code": "AI407",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI404",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (48 Credit hours)"
+    },
+    {
+     "title": "Operations Research 2/- Fundamental of Cognitive",
+     "code": "CS301",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Fundamental of Cognitive 2/- Interaction with Robots",
+     "code": "ROB302",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Interaction with Robots Computational Learning Theory 2/-",
+     "code": "AI307",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS203",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Language Modeling 2/-",
+     "code": "AI308",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Computer Graphics 2/- /",
+     "code": "CS307",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH102, CS102",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Embedded Systems 2/-",
+     "code": "CS309",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS204",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Image Processing 2/- Software Development for Mobile",
+     "code": "CS303",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS202",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Software Development for Mobile 2/- Devices",
      "code": "SW305",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: SW305",
-        "اسم المقرر: Software Development for Mobile Devices"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "SW201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
     },
     {
-     "title": "Software Testing & Quality Assurance",
-     "code": "SW401",
+     "title": "Devices User Models 2/-",
+     "code": "AI309",
      "credits": 3,
-     "contact_hours": {
-      "lecture": 2,
-      "tutorial": null,
-      "lab": null
-     },
-     "ects": null,
      "source_kind": "own_source",
      "term_scope": null,
-     "term_evidence": "الملف بيقسم المقررات لمجموعات (متطلبات جامعة/علوم أساسية/تخصص).",
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
      "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-     "sections": [
-      {
-       "heading": "المصدر",
-       "lines": [
-        "المصدر: قائمة مقررات كلية الذكاء الاصطناعي — الجامعة المصرية الروسية: https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
-        "الكود: SW401",
-        "اسم المقرر: Software Testing & Quality Assurance"
-       ]
-      },
-      {
-       "heading": "المراجعة",
-       "lines": [
-        "Lectures/Lab-Tutorial/Credits: 2/None/3.",
-        "الاسم إنجليزي كما في الملف."
-       ]
-      }
-     ]
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Handwriting Recognition 2/-",
+     "code": "AI310",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Expert Systems 2/-",
+     "code": "AI311",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Architecture of Intelligence 2/-",
+     "code": "AI312",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Intelligent Systems 2/-",
+     "code": "AI313",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Artificial Intelligence in Games 2/-",
+     "code": "AI314",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Cognitive Modeling 2/-",
+     "code": "AI408",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI307",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Cognitive Engineering 2/-",
+     "code": "AI409",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI307",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Cognitive Natural Networks 2/-",
+     "code": "AI410",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI307",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Language and Speech Technology 2/-",
+     "code": "AI411",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI308",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Statistical language Modeling 2/-",
+     "code": "AI412",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "AI for Robotics 2/-",
+     "code": "AI413",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI401",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Intelligent Autonomous Robotics 2/- Software Testing & Quality",
+     "code": "AI414",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI401",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Software Testing & Quality 2/- Assurance",
+     "code": "SW401",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "SW201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Advanced Knowledge 2/- Representation and Reasoning",
+     "code": "CS403",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Representation and Reasoning Selected topics in AI (1) 2/-",
+     "code": "AI415",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    },
+    {
+     "title": "Selected topics in AI (2) 2/- D: Data Science Major Requirements (69 credit hours)",
+     "code": "AI416",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI415",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (21 Credit hours)"
+    }
+   ]
+  },
+  {
+   "name": "D: Data Science Major Requirements",
+   "program_type": "curriculum_section",
+   "counts": {
+    "courses": 39
+   },
+   "note": "المصدر يذكر إجمالي هذا القسم: 69 ساعة معتمدة.",
+   "courses": [
+    {
+     "title": "Machine Learning 2/-",
+     "code": "AI301",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Data Mining& Big Data analysis 2/-",
+     "code": "DS301",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Fundamental of Data Science 2/-",
+     "code": "DS302",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Exploratory Data Analysis 2/-",
+     "code": "DS303",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Data Visualization 2/-",
+     "code": "DS304",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Fundamental of Simulation 2/-",
+     "code": "DS305",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Advanced Database Systems 2/-",
+     "code": "DS306",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Cloud computing 2/-",
+     "code": "DS307",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS204",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Feature Engineering 2/-",
+     "code": "DS401",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Advanced Machine Learning 2/-",
+     "code": "DS402",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Applied data Science 2/-",
+     "code": "DS403",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS302",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Social Media Analytics 2/-",
+     "code": "DS404",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS303",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Integrated Systems and Big Data 2/- Analytics",
+     "code": "DS405",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS301",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Graduation Project 1 2/-",
+     "code": "DS406",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Graduation Project 2 2/-",
+     "code": "DS407",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS406",
+     "source_page": null,
+     "note": "القسم في المصدر: 1. Compulsory Courses (45 Credit hours)"
+    },
+    {
+     "title": "Operations Research 2/-",
+     "code": "CS301",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Distributed Systems 2/-",
+     "code": "CS407",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "CS204",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Natural Language Processing 2/-",
+     "code": "AI302",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Deep Learning 2/-",
+     "code": "AI403",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Information Retrieval and Web 2/- Search",
+     "code": "IS309",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Search Business intelligence 2/-",
+     "code": "IS310",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Business Analytics 2/-",
+     "code": "IS411",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS303",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Data Science Tools and 2/- Techniques",
+     "code": "DS308",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Biostatistics 2/-",
+     "code": "DS309",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Advanced Big Data Analysis 2/-",
+     "code": "DS310",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Statistics for Data Science 2/-",
+     "code": "DS311",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "MTH202",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Decision support for Data 2/- Science",
+     "code": "DS312",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "IS201",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Applied Multivariate Analysis 2/-",
+     "code": "DS313",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS303",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Applied Continuous Data for 2/- Regression Capstone",
+     "code": "DS408",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS402",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Applied Discrete Data for 2/- Classification Capstone",
+     "code": "DS409",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS402",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Text Analytics 2/-",
+     "code": "DS410",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Applied Time Series Capstone 2/-",
+     "code": "DS411",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Advanced Topics in Statistics 2/-",
+     "code": "DS412",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS309",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Applied Data Science and 2/- Statistics Capstone",
+     "code": "DS413",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Advanced Techniques of High 2/- Dimensional Data",
+     "code": "DS414",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS305",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Web Mining 2/-",
+     "code": "DS415",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "AI301",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Multi-Objective Optimization",
+     "code": "DS416",
+     "credits": null,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Selected topics in DS (1) 2/-",
+     "code": "DS417",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS303",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
+    },
+    {
+     "title": "Selected topics in DS (2) 2/-",
+     "code": "DS418",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": null,
+     "term_evidence": "ملف المقررات يعرض المتطلبات كأقسام (جامعة/علوم أساسية/حاسب/تخصص) بلا توزيع على فصول دراسية.",
+     "source": "https://eru.edu.eg/wp-content/uploads/2022/08/COURSES.pdf",
+     "prerequisite": "DS302",
+     "source_page": null,
+     "note": "القسم في المصدر: 2. Elective Courses (24 Credit hours)"
     }
    ]
   }
- ]
+ ],
+ "coverage_note": "كلية الذكاء الاصطناعي — الجامعة المصرية الروسية، من ملف «Courses» المنشور على صفحة الكلية (7 صفحات، طبقة نص). 113 مقررًا في أقسام: متطلبات الجامعة (12 ساعة)، الرياضيات والعلوم الأساسية (21)، علوم الحاسب الأساسية (39)، متطلبات تخصص الذكاء الاصطناعي (69)، ومتطلبات تخصص علوم البيانات (69). كل صف: الكود، الاسم، المحاضرات، المعمل/التطبيقات، الساعات المعتمدة، المتطلب السابق. الصفحة/الملف لا يوزّع المقررات على فصول دراسية ⇒ term_scope = null. الأقسام مقسومة كما في المصدر في programs[]، والعناوين الفرعية (إجباري/اختياري) محفوظة في note لكل مقرر. **تنبيه أرقام**: مجموع credits لصفوف أي قسم قد يتجاوز إجمالي القسم المطبوع (12/21/39/69/69) لأن قوائم الاختياري مسجّلة كاملة والطالب يختار جزءًا منها؛ الإجماليات المطبوعة محفوظة في note لكل قسم، والأرقام لكل مقرر منقولة كما هي.",
+ "note": "مصدر واحد: COURSES.pdf على eru.edu.eg."
 }
