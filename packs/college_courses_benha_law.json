@@ -1,0 +1,507 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "benha",
+ "university_name": "جامعة بنها",
+ "college": "law",
+ "college_name": "كلية الحقوق — جامعة بنها",
+ "note": "مقررات كلية الحقوق جامعة بنها (برنامج الليسانس) من ملفات المستويات الأربعة على موقع الكلية: كود المقرر والاسم العربي والإنجليزي وعدد الساعات.",
+ "coverage_note": "المصدر: flaw.bu.edu.eg — ملفات PDF للمستويات الأربعة (level1, class2, level3, class4). الإجمالي 41 مقررًا في 4 فرق: المستوى الأول 12، الفرقة الثانية 9، المستوى الثالث 10، الفرقة الرابعة 10. عدد الساعات مطبوع لكل مقرر (41/41). **الأكواد**: مطبوعة في ملفَي المستوى الأول (111–126) والمستوى الثالث (311–326) فقط؛ ملفا الفرقة الثانية والرابعة مفيهمش عمود أكواد في الـPDF، فالكود null هناك بدون اختراع. term_scope لكل مقرر من عنوان الفصل فوق جدوله. **استُبعد 2 صف** كان اسمه العربي متقطع على أكتر من سطر في الـPDF (مش قادر أتأكد من الربط الصح بين الكود والاسم، فمش خمّنت). **ملاحظة**: نص الـPDF فيه آثار تفكيك لام-ألف (زي «اإل» بدل «الإ») — اتصلحت آليًا، ومصطلحات زي «لمبيع» اتصححت لـ«للبيع». **الناقص**: أكواد الفرقة الثانية والرابعة، والمتطلب السابق (مش مطبوع)، وبرنامج الليسانس شعبة اللغة الإنجليزية.",
+ "counts": {
+  "programs": 4,
+  "courses": 41
+ },
+ "programs": [
+  {
+   "name": "المستوى الأول — كلية الحقوق جامعة بنها",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "المدخل للشريعة (Introduction to Islamic law)",
+     "code": "111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التنظيم الدولي العالمي (The General International Law)",
+     "code": "115",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النظم السياسية (History of the Law and political System)",
+     "code": "113",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الإجرام والعقاب (Criminal and penal law)",
+     "code": "114",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المدخل للعلوم القانونية (نظرية القانون( (The Introduction to law)",
+     "code": "112",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تشريعات الشهر العقاري والرسوم القضائية (Legislation, real estate and legal fees)",
+     "code": "116",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الدستوري (Legislative law)",
+     "code": "124",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مدخل علوم قانونية نظرية الحق (Introduction to law( right theory)",
+     "code": "122",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التنظيم الدولي الاقليمى (The local International Organizations)",
+     "code": "126",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تاريخ النظم القانونية (History of the Law and Social System)",
+     "code": "121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الاقتصاد (Economic)",
+     "code": "123",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة انجليزية (English Legal Terminology)",
+     "code": "125",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الأول على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level1.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثانية — كلية الحقوق جامعة بنها",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 9
+   },
+   "courses": [
+    {
+     "title": "تاريخ القانون (History of Law)",
+     "code": null,
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الادارى (Administrative Law)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون العقوبات -القسم العام (The Criminology and Penology - general part)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أحوال شخصية لغير المسلمين (Personal Status for non - Muslims)",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون المدني (نظرية الالتزامات) (Civil Law (The Theory of Obligation)",
+     "code": null,
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الإسالمية (The Islamic Law)",
+     "code": null,
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الدولي العام",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة أجنبية (English Legal Terminology)",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديه دولية (نقود وبنوك -تنميه (economic relations (money and the banks -)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الثانية على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class2.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "المستوى الثالث — كلية الحقوق جامعة بنها",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 10
+   },
+   "courses": [
+    {
+     "title": "العقود المدنيه للبيع والإيجار)القانون المدنى) (Civil law)",
+     "code": "311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المالية العامة (Public finance)",
+     "code": "313",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون العمل والتأمينات (The Labor Law and social Insurances)",
+     "code": "315",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون حقوق الإنسان (Human rights law)",
+     "code": "316",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مبادئ القانون التجاري (Principals of commercial law)",
+     "code": "314",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مواريث وصية الوقف )الشريعة الاسالميه) (Islamic law (legacy will stay)",
+     "code": "325",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون المرافعات المدنية والتجارية",
+     "code": "324",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "احد العقود المدنية )القانون المدني) (Civil law (one of civil contracts)",
+     "code": "321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القضاء الادارى والدستوري (Administrative Law)",
+     "code": "323",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الدولي العام )التحكيم والقضاء)",
+     "code": "326",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف المستوى الثالث على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/level3.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — كلية الحقوق جامعة بنها",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 10
+   },
+   "courses": [
+    {
+     "title": "قانون الإجراءات الجنائية (The Criminal Procedures Law)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون البحري والجوى (The Aviation Law and Maritime Law)",
+     "code": null,
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون المدني (The Civil Law)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العقود الإدارية (The Administrative Contracts)",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تشريعات بيئية (The Environmental Legislations)",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الإسالمية (The Islamic Law)",
+     "code": null,
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التنفيذ الجبري (Forced Execution,)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دراسة قانونية بلغة أجنبية (Legal Course in French)",
+     "code": null,
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون التجاري (The Commercial Law)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الدولي الخاص (Private International Law)",
+     "code": null,
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الثاني» في ملف الفرقة الرابعة على موقع كلية الحقوق — عمود «عدد الساعات».",
+     "source": "https://mail.flaw.bu.edu.eg/images/class4.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}
