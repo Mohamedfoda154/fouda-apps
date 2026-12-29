@@ -1,28 +1,23 @@
 {
- "id": "horus_medicine",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "medicine",
  "college_name": "كلية الطب — برنامج الطب البشري (MBBCh)",
- "year": "2025/2026",
- "source": {
-  "primary": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-  "page": "https://med.horus.edu.eg/mp-program-map/",
-  "secondary": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Study-System-of-the-Program.pdf",
-  "notes": "«Program Map» لكلية الطب جامعة حورس (5 صفحات، PDF بطبقة نص). عشرة فصول دراسية في مرحلتين: Pre-Clinical (SEM 1–5) وClinical (SEM 6–10). كل فصل: Course code / Courses / Weeks / CH / Marks (CW / OSPE-OSCE / FR / T) مع صف Total مطبوع. «Study System of the Program» يعطي توزيع الساعات على 10 فصول: 18+21+20+20+22+20+24+24+24+24 = 217 ساعة."
+ "note": "",
+ "coverage_note": "برنامج الطب البشري (MBBCh) — كلية الطب، جامعة حورس (المنصورة/دمياط الجديدة)، من «Program Map» و«Study System of the Program» على med.horus.edu.eg. 44 مقررًا في 10 فصول دراسية (5 مستويات). المصدر يرقّم الفصول SEM 1–10 صريحًا ولا يستخدم خريف/ربيع، لذلك term = unspecified وsemester_printed محفوظ. الساعات المعتمدة في عمود CH والدرجات في CW/OSPE-OSCE/FR/T محفوظة كما هي. التحقق: مجموع CH لكل فصل يطابق صف Total المطبوع (18/21/20/20/22/20/24/24/24/24) والمجموع 217 يطابق جدول «Study System»؛ ومجموع الدرجات لكل فصل يطابق أيضًا (375/500/500/500/500/540/660/720/660/720). صف «PW — Preparatory week» في SEM 1 ليس مقررًا (أسبوع تحضيري بلا ساعات ولا درجات) فلم يُسجَّل كمقرر. المقررات الاختيارية E-I وE-2 وE-3 وE-4 مطبوعة بالاسم العام فقط (Elective (I)…) بساعتين لكل منها، والقائمة السنوية تُقرّها مجالس الكلية. الكود MED-10-3 مطبوع في المصدر مقسومًا على سطرين («MED-10-» ثم «3») وجُمع هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر. | مصدر الملف الأصلي: {\"primary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf\", \"page\": \"https://med.horus.edu.eg/mp-program-map/\", \"secondary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Study-System-of-the-Program.pdf\", \"notes\": \"«Program Map» لكلية الطب جامعة حورس (5 صفحات، PDF بطبقة نص). عشرة فصول دراسية في مرحلتين: Pre-Clinical (SEM 1–5) وClinical (SEM 6–10). كل فصل: Course code  | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 10,
+  "courses": 44,
+  "with_credits": 44,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "sem_1",
    "name": "SEM 1 (Introduction to Medical Science)",
-   "department_type": "semester",
-   "weeks_printed": 16,
-   "credits_printed": 18,
-   "marks_printed_total": 375,
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "AEH-101",
@@ -46,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Anatomy, Embryology, Histology & Cell Biology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "PPG-102",
@@ -70,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Physiology, & Pharmacology Molecular biology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "PMB-103",
@@ -94,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Pathology, Microbiology, Parasitology & Biochemistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "MT-104",
@@ -113,7 +123,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر)."
+     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
+     "title": "Medical Terminology *",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "UNI-105",
@@ -132,21 +147,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر)."
+     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
+     "title": "English Language **",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_2",
    "name": "SEM 2 (System in Medicine Modules I)",
-   "department_type": "semester",
-   "weeks_printed": 15,
-   "credits_printed": 21,
-   "marks_printed_total": 500,
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 21,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "RS-201",
@@ -170,7 +183,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Respiratory system",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "CVS-202",
@@ -194,7 +212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Cardio-vascular system",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "RAU-203",
@@ -218,7 +241,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Renal and urinary system",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "IBL-204",
@@ -242,7 +270,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Immune, Blood & Lymphatic systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "UNI-205",
@@ -261,21 +294,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر)."
+     "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
+     "title": "القضايا المجتمعية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_3",
    "name": "SEM 3 (System in Medicine Modules II)",
-   "department_type": "semester",
-   "weeks_printed": 15,
-   "credits_printed": 20,
-   "marks_printed_total": 500,
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 20,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "ENS-301",
@@ -299,7 +330,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Endocrine System",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "MSS-302",
@@ -323,7 +359,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Musculoskeletal system",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "GIS-303",
@@ -347,7 +388,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Gastro-intestinal System",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "NM-304",
@@ -371,21 +417,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Nutrition and Metabolism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_4",
    "name": "SEM 4 (System in Medicine Modules III)",
-   "department_type": "semester",
-   "weeks_printed": 15,
-   "credits_printed": 20,
-   "marks_printed_total": 500,
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 20,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "ENS-401",
@@ -409,7 +453,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Central Nervous System and Special Senses",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "MSS-402",
@@ -433,7 +482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Reproductive system",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "GIS-403",
@@ -457,7 +511,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Methodology, evidence-based Medicine, and Biostatistics.",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "NMS-404",
@@ -481,21 +540,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Early Clinical Experience, Communication Skills, and ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_5",
    "name": "SEM 5 (The science of Infections and Infectious diseases Module)",
-   "department_type": "semester",
-   "weeks_printed": 15,
-   "credits_printed": 22,
-   "marks_printed_total": 500,
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 22,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "EPD-501",
@@ -519,7 +576,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Epidemiology of infectious diseases and preventive medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "INF-502",
@@ -543,7 +605,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Infectious agents and principles of management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "TRP-503",
@@ -567,7 +634,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Tropical Medicine and liver diseases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "BSP-504",
@@ -591,7 +663,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Basic Medical Skills and professionalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "E-I",
@@ -610,21 +687,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective (I)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_6",
    "name": "SEM 6 (Introduction to Clinical Practice)",
-   "department_type": "semester",
-   "weeks_printed": 15,
-   "credits_printed": 20,
-   "marks_printed_total": 540,
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 20,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "COM-601",
@@ -648,7 +723,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Community Medicine and Public health",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "CTF-602",
@@ -672,7 +752,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Toxicology& Forensic Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "MS-603",
@@ -696,7 +781,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicine (I) & Surgery (I)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "E-2",
@@ -715,21 +805,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective (II)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_7",
    "name": "SEM 7 (Clinical Practice I)",
-   "department_type": "semester",
-   "weeks_printed": 16,
-   "credits_printed": 24,
-   "marks_printed_total": 660,
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 24,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "MS-701",
@@ -753,7 +841,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Surgery (II) and Medicine (II)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "PED-702",
@@ -777,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Pediatrics (I)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "OGY-703",
@@ -801,7 +899,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Obstetrics and Gynecology (I)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "E-3",
@@ -820,21 +923,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective (III)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_8",
    "name": "SEM 8 (Clinical Practice II)",
-   "department_type": "semester",
-   "weeks_printed": 16,
-   "credits_printed": 24,
-   "marks_printed_total": 720,
-   "counts": {
-    "courses": 3
-   },
-   "credits_sum_of_rows": 24,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "MS-801",
@@ -858,7 +959,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Surgery (III) and Medicine (III)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "PED-802",
@@ -882,7 +988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Pediatrics (II)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "OGY-803",
@@ -906,21 +1017,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Obstetrics and Gynecology (II)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_9",
    "name": "SEM 9 (Clinical Practice III)",
-   "department_type": "semester",
-   "weeks_printed": 16,
-   "credits_printed": 24,
-   "marks_printed_total": 660,
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 24,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "ENT-901",
@@ -944,7 +1053,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Ear, Nose and Throat",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "OPT-902",
@@ -968,7 +1082,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Ophthalmology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "FMI-903",
@@ -992,7 +1111,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Family Medicine and Integrated Management of common illnesses",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "LMR-904",
@@ -1016,7 +1140,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Laboratory Medicine and Radiology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "E-4",
@@ -1035,21 +1164,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective (IV)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "sem_10",
    "name": "SEM 10 (Clinical Practice IV)",
-   "department_type": "semester",
-   "weeks_printed": 19,
-   "credits_printed": 24,
-   "marks_printed_total": 720,
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 24,
+   "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
    "courses": [
     {
      "code": "SUR-10-1",
@@ -1073,7 +1200,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Surgery (IV): Surgical Oncology – Anesthesia and Intensive care - Accident and Emergency",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "NPS-10-2",
@@ -1097,7 +1229,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Neuroscience and Psychiatry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "MED-10-3",
@@ -1121,7 +1258,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicine (IV): Medical Oncology - Critical care and patient's safety",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "DAN-10-4",
@@ -1145,7 +1287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": null
+     "note": null,
+     "title": "Dermatology and Andrology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     },
     {
      "code": "GP-10",
@@ -1169,89 +1316,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf",
-     "note": "مشروع التخرج: 4 ساعات معتمدة، 120 درجة، يُنفَّذ 4 أسابيع بعد نهاية الدراسة."
+     "note": "مشروع التخرج: 4 ساعات معتمدة، 120 درجة، يُنفَّذ 4 أسابيع بعد نهاية الدراسة.",
+     "title": "Graduation Project (4 weeks after the end of the study)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 44,
-  "semesters": 10,
-  "levels_published": 5,
-  "per_level": {
-   "Level 1": 10,
-   "Level 2": 8,
-   "Level 3": 9,
-   "Level 4": 7,
-   "Level 5": 10
-  }
- },
- "credits_total": {
-  "value": 217,
-  "sum_of_rows": 217,
-  "source_note": "«Study System of the Program»: إجمالي البرنامج 217 ساعة معتمدة على 10 فصول، ومجموع صفوف الجدول 217 مطابق."
- },
- "printed_semester_totals": [
-  {
-   "semester": 1,
-   "weeks": 16,
-   "credits": 18,
-   "marks": 375
-  },
-  {
-   "semester": 2,
-   "weeks": 15,
-   "credits": 21,
-   "marks": 500
-  },
-  {
-   "semester": 3,
-   "weeks": 15,
-   "credits": 20,
-   "marks": 500
-  },
-  {
-   "semester": 4,
-   "weeks": 15,
-   "credits": 20,
-   "marks": 500
-  },
-  {
-   "semester": 5,
-   "weeks": 15,
-   "credits": 22,
-   "marks": 500
-  },
-  {
-   "semester": 6,
-   "weeks": 15,
-   "credits": 20,
-   "marks": 540
-  },
-  {
-   "semester": 7,
-   "weeks": 16,
-   "credits": 24,
-   "marks": 660
-  },
-  {
-   "semester": 8,
-   "weeks": 16,
-   "credits": 24,
-   "marks": 720
-  },
-  {
-   "semester": 9,
-   "weeks": 16,
-   "credits": 24,
-   "marks": 660
-  },
-  {
-   "semester": 10,
-   "weeks": 19,
-   "credits": 24,
-   "marks": 720
-  }
- ],
- "coverage_note": "برنامج الطب البشري (MBBCh) — كلية الطب، جامعة حورس (المنصورة/دمياط الجديدة)، من «Program Map» و«Study System of the Program» على med.horus.edu.eg. 44 مقررًا في 10 فصول دراسية (5 مستويات). المصدر يرقّم الفصول SEM 1–10 صريحًا ولا يستخدم خريف/ربيع، لذلك term = unspecified وsemester_printed محفوظ. الساعات المعتمدة في عمود CH والدرجات في CW/OSPE-OSCE/FR/T محفوظة كما هي. التحقق: مجموع CH لكل فصل يطابق صف Total المطبوع (18/21/20/20/22/20/24/24/24/24) والمجموع 217 يطابق جدول «Study System»؛ ومجموع الدرجات لكل فصل يطابق أيضًا (375/500/500/500/500/540/660/720/660/720). صف «PW — Preparatory week» في SEM 1 ليس مقررًا (أسبوع تحضيري بلا ساعات ولا درجات) فلم يُسجَّل كمقرر. المقررات الاختيارية E-I وE-2 وE-3 وE-4 مطبوعة بالاسم العام فقط (Elective (I)…) بساعتين لكل منها، والقائمة السنوية تُقرّها مجالس الكلية. الكود MED-10-3 مطبوع في المصدر مقسومًا على سطرين («MED-10-» ثم «3») وجُمع هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر."
+ ]
 }

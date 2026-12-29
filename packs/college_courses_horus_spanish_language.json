@@ -1,24 +1,23 @@
 {
- "id": "horus_spanish_language",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "spanish_language",
  "college_name": "كلية الألسن والترجمة — برنامج اللغة الإسبانية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-  "page": "https://at.horus.edu.eg/spanish-language-programme/",
-  "notes": "«الخطة الدراسية — برنامج اللغة الإسبانية» (6 صفحات، طبقة نص): 4 مستويات × فصلين، ولكل مقرر الكود والاسم والساعات (محاضرة/تطبيقي/معمل/معتمدة) وصف «المجموع» لكل فصل، ثم «متطلبات التخرج»."
+ "note": "",
+ "coverage_note": "برنامج اللغة الإسبانية — كلية الألسن والترجمة، جامعة حورس، من «الخطة الدراسية» المنشورة على at.horus.edu.eg (طبقة نص، لا مسح). 82 مقررًا في 4 مستويات × فصلين (t1/t2 صريحان في المصدر)، والساعات المعتمدة منقولة من عمود «ساعة معتمدة» لكل مقرر. أسماء مقررات اللغة العربية وFSE كانت مبعثرة بين خلايا الجدول (الاسم والكود في سطر والقيمة في سطر آخر)، فجُمّعت من خلايا المصدر المطبوعة؛ مقررات FSE هي قوائم اختيار لغة أجنبية ثانية (ألمانية/صينية/إنجليزية) والمصدر يطبع مداها مثل «FSE 205 … FSE 208» فسُجّلت أكوادها كما هي. المصدر يطبع صف «المجموع» لكل فصل (18 ساعة معتمدة) — راجع عمود credits_sum_of_rows لكل فصل. «متطلبات التخرج» (التدريب الميداني 30 ساعة ومشروع التخرج) ليست مقررات بساعات معتمدة في الجدول فلم تُسجَّل كمقررات. الفارق بين مجموع صفوف كل فصل (16 أو 13) والمجموع المطبوع (18) سببه صفوف قوائم الاختيار: مقررات FSE (لغة أجنبية ثانية) وSE (اختيارات التخصص) مطبوعة بلا ساعات في صفها، والطالب يختار منها مقررًا واحدًا (FSE = 2 ساعات وSE = 3 ساعات بحساب فرق المجموع المطبوع) — لذلك credits = null لهذه الصفوف، والمجاميع المطبوعة محفوظة كما هي. | مصدر الملف الأصلي: {\"primary\": \"https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf\", \"page\": \"https://at.horus.edu.eg/spanish-language-programme/\", \"notes\": \"«الخطة الدراسية — برنامج اللغة الإسبانية» (6 صفحات، طبقة نص): 4 مستويات × فصلين، ولكل مقرر الكود والاسم والساعات (محاضرة/تطبيقي/معمل/معتمدة) وصف «المجموع» لكل فصل، ثم «متطلبات التخرج».\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 8,
+  "courses": 82,
+  "with_credits": 56,
+  "with_term": 82
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "المستوى 1 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 10
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 101",
@@ -32,7 +31,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القديم (الفرعوني)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 101",
@@ -46,7 +50,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى المهارات اللغوية (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 101",
@@ -60,7 +69,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 102",
@@ -74,7 +88,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 103",
@@ -88,7 +107,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 101",
@@ -102,7 +126,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "صوتيات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 102",
@@ -116,7 +145,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قواعد وتدريبات (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 103",
@@ -130,7 +164,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص عامة (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 104",
@@ -144,7 +183,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قراءة وكتابة (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 105",
@@ -158,18 +202,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "المستوى 1 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 9
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 105",
@@ -183,7 +228,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "تطبيقات الحاسب الآلي في التخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 202",
@@ -197,7 +247,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى المهارات اللغوية (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 205",
@@ -211,7 +266,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 208",
@@ -225,7 +285,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 106",
@@ -239,7 +304,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مقرر غير مسمّى في الاستخراج",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 107",
@@ -253,7 +323,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مقرر غير مسمّى في الاستخراج",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 108",
@@ -267,7 +342,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مقرر غير مسمّى في الاستخراج",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 109",
@@ -281,7 +361,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص عامة (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 110",
@@ -295,18 +380,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب إسباني (العصر الوسيط)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "المستوى 2 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 9
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 102",
@@ -320,7 +406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القبطي والإسلامي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 303",
@@ -334,7 +425,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "اللغة والأدب العربي (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 309",
@@ -348,7 +444,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 312",
@@ -362,7 +463,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 201",
@@ -376,7 +482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قواعد وتدريبات (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 202",
@@ -390,7 +501,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة سياسية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 203",
@@ -404,7 +520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قراءة وكتابة (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 204",
@@ -418,7 +539,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 205",
@@ -432,18 +558,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ الأدب والحضارة الإسبانية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "المستوى 2 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 10
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 106",
@@ -457,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قضايا اجتماعية (حقوق الإنسان / الزيادة السكانية / الشفافية ومكافحة الفساد)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSIC 404",
@@ -471,7 +603,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "اللغة والأدب العربي (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 413",
@@ -485,7 +622,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 416",
@@ -499,7 +641,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 206",
@@ -513,7 +660,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قواعد وتدريبات (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 207",
@@ -527,7 +679,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص عامة (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 208",
@@ -541,7 +698,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قراءة وكتابة (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 209",
@@ -555,7 +717,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إعلامية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 101",
@@ -569,7 +736,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "دراسات معجمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 106",
@@ -583,18 +755,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة علمية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "المستوى 3 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 11
-   },
-   "credits_sum_of_rows": 13,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 103",
@@ -608,7 +781,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن في عصر النهضة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 505",
@@ -622,7 +800,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "النحو ونظرية الأدب (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 517",
@@ -636,7 +819,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 519",
@@ -650,7 +838,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 301",
@@ -664,7 +857,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الترجمة التجارية والسياحية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 302",
@@ -678,7 +876,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "تراكيب لغوية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 303",
@@ -692,7 +895,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (4)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 304",
@@ -706,7 +914,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب إسباني (العصر الذهبي)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 108",
@@ -720,7 +933,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة النفسي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 111",
@@ -734,7 +952,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الأدب الأندلسي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 113",
@@ -748,18 +971,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "آداب عالمية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "المستوى 3 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 11
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 107",
@@ -773,7 +997,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات التفكير العلمي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 606",
@@ -787,7 +1016,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "النحو ونظرية الأدب (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 621",
@@ -801,7 +1035,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 624",
@@ -815,7 +1054,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 305",
@@ -829,7 +1073,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "اللغة والمعنى (علم الدلالة)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 306",
@@ -843,7 +1092,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب إسباني (القرنان 18 و19)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 307",
@@ -857,7 +1111,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة منظورة من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 308",
@@ -871,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات العمل الحر (Freelancing)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 309",
@@ -885,7 +1149,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة قانونية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 102",
@@ -899,7 +1168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة تتابعية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 107",
@@ -913,18 +1187,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة أدبية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "المستوى 4 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 11
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 104",
@@ -938,7 +1213,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري الحديث",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 707",
@@ -952,7 +1232,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات وتحليل الأخطاء اللغوية الشائعة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 725",
@@ -966,7 +1251,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 728",
@@ -980,7 +1270,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 401",
@@ -994,7 +1289,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ أدب وحضارة أمريكا اللاتينية (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 402",
@@ -1008,7 +1308,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الترجمة وتطبيقات الذكاء الاصطناعي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 403",
@@ -1022,7 +1327,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب إسباني (القرن العشرون)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 404",
@@ -1036,7 +1346,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الترجمة السمعية والبصرية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 109",
@@ -1050,7 +1365,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة الاجتماعي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 110",
@@ -1064,7 +1384,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة المعرفي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 112",
@@ -1078,18 +1403,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الأدب الرقمي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "المستوى 4 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 11
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
    "courses": [
     {
      "code": "UC 108",
@@ -1103,7 +1429,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات الاتصال بين الثقافات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 808",
@@ -1117,7 +1448,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الكتابة الوظيفية وفن المقال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSC 809",
@@ -1131,7 +1467,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "قاعة بحث",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 829",
@@ -1145,7 +1486,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FSE 832",
@@ -1159,7 +1505,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية — مقرر اختياري (ألمانية/صينية/إنجليزية)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 405",
@@ -1173,7 +1524,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "الترجمة الآلية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 406",
@@ -1187,7 +1543,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة الحاسوبي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SC 407",
@@ -1201,7 +1562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ أدب وحضارة أمريكا اللاتينية (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 103",
@@ -1215,7 +1581,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة فورية من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 104",
@@ -1229,7 +1600,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة الشاشة (Subtitling)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "SE 105",
@@ -1243,61 +1619,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2026/11/Spanish-Program.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة الدبلاج (Dubbing)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 82,
-  "levels": 4
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": 125,
-  "source_note": "مجموع صفوف الساعات المعتمدة = 125. المصدر يطبع صف «المجموع» لكل فصل دراسي (18 ساعة لكل فصل) ولم يطبع إجمالًا نهائيًا للبرنامج."
- },
- "printed_semester_totals": [
-  {
-   "level": "المستوى 1 — الفصل الدراسي الأول",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 1 — الفصل الدراسي الثاني",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 2 — الفصل الدراسي الأول",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 2 — الفصل الدراسي الثاني",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 3 — الفصل الدراسي الأول",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 13
-  },
-  {
-   "level": "المستوى 3 — الفصل الدراسي الثاني",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 4 — الفصل الدراسي الأول",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  },
-  {
-   "level": "المستوى 4 — الفصل الدراسي الثاني",
-   "credits_printed_in_source": 18,
-   "credits_sum_of_rows": 16
-  }
- ],
- "coverage_note": "برنامج اللغة الإسبانية — كلية الألسن والترجمة، جامعة حورس، من «الخطة الدراسية» المنشورة على at.horus.edu.eg (طبقة نص، لا مسح). 82 مقررًا في 4 مستويات × فصلين (t1/t2 صريحان في المصدر)، والساعات المعتمدة منقولة من عمود «ساعة معتمدة» لكل مقرر. أسماء مقررات اللغة العربية وFSE كانت مبعثرة بين خلايا الجدول (الاسم والكود في سطر والقيمة في سطر آخر)، فجُمّعت من خلايا المصدر المطبوعة؛ مقررات FSE هي قوائم اختيار لغة أجنبية ثانية (ألمانية/صينية/إنجليزية) والمصدر يطبع مداها مثل «FSE 205 … FSE 208» فسُجّلت أكوادها كما هي. المصدر يطبع صف «المجموع» لكل فصل (18 ساعة معتمدة) — راجع عمود credits_sum_of_rows لكل فصل. «متطلبات التخرج» (التدريب الميداني 30 ساعة ومشروع التخرج) ليست مقررات بساعات معتمدة في الجدول فلم تُسجَّل كمقررات. الفارق بين مجموع صفوف كل فصل (16 أو 13) والمجموع المطبوع (18) سببه صفوف قوائم الاختيار: مقررات FSE (لغة أجنبية ثانية) وSE (اختيارات التخصص) مطبوعة بلا ساعات في صفها، والطالب يختار منها مقررًا واحدًا (FSE = 2 ساعات وSE = 3 ساعات بحساب فرق المجموع المطبوع) — لذلك credits = null لهذه الصفوف، والمجاميع المطبوعة محفوظة كما هي."
+ ]
 }

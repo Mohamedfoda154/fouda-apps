@@ -1,23 +1,23 @@
 {
- "id": "horus_german_language",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "german_language",
  "college_name": "كلية الألسن والترجمة — برنامج اللغة الألمانية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-  "page": "https://at.horus.edu.eg/german-language-programme/",
-  "notes": "«Programme Specification — برنامج اللغة الألمانية»، كلية الألسن والترجمة، جامعة حورس (37 صفحة، PDF بطبقة نص). الصفحات الأولى: جداول المتطلبات (جامعة/كلية/تخصص) بالكود والاسم والساعات، ثم توصيف كل مقرر وقائمة مراجع."
+ "note": "",
+ "coverage_note": "برنامج اللغة الألمانية — كلية الألسن والترجمة، جامعة حورس، من «German-Language-Programme.pdf» على at.horus.edu.eg (طبقة نص). 67 مقررًا: 8 متطلبات جامعة (UC)، 9 متطلبات كلية إجبارية (FGC، لغة عربية 1–8 + مدخل إلى مناهج البحث)، 28 مقررًا في قائمة متطلبات الكلية الاختيارية (FGE: مدخل إلى لغات + لغة أجنبية ثانية 1–6 بأربع لغات)، 34 متطلب تخصص إجباري (GC)، و11 مقررًا في قائمة اختيارات التخصص — والطالب يختار منها 5 فقط حسب المصدر. **credits = null** لكل مقرر (المطلوب كود + اسم)، رغم أن أعمدة الساعات مطبوعة في الجداول. term = unspecified: المصدر لا يوزّع مقررات البرنامج الألماني على فصول دراسية في هذه الجداول. اسم UC 106 مطبوع في الاستخراج بحروف مكرّرة ومقطوعة («قضايا اجتماعيةةة (حقةةون الإنسةا») واسم FGC 809 مدموج بأعمدة الأرقام؛ أُصلحا إلى «قضايا اجتماعية (حقوق الإنسان)» و«مدخل إلى مناهج البحث» — التصحيح من نص المصدر نفسه. المصدر لا يذكر متطلبات سابقة لكل مقرر. | مصدر الملف الأصلي: {\"primary\": \"https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf\", \"page\": \"https://at.horus.edu.eg/german-language-programme/\", \"notes\": \"«Programme Specification — برنامج اللغة الألمانية»، كلية الألسن والترجمة، جامعة حورس (37 صفحة، PDF بطبقة نص). الصفحات الأولى: جداول المتطلبات (جامعة/كلية/تخصص) بالكود والاسم والساعات، ثم توصيف كل مقرر وقائمة مراجع.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 5,
+  "courses": 90,
+  "with_credits": 0,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "university",
    "name": "متطلبات الجامعة",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 8
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
    "courses": [
     {
      "code": "UC 101",
@@ -32,7 +32,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القديم (الفرعوني)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 102",
@@ -47,7 +52,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القبطي والإسالمي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 103",
@@ -62,7 +72,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن في عصر النهضة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 104",
@@ -77,7 +92,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري الحديث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 105",
@@ -92,7 +112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الحاسب الآلي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 106",
@@ -107,7 +132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "قضايا اجتماعية (حقوق الإنسان)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 107",
@@ -122,7 +152,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات التفكير العلمي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 108",
@@ -137,17 +172,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات البحث والتحليل",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "faculty_compulsory",
    "name": "متطلبات الكلية الإجبارية",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 9
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
    "courses": [
     {
      "code": "FGC 101",
@@ -162,7 +199,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 202",
@@ -177,7 +219,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 303",
@@ -192,7 +239,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 404",
@@ -207,7 +259,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 505",
@@ -222,7 +279,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 606",
@@ -237,7 +299,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 707",
@@ -252,7 +319,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 808",
@@ -267,7 +339,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 8",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGC 809",
@@ -282,17 +359,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى مناهج البحث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "faculty_elective",
    "name": "متطلبات الكلية الاختيارية (قائمة الاختيار)",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 28
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
    "courses": [
     {
      "code": "FGE 101",
@@ -307,7 +386,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الألمانية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 102",
@@ -322,7 +406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الصينية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 103",
@@ -337,7 +426,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الفرنسية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 104",
@@ -352,7 +446,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الإسبانية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 309",
@@ -367,7 +466,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (1 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 310",
@@ -382,7 +486,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (1 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 311",
@@ -397,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (1 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 312",
@@ -412,7 +526,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (1 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 413",
@@ -427,7 +546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (2 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 414",
@@ -442,7 +566,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (2 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 415",
@@ -457,7 +586,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (2 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 416",
@@ -472,7 +606,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (2 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 517",
@@ -487,7 +626,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (3 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 518",
@@ -502,7 +646,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (3 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 519",
@@ -517,7 +666,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (3 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 520",
@@ -532,7 +686,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (3 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 621",
@@ -547,7 +706,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (4 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 622",
@@ -562,7 +726,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (4 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 623",
@@ -577,7 +746,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (4 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 624",
@@ -592,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (4 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 725",
@@ -607,7 +786,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (5 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 726",
@@ -622,7 +806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (5 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 727",
@@ -637,7 +826,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (5 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 728",
@@ -652,7 +846,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (5 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 829",
@@ -667,7 +866,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (6 الإسبانية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 830",
@@ -682,7 +886,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (6 الإنجليزية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 831",
@@ -697,7 +906,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (6 الفرنسية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 832",
@@ -712,17 +926,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (6 الصينية)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "specialization_compulsory",
    "name": "متطلبات التخصص الإجبارية",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 34
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
    "courses": [
     {
      "code": "GC 101",
@@ -737,7 +953,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص عامة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 102",
@@ -752,7 +973,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثات ١",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 103",
@@ -767,7 +993,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات الكتابة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 104",
@@ -782,7 +1013,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 105",
@@ -797,7 +1033,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ لغة وأدب ١",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 106",
@@ -812,7 +1053,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ١",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 107",
@@ -827,7 +1073,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 108",
@@ -842,7 +1093,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى علم الترجمة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 201",
@@ -857,7 +1113,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٢",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 202",
@@ -872,7 +1133,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد ١",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 203",
@@ -887,7 +1153,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٣",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 204",
@@ -902,7 +1173,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال ومطالعات ١",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 205",
@@ -917,7 +1193,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثات ٢",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 206",
@@ -932,7 +1213,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٣",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 207",
@@ -947,7 +1233,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ لغة وأدب ٢",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 208",
@@ -962,7 +1253,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٤",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 301",
@@ -977,7 +1273,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٤",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 302",
@@ -992,7 +1293,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال ومطالعات ٢",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 303",
@@ -1007,7 +1313,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد ٢",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 304",
@@ -1022,7 +1333,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٥",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 305",
@@ -1037,7 +1353,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٥",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 306",
@@ -1052,7 +1373,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد ٣",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 307",
@@ -1067,7 +1393,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثات ٣",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 308",
@@ -1082,7 +1413,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ الحضارة الألمانية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 309",
@@ -1097,7 +1433,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٦",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 401",
@@ -1112,7 +1453,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى مناهج البحث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 402",
@@ -1127,7 +1473,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الألمانية ألغراض خاصة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 403",
@@ -1142,7 +1493,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٦",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 404",
@@ -1157,7 +1513,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٧",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 405",
@@ -1172,7 +1533,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال ومطالعات ٣",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 406",
@@ -1187,7 +1553,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 407",
@@ -1202,7 +1573,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها ٧",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 408",
@@ -1217,7 +1593,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثات ٤",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GC 409",
@@ -1232,17 +1613,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات ٨",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "specialization_elective",
    "name": "متطلبات التخصص الاختيارية (قائمة الاختيار)",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 11
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
    "courses": [
     {
      "code": "GE 101",
@@ -1257,7 +1640,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة منظورة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 102",
@@ -1272,7 +1660,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة قانونية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 103",
@@ -1287,7 +1680,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة صحفية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 104",
@@ -1302,7 +1700,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة الدوبلاج",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 105",
@@ -1317,7 +1720,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة تتبعية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 106",
@@ -1332,7 +1740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة فورية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 107",
@@ -1347,7 +1760,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 108",
@@ -1362,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب مقارن",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 109",
@@ -1377,7 +1800,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "GE 110",
@@ -1392,7 +1820,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الأدب الرقمي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 205",
@@ -1407,20 +1840,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/German-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 90,
-  "compulsory": 51,
-  "optional": 39
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": null,
-  "source_note": "عناوين المصدر: متطلبات جامعة 16 ساعة (8 مقررات)، كلية 34 ساعة (18 إجباري + 16 اختياري)، تخصص 82 ساعة إجبارية (34 مقررًا) + 12 ساعة اختيارية (5 مقررات). ساعات كل مقرر مطبوعة في أعمدة الجدول لكن لم تُسجَّل هنا التزامًا بقاعدة «كود + اسم»؛ متاحة لو احتجتها."
- },
- "coverage_note": "برنامج اللغة الألمانية — كلية الألسن والترجمة، جامعة حورس، من «German-Language-Programme.pdf» على at.horus.edu.eg (طبقة نص). 67 مقررًا: 8 متطلبات جامعة (UC)، 9 متطلبات كلية إجبارية (FGC، لغة عربية 1–8 + مدخل إلى مناهج البحث)، 28 مقررًا في قائمة متطلبات الكلية الاختيارية (FGE: مدخل إلى لغات + لغة أجنبية ثانية 1–6 بأربع لغات)، 34 متطلب تخصص إجباري (GC)، و11 مقررًا في قائمة اختيارات التخصص — والطالب يختار منها 5 فقط حسب المصدر. **credits = null** لكل مقرر (المطلوب كود + اسم)، رغم أن أعمدة الساعات مطبوعة في الجداول. term = unspecified: المصدر لا يوزّع مقررات البرنامج الألماني على فصول دراسية في هذه الجداول. اسم UC 106 مطبوع في الاستخراج بحروف مكرّرة ومقطوعة («قضايا اجتماعيةةة (حقةةون الإنسةا») واسم FGC 809 مدموج بأعمدة الأرقام؛ أُصلحا إلى «قضايا اجتماعية (حقوق الإنسان)» و«مدخل إلى مناهج البحث» — التصحيح من نص المصدر نفسه. المصدر لا يذكر متطلبات سابقة لكل مقرر."
+ ]
 }

@@ -1,23 +1,23 @@
 {
- "id": "horus_chinese_language",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "chinese_language",
  "college_name": "برنامج اللغة الصينية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-  "page": "https://at.horus.edu.eg/chinese-language-programme-2/",
-  "notes": "«Programme Specification» لكلية الألسن والترجمة، جامعة حورس — PDF بطبقة نص. الصفحات الأولى جداول المتطلبات (جامعة/كلية/تخصص) بالكود والاسم والساعات، ثم توصيف كل مقرر."
+ "note": "",
+ "coverage_note": "برنامج برنامج اللغة الصينية — كلية الألسن والترجمة، جامعة حورس، من الملف المنشور على at.horus.edu.eg (طبقة نص). 95 مقررًا موزّعة على مجموعات المتطلبات كما في المصدر. credits = null لكل مقرر (كود + اسم)، رغم أن أعمدة الساعات مطبوعة في الجداول. term = unspecified لأن المصدر لا يوزّع هذه المقررات على فصول دراسية في هذه الجداول.  | مصدر الملف الأصلي: {\"primary\": \"https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf\", \"page\": \"https://at.horus.edu.eg/chinese-language-programme-2/\", \"notes\": \"«Programme Specification» لكلية الألسن والترجمة، جامعة حورس — PDF بطبقة نص. الصفحات الأولى جداول المتطلبات (جامعة/كلية/تخصص) بالكود والاسم والساعات، ثم توصيف كل مقرر.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 5,
+  "courses": 95,
+  "with_credits": 0,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "university",
    "name": "متطلبات الجامعة",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 8
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
    "courses": [
     {
      "code": "UC 101",
@@ -32,7 +32,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القديم (الفرعوني)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 102",
@@ -47,7 +52,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري القبطي والإسلامي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 103",
@@ -62,7 +72,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن في عصر النهضة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 104",
@@ -77,7 +92,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الفن المصري الحديث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 105",
@@ -92,7 +112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الحاسب الآلي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 106",
@@ -107,7 +132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "قضايا اجتماعية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 107",
@@ -122,7 +152,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات التفكير العلمي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "UC 108",
@@ -137,17 +172,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات البحث والتحليل",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "faculty_compulsory",
    "name": "متطلبات الكلية الإجبارية",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 8
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
    "courses": [
     {
      "code": "FCHC 101",
@@ -162,7 +199,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 202",
@@ -177,7 +219,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 303",
@@ -192,7 +239,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 404",
@@ -207,7 +259,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 505",
@@ -222,7 +279,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 606",
@@ -237,7 +299,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 707",
@@ -252,7 +319,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 808",
@@ -267,17 +339,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية 8",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "faculty_elective",
    "name": "متطلبات الكلية الاختيارية (قائمة الاختيار)",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 32
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
    "courses": [
     {
      "code": "FCHE 101",
@@ -292,7 +366,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 102",
@@ -307,7 +386,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الألمانية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 103",
@@ -322,7 +406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الفرنسية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 104",
@@ -337,7 +426,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الإسبانية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 205",
@@ -352,7 +446,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 206",
@@ -367,7 +466,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 207",
@@ -382,7 +486,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 208",
@@ -397,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 309",
@@ -412,7 +526,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 310",
@@ -427,7 +546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 311",
@@ -442,7 +566,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 312",
@@ -457,7 +586,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 413",
@@ -472,7 +606,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 414",
@@ -487,7 +626,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 415",
@@ -502,7 +646,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 416",
@@ -517,7 +666,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 517",
@@ -532,7 +686,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 518",
@@ -547,7 +706,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 519",
@@ -562,7 +726,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 520",
@@ -577,7 +746,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 621",
@@ -592,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 622",
@@ -607,7 +786,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 623",
@@ -622,7 +806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 624",
@@ -637,7 +826,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 725",
@@ -652,7 +846,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 726",
@@ -667,7 +866,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 727",
@@ -682,7 +886,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 728",
@@ -697,7 +906,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 829",
@@ -712,7 +926,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 830",
@@ -727,7 +946,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 831",
@@ -742,7 +966,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHE 832",
@@ -757,17 +986,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية7",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "spec_compulsory",
    "name": "متطلبات التخصص الإجبارية",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 35
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
    "courses": [
     {
      "code": "CHC 101",
@@ -782,7 +1013,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "قواعد اللغة الصينية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 102",
@@ -797,7 +1033,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى فن الترجمة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 103",
@@ -812,7 +1053,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "صوتيات اللغة الصينية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 104",
@@ -827,7 +1073,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 105",
@@ -842,7 +1093,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 106",
@@ -857,7 +1113,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 107",
@@ -872,7 +1133,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من الصينية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 108",
@@ -887,7 +1153,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 109",
@@ -902,7 +1173,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 201",
@@ -917,7 +1193,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى العربية 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 202",
@@ -932,7 +1213,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 203",
@@ -947,7 +1233,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 204",
@@ -962,7 +1253,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 205",
@@ -977,7 +1273,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 206",
@@ -992,7 +1293,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 207",
@@ -1007,7 +1313,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى الصينية 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 208",
@@ -1022,7 +1333,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى تاريخ أدب",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 209",
@@ -1037,7 +1353,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "دراسات لغوية1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 301",
@@ -1052,7 +1373,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى العربية 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 302",
@@ -1067,7 +1393,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 303",
@@ -1082,7 +1413,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 304",
@@ -1097,7 +1433,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى مناهج البحث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 305",
@@ -1112,7 +1453,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 306",
@@ -1127,7 +1473,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ أدب وحضارة1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 307",
@@ -1142,7 +1493,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى الصينية 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 308",
@@ -1157,7 +1513,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 309",
@@ -1172,7 +1533,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "دراسات لغوية2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 310",
@@ -1187,7 +1553,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نصوص 5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 401",
@@ -1202,7 +1573,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "تاريخ أدب وحضارة2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 402",
@@ -1217,7 +1593,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى العربية 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 403",
@@ -1232,7 +1613,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "دراسات لغوية 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 404",
@@ -1247,7 +1633,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مقال 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 405",
@@ -1262,7 +1653,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة إلى الصينية 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 406",
@@ -1277,7 +1673,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHC 407",
@@ -1292,17 +1693,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "دراسات لغوية 4",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "spec_elective",
    "name": "متطلبات التخصص الاختيارية (قائمة الاختيار)",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 12
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
    "courses": [
     {
      "code": "CHE 101",
@@ -1317,7 +1720,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة تتبعية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 102",
@@ -1332,7 +1740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة منظورة",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 103",
@@ -1347,7 +1760,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة اقتصادية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 104",
@@ -1362,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة قانونية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 105",
@@ -1377,7 +1800,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة علمية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 106",
@@ -1392,7 +1820,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة أدبية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 107",
@@ -1407,7 +1840,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة النفسي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 108",
@@ -1422,7 +1860,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "نقد أدبي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 109",
@@ -1437,7 +1880,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة الحاسوبي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 110",
@@ -1452,7 +1900,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب مقارن",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "CHE 111",
@@ -1467,7 +1920,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الأدب الرقمي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FCHC 809",
@@ -1482,20 +1940,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/Chinese-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "قاعة بحث — مدخل إلى مناهج البحث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 95,
-  "compulsory": 51,
-  "optional": 44
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": null,
-  "source_note": "ساعات كل مقرر مطبوعة في أعمدة الجداول لكنها لم تُسجَّل التزامًا بقاعدة «كود + اسم» (credits = null)."
- },
- "coverage_note": "برنامج برنامج اللغة الصينية — كلية الألسن والترجمة، جامعة حورس، من الملف المنشور على at.horus.edu.eg (طبقة نص). 95 مقررًا موزّعة على مجموعات المتطلبات كما في المصدر. credits = null لكل مقرر (كود + اسم)، رغم أن أعمدة الساعات مطبوعة في الجداول. term = unspecified لأن المصدر لا يوزّع هذه المقررات على فصول دراسية في هذه الجداول. "
+ ]
 }

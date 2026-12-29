@@ -1,23 +1,23 @@
 {
- "id": "horus_english_language",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "english_language",
  "college_name": "كلية الألسن والترجمة — برنامج اللغة الإنجليزية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-  "page": "https://at.horus.edu.eg/english-language-programme/",
-  "notes": "«Programme Specification — برنامج اللغة الإنجليزية»، كلية الألسن والترجمة، جامعة حورس (30 صفحة، PDF بطبقة نص). يضم متطلبات الكلية، متطلبات التخصص الإجبارية موزّعة على الفصول الدراسية (الأول/الثاني) لأربعة مستويات، ثم قائمة اختيارات التخصص."
+ "note": "",
+ "coverage_note": "برنامج اللغة الإنجليزية — كلية الألسن والترجمة، جامعة حورس، من «English-Language-Programme.pdf» على at.horus.edu.eg (طبقة نص، لا مسح). 67 مقررًا: 9 متطلبات كلية إجبارية (لغة عربية 1–8 + قاعة بحث)، 8 متطلبات كلية اختيارية (FGE…)، 37 متطلب تخصص إجباري (EC 101–409)، و13 مقررًا في قائمة اختيارات التخصص (EE 101–113) والطالب يختار منها 5. **الساعات غير مسجّلة (credits = null)**: الملف المنشور يعطي الإجماليات فقط (34/82/12 ساعة) ولا يعطي ساعات لكل مقرر. الفصل الدراسي مسجّل t1/t2 حيث ذكره المصدر صريحًا (الفصل الدراسي الأول/الثاني) للمقررات الإجبارية بالتخصص؛ ومتطلبات الكلية والاختيارات term = unspecified. أكواد المتطلبات المشتركة مطبوعة في المصدر بصيغة «FGE 101/FCHE 101/FSE 101/FFE103» وسُجّل الكود الأول كما هو. EC 305 («مدخل إلى مناهج البحث») لم يظهر كعنوان مقرر مستقل بل كمرجع متطلب سابق؛ سُجّل لإكمال 37 مقررًا الإجبارية التي يذكرها المصدر. المصدر لا يذكر متطلبات سابقة لكل مقرر في الجداول. | مصدر الملف الأصلي: {\"primary\": \"https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf\", \"page\": \"https://at.horus.edu.eg/english-language-programme/\", \"notes\": \"«Programme Specification — برنامج اللغة الإنجليزية»، كلية الألسن والترجمة، جامعة حورس (30 صفحة، PDF بطبقة نص). يضم متطلبات الكلية، متطلبات التخصص الإجبارية موزّعة على الفصول الدراسية (الأول/الثاني) لأربعة مستويات، ثم قائمة اختيارا | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 2,
+  "courses": 67,
+  "with_credits": 0,
+  "with_term": 50
  },
- "departments": [
+ "programs": [
   {
    "id": "faculty_requirements",
    "name": "متطلبات الكلية (إجباري + اختياري)",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 17
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
    "courses": [
     {
      "code": "FEC 101",
@@ -32,7 +32,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 202",
@@ -47,7 +52,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 303",
@@ -62,7 +72,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 404",
@@ -77,7 +92,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 505",
@@ -92,7 +112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 606",
@@ -107,7 +132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 707",
@@ -122,7 +152,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 808",
@@ -137,7 +172,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة عربية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FEC 809",
@@ -152,7 +192,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "قاعة بحث",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 101",
@@ -167,7 +212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى اللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 206",
@@ -182,7 +232,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (1) إنجليزي",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 310",
@@ -197,7 +252,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (2) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 414",
@@ -212,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (3) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 518",
@@ -227,7 +292,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (4) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 622",
@@ -242,7 +312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (5) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 726",
@@ -257,7 +332,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (6) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "FGE 830",
@@ -272,17 +352,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ثانية (7) إنجليزية",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "source_page": null
     }
    ]
   },
   {
    "id": "specialization",
    "name": "متطلبات التخصص",
-   "department_type": "requirement_group",
-   "counts": {
-    "courses": 50
-   },
+   "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
    "courses": [
     {
      "code": "EC 305",
@@ -297,7 +379,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": "الكود ظهر في المصدر كمرجع «متطلب سابق» داخل وصف مقرر، ومقرر «مناهج البحث» مذكور بالكود EC 305؛ سُجّل هنا لإكمال 37 مقررًا إجباريًا المذكورة في المصدر."
+     "note": "الكود ظهر في المصدر كمرجع «متطلب سابق» داخل وصف مقرر، ومقرر «مناهج البحث» مذكور بالكود EC 305؛ سُجّل هنا لإكمال 37 مقررًا إجباريًا المذكورة في المصدر.",
+     "title": "مدخل إلى مناهج البحث",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 101",
@@ -312,7 +399,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 102",
@@ -327,7 +419,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "صوتيات (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 103",
@@ -342,7 +439,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 104",
@@ -357,7 +459,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 105",
@@ -372,7 +479,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مهارات الدراسة والتفكيرالنقدي باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 106",
@@ -387,7 +499,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 107",
@@ -402,7 +519,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات وكتابة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 108",
@@ -417,7 +539,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مفردات لغوية وقواعد (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 109",
@@ -432,7 +559,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 110",
@@ -447,7 +579,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 201",
@@ -462,7 +599,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 202",
@@ -477,7 +619,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 203",
@@ -492,7 +639,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مفردات لغوية وقواعد (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 204",
@@ -507,7 +659,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 205",
@@ -522,7 +679,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "حضارة 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 206",
@@ -537,7 +699,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "صوتيات (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 207",
@@ -552,7 +719,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 208",
@@ -567,7 +739,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات وكتابة (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 209",
@@ -582,7 +759,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 301",
@@ -597,7 +779,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (5)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 302",
@@ -612,7 +799,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها (4)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 303",
@@ -627,7 +819,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 304",
@@ -642,7 +839,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "حضارة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 306",
@@ -657,7 +859,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (6)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 307",
@@ -672,7 +879,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "انجليزية لأغراض خاصة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 308",
@@ -687,7 +899,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات وكتابة (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 309",
@@ -702,7 +919,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 401",
@@ -717,7 +939,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها (5)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 402",
@@ -732,7 +959,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (7)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 403",
@@ -747,7 +979,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "استماع ومحادثة (4)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 404",
@@ -762,7 +999,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات (4)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 405",
@@ -777,7 +1019,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "انجليزية لأغراض خاصة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 406",
@@ -792,7 +1039,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب ونقد (8)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 407",
@@ -807,7 +1059,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة من العربية وإليها (6)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 408",
@@ -822,7 +1079,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "مطالعات وكتابة (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EC 409",
@@ -837,7 +1099,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "لغويات (5)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 101",
@@ -852,7 +1119,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة منظورة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 102",
@@ -867,7 +1139,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة تتبعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 103",
@@ -882,7 +1159,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة فورية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 104",
@@ -897,7 +1179,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة الشاشة (Subtitling)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 105",
@@ -912,7 +1199,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة الدبالج (Dubbing)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 106",
@@ -927,7 +1219,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة علمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 107",
@@ -942,7 +1239,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "ترجمة أدبية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 108",
@@ -957,7 +1259,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة النفسي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 109",
@@ -972,7 +1279,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة الاجتماعي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 110",
@@ -987,7 +1299,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "علم اللغة المعرفي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 111",
@@ -1002,7 +1319,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "أدب أمريكي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 112",
@@ -1017,7 +1339,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "الأدب الرقمي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     },
     {
      "code": "EE 113",
@@ -1032,20 +1359,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://at.horus.edu.eg/wp-content/uploads/2025/02/English-Language-Programme.pdf",
-     "note": null
+     "note": null,
+     "title": "آداب عالمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 67,
-  "compulsory": 46,
-  "optional": 21
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": null,
-  "source_note": "المصدر يذكر في العناوين: متطلبات كلية 34 ساعة (18 إجباري + 16 اختياري)، متطلبات تخصص إجبارية 82 ساعة = 37 مقررًا، واختيارات تخصص 12 ساعة = 5 مقررات. لم تُسجَّل ساعات لكل مقرر لأن جداول الساعات غير مطبوعة لكل مقرر في هذا الملف (المطلوب كود + اسم فقط)."
- },
- "coverage_note": "برنامج اللغة الإنجليزية — كلية الألسن والترجمة، جامعة حورس، من «English-Language-Programme.pdf» على at.horus.edu.eg (طبقة نص، لا مسح). 67 مقررًا: 9 متطلبات كلية إجبارية (لغة عربية 1–8 + قاعة بحث)، 8 متطلبات كلية اختيارية (FGE…)، 37 متطلب تخصص إجباري (EC 101–409)، و13 مقررًا في قائمة اختيارات التخصص (EE 101–113) والطالب يختار منها 5. **الساعات غير مسجّلة (credits = null)**: الملف المنشور يعطي الإجماليات فقط (34/82/12 ساعة) ولا يعطي ساعات لكل مقرر. الفصل الدراسي مسجّل t1/t2 حيث ذكره المصدر صريحًا (الفصل الدراسي الأول/الثاني) للمقررات الإجبارية بالتخصص؛ ومتطلبات الكلية والاختيارات term = unspecified. أكواد المتطلبات المشتركة مطبوعة في المصدر بصيغة «FGE 101/FCHE 101/FSE 101/FFE103» وسُجّل الكود الأول كما هو. EC 305 («مدخل إلى مناهج البحث») لم يظهر كعنوان مقرر مستقل بل كمرجع متطلب سابق؛ سُجّل لإكمال 37 مقررًا الإجبارية التي يذكرها المصدر. المصدر لا يذكر متطلبات سابقة لكل مقرر في الجداول."
+ ]
 }

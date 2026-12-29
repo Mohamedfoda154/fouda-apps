@@ -1,24 +1,23 @@
 {
- "id": "horus_architecture_urban_design",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "architecture_urban_design",
  "college_name": "كلية الفنون الجميلة والتصميم — قسم العمارة، برنامج العمارة والتصميم الحضري",
- "year": "2026",
- "source": {
-  "primary": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-  "page": "https://fa.horus.edu.eg/architecture-and-urban-design-program-regulation/",
-  "notes": "«اللائحة الداخلية — نظام الساعات المعتمدة» لقسم العمارة، برنامج العمارة والتصميم الحضري، كلية الفنون الجميلة والتصميم — جامعة حورس (يونيو 2026، 117 صفحة، PDF بطبقة نص). جداول الخطة الدراسية للمستويات الخمسة (سطور 2088-2380 في النص المستخرج) فيها لكل مقرر: Code / Course Title (EN+AR) / Cr.Hrs / Lec / Ex / Lab / Prerequisite، وكل فصل ينتهي بسطر «Total Hrs» بمجاميعه."
+ "note": "",
+ "coverage_note": "برنامج العمارة والتصميم الحضري (قسم العمارة) بكلية الفنون الجميلة والتصميم — جامعة حورس، من اللائحة الداخلية المنشورة على موقع الكلية (117 صفحة). الخطة 5 مستويات × فصلان = 10 فصول، و57 صفًا في الجدول: 6+6 / 6+6 / 6+6 / 6+6 / 5+4. كل مجموع فصلي في الملف مطابق لسطر «Total Hrs» المطبوع في اللائحة: 21/23، 24/25، 25/20، 22/22، 25/25 (المجموع 232). 160 ساعة معتمدة هي المطلوب للتخرج؛ مجموع صفوف الخطة 232 لأن جداول الاختياري تعرض كل البدائل (أكواد مثل ARC 2XX / ARC 3XX / ARC 4XX) والطالب يختار منها. المقررات الاختيارية مسجّلة بكودها المطبوع كما هو (فيه X) مع code_note، وتكرار الكود يعني بدائل مختلفة في نفس الفصل. «Field Training 1/2» (XXX 291 / XXX 391) بصفر ساعات معتمدة كما في اللائحة. الأسماء العربية مأخوذة من السطر العربي أسفل كل صف، والإنجليزية من السطر/السطرين أعلاه. المتطلب السابق مسجّل حيث يظهر كود في آخر عمود. | مصدر الملف الأصلي: {\"primary\": \"https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf\", \"page\": \"https://fa.horus.edu.eg/architecture-and-urban-design-pr | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 10,
+  "courses": 57,
+  "with_credits": 57,
+  "with_term": 57
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "المستوى 1 — الفصل الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 21.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "BAS 012",
@@ -42,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "English Language 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 001",
@@ -66,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 004",
@@ -90,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Physics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 006",
@@ -114,7 +128,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Mechanics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 003",
@@ -138,7 +157,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "History of the Art of Civilizations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 009",
@@ -162,18 +186,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Design Basics: Form & Color",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "المستوى 1 — الفصل الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 23.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "BAS 013",
@@ -197,7 +222,12 @@
      "prerequisite": "BAS 012",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "English Language 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 002",
@@ -221,7 +251,12 @@
      "prerequisite": "BAS 001",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Statics and Probability Theory",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 005",
@@ -245,7 +280,12 @@
      "prerequisite": "BAS 004",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Building Physics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 007",
@@ -269,7 +309,12 @@
      "prerequisite": "BAS 006",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Mechanics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 008",
@@ -293,7 +338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Industrial Chemistry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 020",
@@ -317,18 +367,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Engineering Drawing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "المستوى 2 — الفصل الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 24.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 117",
@@ -352,7 +403,12 @@
      "prerequisite": "BAS 003",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "History of Architecture",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 11X",
@@ -376,7 +432,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "General Elective 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 123",
@@ -400,7 +461,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Scientific Research in English",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 110",
@@ -424,7 +490,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Training and Basic Design I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 112",
@@ -448,7 +519,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Drawing and Architectural Representation I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 115",
@@ -472,18 +548,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Building Construction I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "المستوى 2 — الفصل الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 25.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "BAS 151",
@@ -507,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "History of Engineering & Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 102",
@@ -531,7 +613,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Design Culture                                                  General and Sculpture",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 111",
@@ -555,7 +642,12 @@
      "prerequisite": "ARC 110",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Training and Basic Design II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 113",
@@ -579,7 +671,12 @@
      "prerequisite": "ARC 112",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Design I",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 116",
@@ -603,7 +700,12 @@
      "prerequisite": "ARC 115",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Building Construction II 2 إنشاء مباني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 121",
@@ -627,18 +729,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Technical Drawing I: 2D",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "المستوى 3 — الفصل الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 25.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 210",
@@ -662,7 +765,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Theory of Architecture I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 212",
@@ -686,7 +794,12 @@
      "prerequisite": "ARC 113",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Design II",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 214",
@@ -710,7 +823,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Urban & Landscape",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 217",
@@ -734,7 +852,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Urban & Landscape ARC 214                                           5        3       1     4     -         -",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 2XX",
@@ -758,7 +881,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "ARC 217   Structural Analysis 3        2       1     2     -         -",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 2XX",
@@ -782,18 +910,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective A2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "المستوى 3 — الفصل الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 20.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 211",
@@ -817,7 +946,12 @@
      "prerequisite": "ARC 210",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Theory of Architecture II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 213",
@@ -841,7 +975,12 @@
      "prerequisite": "ARC 212",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Design III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 218",
@@ -865,7 +1004,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Design III ARC 213                                           6        4       1     5     -     ARC 212",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 281",
@@ -889,7 +1033,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Communication              & Presentation Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 282",
@@ -913,7 +1062,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Analysis & Research Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "XXX 291",
@@ -937,18 +1091,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "المستوى 4 — الفصل الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 22.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 310",
@@ -972,7 +1127,12 @@
      "prerequisite": "ARC 213",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Foundations of Urban Design أسس:1 إستوديو التصميم العمراني",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 313",
@@ -996,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Housing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1020,7 +1185,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1044,7 +1214,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1068,7 +1243,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "BAS 325",
@@ -1092,18 +1272,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Societal Issues",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "المستوى 4 — الفصل الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 22.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 311",
@@ -1127,7 +1308,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Urban Design History & Theories",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 326",
@@ -1151,7 +1337,12 @@
      "prerequisite": "ARC 310",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Urban Design Studio II: District and Neighborhood Context",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1175,7 +1366,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B4                                                    Elective A3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1199,7 +1395,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B5",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 3XX",
@@ -1223,7 +1424,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective A2 Architectural Elective B6                                                    ARC 2XX",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "XXX 391",
@@ -1247,18 +1453,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective B6                                                    ARC 2XX ARC 3XX                                               4        3       2     2    - Field Training",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5_t1",
    "name": "المستوى 5 — الفصل الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 25.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 410",
@@ -1282,7 +1489,12 @@
      "prerequisite": "ARC 326",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Hrs      s Urban Design Studio III",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 415",
@@ -1306,7 +1518,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Project        I: Research and                                                up to 2.0 Conceptual Design*",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 414",
@@ -1330,7 +1547,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Land Use and Transportation Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 4XX",
@@ -1354,7 +1576,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective C1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 4XX",
@@ -1378,18 +1605,19 @@
      "prerequisite": "ARC 3XX",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective C2 Elective B5 2إختياري عمارة ج",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5_t2",
    "name": "المستوى 5 — الفصل الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 25.0,
+   "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
    "courses": [
     {
      "code": "ARC 422",
@@ -1413,7 +1641,12 @@
      "prerequisite": "ARC 415",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Project          II : Design Development         and   Final                                                ARC 410 & Exposition",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 421",
@@ -1437,7 +1670,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Profession Practice",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 4XX",
@@ -1461,7 +1699,12 @@
      "prerequisite": "ARC 410",
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective C3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     },
     {
      "code": "ARC 4XX",
@@ -1485,78 +1728,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fa.horus.edu.eg/wp-content/uploads/2026/11/16-6-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%8A.pdf",
-     "note": null
+     "note": null,
+     "title": "Architectural Elective C4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Cr.Hrs (الساعات المعتمدة) + Lec / Ex / Lab (ساعات أسبوعية) + Prerequisite.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 57,
-  "levels_published": 5,
-  "per_level": {
-   "المستوى 1": 12,
-   "المستوى 2": 12,
-   "المستوى 3": 12,
-   "المستوى 4": 12,
-   "المستوى 5": 9
-  }
- },
- "credits_total": {
-  "graduation_required": 160,
-  "sum_of_plan_rows": 232.0,
-  "source_note": "اللائحة: 160 ساعة معتمدة للتخرج (متطلبات جامعة 16 + كلية 34 + تخصص وتخصص دقيق 110). مجموع صفوف الخطة 232 لأن الخطة تعرض بدائل الاختياري (ARC 2XX/3XX/4XX) كلها."
- },
- "printed_semester_totals": [
-  {
-   "level": 1,
-   "semester": 1,
-   "total_hrs": 21
-  },
-  {
-   "level": 1,
-   "semester": 2,
-   "total_hrs": 23
-  },
-  {
-   "level": 2,
-   "semester": 1,
-   "total_hrs": 24
-  },
-  {
-   "level": 2,
-   "semester": 2,
-   "total_hrs": 25
-  },
-  {
-   "level": 3,
-   "semester": 1,
-   "total_hrs": 25
-  },
-  {
-   "level": 3,
-   "semester": 2,
-   "total_hrs": 20
-  },
-  {
-   "level": 4,
-   "semester": 1,
-   "total_hrs": 22
-  },
-  {
-   "level": 4,
-   "semester": 2,
-   "total_hrs": 22
-  },
-  {
-   "level": 5,
-   "semester": 1,
-   "total_hrs": 25
-  },
-  {
-   "level": 5,
-   "semester": 2,
-   "total_hrs": 25
-  }
- ],
- "coverage_note": "برنامج العمارة والتصميم الحضري (قسم العمارة) بكلية الفنون الجميلة والتصميم — جامعة حورس، من اللائحة الداخلية المنشورة على موقع الكلية (117 صفحة). الخطة 5 مستويات × فصلان = 10 فصول، و57 صفًا في الجدول: 6+6 / 6+6 / 6+6 / 6+6 / 5+4. كل مجموع فصلي في الملف مطابق لسطر «Total Hrs» المطبوع في اللائحة: 21/23، 24/25، 25/20، 22/22، 25/25 (المجموع 232). 160 ساعة معتمدة هي المطلوب للتخرج؛ مجموع صفوف الخطة 232 لأن جداول الاختياري تعرض كل البدائل (أكواد مثل ARC 2XX / ARC 3XX / ARC 4XX) والطالب يختار منها. المقررات الاختيارية مسجّلة بكودها المطبوع كما هو (فيه X) مع code_note، وتكرار الكود يعني بدائل مختلفة في نفس الفصل. «Field Training 1/2» (XXX 291 / XXX 391) بصفر ساعات معتمدة كما في اللائحة. الأسماء العربية مأخوذة من السطر العربي أسفل كل صف، والإنجليزية من السطر/السطرين أعلاه. المتطلب السابق مسجّل حيث يظهر كود في آخر عمود."
+ ]
 }

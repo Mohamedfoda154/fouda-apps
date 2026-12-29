@@ -1,24 +1,23 @@
 {
- "id": "horus_health_informatics_and_management",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "health_informatics_and_management",
  "college_name": "كلية تكنولوجيا العلوم الصحية التطبيقية — تكنولوجيا المعلومات وإدارة الرعاية الصحية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-  "page": "https://ahst.horus.edu.eg/students-student-manual/",
-  "notes": "دليل الطالب 2025 لكلية تكنولوجيا العلوم الصحية التطبيقية — جامعة حورس (34 صفحة، PDF بطبقة نص). جداول المقررات لكل برنامج: Course Code / Course Title / D / P / CH / Total Marks / Written Exam Time / Prerequisite Course(s)."
+ "note": "",
+ "coverage_note": "برنامج تكنولوجيا المعلومات وإدارة الرعاية الصحية (Health Informatics and Management Technology Program) — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس، من دليل الطالب 2025 المنشور على موقع الكلية. 38 مقررًا في المستويات 2 و3 و4 (ستة فصول دراسية) بالكود والاسم الإنجليزي والساعات (D/P/CH) والدرجات الكلية والمتطلب السابق. **المستوى الأول غير منشور في الدليل** كجدول مقررات (لا يوجد جدول Level 1 لأي من برامج الكلية الخمسة؛ تُذكر أكواده FAC-1xx وUNI-1xx فقط كمتطلبات سابقة)، فلم تُسجَّل مقرراته بدلًا من اختراعها. الفصل الدراسي مسجّل t1/t2 حسب «Level X: semester 1/2» في المصدر. صفوف المقررات الاختيارية مطبوعة في المصدر بكود عام «FEC-22# / FEC-32# / FEC-42#» وباسم «Elective Course (n)*» وسُجّلت كما هي. الدرجات الكلية (50/100/150) منقولة كما هي في عمود Total Marks. المصدر لا يطبع إجماليات لكل فصل، فلم تُضف أي إجماليات. | مصدر الملف الأصلي: {\"primary\": \"https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf\", \"page\": \"https://ahst.horus.edu.eg/students-student-manual/\", \"notes\": \"دليل الطالب 2025 لكلية تكنولوجيا العلوم الصحية التطبيقية — جامعة حورس (34 صفحة، PDF بطبقة نص). جداول المقررات لكل برنامج: Course Code / Course Title / D / P / CH / Total Marks / Written E | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 6,
+  "courses": 38,
+  "with_credits": 38,
+  "with_term": 38
  },
- "departments": [
+ "programs": [
   {
    "id": "level_2_t1",
    "name": "المستوى 2 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 12,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-201",
@@ -42,7 +41,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Probability Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-202",
@@ -64,7 +68,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Strategic Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-203",
@@ -86,7 +95,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Network Fundamentals",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-205",
@@ -110,7 +124,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Information Coding",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-206",
@@ -134,18 +153,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Healthcare information technology and artificial intelligence",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "المستوى 2 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-207",
@@ -167,7 +187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Healthcare Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-208",
@@ -189,7 +214,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Quality Management in Healthcare",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-209",
@@ -211,7 +241,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Cyber Security",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-210",
@@ -235,7 +270,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Information Coding",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-211",
@@ -257,7 +297,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Risk Assessment in Healthcare",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-212",
@@ -279,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Intelligent Decision Support Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-213",
@@ -301,18 +351,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Installation and Maintenance of Health IT",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "المستوى 3 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-301",
@@ -336,7 +387,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Probability Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-302",
@@ -358,7 +414,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Strategic Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-303",
@@ -382,7 +443,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Foundation of Telehealth",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-304",
@@ -407,7 +473,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Information Coding",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-305",
@@ -431,7 +502,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Healthcare administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-306",
@@ -456,18 +532,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Methodology and Biostatistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "المستوى 3 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 14,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-307",
@@ -489,7 +566,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Operating Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-308",
@@ -511,7 +593,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Design Analysis of Algorithms",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-309",
@@ -535,7 +622,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Information Technology in",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-310",
@@ -557,7 +649,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Business Communication",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-311",
@@ -579,7 +676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Informatics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-312",
@@ -601,7 +703,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-313",
@@ -625,18 +732,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Care Economics and Health",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "المستوى 4 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-401",
@@ -658,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Database Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-402",
@@ -680,7 +793,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Human Resource Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-403",
@@ -704,7 +822,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Information Security Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-404",
@@ -728,7 +851,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Health Informatics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-405",
@@ -752,7 +880,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Computational Thinking and Coding",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-406",
@@ -776,7 +909,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training MHI-",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-407",
@@ -800,18 +938,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Ethics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "المستوى 4 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "MHI-408",
@@ -835,7 +974,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Hospital Information Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-409",
@@ -859,7 +1003,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Data Structures and Big Data Analytics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-410",
@@ -883,7 +1032,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Cloud Computing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-411",
@@ -907,7 +1061,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "MHI-412",
@@ -929,7 +1088,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Documentation in Healthcare facilities",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-413",
@@ -951,19 +1115,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "First Aid",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 38,
-  "levels_published": 3
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": 87,
-  "source_note": "مجموع ساعات صفوف الجدول = 87. صفحة نظام الدراسة بالكلية تذكر 128 ساعة معتمدة إجمالًا للبرنامج (10 متطلبات جامعة + 30 متطلبات كلية + 88 متطلبات برنامج)، لكن جدول المستوى الأول (متطلبات الجامعة والكلية ومقررات البرنامج في المستوى الأول) غير مطبوع في الدليل — لذلك مجموع الصفوف أقل من 128."
- },
- "coverage_note": "برنامج تكنولوجيا المعلومات وإدارة الرعاية الصحية (Health Informatics and Management Technology Program) — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس، من دليل الطالب 2025 المنشور على موقع الكلية. 38 مقررًا في المستويات 2 و3 و4 (ستة فصول دراسية) بالكود والاسم الإنجليزي والساعات (D/P/CH) والدرجات الكلية والمتطلب السابق. **المستوى الأول غير منشور في الدليل** كجدول مقررات (لا يوجد جدول Level 1 لأي من برامج الكلية الخمسة؛ تُذكر أكواده FAC-1xx وUNI-1xx فقط كمتطلبات سابقة)، فلم تُسجَّل مقرراته بدلًا من اختراعها. الفصل الدراسي مسجّل t1/t2 حسب «Level X: semester 1/2» في المصدر. صفوف المقررات الاختيارية مطبوعة في المصدر بكود عام «FEC-22# / FEC-32# / FEC-42#» وباسم «Elective Course (n)*» وسُجّلت كما هي. الدرجات الكلية (50/100/150) منقولة كما هي في عمود Total Marks. المصدر لا يطبع إجماليات لكل فصل، فلم تُضف أي إجماليات."
+ ]
 }

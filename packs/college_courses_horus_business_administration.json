@@ -1,26 +1,23 @@
 {
- "id": "horus_business_administration",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "business_administration",
  "college_name": "كلية إدارة الأعمال — برنامج إدارة الأعمال باللغة الإنجليزية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-  "page": "https://bus.horus.edu.eg/program-specification-2/",
-  "notes": "«Management Program — Program Specification 2025-2026» لكلية إدارة الأعمال جامعة حورس (19 صفحة، PDF بطبقة نص عربي/إنجليزي). جدول «Program courses according to the expected study plan» فيه لكل مقرر: Academic Level / Semester / Course Code / Course Title / Course Type (Compulsory-Elective) / Requirement Category (جامعة-كلية-مساند للتخصص-تخصص) / Credit Points / Theoretical / Practical."
+ "note": "",
+ "coverage_note": "برنامج إدارة الأعمال (Management) بكلية إدارة الأعمال — جامعة حورس، من Program Specification 2025-2026 على موقع الكلية. 55 مقررًا في 4 مستويات وفصلين (خريف = t1، ربيع = t2)، مطابقة لإجمالي المصدر: 55 مقررًا و135 نقطة معتمدة. مقررا «Graduation Project (1)» و«(2)» مطبوعان بلا كود (عمود الكود «----------») وفئتهما «اختيارات حرة» — سُجّلا بالاسم والكود null. عمود «Requirement Category» محفوظ في category_printed (جامعة / كلية / مساند للتخصص / تخصص / اختيارات حرة). الأسماء الإنجليزية مسجّلة كما هي في المصدر (بما فيها «Managing organizational Behavior» و«Insurance & Mathematics»). تحقّق: عدد المقررات الإجبارية 39 (112 نقطة) مطابق تمامًا لملخص المصدر، وعدد الاختيارية 16 مطابق أيضًا، لكن مجموع نقاط الاختيارية في الجدول 38 نقطة بينما ملخص المصدر يقول 23 نقطة (135 = 112 + 23) — سُجّلت الصفوف كما هي والفرق موثّق هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر. | مصدر الملف الأصلي: {\"primary\": \"https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf\", \"page\": \"https://bus.horus.edu.eg/program-specification-2/\", \"notes\": \"«Management Program — Program Specification 2025-2026» لكلية إدارة الأعمال جامعة حورس (19 صفحة، PDF بطبقة نص عربي/إنجليزي). جدول «Program courses according to the expected study plan» فيه لكل مقرر: Academic Level / Semester / Course Cod | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 8,
+  "courses": 55,
+  "with_credits": 55,
+  "with_term": 55
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "Level 1 — الفصل الأول (خريف)",
-   "department_type": "level",
-   "counts": {
-    "courses": 8,
-    "compulsory": 6,
-    "optional": 2
-   },
-   "credits_sum_of_rows": 18.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "UMC 101",
@@ -46,7 +43,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "English Language",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UMC 102",
@@ -72,7 +74,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Human Rights",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UEC 005",
@@ -98,7 +105,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ACCT.101",
@@ -124,7 +136,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Accounting (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT.101",
@@ -150,7 +167,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ECON.101",
@@ -176,7 +198,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Microeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "BLAW.201",
@@ -202,7 +229,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Business (Commercial) Law",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UEC 001",
@@ -228,20 +260,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Communication Skills",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "Level 1 — الفصل الثاني (ربيع)",
-   "department_type": "level",
-   "counts": {
-    "courses": 9,
-    "compulsory": 6,
-    "optional": 3
-   },
-   "credits_sum_of_rows": 19.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "UMC 203",
@@ -267,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Information Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UMC 205",
@@ -293,7 +329,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Psychology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UEC 002",
@@ -319,7 +360,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Quality Assurance in Education",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ACCT.102",
@@ -345,7 +391,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Accounting (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "BENG.101",
@@ -371,7 +422,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Business English (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MATH.101",
@@ -397,7 +453,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics of Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT.102",
@@ -423,7 +484,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Managing organizational Behavior",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UEC 003",
@@ -449,7 +515,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Scientific Thinking Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UEC 004",
@@ -475,20 +546,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Presentation Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "Level 2 — الفصل الأول (خريف)",
-   "department_type": "level",
-   "counts": {
-    "courses": 6,
-    "compulsory": 6,
-    "optional": 0
-   },
-   "credits_sum_of_rows": 18.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "ACCT.201",
@@ -514,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Intermediate Accounting (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MKTG.201",
@@ -540,7 +615,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Marketing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT.202",
@@ -566,7 +646,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Operations Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "BENG.201",
@@ -592,7 +677,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Business English (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "STAT.201",
@@ -618,7 +708,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ECON.201",
@@ -644,20 +739,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Macroeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "Level 2 — الفصل الثاني (ربيع)",
-   "department_type": "level",
-   "counts": {
-    "courses": 6,
-    "compulsory": 5,
-    "optional": 1
-   },
-   "credits_sum_of_rows": 17.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "ACCT.202",
@@ -683,7 +777,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Cost Accounting (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT.201",
@@ -709,7 +808,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Public Administration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "HRMT.201",
@@ -735,7 +839,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Human Resource Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "STAT 202",
@@ -761,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Insurance & Mathematics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ITBU.201",
@@ -787,7 +901,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Applications (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "UMC 204",
@@ -813,20 +932,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Correspondences & Report Writing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "Level 3 — الفصل الأول (خريف)",
-   "department_type": "level",
-   "counts": {
-    "courses": 7,
-    "compulsory": 3,
-    "optional": 4
-   },
-   "credits_sum_of_rows": 21.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "STAT. 301",
@@ -852,7 +970,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Applied Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ECON. 203",
@@ -878,7 +1001,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Money and Banking Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "FINA.301",
@@ -904,7 +1032,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Financial Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ITBU. 301",
@@ -930,7 +1063,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Applications (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "HRMT. 305",
@@ -956,7 +1094,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Ethics and Social Responsibility",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MKTG. 304",
@@ -982,7 +1125,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Public Relations and Media Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MKTG. 202",
@@ -1008,20 +1156,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Marketing Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "Level 3 — الفصل الثاني (ربيع)",
-   "department_type": "level",
-   "counts": {
-    "courses": 7,
-    "compulsory": 5,
-    "optional": 2
-   },
-   "credits_sum_of_rows": 21.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "MGMT. 302",
@@ -1047,7 +1194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Purchasing &Inventory Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 404",
@@ -1073,7 +1225,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Quality Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 405",
@@ -1099,7 +1256,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Organizational Theory and Design.",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 401",
@@ -1125,7 +1287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Strategic Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ECON. 301",
@@ -1151,7 +1318,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Public Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ITBU. 409",
@@ -1177,7 +1349,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Management Information Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 305",
@@ -1203,20 +1380,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Leadership & Motivation",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "Level 4 — الفصل الأول (خريف)",
-   "department_type": "level",
-   "counts": {
-    "courses": 6,
-    "compulsory": 4,
-    "optional": 2
-   },
-   "credits_sum_of_rows": 18.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "ACCT. 404",
@@ -1242,7 +1418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "BUSI. 301",
@@ -1268,7 +1449,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Business Research Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 303",
@@ -1294,7 +1480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Small &Medium Business Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 403",
@@ -1320,7 +1511,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "ECON. 304",
@@ -1346,7 +1542,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Managerial Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": null,
@@ -1372,20 +1573,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Graduation Project (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "Level 4 — الفصل الثاني (ربيع)",
-   "department_type": "level",
-   "counts": {
-    "courses": 6,
-    "compulsory": 4,
-    "optional": 2
-   },
-   "credits_sum_of_rows": 18.0,
+   "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
    "courses": [
     {
      "code": "MGMT. 301",
@@ -1411,7 +1611,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Quantitative Methods for Business",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 407",
@@ -1437,7 +1642,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Contemporary Issues in Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT 406",
@@ -1463,7 +1673,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "International Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "MGMT. 402",
@@ -1489,7 +1704,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Feasibility Studies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": "FINA. 302",
@@ -1515,7 +1735,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Financial Markets and Institutions",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     },
     {
      "code": null,
@@ -1541,27 +1766,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://bus.horus.edu.eg/wp-content/uploads/2026/01/Program-Specification.pdf",
-     "note": null
+     "note": null,
+     "title": "Graduation Project (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول البرنامج: Credit Points + Weekly Hours (Theoretical teaching / Practical training).",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 55,
-  "levels_published": 4,
-  "per_level": {
-   "Level 1": 17,
-   "Level 2": 12,
-   "Level 3": 14,
-   "Level 4": 12
-  }
- },
- "credits_total": {
-  "value": 135,
-  "sum_of_rows": 150.0,
-  "compulsory_sum": 112,
-  "elective_rows_sum": 38,
-  "source_note": "الملخص في المصدر: 39 مقررًا إجباريًا (112 نقطة) + 16 اختياريًا (23 نقطة) = 55 مقررًا / 135 نقطة"
- },
- "coverage_note": "برنامج إدارة الأعمال (Management) بكلية إدارة الأعمال — جامعة حورس، من Program Specification 2025-2026 على موقع الكلية. 55 مقررًا في 4 مستويات وفصلين (خريف = t1، ربيع = t2)، مطابقة لإجمالي المصدر: 55 مقررًا و135 نقطة معتمدة. مقررا «Graduation Project (1)» و«(2)» مطبوعان بلا كود (عمود الكود «----------») وفئتهما «اختيارات حرة» — سُجّلا بالاسم والكود null. عمود «Requirement Category» محفوظ في category_printed (جامعة / كلية / مساند للتخصص / تخصص / اختيارات حرة). الأسماء الإنجليزية مسجّلة كما هي في المصدر (بما فيها «Managing organizational Behavior» و«Insurance & Mathematics»). تحقّق: عدد المقررات الإجبارية 39 (112 نقطة) مطابق تمامًا لملخص المصدر، وعدد الاختيارية 16 مطابق أيضًا، لكن مجموع نقاط الاختيارية في الجدول 38 نقطة بينما ملخص المصدر يقول 23 نقطة (135 = 112 + 23) — سُجّلت الصفوف كما هي والفرق موثّق هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر."
+ ]
 }

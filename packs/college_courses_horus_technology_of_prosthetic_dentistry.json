@@ -1,24 +1,23 @@
 {
- "id": "horus_technology_of_prosthetic_dentistry",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "technology_of_prosthetic_dentistry",
  "college_name": "كلية تكنولوجيا العلوم الصحية التطبيقية — تكنولوجيا طب الأسنان التعويضي",
- "year": "2025/2026",
- "source": {
-  "primary": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-  "page": "https://ahst.horus.edu.eg/students-student-manual/",
-  "notes": "دليل الطالب 2025 لكلية تكنولوجيا العلوم الصحية التطبيقية — جامعة حورس (34 صفحة، PDF بطبقة نص). جداول المقررات لكل برنامج: Course Code / Course Title / D / P / CH / Total Marks / Written Exam Time / Prerequisite Course(s)."
+ "note": "",
+ "coverage_note": "برنامج تكنولوجيا طب الأسنان التعويضي (Technology of Prosthetic Dentistry Program) — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس، من دليل الطالب 2025 المنشور على موقع الكلية. 39 مقررًا في المستويات 2 و3 و4 (ستة فصول دراسية) بالكود والاسم الإنجليزي والساعات (D/P/CH) والدرجات الكلية والمتطلب السابق. **المستوى الأول غير منشور في الدليل** كجدول مقررات (لا يوجد جدول Level 1 لأي من برامج الكلية الخمسة؛ تُذكر أكواده FAC-1xx وUNI-1xx فقط كمتطلبات سابقة)، فلم تُسجَّل مقرراته بدلًا من اختراعها. الفصل الدراسي مسجّل t1/t2 حسب «Level X: semester 1/2» في المصدر. صفوف المقررات الاختيارية مطبوعة في المصدر بكود عام «FEC-22# / FEC-32# / FEC-42#» وباسم «Elective Course (n)*» وسُجّلت كما هي. الدرجات الكلية (50/100/150) منقولة كما هي في عمود Total Marks. المصدر لا يطبع إجماليات لكل فصل، فلم تُضف أي إجماليات. | مصدر الملف الأصلي: {\"primary\": \"https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf\", \"page\": \"https://ahst.horus.edu.eg/students-student-manual/\", \"notes\": \"دليل الطالب 2025 لكلية تكنولوجيا العلوم الصحية التطبيقية — جامعة حورس (34 صفحة، PDF بطبقة نص). جداول المقررات لكل برنامج: Course Code / Course Title / D / P / CH / Total Marks / Written E | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 6,
+  "courses": 39,
+  "with_credits": 39,
+  "with_term": 39
  },
- "departments": [
+ "programs": [
   {
    "id": "level_2_t1",
    "name": "المستوى 2 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-201",
@@ -42,7 +41,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Head and Neck Anatomy for Technologists",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-202",
@@ -64,7 +68,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Anatomy and Occlusion I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-203",
@@ -88,7 +97,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Terminology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-204",
@@ -110,7 +124,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Oral histology and Oral pathology for Technologists",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-205",
@@ -134,7 +153,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Biomaterials I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-206",
@@ -158,18 +182,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Healthcare information technology and artificial intelligence",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "المستوى 2 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-207",
@@ -191,7 +216,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental hygiene",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-208",
@@ -213,7 +243,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Technology of Complete Denture",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-209",
@@ -235,7 +270,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "General Microbiology for Technologists",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-210",
@@ -259,7 +299,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Biomaterials II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-211",
@@ -283,7 +328,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Anatomy and Occlusion II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-212",
@@ -305,7 +355,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Infection Control",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-213",
@@ -329,18 +384,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Electric circuits devices",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "المستوى 3 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-301",
@@ -362,7 +418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Removable Partial Denture Construction I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-302",
@@ -384,7 +445,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Fixed Prosthodontics Fabrication I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-303",
@@ -408,7 +474,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Basics of Dental Mechatronics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-304",
@@ -432,7 +503,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "PDT- Technology of Complete Denture",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-305",
@@ -456,7 +532,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Radiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-306",
@@ -480,18 +561,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Methodology and Biostatistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "المستوى 3 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 14,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-307",
@@ -515,7 +597,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Removable Partial Denture Construction",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-308",
@@ -537,7 +624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Fixed Prosthodontics Fabrication II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-309",
@@ -559,7 +651,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Lab Equipment",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-310",
@@ -583,7 +680,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Oral and Maxillofacial Radiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-311",
@@ -605,7 +707,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Technology of Maxillofacial Prosthesis I",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-312",
@@ -627,7 +734,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-313",
@@ -649,18 +761,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Dental Assistant",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "المستوى 4 — الفصل الدراسي الأول",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 16,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-401",
@@ -684,7 +797,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Technology of Maxillofacial Prosthesis II",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-402",
@@ -706,7 +824,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Pedodontics Appliances",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-403",
@@ -728,7 +851,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Maintenance of Equipment and General",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-404",
@@ -750,7 +878,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Forensic Dentistry",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-405",
@@ -772,7 +905,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Essentials of Artificial Intelligence in",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-406",
@@ -796,7 +934,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training PDT- Manufacturing of Prosthodontics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-407",
@@ -820,18 +963,19 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Ethics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "المستوى 4 — الفصل الدراسي الثاني",
-   "department_type": "level_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 15,
+   "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
    "courses": [
     {
      "code": "PDT-408",
@@ -853,7 +997,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Technology of Dental Implant",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-409",
@@ -878,7 +1027,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Prosthodontics Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-410",
@@ -903,7 +1057,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Esthetic Prosthodontics Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-411",
@@ -927,7 +1086,12 @@
      ],
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "PDT-412",
@@ -949,7 +1113,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "Ergonomics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     },
     {
      "code": "FAC-413",
@@ -971,19 +1140,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
-     "note": null
+     "note": null,
+     "title": "First Aid",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 39,
-  "levels_published": 3
- },
- "credits_total": {
-  "value": null,
-  "sum_of_rows": 90,
-  "source_note": "مجموع ساعات صفوف الجدول = 90. صفحة نظام الدراسة بالكلية تذكر 128 ساعة معتمدة إجمالًا للبرنامج (10 متطلبات جامعة + 30 متطلبات كلية + 88 متطلبات برنامج)، لكن جدول المستوى الأول (متطلبات الجامعة والكلية ومقررات البرنامج في المستوى الأول) غير مطبوع في الدليل — لذلك مجموع الصفوف أقل من 128."
- },
- "coverage_note": "برنامج تكنولوجيا طب الأسنان التعويضي (Technology of Prosthetic Dentistry Program) — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس، من دليل الطالب 2025 المنشور على موقع الكلية. 39 مقررًا في المستويات 2 و3 و4 (ستة فصول دراسية) بالكود والاسم الإنجليزي والساعات (D/P/CH) والدرجات الكلية والمتطلب السابق. **المستوى الأول غير منشور في الدليل** كجدول مقررات (لا يوجد جدول Level 1 لأي من برامج الكلية الخمسة؛ تُذكر أكواده FAC-1xx وUNI-1xx فقط كمتطلبات سابقة)، فلم تُسجَّل مقرراته بدلًا من اختراعها. الفصل الدراسي مسجّل t1/t2 حسب «Level X: semester 1/2» في المصدر. صفوف المقررات الاختيارية مطبوعة في المصدر بكود عام «FEC-22# / FEC-32# / FEC-42#» وباسم «Elective Course (n)*» وسُجّلت كما هي. الدرجات الكلية (50/100/150) منقولة كما هي في عمود Total Marks. المصدر لا يطبع إجماليات لكل فصل، فلم تُضف أي إجماليات."
+ ]
 }

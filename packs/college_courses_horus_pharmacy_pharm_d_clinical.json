@@ -1,24 +1,23 @@
 {
- "id": "horus_pharmacy_pharm_d_clinical",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "pharmacy_pharm_d_clinical",
  "college_name": "كلية الصيدلة — برنامج بكالوريوس الصيدلة الإكلينيكية (Pharm-D Clinical)",
- "year": null,
- "source": {
-  "primary": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-  "page": "https://pharm.horus.edu.eg/bachelors-degree-in-pharmacy-pharm-d-clinical-program-regulations/",
-  "notes": "«اللائحة الداخلية لبرنامج درجة بكالوريوس الصيدلة (فارم دي — صيدلة إكلينيكية) Pharm D-Clinical» — كلية الصيدلة، جامعة حورس (58 صفحة، PDF بطبقة نص عربي/إنجليزي). قسم «المستويات الدراسية» فيه جداول Level 1..5 لكل منها فصلان: Course code / Course Title / Credit hours (L / P,T / Total) / Prerequisite / Exam Marks."
+ "note": "",
+ "coverage_note": "برنامج الصيدلة الإكلينيكية (Pharm-D Clinical) بكلية الصيدلة — جامعة حورس، من اللائحة الداخلية المنشورة على موقع الكلية (58 صفحة، طبقة نص). %d مقررًا في 5 مستويات × فصلين. كل مجموع فصلي في الملف مطابق لصف «Total» المطبوع في اللائحة: 18/17/18/17/18/19/18/18/19/18. المقررات الاختيارية مطبوعة بأكواد بديلة: «UE-00X» (اختياري جامعة) في Level 2 فصل 2، و«FE-00X» (اختياري كلية) في Level 4 وLevel 5 (فصلان لكل منهما) — سُجّلت كما هي مع code_note. عمود P/T (Practical/tutorial) مسجّل في hours.tutorial لأن اللائحة تجمعهما في عمود واحد. الأسماء الإنجليزية مسجّلة كما هي في اللائحة (جداول المستويات بلا أسماء عربية). المتطلب السابق مسجّل كما هو مطبوع. | مصدر الملف الأصلي: {\"primary\": \"https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf\", \"page\": \"https://pharm.horus.edu.eg/bachelors-degree-in-pharmacy-pharm-d-clinical-program-regulations/\", \"notes\": \"«اللائحة الداخلية لبرنامج درجة بكالوريوس الصيدلة (فارم دي — صيدلة إكلينيكية) Pharm D-Clinical» — كلية الصيدلة، جامعة حورس (58 صفحة، PDF بطبقة نص عربي/إنجليزي). قسم «المستويات | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 10,
+  "courses": 76,
+  "with_credits": 76,
+  "with_term": 76
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "Level 1 — Semester 1",
-   "department_type": "level",
-   "counts": {
-    "courses": 9
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PC-111",
@@ -42,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Analytical Chemistry (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-112",
@@ -66,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Organic Chemistry (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-113",
@@ -90,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicinal Plants",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-114",
@@ -114,7 +128,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Cell Biology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PL-115",
@@ -138,7 +157,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical & Pharmaceutical Terminology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-116",
@@ -162,7 +186,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacy Orientation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "UM-117",
@@ -186,7 +215,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "English Language*",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "UM-118",
@@ -210,7 +244,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Human Rights and Fighting Corruption",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "NP-119",
@@ -234,18 +273,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Information             Pharmaceutical",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "Level 1 — Semester 2",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_sum_of_rows": 17,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PC-121",
@@ -269,7 +309,12 @@
      "prerequisite": "PC-111",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Analytical Chemistry (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-122",
@@ -293,7 +338,12 @@
      "prerequisite": "PC-112",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Organic Chemistry (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-123",
@@ -317,7 +367,12 @@
      "prerequisite": "PG-113",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacognosy (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-124",
@@ -341,7 +396,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Physical Pharmacy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-125",
@@ -365,7 +425,12 @@
      "prerequisite": "MD-114",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Histology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-126",
@@ -389,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Anatomy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-127",
@@ -413,7 +483,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Behavioral science",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "NP-128",
@@ -437,18 +512,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "Level 2 — Semester 1",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PC-211",
@@ -472,7 +548,12 @@
      "prerequisite": "PC-111",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Instrumental Analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PB-212",
@@ -496,7 +577,12 @@
      "prerequisite": "PC-112",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Biochemistry (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-213",
@@ -520,7 +606,12 @@
      "prerequisite": "PG-113",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacognosy (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-214",
@@ -544,7 +635,12 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Dosage Forms (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-215",
@@ -568,7 +664,12 @@
      "prerequisite": "PC-122",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "2        1       3        PC-122",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-216",
@@ -592,18 +693,19 @@
      "prerequisite": "MD-114",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Physiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "Level 2 — Semester 2",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 17,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PL-221",
@@ -627,7 +729,12 @@
      "prerequisite": "MD-216",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacology (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PB-222",
@@ -651,7 +758,12 @@
      "prerequisite": "PB-212",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Biochemistry (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PM-223",
@@ -675,7 +787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "General Microbiology & Immunology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-224",
@@ -699,7 +816,12 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Dosage Forms (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-225",
@@ -723,7 +845,12 @@
      "prerequisite": "MD-216",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "2         1        3       MD-216         15",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "NP-226",
@@ -747,7 +874,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Communication & Presentation Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "UE-00X",
@@ -771,18 +903,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "University Elective*",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "Level 3 — Semester 1",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PL-311",
@@ -806,7 +939,12 @@
      "prerequisite": "PL-221",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacology (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PM-312",
@@ -830,7 +968,12 @@
      "prerequisite": "PM-223",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Microbiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-313",
@@ -854,7 +997,12 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Dosage Forms (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-314",
@@ -878,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Phytochemistry (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-315",
@@ -902,7 +1055,12 @@
      "prerequisite": "PL-221",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Community Pharmacy Practice",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-316",
@@ -926,7 +1084,12 @@
      "prerequisite": "PC-112",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "1          --         1        PC-112         15",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "NP-317",
@@ -950,18 +1113,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "Level 3 — Semester 2",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_sum_of_rows": 19,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PC-321",
@@ -985,7 +1149,12 @@
      "prerequisite": "PC-316",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicinal Chemistry (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-322",
@@ -1009,7 +1178,12 @@
      "prerequisite": "PG-314",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Phytochemistry (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-323",
@@ -1033,7 +1207,12 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Biopharmaceutics & Pharmacokinetics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-324",
@@ -1057,7 +1236,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Pharmacy Practice",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PL-325",
@@ -1081,7 +1265,12 @@
      "prerequisite": "PL-311",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmacology (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PL-326",
@@ -1105,7 +1294,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Biostatistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-327",
@@ -1129,7 +1323,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Parasitology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-328",
@@ -1153,18 +1352,19 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Sterile Dosage Forms &",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "Level 4 — Semester 1",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PC-411",
@@ -1188,7 +1388,12 @@
      "prerequisite": "PC-316",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicinal Chemistry (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-412",
@@ -1212,7 +1417,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Hospital Pharmacy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PM-413",
@@ -1236,7 +1446,12 @@
      "prerequisite": "PM-223",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical Microbiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-414",
@@ -1260,7 +1475,12 @@
      "prerequisite": "PC-211",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Quality Control of Pharmaceuticals",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-415",
@@ -1284,7 +1504,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Drug Marketing & Pharmacoeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-416",
@@ -1308,7 +1533,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Drug Information",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-417",
@@ -1332,7 +1562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Research & Pharmacovigilance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "FE-00X",
@@ -1356,18 +1591,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Faculty Elective",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "Level 4 — Semester 2",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PP-421",
@@ -1391,7 +1627,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Oncological Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-422",
@@ -1415,7 +1656,12 @@
      "prerequisite": "PT-323",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Pharmacokinetics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PB-423",
@@ -1439,7 +1685,12 @@
      "prerequisite": "PB-222",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Biochemistry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-424",
@@ -1463,7 +1714,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Endocrine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PC-425",
@@ -1487,7 +1743,12 @@
      "prerequisite": "PC-316",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Medicinal Chemistry (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-426",
@@ -1511,7 +1772,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Public Health & Preventive",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "FE-00X",
@@ -1535,18 +1801,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Faculty Elective",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5_t1",
    "name": "Level 5 — Semester 1",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_sum_of_rows": 19,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PL-511",
@@ -1570,7 +1837,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Basic & Clinical Toxicology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-512",
@@ -1594,7 +1866,12 @@
      "prerequisite": "PT-124",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Industrial Pharmacy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PM-513",
@@ -1618,7 +1895,12 @@
      "prerequisite": "PM-312",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Biotechnology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PG-514",
@@ -1642,7 +1924,12 @@
      "prerequisite": "PG-322",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Phytotherapy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "MD-515",
@@ -1666,7 +1953,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "First Aid & Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PB-516",
@@ -1690,7 +1982,12 @@
      "prerequisite": "PB-222",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Nutrition",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PT-517",
@@ -1714,7 +2011,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Pharmaceutical Legislation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "FE-00X",
@@ -1738,18 +2040,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Faculty Elective",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5_t2",
    "name": "Level 5 — Semester 2",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_sum_of_rows": 18,
+   "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
    "courses": [
     {
      "code": "PP-521",
@@ -1773,7 +2076,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Cardiovascular Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-522",
@@ -1797,7 +2105,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Gastrointestinal Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-523",
@@ -1821,7 +2134,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Pediatric and Geriatric Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-524",
@@ -1845,7 +2163,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Dermatological, Reproductive & Musculoskeletal Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-525",
@@ -1869,7 +2192,12 @@
      "prerequisite": "PL-325",
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Neuropsychiatric Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "PP-526",
@@ -1893,7 +2221,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Management of Respiratory Diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "NP-527",
@@ -1917,7 +2250,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Entrepreneurship          Pharmacognosy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     },
     {
      "code": "FE-00X",
@@ -1941,25 +2279,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://pharm.horus.edu.eg/wp-content/uploads/2023/11/Program-Regulations-Pharm-D-Clinical-.pdf",
-     "note": null
+     "note": null,
+     "title": "Faculty Elective",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من جدول اللائحة: Credit hours (L / P,T / Total) — L = Lecture، P/T = Practical/tutorial. الساعات المعتمدة = عمود Total.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 76,
-  "levels_published": 5,
-  "per_level": {
-   "Level 1": 17,
-   "Level 2": 13,
-   "Level 3": 15,
-   "Level 4": 15,
-   "Level 5": 16
-  }
- },
- "credits_total": {
-  "sum_of_rows": 180,
-  "source_note": "مجموع صفوف «Total» = 180 ساعة معتمدة (18/17/18/17/18/19/18/18/19/18)"
- },
- "coverage_note": "برنامج الصيدلة الإكلينيكية (Pharm-D Clinical) بكلية الصيدلة — جامعة حورس، من اللائحة الداخلية المنشورة على موقع الكلية (58 صفحة، طبقة نص). %d مقررًا في 5 مستويات × فصلين. كل مجموع فصلي في الملف مطابق لصف «Total» المطبوع في اللائحة: 18/17/18/17/18/19/18/18/19/18. المقررات الاختيارية مطبوعة بأكواد بديلة: «UE-00X» (اختياري جامعة) في Level 2 فصل 2، و«FE-00X» (اختياري كلية) في Level 4 وLevel 5 (فصلان لكل منهما) — سُجّلت كما هي مع code_note. عمود P/T (Practical/tutorial) مسجّل في hours.tutorial لأن اللائحة تجمعهما في عمود واحد. الأسماء الإنجليزية مسجّلة كما هي في اللائحة (جداول المستويات بلا أسماء عربية). المتطلب السابق مسجّل كما هو مطبوع."
+ ]
 }
