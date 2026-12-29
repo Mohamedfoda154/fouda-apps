@@ -1,0 +1,857 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "sohag",
+ "university_name": "جامعة سوهاج",
+ "college": "fci",
+ "college_name": "كلية الحاسبات والذكاء الاصطناعي — جامعة سوهاج",
+ "note": "مقررات كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج من الخطة الدراسية الرسمية على موقع الكلية: الكود والاسم العربي والإنجليزي والوحدات والمتطلب السابق، للفرق الأربع والفصلين.",
+ "coverage_note": "المصدر: https://fci.sohag-univ.edu.eg/main/plan/ — صفحة «الخطة الدراسة بأقسام كلية الحاسبات و الذكاء الاصطناعى (الفصل الدراسي الاول – الفصل الدراسي الثانى)»، 21 جدولًا. الإجمالي 71 مقررًا في 6 فرقة/برنامج: الفرقة الاولى 12, الفرقة الثانية 12, الفرقة الثالثة 12, الفرقة الرابعة — قسم علوم الحاسب 9, الفرقة الرابعة — قسم نظم المعلومات 8, الفرقة الرابعة — قسم تقنية المعلومات 18. الوحدات (الساعات) المعتمدة مطبوعة لكل مقرر (71/71 عندهم credits)، والمتطلب السابق مطبوع كعمود (51 مقرر له متطلب مسجل، والباقي «-» فاتحفظ null). term_scope لكل مقرر من عنوان الفصل فوق جدوله. اتشال 4 صف مكرر (نفس الكود والعنوان). ملاحظة على المصدر: CN423 «الشبكات فائقة السرعة» مطبوع مرتين في الفصلين الأول والثاني بنفس الكود والعنوان — سيبته مرة واحدة بـ term_scope = t1 زي أول ظهور. الفرقة الرابعة مقسمة على الأقسام زي ما هي في الصفحة (علوم الحاسب، نظم المعلومات، تقنية المعلومات + تخصص الشبكات CN).",
+ "counts": {
+  "programs": 6,
+  "courses": 71
+ },
+ "programs": [
+  {
+   "name": "الفرقة الاولى — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "مقدمة في الحاسبات (Introduction to Computers)",
+     "code": "CS111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الدوائر الكهربائية والإلكترونية (Electrical and Electronic Circuits)",
+     "code": "PH111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "رياضيات 1 (Mathematics I)",
+     "code": "MA111",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "فيزياء 1 (Physics I)",
+     "code": "PH112",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "لغة إنجليزية (English Language)",
+     "code": "HU111",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اخلاقيات المهنة (Professional Ethics)",
+     "code": "HU112",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة فى البرمجة (Introduction to programming)",
+     "code": "CS121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS111",
+     "source_page": null
+    },
+    {
+     "title": "تصميم منطقى (Logic Design)",
+     "code": "EE121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "PH111",
+     "source_page": null
+    },
+    {
+     "title": "رياضيات 2 (Mathematics II)",
+     "code": "MA121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "MA111",
+     "source_page": null
+    },
+    {
+     "title": "فيزياء2 (Physics II)",
+     "code": "PH122",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "PH112",
+     "source_page": null
+    },
+    {
+     "title": "اساسيات نظم المعلومات (Fundamental of Information system)",
+     "code": "IS121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS111",
+     "source_page": null
+    },
+    {
+     "title": "اساسيات الشبكات والاتصالات (Communications and network fundamentals)",
+     "code": "CN121",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الاولى — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS111",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثانية — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "البرمجة الهيكلية (Structured Programming)",
+     "code": "CS211",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "هياكل البيانات (Data Structures)",
+     "code": "CS212",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تنظيم الملفات (File Organization)",
+     "code": "IS211",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "عمارة الحاسب (Computer architecture)",
+     "code": "EE211",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "رياضيات 3 (Mathematics III)",
+     "code": "MA211",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نظم قواعد البيانات (Database system)",
+     "code": "IS222",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "كتابة التقارير (Report Writing)",
+     "code": "HU221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "HU112",
+     "source_page": null
+    },
+    {
+     "title": "تراسل البيانات (Data Communication)",
+     "code": "IT221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN121",
+     "source_page": null
+    },
+    {
+     "title": "المعالجات الدقيقية (Microprocessors)",
+     "code": "IT222",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "EE121",
+     "source_page": null
+    },
+    {
+     "title": "رياضيات محددة (Discrete Mathematics)",
+     "code": "MA221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "MA211",
+     "source_page": null
+    },
+    {
+     "title": "احصاء واحتمالات (Probability and Statistics)",
+     "code": "ST221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "MA111",
+     "source_page": null
+    },
+    {
+     "title": "برمجة شيئية(1) (Object Oriented Programming(1))",
+     "code": "CS221",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثانية — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS211",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثالثة — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "برمجه شيئية 2 (Object oriented programming 2)",
+     "code": "CS311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS221",
+     "source_page": null
+    },
+    {
+     "title": "نظم تشغيل (Operating Systems)",
+     "code": "CS312",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "EE211",
+     "source_page": null
+    },
+    {
+     "title": "تحليل وتصميم الخوارزميات (Analysis and Design of Algorithms)",
+     "code": "CS313",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "EE121",
+     "source_page": null
+    },
+    {
+     "title": "اللغات الصورية ونظرية الآليات (Formal Languages and Automata)",
+     "code": "CS314",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS221",
+     "source_page": null
+    },
+    {
+     "title": "شبكات الحاسب (Computer networks)",
+     "code": "CN311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN121",
+     "source_page": null
+    },
+    {
+     "title": "تحليل وتصميم النظم (System Analysis and Design)",
+     "code": "IS311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS211",
+     "source_page": null
+    },
+    {
+     "title": "نظم موزعه (Distributed Systems)",
+     "code": "CS321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN311",
+     "source_page": null
+    },
+    {
+     "title": "الرسم بالحاسب (Computer Graphics)",
+     "code": "CS322",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS313",
+     "source_page": null
+    },
+    {
+     "title": "الذكاء الاصطناعى (Artificial Intelligence)",
+     "code": "CS323",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS414",
+     "source_page": null
+    },
+    {
+     "title": "امن نظام الحاسب (Computer System Security)",
+     "code": "CS324",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IT221",
+     "source_page": null
+    },
+    {
+     "title": "برمجه الشبكات (Network programming)",
+     "code": "NC321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN311",
+     "source_page": null
+    },
+    {
+     "title": "نظرية الرسومات (Graph Theory)",
+     "code": "MA321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الثالثة — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS313",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — قسم علوم الحاسب — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 9
+   },
+   "courses": [
+    {
+     "title": "نظم التشغيل المتقدمة (Advanced Operating Systems)",
+     "code": "CS411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS312",
+     "source_page": null
+    },
+    {
+     "title": "نظرية المترجمات (Compiler Theory)",
+     "code": "CS412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IT222",
+     "source_page": null
+    },
+    {
+     "title": "التحقق من البرمجيات (Software Verification)",
+     "code": "CS413",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS311",
+     "source_page": null
+    },
+    {
+     "title": "الحركة بالحاسب (Computer Animation)",
+     "code": "CS414",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS314",
+     "source_page": null
+    },
+    {
+     "title": "المشروع (Project)",
+     "code": "CS431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "البرمجة على التوازى (Parallel Programming)",
+     "code": "CS421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS311",
+     "source_page": null
+    },
+    {
+     "title": "نظرية الحاسبات (Theory of Computation)",
+     "code": "CS422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS412",
+     "source_page": null
+    },
+    {
+     "title": "برمجه الاندرويد (Android programming)",
+     "code": "CS423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS411",
+     "source_page": null
+    },
+    {
+     "title": "معالجة الصور (Image Processing)",
+     "code": "CS424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم علوم الحاسب — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS313",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — قسم نظم المعلومات — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 8
+   },
+   "courses": [
+    {
+     "title": "هندسة المعلومات (Information Engineering)",
+     "code": "IS411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS121",
+     "source_page": null
+    },
+    {
+     "title": "استخلاص البيانات (Data Mining)",
+     "code": "IS412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS222",
+     "source_page": null
+    },
+    {
+     "title": "نظم قواعد البيانات الموزعة (Distributed Database Systems)",
+     "code": "IS413",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS222",
+     "source_page": null
+    },
+    {
+     "title": "نظم المعلومات الشبكية (Web Based Information Systems)",
+     "code": "IS413",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS121",
+     "source_page": null
+    },
+    {
+     "title": "المشروع (Project)",
+     "code": "IS431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نظم دعم اتخاذ القرار (Decision Support Systems)",
+     "code": "IS421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS411",
+     "source_page": null
+    },
+    {
+     "title": "أمن المعلومات (Information Security)",
+     "code": "IS423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS411",
+     "source_page": null
+    },
+    {
+     "title": "نظم المعلومات الجغرافية (Geographic Information Systems (GIS))",
+     "code": "IS424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم نظم المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS311",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — قسم تقنية المعلومات — كلية الحاسبات والذكاء الاصطناعي جامعة سوهاج",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 18
+   },
+   "courses": [
+    {
+     "title": "إدارة شبكات الحاسب (Network Management)",
+     "code": "IT411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN311",
+     "source_page": null
+    },
+    {
+     "title": "تحليل وتصميم شبكاتالحاسب (Network Analysis And Design)",
+     "code": "IT412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN311",
+     "source_page": null
+    },
+    {
+     "title": "التجارة الإلكترونية (E-Commerce)",
+     "code": "IT413",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IT221",
+     "source_page": null
+    },
+    {
+     "title": "نظم الوسائط المتعددة (Multimedia Systems)",
+     "code": "IT414",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS322",
+     "source_page": null
+    },
+    {
+     "title": "المشروع (Project)",
+     "code": "IT431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطوير مواقع الإنترنت (Web Site Development)",
+     "code": "IT421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS311",
+     "source_page": null
+    },
+    {
+     "title": "أمن شبكات الحاسب (Network Security)",
+     "code": "IT422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CN311",
+     "source_page": null
+    },
+    {
+     "title": "مقدمة فى الحاسب الجنائى والادلة (Introduction to computer forensics and investigations)",
+     "code": "IT423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS423",
+     "source_page": null
+    },
+    {
+     "title": "معالجة الصور (Image Processing)",
+     "code": "CS424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS313",
+     "source_page": null
+    },
+    {
+     "title": "مقدمة للتوجية والتبديل (Introduction to Routing and Switching)",
+     "code": "CN411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IT411",
+     "source_page": null
+    },
+    {
+     "title": "برتكولات الشبكة وتكنولوجيا التجارة الاكترونية (Network Protocols and E- Commerce Technology)",
+     "code": "CN412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "CS311",
+     "source_page": null
+    },
+    {
+     "title": "اداره النظام (System Administration)",
+     "code": "CN413",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS311",
+     "source_page": null
+    },
+    {
+     "title": "إدارة متقدمة لنظام لينكس والشبكات (Advanced Linux System Administration and Networking)",
+     "code": "CN414",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": "IS311",
+     "source_page": null
+    },
+    {
+     "title": "المشروع (Project)",
+     "code": "CN431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الأول» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "شبكات الادهوك وشبكات الاستشعار (Ad-hoc and Sensor Networks)",
+     "code": "CN421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "محكاه ونمذجة الشبكة (Network Simulation and Modeling)",
+     "code": "CN422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشبكات المتنقلة واللاسلكية (Mobile and Wireless Networks)",
+     "code": "CN423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تصميم الشبكة (Network Design)",
+     "code": "CN424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفرقة الرابعة لقسم تقنية المعلومات — الفصل الدراسى الثاني» في صفحة خطة كلية الحاسبات والذكاء الاصطناعي — عمود «الوحدات (الساعات) / اجمالى».",
+     "source": "https://fci.sohag-univ.edu.eg/main/plan/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}
