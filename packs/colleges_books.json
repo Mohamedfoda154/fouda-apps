@@ -85892,12 +85892,42 @@
        ]
       }
      ]
+    },
+    {
+     "id": "arts",
+     "name": "كلية الآداب",
+     "site": "https://fymweb.fayoum.edu.eg/art/",
+     "status": "blocked",
+     "note": "لائحة الكلية منشورة (154 صفحة) بس نصها العربي بخط مشفّر — الأسماء بتطلع رموز مش كلمات، فمفيش مقررات قابلة للنشر.",
+     "plans_url": "https://fymweb.fayoum.edu.eg/Art/pdf/FBylaw.pdf",
+     "plans_note": "ملف رسمي على موقع الكلية",
+     "programs": []
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://fymweb.fayoum.edu.eg/agri/",
+     "status": "blocked",
+     "note": "دليل الطالب وملف قائمة المقررات منشورين (45 و40 صفحة) بس من غير أكواد مقررات ولا جداول قابلة للاستخراج.",
+     "plans_url": "https://fymweb.fayoum.edu.eg/Agri/sas/pdf/BaList.pdf",
+     "plans_note": "ملف رسمي على موقع الكلية",
+     "programs": []
+    },
+    {
+     "id": "science",
+     "name": "كلية العلوم",
+     "site": "https://fymweb.fayoum.edu.eg/Scien/",
+     "status": "blocked",
+     "note": "دليل الطالب 2015 (94 صفحة) فيه 16 كود مقرر بس — مش لائحة كاملة، والباقي نصوص وصفية.",
+     "plans_url": "https://fymweb.fayoum.edu.eg/Scien/pdf/stguide2015.pdf",
+     "plans_note": "ملف رسمي على موقع الكلية",
+     "programs": []
     }
    ],
    "progress": {
-    "colleges_total": 1,
+    "colleges_total": 4,
     "colleges_with_subjects": 1,
-    "colleges_blocked": 0,
+    "colleges_blocked": 3,
     "subjects": 258
    }
   },
@@ -92579,12 +92609,148 @@
        ]
       }
      ]
+    },
+    {
+     "id": "science",
+     "name": "كلية العلوم",
+     "site": "https://www.svu.edu.eg/faculties/sci/",
+     "status": "blocked",
+     "note": "ملف «المقررات الدراسية» على موقع الكلية (335 صفحة) صور ممسوحة — صفر نص مستخرج، فمفيش مقررات.",
+     "programs": []
+    },
+    {
+     "id": "education",
+     "name": "كلية التربية",
+     "site": "https://www.svu.edu.eg/faculties/edu/",
+     "status": "blocked",
+     "note": "صفحة «البرامج والمقررات الدراسية» موجودة بس فاضية من أي جدول أو ملف.",
+     "programs": []
+    },
+    {
+     "id": "arts",
+     "name": "كلية الآداب",
+     "site": "https://www.svu.edu.eg/faculties/art/",
+     "status": "blocked",
+     "note": "الموقع فيه أخبار وأنشطة؛ مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "veterinary",
+     "name": "كلية الطب البيطري",
+     "site": "https://www.svu.edu.eg/faculties/vet/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "specific-education",
+     "name": "كلية التربية النوعية",
+     "site": "https://www.svu.edu.eg/faculties/sed/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "commerce",
+     "name": "كلية التجارة",
+     "site": "https://www.svu.edu.eg/faculties/com/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://www.svu.edu.eg/faculties/agr/",
+     "status": "blocked",
+     "note": "صفحة «المقررات الدراسية» فيها ملف «توصيف المقررات» (170 صفحة) عربي بدون أكواد — مفيش جدول مقررات قابل للاستخراج.",
+     "programs": []
+    },
+    {
+     "id": "archaeology",
+     "name": "كلية الآثار",
+     "site": "https://www.svu.edu.eg/faculties/arch/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "law",
+     "name": "كلية الحقوق",
+     "site": "https://www.svu.edu.eg/faculties/law/",
+     "status": "blocked",
+     "note": "فيها ملفات PDF (6) بس كلها نشرات ولوائح إدارية، مفيش جدول مقررات بأكواد.",
+     "programs": []
+    },
+    {
+     "id": "physical-education",
+     "name": "كلية التربية الرياضية",
+     "site": "https://www.svu.edu.eg/faculties/phed/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "medicine",
+     "name": "كلية الطب",
+     "site": "https://www.svu.edu.eg/faculties/med/",
+     "status": "blocked",
+     "note": "لائحة الكلية منشورة كصفحة بس، مفيش ملف PDF بجدول مقررات.",
+     "programs": []
+    },
+    {
+     "id": "nursing",
+     "name": "كلية التمريض",
+     "site": "https://www.svu.edu.eg/faculties/nurs/",
+     "status": "blocked",
+     "note": "فيها جداول محاضرات بس، مفيش لائحة مقررات بأكواد.",
+     "programs": []
+    },
+    {
+     "id": "engineering",
+     "name": "كلية الهندسة",
+     "site": "https://www.svu.edu.eg/faculties/eng/",
+     "status": "blocked",
+     "note": "لائحة 2013 (108 صفحات) موجودة بس استخراج نصها العربي بيفسد أسماء المقررات — مينفعش ننشرها.",
+     "programs": []
+    },
+    {
+     "id": "dentistry",
+     "name": "كلية طب الفم والأسنان",
+     "site": "https://www.svu.edu.eg/faculties/dent/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "media",
+     "name": "كلية الإعلام وتكنولوجيا الاتصال",
+     "site": "https://www.svu.edu.eg/faculties/mass/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "كلية الصيدلة",
+     "site": "https://www.svu.edu.eg/faculties/pharm/",
+     "status": "blocked",
+     "note": "فيها ملف «course specification» لمقرر واحد بس، مفيش لائحة مقررات كاملة.",
+     "programs": []
+    },
+    {
+     "id": "physical-therapy",
+     "name": "كلية العلاج الطبيعي",
+     "site": "https://www.svu.edu.eg/faculties/pt/",
+     "status": "blocked",
+     "note": "مفيش لائحة PDF ولا جداول مقررات منشورة على الموقع.",
+     "programs": []
     }
    ],
    "progress": {
-    "colleges_total": 1,
+    "colleges_total": 18,
     "colleges_with_subjects": 1,
-    "colleges_blocked": 0,
+    "colleges_blocked": 17,
     "subjects": 109
    }
   },
@@ -97053,12 +97219,92 @@
        ]
       }
      ]
+    },
+    {
+     "id": "science",
+     "name": "كلية العلوم",
+     "site": "https://sci.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "صفحة الكلية الرئيسية فيها أخبار وروابط بس؛ مفيش صفحة لوائح ولا ملف PDF لمقررات (جربت /college-regulations/ زي كلية الهندسة — بترجع 404).",
+     "programs": []
+    },
+    {
+     "id": "agriculture",
+     "name": "كلية الزراعة",
+     "site": "https://agr.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع فيه أنشطة وأخبار؛ مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "education",
+     "name": "كلية التربية",
+     "site": "https://edu.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع فيه أنشطة وأخبار؛ مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "social-work",
+     "name": "كلية الخدمة الاجتماعية",
+     "site": "https://com.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع فيه اللائحة المالية والإدارية للدراسات العليا بس، مفيش لائحة مقررات بكالوريوس.",
+     "programs": []
+    },
+    {
+     "id": "medicine",
+     "name": "كلية الطب",
+     "site": "https://med.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "صفحة الكلية موجودة بس مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "nursing",
+     "name": "كلية التمريض",
+     "site": "https://nur.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع مش راد وقت الفحص.",
+     "programs": []
+    },
+    {
+     "id": "law",
+     "name": "كلية الحقوق",
+     "site": "https://law.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع موجود بس مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "dentistry",
+     "name": "كلية طب الأسنان",
+     "site": "https://dent.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع مش راد وقت الفحص.",
+     "programs": []
+    },
+    {
+     "id": "veterinary",
+     "name": "كلية الطب البيطري",
+     "site": "https://vet.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع موجود بس مفيش لائحة PDF ولا جداول مقررات منشورة.",
+     "programs": []
+    },
+    {
+     "id": "alsun",
+     "name": "كلية الألسن",
+     "site": "https://alsun.aswu.edu.eg/",
+     "status": "blocked",
+     "note": "الموقع مش راد وقت الفحص.",
+     "programs": []
     }
    ],
    "progress": {
-    "colleges_total": 1,
+    "colleges_total": 11,
     "colleges_with_subjects": 1,
-    "colleges_blocked": 0,
+    "colleges_blocked": 10,
     "subjects": 341
    }
   },
@@ -107510,18 +107756,18 @@
   }
  ],
  "progress": {
-  "colleges_total": 75,
+  "colleges_total": 105,
   "colleges_with_subjects": 38,
-  "colleges_blocked": 37,
+  "colleges_blocked": 67,
   "subjects_total": 10364,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
   "subjects_total": 10364,
-  "colleges_total": 75,
+  "colleges_total": 105,
   "colleges_with_subjects": 38,
-  "colleges_blocked": 37,
+  "colleges_blocked": 67,
   "subjects_damietta": 515,
   "subjects_cairo": 355,
   "subjects_tanta": 5254,
