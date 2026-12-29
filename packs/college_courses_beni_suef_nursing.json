@@ -1,23 +1,23 @@
 {
- "id": "beni_suef_nursing",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "nursing",
  "college_name": "كلية التمريض",
- "year": null,
- "source": {
-  "primary": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-  "files": {},
-  "notes": "جداول الخطة الدراسية والدرجات المنشورة على صفحة «لائحة الكلية / الخطة الدراسية» بموقع كلية التمريض جامعة بني سويف (HTML، لا يوجد PDF لائحة). الصفحة تعرض 4 جداول فقط: الفرقة الأولى (فصلان) والفرقة الثانية (فصلان)."
+ "note": "",
+ "coverage_note": "الخطة الدراسية المنشورة رسميًا على موقع كلية التمريض تغطي الفرقتين الأولى والثانية فقط (9 و8 مقررات). الفرقتان الثالثة والرابعة غير منشورتين على الموقع — لا توجد جداول لهما في صفحة اللائحة (section_id=3252) ولا في صفحة توصيف المقررات (section_id=3253، 18 مقررًا بدون أكواد أو ساعات) ولا في ملف الإرشاد الأكاديمي (42 صفحة نماذج فقط). الأكواد والساعات المعتمدة مأخوذة كما هي من الجداول. الترم من ترتيب الجداول الأربعة في الصفحة (كل فرقة: فصل أول ثم فصل ثانٍ). ملاحظة: الأرقام في جداول الكلية متسقة — مجموع كل عمود يساوي صف «المجموع» في نفس الجدول. | مصدر الملف الأصلي: {\"primary\": \"https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252\", \"files\": {}, \"notes\": \"جداول الخطة الدراسية والدرجات المنشورة على صفحة «لائحة الكلية / الخطة الدراسية» بموقع كلية التمريض جامعة بني سويف (HTML، لا يوجد PDF لائحة). الصفحة تعرض 4 جداول فقط: الفرقة الأولى (فصلان) والفرقة الثانية (فصلان).\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 4,
+  "courses": 32,
+  "with_credits": 32,
+  "with_term": 32
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "الفرقة الأولى — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 9
-   },
+   "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
    "courses": [
     {
      "code": "NUR 111",
@@ -38,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "أساسيات التمريض",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 111",
@@ -59,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "علم التشريح",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 112",
@@ -80,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "علم وظائف الاعضاء",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 113",
@@ -101,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "الميكروبيولوجى والتحكم فى العدوى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 114",
@@ -122,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "كيمياء حيوية وتغذية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "SUP 111",
@@ -143,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": "كُتب الاسم في المصدر «االتواصل والعلاقات الانسانية» (خطأ مطبعي) وسُجّل «التواصل»"
+     "note": "كُتب الاسم في المصدر «االتواصل والعلاقات الانسانية» (خطأ مطبعي) وسُجّل «التواصل»",
+     "title": "التواصل والعلاقات الانسانية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "SUP 112",
@@ -164,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": "الاسم كما في المصدر «علم التفس» (يُرجَّح «علم النفس»)"
+     "note": "الاسم كما في المصدر «علم التفس» (يُرجَّح «علم النفس»)",
+     "title": "علم التفس",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "GEN 111",
@@ -185,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "لغه إنجليزيه (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "GEN 112",
@@ -206,17 +246,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": "معلَّم بنجمة (*) في جدول الكلية"
+     "note": "معلَّم بنجمة (*) في جدول الكلية",
+     "title": "حقوق الانسان",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "الفرقة الأولى — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
+   "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
    "courses": [
     {
      "code": "NUR121",
@@ -237,7 +279,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض باطني جراحي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED121",
@@ -258,7 +305,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "جراحة عامه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED122",
@@ -279,7 +331,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "باطنه عامه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED123",
@@ -300,7 +357,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "أدوية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "NUR 122",
@@ -321,7 +383,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "التقييم الصحي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED124",
@@ -342,7 +409,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "باثوفسيولوجى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED125",
@@ -363,7 +435,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تغذية تطبيقية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "GEN 121",
@@ -384,17 +461,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "لغه إنجليزيه (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "الفرقة الثانية — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
+   "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
    "courses": [
     {
      "code": "NUR 211",
@@ -415,7 +494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض صحة الأم وحديثي الولادة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 211",
@@ -436,7 +520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "طب النساء والتوليد",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "NUR 212",
@@ -457,7 +546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض الأطفال",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 212",
@@ -478,7 +572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "طب وجراحة الأطفال",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "SUP 211",
@@ -499,7 +598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "إستراتيجيات التعليم والتثقيف الصحي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "SUP 212",
@@ -520,7 +624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "إحصاء حيوي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "GEN 211",
@@ -541,17 +650,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "لغه إنجليزية (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "الفرقة الثانية — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
+   "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
    "courses": [
     {
      "code": "NUR 221",
@@ -572,7 +683,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض صحة المجتمع",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 221",
@@ -593,7 +709,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "وبائيات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "NUR222",
@@ -614,7 +735,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض الصحة النفسية والعقلية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "NUR 223",
@@ -635,7 +761,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "تمريض مسنين",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "MED 222",
@@ -656,7 +787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "الطب النفسى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "NUR 224",
@@ -677,7 +813,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "الإداره فى التمريض",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "SUP 221",
@@ -698,7 +839,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "طرق البحث فى التمريض",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     },
     {
      "code": "GEN 221",
@@ -719,19 +865,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.nursing.bsu.edu.eg/Content.aspx?cat_id=14&section_id=3252",
-     "note": null
+     "note": null,
+     "title": "لغه إنجليزيه (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات التدريس الأسبوعية كما في جدول الكلية (نظري / عملي-معملي / الإجمالي)، والساعات المعتمدة من عمود «اجمالى الساعات المعتمدة»",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 32,
-  "levels_published": 2,
-  "levels_total": 4,
-  "per_level": {
-   "الفرقة الأولى": 17,
-   "الفرقة الثانية": 15
-  }
- },
- "coverage_note": "الخطة الدراسية المنشورة رسميًا على موقع كلية التمريض تغطي الفرقتين الأولى والثانية فقط (9 و8 مقررات). الفرقتان الثالثة والرابعة غير منشورتين على الموقع — لا توجد جداول لهما في صفحة اللائحة (section_id=3252) ولا في صفحة توصيف المقررات (section_id=3253، 18 مقررًا بدون أكواد أو ساعات) ولا في ملف الإرشاد الأكاديمي (42 صفحة نماذج فقط). الأكواد والساعات المعتمدة مأخوذة كما هي من الجداول. الترم من ترتيب الجداول الأربعة في الصفحة (كل فرقة: فصل أول ثم فصل ثانٍ). ملاحظة: الأرقام في جداول الكلية متسقة — مجموع كل عمود يساوي صف «المجموع» في نفس الجدول."
+ ]
 }

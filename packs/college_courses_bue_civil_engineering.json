@@ -1,24 +1,23 @@
 {
- "id": "bue_civil_engineering",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "civil_engineering",
  "college_name": "كلية الهندسة — برنامج الهندسة المدنية",
- "year": null,
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-  "page": "https://www.bue.edu.eg/faculty/engineering/prospectus",
-  "notes": "«Civil Engineering — Academic Program Handbook» المنشور على صفحة prospectus بكلية الهندسة (60 صفحة، إنجليزي): قائمة المقررات لكل سنة/فصل ثم بطاقة تفصيلية لكل مقرر (Course code / Credit hours / Credit points / Lectures / Tutorials / Labs / Prerequisites / Course Content)."
+ "note": "",
+ "coverage_note": "برنامج الهندسة المدنية (Civil Engineering) بكلية الهندسة — BUE، من Academic Program Handbook (60 صفحة). 70 مقررًا بأكوادها وساعاتها ونقاطها ومتطلباتها السابقة: Year 1 (12)، Year 2 (12)، Year 3 (18)، Year 4 (28). الفصلان السابع والثامن في الكتالوج يعرضان قوائم مقررات اختيارية طويلة والطالب يختار منها، فسُجّلت كلها كما وردت. كتالوج المصدر يطبع «Semester 1 · 6 Courses» كعنوان لكن عدد البطاقات في بعض الفصول أكثر (فصل 5 و6 فيهما مقررات مسارات اختيارية إضافية) — العدد المسجّل هو عدد البطاقات الفعلية. مقررا «Research Dissertation» (CIV6901) و«Design Project» (CIV6902) مكرّران في الفصلين 7 و8 في المصدر (مشروع على مدار السنة) — سُجّلا مرة واحدة في الفصل السابع. 10 بطاقات مقررات في المصدر انقسم جدولها بين صفحتين فظهرت بلا كود واسم؛ تحقّقت أن محتواها مكرر حرفيًا لمقررات مسجّلة بالفعل فلم تُكرَّر. بعض الأكواد مكرّرة في المصدر لمقررات مختلفة (LNGS001، CPES001، CIV4301) — سُجّلت كما هي. الكتالوج لا يطبع عناوين «Year» لكل فصل في كل الصفحات؛ رُبطت السنة بترتيب عنوان الفصل (1-8) وبعنوان «Year N» حين وُجد. الاعتمادات = Credit points كما في الكتالوج (10 لكل وحدة)، وCredit hours (3) مسجّلة في credit_hours. | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/engineering/prospectus\", \"notes\": \"«Civil Engineering — Academic Program Handbook» المنشور على صفحة prospectus بكلية الهندسة (60 صفحة، إنجليزي): قائمة المقررات لكل سنة/فصل ثم بطاقة تفصيلية لكل مقرر (Course code / Credit hours / Credit points / Lectures / Tutoria | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 8,
+  "courses": 70,
+  "with_credits": 70,
+  "with_term": 70
  },
- "departments": [
+ "programs": [
   {
    "id": "year_1_t1",
    "name": "Year 1 — الفصل الأول",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 60.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CIVS101",
@@ -44,7 +43,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Construction Materials (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIVS701",
@@ -70,7 +74,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Civil Engineering Drawing (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "BSCS203",
@@ -96,7 +105,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Engineering Physics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "LNGS001",
@@ -122,7 +136,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "English for Academic Purposes",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "BSCS101",
@@ -148,7 +167,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CPES001",
@@ -174,18 +198,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Computer & Programming",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_1_t2",
    "name": "Year 1 — الفصل الثاني",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 60.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CHMS001",
@@ -211,7 +236,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Engineering Chemistry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIVS901",
@@ -237,7 +267,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Research and Communication Skills",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "MECS003",
@@ -263,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Engineering Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "LNGS002",
@@ -289,7 +329,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "English and Academic Writing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIVS501",
@@ -315,7 +360,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Surveying (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "BSCS102",
@@ -341,18 +391,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_2_t1",
    "name": "Year 2 — الفصل الأول",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 60.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "BSC4113",
@@ -378,7 +429,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Statistics for Civil Engineers",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4301",
@@ -404,7 +460,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Fluid Mechanics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4501",
@@ -430,7 +491,12 @@
      "prerequisite": "CIVS501",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Survey standards & specifications.",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4101",
@@ -456,7 +522,12 @@
      "prerequisite": "MECS004",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Analysis and Mechanics (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4701",
@@ -482,7 +553,12 @@
      "prerequisite": "CIVS701",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Civil Engineering Drawing (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4102",
@@ -508,18 +584,19 @@
      "prerequisite": "CIVS101",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Construction Materials (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_2_t2",
    "name": "Year 2 — الفصل الثاني",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 60.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "BSC4114",
@@ -545,7 +622,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Numerical Methods",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4103",
@@ -571,7 +653,12 @@
      "prerequisite": "CIV4101",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Analysis and Mechanics (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4104",
@@ -597,7 +684,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Soil Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4201",
@@ -623,7 +715,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Construction Technology & Methods",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4301",
@@ -649,7 +746,12 @@
      "prerequisite": "CIV4301",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Hydraulics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV4105",
@@ -675,18 +777,19 @@
      "prerequisite": "CIV4101",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete Design (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_3_t1",
    "name": "Year 3 — الفصل الأول",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 9
-   },
-   "credits_sum_of_rows": 90.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CIV5101",
@@ -712,7 +815,12 @@
      "prerequisite": "CIV4101, CIV4103",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Steel Design (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5102",
@@ -738,7 +846,12 @@
      "prerequisite": "CIV4103",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Analysis and Mechanics (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5201",
@@ -764,7 +877,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Quantity Surveying, Estimation, and Specifications",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5301",
@@ -790,7 +908,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Engineering Hydrology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5401",
@@ -816,7 +939,12 @@
      "prerequisite": "CIV4302",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Water Distribution and Sewerage Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5106",
@@ -842,7 +970,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Rehabilitation and Retrofitting of Structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5107",
@@ -868,7 +1001,12 @@
      "prerequisite": "CIV4105",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Design of Masonry Structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5303",
@@ -894,7 +1032,12 @@
      "prerequisite": "CIV5303, CIV5402",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Water Resources Engineering & Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5109",
@@ -920,18 +1063,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Reliability Applications in Civil Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_3_t2",
    "name": "Year 3 — الفصل الثاني",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 9
-   },
-   "credits_sum_of_rows": 90.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CIV5103",
@@ -957,7 +1101,12 @@
      "prerequisite": "CIV4105",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete Design (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5104",
@@ -983,7 +1132,12 @@
      "prerequisite": "CIV4104",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Geotechnical Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5302",
@@ -1009,7 +1163,12 @@
      "prerequisite": "CIV4302",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Irrigation Works Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5105",
@@ -1035,7 +1194,12 @@
      "prerequisite": "CIV5101",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Steel Design (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5402",
@@ -1061,7 +1225,12 @@
      "prerequisite": "CIV4302",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Water and Wastewater Treatment",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5108",
@@ -1087,7 +1256,12 @@
      "prerequisite": "CIV5102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Structural Analysis and Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5304",
@@ -1113,7 +1287,12 @@
      "prerequisite": "CIV4302",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Coastal and Harbour Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5305",
@@ -1139,7 +1318,12 @@
      "prerequisite": "CIV5301",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Hydro-informatics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV5206",
@@ -1165,18 +1349,19 @@
      "prerequisite": "CIV4701",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Building Information Modelling (BIM)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_4_t1",
    "name": "Year 4 — الفصل الأول",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 16
-   },
-   "credits_sum_of_rows": 160.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CIV6901",
@@ -1202,7 +1387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Research Dissertation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6902",
@@ -1228,7 +1418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Design Project",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6601",
@@ -1254,7 +1449,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Highway and Airport Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6201",
@@ -1280,7 +1480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management for Civil Engineers",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6101",
@@ -1306,7 +1511,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Reinforced Concrete Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6102",
@@ -1332,7 +1542,12 @@
      "prerequisite": "CIV4104, CIV5104",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Foundation Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6602",
@@ -1358,7 +1573,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Pavement Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6301",
@@ -1384,7 +1604,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Ground Water Hydrology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6302",
@@ -1410,7 +1635,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Design of Hydraulic Structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6401",
@@ -1436,7 +1666,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Water Pollution Control Process",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6103",
@@ -1462,7 +1697,12 @@
      "prerequisite": "CIV5105",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Steel Structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6104",
@@ -1488,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Smart Structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6105",
@@ -1514,7 +1759,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Structural Dynamics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6502",
@@ -1540,7 +1790,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Geodesy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6106",
@@ -1566,7 +1821,12 @@
      "prerequisite": "CIVS101, CIV4102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Topics in Engineering Materials",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6603",
@@ -1592,18 +1852,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Transport Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "year_4_t2",
    "name": "Year 4 — الفصل الثاني",
-   "department_type": "year_term",
-   "counts": {
-    "courses": 12
-   },
-   "credits_sum_of_rows": 120.0,
+   "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
    "courses": [
     {
      "code": "CIV6501",
@@ -1629,7 +1890,12 @@
      "prerequisite": "CIV4501",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Geo-informatics and Remote Sensing Application",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6604",
@@ -1655,7 +1921,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Transportation Planning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6402",
@@ -1681,7 +1952,12 @@
      "prerequisite": "CIV5401, CIV5402",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Wastewater Reclamation and Reuse",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6107",
@@ -1707,7 +1983,12 @@
      "prerequisite": "CIV4105, CIV5105",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Bridge Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6108",
@@ -1733,7 +2014,12 @@
      "prerequisite": "CIV4105, CIV5105",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Blast Resistant Building Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6109",
@@ -1759,7 +2045,12 @@
      "prerequisite": "CIV5102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Strength of Materials",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6110",
@@ -1785,7 +2076,12 @@
      "prerequisite": "CIV5103",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Pre-stressed Concrete Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6111",
@@ -1811,7 +2107,12 @@
      "prerequisite": "CIV5102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Earthquake Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6605",
@@ -1837,7 +2138,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Railway Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6112",
@@ -1863,7 +2169,12 @@
      "prerequisite": "CIVS101, CIV4102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Composite Materials",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6113",
@@ -1889,7 +2200,12 @@
      "prerequisite": "CIV6102",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Topics in Foundations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     },
     {
      "code": "CIV6403",
@@ -1915,24 +2231,14 @@
      "prerequisite": "CIV5303, CIV5402",
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/mira%20mohsen/civil-engineering-handbook.pdf",
-     "note": null
+     "note": null,
+     "title": "Environmental Impact Assessment",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ من كتالوج البرنامج: Lectures / Tutorials / Labs (ساعات أسبوعية) + Credit hours + Credit points (10 لكل وحدة). الوحدة = Module بـ10 نقاط.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 70,
-  "years_published": 4,
-  "per_year": {
-   "Year 1": 12,
-   "Year 2": 12,
-   "Year 3": 18,
-   "Year 4": 28
-  }
- },
- "credits_total": {
-  "value": 640,
-  "source_note": "كل وحدة 10 نقاط؛ 70 وحدة مسجّلة = 700 نقطة (الكتالوج يعرض 8 فصول، والفصلان 7 و8 قوائم اختيارية متعددة)"
- },
- "coverage_note": "برنامج الهندسة المدنية (Civil Engineering) بكلية الهندسة — BUE، من Academic Program Handbook (60 صفحة). 70 مقررًا بأكوادها وساعاتها ونقاطها ومتطلباتها السابقة: Year 1 (12)، Year 2 (12)، Year 3 (18)، Year 4 (28). الفصلان السابع والثامن في الكتالوج يعرضان قوائم مقررات اختيارية طويلة والطالب يختار منها، فسُجّلت كلها كما وردت. كتالوج المصدر يطبع «Semester 1 · 6 Courses» كعنوان لكن عدد البطاقات في بعض الفصول أكثر (فصل 5 و6 فيهما مقررات مسارات اختيارية إضافية) — العدد المسجّل هو عدد البطاقات الفعلية. مقررا «Research Dissertation» (CIV6901) و«Design Project» (CIV6902) مكرّران في الفصلين 7 و8 في المصدر (مشروع على مدار السنة) — سُجّلا مرة واحدة في الفصل السابع. 10 بطاقات مقررات في المصدر انقسم جدولها بين صفحتين فظهرت بلا كود واسم؛ تحقّقت أن محتواها مكرر حرفيًا لمقررات مسجّلة بالفعل فلم تُكرَّر. بعض الأكواد مكرّرة في المصدر لمقررات مختلفة (LNGS001، CPES001، CIV4301) — سُجّلت كما هي. الكتالوج لا يطبع عناوين «Year» لكل فصل في كل الصفحات؛ رُبطت السنة بترتيب عنوان الفصل (1-8) وبعنوان «Year N» حين وُجد. الاعتمادات = Credit points كما في الكتالوج (10 لكل وحدة)، وCredit hours (3) مسجّلة في credit_hours."
+ ]
 }

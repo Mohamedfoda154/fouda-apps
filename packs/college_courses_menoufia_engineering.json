@@ -1,20 +1,23 @@
 {
- "id": "menoufia_engineering",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "menoufia",
  "university_name": "جامعة المنوفية",
  "college": "engineering",
  "college_name": "كلية الهندسة بشبين الكوم",
- "year": null,
- "source": {
-  "primary": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-  "files": {},
-  "notes": "جدول المقررات الدراسية لكلية الهندسة بشبين الكوم (كود المادة، الاسم العربي، الاسم الإنجليزي، الفرقة/الفصل) من موقع الكلية الرسمي."
+ "note": "",
+ "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط: بلا ساعات معتمدة ولا قسم/شعبة ولا متطلبات سابقة، فتُركت هذه الحقول فارغة ولم تُخترع. الجدول يضم مقررات السنة الإعدادية (سُجّلت year=0) والفرق الأربع في قسم «engineering»، و45 مقررًا لبرنامج «بكالوريوس الهندسة الكهربية والحاسبات» في قسم منفصل لأن جدوله لا يعرض فرقة/فصلًا. الصفوف المتكررة حرفيًا اتحادت، وبعض الأكواد مكررة بين مقررات مختلفة في المصدر (مثل 500 «تدريب ميدانى» لأكثر من قسم) ونُقلت كما هي. | مصدر الملف الأصلي: {\"primary\": \"http://www.menofia.edu.eg/eng/FacSubjects/ar\", \"files\": {}, \"notes\": \"جدول المقررات الدراسية لكلية الهندسة بشبين الكوم (كود المادة، الاسم العربي، الاسم الإنجليزي، الفرقة/الفصل) من موقع الكلية الرسمي.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 2,
+  "courses": 276,
+  "with_credits": 0,
+  "with_term": 231
  },
- "departments": [
+ "programs": [
   {
    "id": "engineering",
    "name": "كلية الهندسة بشبين الكوم (جميع الأقسام)",
-   "department_type": "college",
+   "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
    "courses": [
     {
      "code": "BES 011",
@@ -35,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics(1-A)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 012",
@@ -56,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics(1-A)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 013",
@@ -77,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Chemistry",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 014",
@@ -98,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History of Eng. Sciences",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 111",
@@ -119,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "MATHEMATICS",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 117",
@@ -140,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied Mechanics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 115",
@@ -161,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 111",
@@ -182,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 112",
@@ -203,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 121",
@@ -224,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electronics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 122",
@@ -245,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Materials",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 123",
@@ -266,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Energy Conversion",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 127",
@@ -287,7 +350,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fluid Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 128",
@@ -308,7 +376,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Thermodynamics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 127",
@@ -329,7 +402,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics and Manegment of Projects",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 211",
@@ -350,7 +428,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 211",
@@ -371,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Power Engineering 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 212",
@@ -392,7 +480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Measuring instruments",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 213",
@@ -413,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Circuit Theory",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 214",
@@ -434,7 +532,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 221",
@@ -455,7 +558,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Machines 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 222",
@@ -476,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Numerical Electronics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 227",
@@ -497,7 +610,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electromagnetic fields",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 224",
@@ -518,7 +636,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Programming Object-Oriented",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 224",
@@ -539,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 311",
@@ -560,7 +688,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 312",
@@ -581,7 +714,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Machines 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 313",
@@ -602,7 +740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Automatic Control Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 314",
@@ -623,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Power Electronics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 323",
@@ -644,7 +792,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "High - Voltage Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 325",
@@ -665,7 +818,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Writing Technical Reports",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 327",
@@ -686,7 +844,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 321",
@@ -707,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 322",
@@ -728,7 +896,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Decision optional 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 411",
@@ -749,7 +922,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Power Systems Analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 412",
@@ -770,7 +948,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Machines Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 415",
@@ -791,7 +974,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Testing 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 413",
@@ -812,7 +1000,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "elective Course 5",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 414",
@@ -833,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 6",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 421",
@@ -854,7 +1052,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Drives",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 422",
@@ -875,7 +1078,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Power Systems Protection",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 423",
@@ -896,7 +1104,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Digital Control",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 424",
@@ -917,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 7",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 425",
@@ -938,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 8",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE111",
@@ -959,7 +1182,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Thermodynamics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE118",
@@ -980,7 +1208,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied Mechanics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 117",
@@ -1001,7 +1234,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 112",
@@ -1022,7 +1260,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 126",
@@ -1043,7 +1286,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 112",
@@ -1064,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 121",
@@ -1085,7 +1338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fluid Mechanics 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 126",
@@ -1106,7 +1364,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Machines",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 128",
@@ -1127,7 +1390,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Production Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 129",
@@ -1148,7 +1416,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials Science",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 211",
@@ -1169,7 +1442,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Thermodynamics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 212",
@@ -1190,7 +1468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 212",
@@ -1211,7 +1494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanicals Measurements",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 218",
@@ -1232,7 +1520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanicals Viberations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 217",
@@ -1253,7 +1546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Measurementes and Electronics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 221",
@@ -1274,7 +1572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fluid Mechanics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 228",
@@ -1295,7 +1598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Design of Machine Elements",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 222",
@@ -1316,7 +1624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Steam Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 223",
@@ -1337,7 +1650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 224",
@@ -1358,7 +1676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechatronics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 311",
@@ -1379,7 +1702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Gas Dynamics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 312",
@@ -1400,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Heat Transfer",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 313",
@@ -1421,7 +1754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Combustion",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 314",
@@ -1442,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 319",
@@ -1463,7 +1806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Power Stations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 321",
@@ -1484,7 +1832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Hydraulic Machines",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 322",
@@ -1505,7 +1858,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Numerical Methods in Mech.Power Eng.",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 323",
@@ -1526,7 +1884,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Internal Combustion Engines 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 324",
@@ -1547,7 +1910,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Refrigeration and Air Conditioning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 325",
@@ -1568,7 +1936,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 327",
@@ -1589,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Engineering Economy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 411",
@@ -1610,7 +1988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Internal Combustion Engines 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 412",
@@ -1631,7 +2014,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Thermal Power Plants",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 413",
@@ -1652,7 +2040,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Steam and Gas Turbines",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 414",
@@ -1673,7 +2066,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 415",
@@ -1694,7 +2092,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 421",
@@ -1715,7 +2118,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Hydraulic Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 422",
@@ -1736,7 +2144,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Automatic Control",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 429",
@@ -1757,7 +2170,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Projects Planning and Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 423",
@@ -1778,7 +2196,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 5",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 424",
@@ -1799,7 +2222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 113",
@@ -1820,7 +2248,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 111",
@@ -1841,7 +2274,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Properties of Material",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 112",
@@ -1862,7 +2300,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machining Processws",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 113",
@@ -1883,7 +2326,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied Mechanics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 121",
@@ -1904,7 +2352,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forming Processes",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 122",
@@ -1925,7 +2378,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Engineering Economy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 123",
@@ -1946,7 +2404,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Application 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 124",
@@ -1967,7 +2430,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Treatment of Industrial Waste",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 127",
@@ -1988,7 +2456,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 211",
@@ -2009,7 +2482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machine Elements",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 212",
@@ -2030,7 +2508,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theories of Elasticity and Plasticity",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 213",
@@ -2051,7 +2534,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Machines 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 213",
@@ -2072,7 +2560,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 218",
@@ -2093,7 +2586,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 213",
@@ -2114,7 +2612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Thermodynamics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 221",
@@ -2135,7 +2638,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Machining",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 222",
@@ -2156,7 +2664,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Metallurgy and Engineering Materials",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 223",
@@ -2177,7 +2690,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Metrology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 224",
@@ -2198,7 +2716,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Industrial Statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 228",
@@ -2219,7 +2742,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fluid Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 311",
@@ -2240,7 +2768,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanical Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 312",
@@ -2261,7 +2794,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Machines 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 313",
@@ -2282,7 +2820,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 314",
@@ -2303,7 +2846,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machining Equipment",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 315",
@@ -2324,7 +2872,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 316",
@@ -2345,7 +2898,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Project Planning and Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 321",
@@ -2366,7 +2924,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forming Equipment",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 322",
@@ -2387,7 +2950,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fracture Mechanics and Stress Analysis",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 323",
@@ -2408,7 +2976,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Metrology and Calibration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 324",
@@ -2429,7 +3002,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machines Maintenance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 325",
@@ -2450,7 +3028,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials Handling and Systems design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 326",
@@ -2471,7 +3054,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 411",
@@ -2492,7 +3080,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machine Tool Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 412",
@@ -2513,7 +3106,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanical Measurements",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 413",
@@ -2534,7 +3132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machining Technology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 414",
@@ -2555,7 +3158,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 415",
@@ -2576,7 +3184,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 421",
@@ -2597,7 +3210,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Machine Dynamics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 422",
@@ -2618,7 +3236,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Automatic Control",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 423",
@@ -2639,7 +3262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Processes of Forming Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 424",
@@ -2660,7 +3288,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 5",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 425",
@@ -2681,7 +3314,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 111",
@@ -2702,7 +3340,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Strength and Properties of Materials 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 112",
@@ -2723,7 +3366,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Flat Area",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 113",
@@ -2744,7 +3392,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Application 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 114",
@@ -2765,7 +3418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 127",
@@ -2786,7 +3444,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 129",
@@ -2807,7 +3470,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanical Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 129",
@@ -2828,7 +3496,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Building Construction",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 122",
@@ -2849,7 +3522,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Engineering Geology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 128",
@@ -2870,7 +3548,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 213",
@@ -2891,7 +3574,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Soil Mechanics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 214",
@@ -2912,7 +3600,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 214",
@@ -2933,7 +3626,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 215",
@@ -2954,7 +3652,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Hydraulics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 221",
@@ -2975,7 +3678,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Topography Surveying",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 222",
@@ -2996,7 +3704,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Strength and Properties of Materials 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 223",
@@ -3017,7 +3730,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Irrigation & Drainage",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 314",
@@ -3038,7 +3756,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Hydraulics 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 315",
@@ -3059,7 +3782,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Traffic & Transportation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 316",
@@ -3080,7 +3808,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Legislations & Contracts",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 324",
@@ -3101,7 +3834,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 321",
@@ -3122,7 +3860,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Irrigation Structures Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 322",
@@ -3143,7 +3886,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Soil Mechanics and Foundations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 323",
@@ -3164,7 +3912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Geodesy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 325",
@@ -3185,7 +3938,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 412",
@@ -3206,7 +3964,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Foundation Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 413",
@@ -3227,7 +3990,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sanitary & Environmental Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 414",
@@ -3248,7 +4016,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 415",
@@ -3269,7 +4042,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 422",
@@ -3290,7 +4068,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Irrigation Structures Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 424",
@@ -3311,7 +4094,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 5",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 425",
@@ -3332,7 +4120,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 426",
@@ -3353,7 +4146,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Feasibility Studies & Project Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 111",
@@ -3374,7 +4172,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Visual Training",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 113",
@@ -3395,7 +4198,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sciagrphy and Perspective (A)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 117",
@@ -3416,7 +4224,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Strength and Properties of Materials",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 118",
@@ -3437,7 +4250,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Surveying",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 122",
@@ -3458,7 +4276,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theories of Architectural & Environmental Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 123",
@@ -3479,7 +4302,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History & Theories of Architecture 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 124",
@@ -3500,7 +4328,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 127",
@@ -3521,7 +4354,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Structures 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 212",
@@ -3542,7 +4380,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Technical Installations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 217",
@@ -3563,7 +4406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Structures 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 211",
@@ -3584,7 +4432,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History & Theories of Architucture 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 222",
@@ -3605,7 +4458,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Interior Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 223",
@@ -3626,7 +4484,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 227",
@@ -3647,7 +4510,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Soil Mechanics & Foundations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 311",
@@ -3668,7 +4536,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Building Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 317",
@@ -3689,7 +4562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 314",
@@ -3710,7 +4588,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History & Theories of Architecture 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 321",
@@ -3731,7 +4614,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Quantities & Specifications",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 328",
@@ -3752,7 +4640,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Steel Structures",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 323",
@@ -3773,7 +4666,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 324",
@@ -3794,7 +4692,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 411",
@@ -3815,7 +4718,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Executive Designs 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 412",
@@ -3836,7 +4744,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Regional Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 413",
@@ -3857,7 +4770,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Housing & Population Studies",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 414",
@@ -3878,7 +4796,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Landscape Design",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 415",
@@ -3899,7 +4822,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 416",
@@ -3920,7 +4848,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 421",
@@ -3941,7 +4874,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elective Course 5",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 422",
@@ -3962,7 +4900,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Practicing Profession",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 423",
@@ -3983,7 +4926,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Industrial Sociology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 424",
@@ -4004,7 +4952,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Projects Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 426",
@@ -4025,7 +4978,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Tender Documents & Building Laws and Legislations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 425",
@@ -4046,7 +5004,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "B. Sc. Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 021",
@@ -4067,7 +5030,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics (1-B)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 022",
@@ -4088,7 +5056,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physics(1-B)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 003",
@@ -4109,7 +5082,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 011",
@@ -4130,7 +5108,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Production Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 001",
@@ -4151,7 +5134,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Engineering Drawing & projection",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 021",
@@ -4172,7 +5160,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer and Programming",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 004",
@@ -4193,7 +5186,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English Language",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 201",
@@ -4214,7 +5212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Arch. Design 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 421",
@@ -4235,7 +5238,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Highway and Airport Eng.",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 423",
@@ -4256,7 +5264,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Steel Structure 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 411",
@@ -4277,7 +5290,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete Structures 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 406",
@@ -4298,7 +5316,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "B.Sc. Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 202",
@@ -4319,7 +5342,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Executive Designs 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 203",
@@ -4340,7 +5368,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History & Theories of Planning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 201",
@@ -4361,7 +5394,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Structures 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 202",
@@ -4382,7 +5420,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete Structures 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 406",
@@ -4403,7 +5446,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "B.Sc.Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 406",
@@ -4424,7 +5472,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "B.Sc. Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 406",
@@ -4445,7 +5498,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "B. Sc. Graduation Project",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 305",
@@ -4466,7 +5524,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Electrical Testing 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 301",
@@ -4487,7 +5550,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Arch. Design 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 302",
@@ -4508,7 +5576,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Executive Designs 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 303",
@@ -4529,7 +5602,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Urban Planning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 301",
@@ -4550,7 +5628,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Structures 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 302",
@@ -4571,7 +5654,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinforced Concrete Structures 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 313",
@@ -4592,7 +5680,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Steel Structures 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 121",
@@ -4613,7 +5706,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sciagraphy and Prespective B",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MPE 101",
@@ -4634,7 +5732,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mechanical Drawing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 101",
@@ -4655,7 +5758,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Drawing and Machine Construction",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 101",
@@ -4676,7 +5784,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Civil Eng. Drawing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "CVE 102",
@@ -4697,7 +5810,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Theory of Structures 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 102",
@@ -4718,7 +5836,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Building Construction",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ARC 101",
@@ -4739,7 +5862,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Arch. Design 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "325",
@@ -4760,7 +5888,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Rights",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 324",
@@ -4781,7 +5914,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Engineering",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ELE 311",
@@ -4802,7 +5940,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forces of electrical engineering (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2222",
@@ -4823,7 +5966,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "draw training",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "500",
@@ -4844,7 +5992,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "training",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "555",
@@ -4865,18 +6018,19 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Entrance to the quality and accreditation in higher education institutions",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 231,
-    "credits": null
-   }
+   ]
   },
   {
    "id": "electrical_computer_program",
    "name": "برنامج بكالوريوس الهندسة الكهربية والحاسبات",
-   "department_type": "program",
+   "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
    "courses": [
     {
      "code": "GEN 001",
@@ -4897,7 +6051,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "English Language",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 001",
@@ -4918,7 +6077,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Mathematics1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 002",
@@ -4939,7 +6103,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Physics 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 001",
@@ -4960,7 +6129,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "History of Engineering Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 003",
@@ -4981,7 +6155,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Mathematics2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 004",
@@ -5002,7 +6181,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Chemistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES104",
@@ -5023,7 +6207,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Physics 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 001",
@@ -5044,7 +6233,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Applied Mechanics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PRE 002",
@@ -5065,7 +6259,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Fundamentals of Manufacturing Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 101",
@@ -5086,7 +6285,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Discrete Mathematics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE101",
@@ -5107,7 +6311,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Energy Conversion",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 102",
@@ -5128,7 +6337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Probability and statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 201",
@@ -5149,7 +6363,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Linear Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "26",
@@ -5170,7 +6389,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Graduation Project",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 103",
@@ -5191,7 +6415,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Statistical Methods",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BES 104",
@@ -5212,7 +6441,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Numerical Calculations",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 102",
@@ -5233,7 +6467,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "IT Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 202",
@@ -5254,7 +6493,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electrical Material",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE203",
@@ -5275,7 +6519,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Linear Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE204",
@@ -5296,7 +6545,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Integrated Circuits Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 002",
@@ -5317,7 +6571,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electrical Drawing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 003",
@@ -5338,7 +6597,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electromagnetic Fields",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "- (3198)",
@@ -5359,7 +6623,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electronics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE104",
@@ -5380,7 +6649,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Circuits 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 105",
@@ -5401,7 +6675,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Digital Logic",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 208",
@@ -5422,7 +6701,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Microprocessors",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 209",
@@ -5443,7 +6727,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electrical Machines1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 210",
@@ -5464,7 +6753,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Database System 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 211",
@@ -5485,7 +6779,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electrical Power Systems1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 301",
@@ -5506,7 +6805,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Automatic Control Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 302",
@@ -5527,7 +6831,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Programmable Logic Controllers",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE303",
@@ -5548,7 +6857,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Power Electronics 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 304",
@@ -5569,7 +6883,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE402",
@@ -5590,7 +6909,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Artificial Intelligence",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 305",
@@ -5611,7 +6935,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Circuits 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 306",
@@ -5632,7 +6961,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Data Base 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE307",
@@ -5653,7 +6987,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electrical Machines 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 403",
@@ -5674,7 +7013,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Digital Control",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE404",
@@ -5695,7 +7039,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Digital Filters",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE405",
@@ -5716,7 +7065,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Electric Power System 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE406",
@@ -5737,7 +7091,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Power Electronics 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 107",
@@ -5758,7 +7117,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Data Structure",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE108",
@@ -5779,7 +7143,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Computer Programming1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 109",
@@ -5800,7 +7169,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "System Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ECE 212",
@@ -5821,18 +7195,14 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/eng/FacSubjects/ar",
-     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر"
+     "note": "من جدول برنامج «بكالوريوس الهندسة الكهربية والحاسبات» — الجدول لا يعرض فرقة/فصلاً لكل مقرر",
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 45,
-    "credits": null
-   }
+   ]
   }
- ],
- "counts": {
-  "departments": 2,
-  "courses": 276
- },
- "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط: بلا ساعات معتمدة ولا قسم/شعبة ولا متطلبات سابقة، فتُركت هذه الحقول فارغة ولم تُخترع. الجدول يضم مقررات السنة الإعدادية (سُجّلت year=0) والفرق الأربع في قسم «engineering»، و45 مقررًا لبرنامج «بكالوريوس الهندسة الكهربية والحاسبات» في قسم منفصل لأن جدوله لا يعرض فرقة/فصلًا. الصفوف المتكررة حرفيًا اتحادت، وبعض الأكواد مكررة بين مقررات مختلفة في المصدر (مثل 500 «تدريب ميدانى» لأكثر من قسم) ونُقلت كما هي."
+ ]
 }

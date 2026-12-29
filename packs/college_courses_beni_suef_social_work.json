@@ -1,28 +1,23 @@
 {
- "id": "beni_suef_social_work",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "social_work",
  "college_name": "كلية الخدمة الاجتماعية التنموية",
- "year": "2025/2026",
- "source": {
-  "primary": "https://fliphtml5.com/rstmi/qxzn/",
-  "files": {
-   "دليل الطالب 2025/2026 (PDF تفاعلي على FlipHTML5)": "https://online.fliphtml5.com/rstmi/dbzn/",
-   "صفحات الجداول": "ص 35، 36، 37، 38 من الدليل"
-  },
-  "notes": "الجداول الدراسية للمراحل الأربع (8 جداول: كل فرقة فصلان) من «دليل الطالب – كلية الخدمة الاجتماعية التنموية – جامعة بني سويف 2025/2026»، قسم «سابعًا: الجداول الدراسية» (ص 35-38). الدليل منشور على FlipHTML5 من حساب الكلية؛ موقع الكلية socialwork.bsu.edu.eg لا ينشر جداول المرحلة الجامعية (لا يوجد إلا ملفات الدراسات العليا). الأكواد مكتوبة في المسح الضوئي بمزيج من الأرقام اللاتينية والعربية-الهندية، ونُقلت هنا بالأرقام اللاتينية."
+ "note": "",
+ "coverage_note": "اللائحة/الخطة المنشورة: جداول الفصول الثمانية كاملة (61 مقررًا) من دليل الطالب 2025/2026 على FlipHTML5. ملاحظات: (1) 11 صفًا مطبوعًا بلا كود مقرر («مقرر اختياري تخصص» ×10، «متطلب جامعة إجباري» ×1) — سُجّلت بالاسم كما هو مطبوع والكود null. (2) الأكواد مطبوعة كما هي حتى لو خالفت تسلسل المستوى: «SWCO3101» داخل المستوى الثاني فصل ثانٍ، و«SWCO2201» داخل المستوى الثالث فصل أول. (3) صف «المجموع» المطبوع في المستوى الرابع لا يطابق مجموع صفوفه: فصل أول مطبوع 19 ومجموع الصفوف 18، وفصل ثانٍ مطبوع 18 ومجموع الصفوف 17 — سُجّلت الصفوف كما هي ولم تُعدّل. أما المستويات 1-3 فمجموع الصفوف يطابق المطبوع (20/19/17/18/18/16). (4) المادة (26) تنص على 145 ساعة معتمدة للتخرج. (5) ملاحظة مطبوعة أسفل جدول المستوى الأول فصل ثانٍ: مقرر علم النفس ومقرر الحاسب الآلي من متطلبات الجامعة، وفي حالة اختيار الجامعة مقرر «القضايا المجتمعية» يكون ساعة معتمدة واحدة. (6) الجداول تتضمن أيضًا أعمدة توزيع درجات المادة (أعمال فصلية/امتحان منتصف الفصل/تحريري/المجموع) ولم تُضمَّن في الملف. | مصدر الملف الأصلي: {\"primary\": \"https://fliphtml5.com/rstmi/qxzn/\", \"files\": {\"دليل الطالب 2025/2026 (PDF تفاعلي على FlipHTML5)\": \"https://online.fliphtml5.com/rstmi/dbzn/\", \"صفحات الجداول\": \"ص 35، 36، 37، 38 من الدليل\"}, \"notes\": \"الجداول الدراسية للمراحل الأربع (8 جداول: كل فرقة فصلان) من «دليل الطالب – كلية الخدمة الاجتماعية التنموية – جامعة بني سويف 2025/2026»، قسم «سابعًا: الجداول الدراسية» (ص 35-38). الدليل من | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 8,
+  "courses": 61,
+  "with_credits": 61,
+  "with_term": 61
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "الفرقة الأولى — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_printed_total": 20,
-   "credits_sum_of_rows": 20,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWLS1101",
@@ -43,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "علم الاجتماع",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWES1102",
@@ -64,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "علم النفس",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWCO1101",
@@ -85,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مدخل إلى الرعاية الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF1101",
@@ -106,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مقدمة في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSC1101",
@@ -127,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "السلوك الإنساني والبيئة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG1101",
@@ -148,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الاتصال في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSP1101",
@@ -169,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "دراسات سكانية وبيئية في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT1101",
@@ -190,19 +220,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "زيارات ميدانية 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "الفرقة الأولى — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_printed_total": 19,
-   "credits_sum_of_rows": 19,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWSC1201",
@@ -223,7 +253,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "أساسيات الممارسة في العمل مع الأفراد",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG1201",
@@ -244,7 +279,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "أساسيات الممارسة في العمل مع الجماعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWCO1201",
@@ -265,7 +305,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "أساسيات الممارسة في العمل مع المجتمعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSP1201",
@@ -286,7 +331,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تخطيط اجتماعي وسياسات الرعاية الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWLW1201",
@@ -307,7 +357,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الشريعة الإسلامية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "BUHS_EE01",
@@ -328,7 +383,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "حاسب آلي في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -349,7 +409,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "متطلب جامعة إجباري",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT1201",
@@ -370,19 +435,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "زيارات ميدانية 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "الفرقة الثانية — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_printed_total": 17,
-   "credits_sum_of_rows": 17,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWED2101",
@@ -403,7 +468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الصحة النفسية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSW2102",
@@ -424,7 +494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الخدمة الاجتماعية وصحة المجتمع",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSC2101",
@@ -445,7 +520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نصوص في العمل مع الأفراد باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF2101",
@@ -466,7 +546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الخدمة الاجتماعية في المجال التعليمي ورعاية الشباب",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF2102",
@@ -487,7 +572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الخدمة الاجتماعية في مجال الأسرة والطفولة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -508,7 +598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -529,7 +624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT2101",
@@ -550,19 +650,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "التدريب على المهارات 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "الفرقة الثانية — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_printed_total": 18,
-   "credits_sum_of_rows": 18,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWLS2201",
@@ -583,7 +683,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تنمية اقتصادية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSW2202",
@@ -604,7 +709,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تطبيقات الإحصاء في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG2201",
@@ -625,7 +735,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نصوص في العمل مع الجماعات باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSC2201",
@@ -646,7 +761,12 @@
      "prerequisite": "SWSC1201",
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "عمليات الممارسة في العمل مع الأفراد",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG2202",
@@ -667,7 +787,12 @@
      "prerequisite": "SWSG1201",
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "عمليات الممارسة في العمل مع الجماعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWCO3101",
@@ -688,7 +813,12 @@
      "prerequisite": "SWCO1201",
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الكود مطبوع «SWCO3101» في جدول المستوى الثاني فصل ثانٍ رغم أنه كود مستوى ثالث؛ سُجّل كما هو مطبوع"
+     "note": "الكود مطبوع «SWCO3101» في جدول المستوى الثاني فصل ثانٍ رغم أنه كود مستوى ثالث؛ سُجّل كما هو مطبوع",
+     "title": "عمليات الممارسة في العمل مع المجتمعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -709,7 +839,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT2201",
@@ -730,19 +865,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تدريب على المهارات المهنية 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "الفرقة الثالثة — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 8
-   },
-   "credits_printed_total": 18,
-   "credits_sum_of_rows": 18,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWCO2201",
@@ -763,7 +898,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الكود مطبوع «SWCO2201» كما هو في الجدول"
+     "note": "الكود مطبوع «SWCO2201» كما هو في الجدول",
+     "title": "نصوص في العمل مع المجتمعات باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF3101",
@@ -784,7 +924,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نصوص في مجالات الخدمة الاجتماعية باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSW3101",
@@ -805,7 +950,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تشريعات الرعاية والخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSP3101",
@@ -826,7 +976,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مناهج البحث في الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF3102",
@@ -847,7 +1002,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الخدمة الاجتماعية في المجال العمالي والبيئي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -868,7 +1028,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -889,7 +1054,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT3101",
@@ -910,19 +1080,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تدريب ميداني 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "الفرقة الثالثة — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_printed_total": 16,
-   "credits_sum_of_rows": 16,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWSP3201",
@@ -943,7 +1113,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نصوص في التخطيط الاجتماعي في الخدمة الاجتماعية باللغة الإنجليزية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSW3201",
@@ -964,7 +1139,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "العلاقات العامة في مؤسسات الخدمة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSP3202",
@@ -985,7 +1165,12 @@
      "prerequisite": "SWSP1201",
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "إدارة المؤسسات الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSF3201",
@@ -1006,7 +1191,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "الخدمة الاجتماعية في المجال الطبي وذوي الاحتياجات الخاصة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -1027,7 +1217,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -1048,7 +1243,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT3201",
@@ -1069,19 +1269,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تدريب في مجالات الممارسة 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t1",
    "name": "الفرقة الرابعة — الفصل الدراسي الأول",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_printed_total": 19,
-   "credits_sum_of_rows": 18,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWSC4101",
@@ -1102,7 +1302,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نظريات ونماذج الممارسة في العمل مع الأفراد",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG4101",
@@ -1123,7 +1328,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نظريات ونماذج الممارسة في العمل مع الجماعات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWCO4101",
@@ -1144,7 +1354,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "نظريات ونماذج الممارسة في العمل مع المجتمعات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSP4101",
@@ -1165,7 +1380,12 @@
      "prerequisite": "SWSP1201",
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "السياسة الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -1186,7 +1406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWGP1101",
@@ -1207,7 +1432,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مشروع بحثي 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT4101",
@@ -1228,19 +1458,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تدريب في مؤسسات الرعاية والخدمة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4_t2",
    "name": "الفرقة الرابعة — الفصل الدراسي الثاني",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_printed_total": 18,
-   "credits_sum_of_rows": 17,
+   "source": "https://fliphtml5.com/rstmi/qxzn/",
    "courses": [
     {
      "code": "SWSC4201",
@@ -1261,7 +1491,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مهارات وتطبيقات الممارسة في العمل مع الأفراد",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWSG4201",
@@ -1282,7 +1517,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مهارات وتطبيقات الممارسة في العمل مع الجماعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWCO4201",
@@ -1303,7 +1543,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مهارات وتطبيقات الممارسة في العمل مع المجتمعات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -1324,7 +1569,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": null,
@@ -1345,7 +1595,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع"
+     "note": "الصف مطبوع بلا كود مقرر في الجدول؛ الاسم كما هو مطبوع",
+     "title": "مقرر اختياري تخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWGP1201",
@@ -1366,7 +1621,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "مشروع بحثي 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     },
     {
      "code": "SWFT4201",
@@ -1387,26 +1647,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://fliphtml5.com/rstmi/qxzn/",
-     "note": null
+     "note": null,
+     "title": "تدريب في مؤسسات الرعاية والخدمة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات كما في جدول الكلية (نظري / عملي-تدريبات)؛ الساعات المعتمدة من عمود «معتمدة» في نفس الجدول",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 61,
-  "levels_published": 4,
-  "levels_total": 4,
-  "terms_per_level": 2,
-  "per_level": {
-   "الفرقة 1": 16,
-   "الفرقة 2": 16,
-   "الفرقة 3": 15,
-   "الفرقة 4": 14
-  }
- },
- "credits_graduation": {
-  "value": 145,
-  "source_note": "المادة (26) من الدليل (ص 34): 145 ساعة معتمدة للتخرج"
- },
- "coverage_note": "اللائحة/الخطة المنشورة: جداول الفصول الثمانية كاملة (61 مقررًا) من دليل الطالب 2025/2026 على FlipHTML5. ملاحظات: (1) 11 صفًا مطبوعًا بلا كود مقرر («مقرر اختياري تخصص» ×10، «متطلب جامعة إجباري» ×1) — سُجّلت بالاسم كما هو مطبوع والكود null. (2) الأكواد مطبوعة كما هي حتى لو خالفت تسلسل المستوى: «SWCO3101» داخل المستوى الثاني فصل ثانٍ، و«SWCO2201» داخل المستوى الثالث فصل أول. (3) صف «المجموع» المطبوع في المستوى الرابع لا يطابق مجموع صفوفه: فصل أول مطبوع 19 ومجموع الصفوف 18، وفصل ثانٍ مطبوع 18 ومجموع الصفوف 17 — سُجّلت الصفوف كما هي ولم تُعدّل. أما المستويات 1-3 فمجموع الصفوف يطابق المطبوع (20/19/17/18/18/16). (4) المادة (26) تنص على 145 ساعة معتمدة للتخرج. (5) ملاحظة مطبوعة أسفل جدول المستوى الأول فصل ثانٍ: مقرر علم النفس ومقرر الحاسب الآلي من متطلبات الجامعة، وفي حالة اختيار الجامعة مقرر «القضايا المجتمعية» يكون ساعة معتمدة واحدة. (6) الجداول تتضمن أيضًا أعمدة توزيع درجات المادة (أعمال فصلية/امتحان منتصف الفصل/تحريري/المجموع) ولم تُضمَّن في الملف."
+ ]
 }

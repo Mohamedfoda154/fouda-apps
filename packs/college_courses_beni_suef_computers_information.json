@@ -1,24 +1,23 @@
 {
- "id": "beni_suef_computers_information",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات",
- "year": 2012,
- "source": {
-  "primary": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-  "files": {},
-  "notes": "اللائحة الداخلية لمرحلة البكالوريوس بنظام الساعات المعتمدة (67 صفحة، 2012)؛ جداول المستويات مقروءة من طبقة النص."
+ "note": "",
+ "coverage_note": "المستوى الأول مشترك بين التخصصات الأربعة + جداول متطلبات الجامعة/الكلية (6 مواد إنسانية، 7 علوم أساسية، 8 حوسبة أساسية، 13 مشروعات وتدريب) في قسم `shared`. كل تخصص (علوم الحاسب، نظم المعلومات، تكنولوجيا المعلومات، تصميم الوسائط المتعددة) مسجّل بمستوياته 2-4 من جداول 15-26. المقررات المكرّرة بين الجداول (نفس الكود في المستوى والجدول) مسجّلة مرة واحدة في مكانها. المجاميع المطبوعة في اللائحة لا تطابق دائمًا مجموع صفوفها (مثال المستوى الأول: مجموع الصفوف 42 ساعة والمطبوع Subtotal 28 + 8 = 36) — الصفوف سُجّلت كما وردت ولم تُعدّل. جداول «متطلبات التخصص» 9-12 لم تُفرد كأقسام لأنها تتقاطع مع جداول المستويات المسجّلة بالفعل. الترم غير مذكور (التقسيم بالمستوى) فكل الصفوف `unspecified`. المتطلب السابق مسجّل كما في عمود Prerequisites. صفوف ظهرت في المصدر بدون اسم مقرر في نفس السطر (الاسم ملتف على السطر التالي) استُبعدت بدل تسجيلها ناقصة، وكذلك التكرارات لنفس الكود في نفس المستوى. أسماء 34 مقرر كانت ملتفة على السطر التالي فاستُكملت منه، و7 صف بلا اسم أُسقط. | مصدر الملف الأصلي: {\"primary\": \"http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf\", \"files\": {}, \"notes\": \"اللائحة الداخلية لمرحلة البكالوريوس بنظام الساعات المعتمدة (67 صفحة، 2012)؛ جداول المستويات مقروءة من طبقة النص.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 5,
+  "courses": 268,
+  "with_credits": 268,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "shared",
    "name": "مستوى أول مشترك + متطلبات الجامعة والكلية",
-   "department_type": "shared",
-   "counts": {
-    "courses": 80,
-    "credits": 197
-   },
+   "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
    "courses": [
     {
      "code": "CS141",
@@ -34,7 +33,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Programming Fundamentals",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT101",
@@ -50,7 +54,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "IT Fundamentals",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH101",
@@ -66,7 +75,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH102",
@@ -82,7 +96,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "PHYS101",
@@ -98,7 +117,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Physics I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "PHYS102",
@@ -114,7 +138,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Physics II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE101",
@@ -130,7 +159,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Electronics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE102",
@@ -146,7 +180,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Circuits",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM111",
@@ -162,7 +201,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "English Language I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM112",
@@ -178,7 +222,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "English Language II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM121",
@@ -194,7 +243,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Social Context of Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM122",
@@ -210,7 +264,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Intellectual Property",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM131",
@@ -226,7 +285,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Organizational Behavior",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM133",
@@ -242,7 +306,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computing Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM141",
@@ -258,7 +327,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM142",
@@ -274,7 +348,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Privacy and Civil Liberties",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM151",
@@ -290,7 +369,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Hand Drawing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM152",
@@ -306,7 +390,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "History of Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM153",
@@ -322,7 +411,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Islamic Culture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM154",
@@ -338,7 +432,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Scientific Thinking",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM111",
@@ -354,7 +453,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "English Language I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM112",
@@ -370,7 +474,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "English Language II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM121",
@@ -386,7 +495,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Social Context of Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM122",
@@ -402,7 +516,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Intellectual Property",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM131",
@@ -418,7 +537,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Organizational Behavior",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM132",
@@ -434,7 +558,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Interpersonal Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM133",
@@ -450,7 +579,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computing Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM141",
@@ -466,7 +600,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computer Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM142",
@@ -482,7 +621,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Privacy and Civil Liberties",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM151",
@@ -498,7 +642,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Hand Drawing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM152",
@@ -514,7 +663,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "History of Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM153",
@@ -530,7 +684,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Islamic Culture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM154",
@@ -546,7 +705,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Scientific Thinking",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM231",
@@ -562,7 +726,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM232",
@@ -578,7 +747,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Technical Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM241",
@@ -594,7 +768,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computers and Ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH101",
@@ -610,7 +789,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Mathematics I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH102",
@@ -626,7 +810,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Mathematics II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH201",
@@ -642,7 +831,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Mathematics III",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH202",
@@ -658,7 +852,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Probability and Statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH301",
@@ -674,7 +873,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Numerical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS201",
@@ -690,7 +894,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Discrete Structures",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS301",
@@ -706,7 +915,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Operation Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS302",
@@ -722,7 +936,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Simulation and Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "PHYS101",
@@ -738,7 +957,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Physics I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "PHYS102",
@@ -754,7 +978,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Physics II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE101",
@@ -770,7 +999,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Electronics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE102",
@@ -786,7 +1020,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Digital Circuits",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE201",
@@ -802,7 +1041,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Digital Signal Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS141",
@@ -818,7 +1062,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Programming Fundamentals",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS211",
@@ -834,7 +1083,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Data Structures and Algorithms",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS241",
@@ -850,7 +1104,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Object-Oriented Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS321",
@@ -866,7 +1125,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Operating Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS341",
@@ -882,7 +1146,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Visual Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS351",
@@ -898,7 +1167,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS361",
@@ -914,7 +1188,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Artificial Intelligence",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS391",
@@ -930,7 +1209,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS201",
@@ -946,7 +1230,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Foundations of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS211",
@@ -962,7 +1251,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "File Organization",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS212",
@@ -978,7 +1272,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS231",
@@ -994,7 +1293,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Systems Analysis and Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT101",
@@ -1010,7 +1314,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "IT Fundamentals",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT251",
@@ -1026,7 +1335,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Data Communications",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT351",
@@ -1042,7 +1356,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computer Networks",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -1058,7 +1377,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM301",
@@ -1074,7 +1398,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Introduction to Multimedia Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE221",
@@ -1090,7 +1419,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS221",
@@ -1106,7 +1440,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS382",
@@ -1122,7 +1461,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS352",
@@ -1138,7 +1482,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT361",
@@ -1154,7 +1503,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM331",
@@ -1170,7 +1524,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS481",
@@ -1186,7 +1545,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS482",
@@ -1202,7 +1566,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS451",
@@ -1218,7 +1587,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS452",
@@ -1234,7 +1608,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT461",
@@ -1250,7 +1629,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT462",
@@ -1266,7 +1650,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM431",
@@ -1282,7 +1671,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM432",
@@ -1298,18 +1692,19 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)"
+     "note": "مقرر متطلب جامعة/كلية (جدول 6-8 و13)",
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     }
    ]
   },
   {
    "id": "computer_science",
    "name": "تخصص علوم الحاسب",
-   "department_type": "specialization",
-   "counts": {
-    "courses": 54,
-    "credits": 155
-   },
+   "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
    "courses": [
     {
      "code": "CS201",
@@ -1325,7 +1720,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Discrete Structures",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS211",
@@ -1341,7 +1741,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Data Structures and Algorithms",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS241",
@@ -1357,7 +1762,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Object-Oriented Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS201",
@@ -1373,7 +1783,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Foundations of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS211",
@@ -1389,7 +1804,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "File Organization",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS212",
@@ -1405,7 +1825,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS221",
@@ -1421,7 +1846,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS231",
@@ -1437,7 +1867,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Systems Analysis and Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT251",
@@ -1453,7 +1888,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Data Communications",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE221",
@@ -1469,7 +1909,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH201",
@@ -1485,7 +1930,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics III",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH202",
@@ -1501,7 +1951,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Probability and Statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE201",
@@ -1517,7 +1972,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Signal Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM231",
@@ -1533,7 +1993,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM232",
@@ -1549,7 +2014,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Technical Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM241",
@@ -1565,7 +2035,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computers and Ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS310",
@@ -1581,7 +2056,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operation Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS312",
@@ -1597,7 +2077,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Simulation and Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS311",
@@ -1613,7 +2098,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Algorithm Design and Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS321",
@@ -1629,7 +2119,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operating Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS342",
@@ -1645,7 +2140,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Automata and Language Theory",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS341",
@@ -1661,7 +2161,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS351",
@@ -1677,7 +2182,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS352",
@@ -1693,7 +2203,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Image Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS353",
@@ -1709,7 +2224,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Advanced Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS361",
@@ -1725,7 +2245,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Artificial Intelligence",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS382",
@@ -1741,7 +2266,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS391",
@@ -1757,7 +2287,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT351",
@@ -1773,7 +2308,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Networks",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -1789,7 +2329,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM301",
@@ -1805,7 +2350,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Introduction to Multimedia Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH301",
@@ -1821,7 +2371,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Numerical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS421",
@@ -1837,7 +2392,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Operating Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS431",
@@ -1853,7 +2413,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Parallel Computation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS441",
@@ -1869,7 +2434,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Compiler Construction",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS442",
@@ -1885,7 +2455,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Programming Language Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS451",
@@ -1901,7 +2476,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Animation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS452",
@@ -1917,7 +2497,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Vision",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS461",
@@ -1933,7 +2518,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Intelligent Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS462",
@@ -1949,7 +2539,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Machine Learning",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS463",
@@ -1965,7 +2560,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Pattern Recognition",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS471",
@@ -1981,7 +2581,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Computer Security",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS472",
@@ -1997,7 +2602,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Cryptography",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS481",
@@ -2013,7 +2623,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS482",
@@ -2029,7 +2644,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS411",
@@ -2045,7 +2665,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Database",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS412",
@@ -2061,7 +2686,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Distributed and Object Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS414",
@@ -2077,7 +2707,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Data Mining and Business",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT431",
@@ -2093,7 +2728,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Wireless and Mobile Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT432",
@@ -2109,7 +2749,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Network Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -2125,7 +2770,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM411",
@@ -2141,7 +2791,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Virtual Reality",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE421",
@@ -2157,7 +2812,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE422",
@@ -2173,18 +2833,19 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Embedded Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     }
    ]
   },
   {
    "id": "information_systems",
    "name": "تخصص نظم املعلومات",
-   "department_type": "specialization",
-   "counts": {
-    "courses": 45,
-    "credits": 126
-   },
+   "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
    "courses": [
     {
      "code": "CS201",
@@ -2200,7 +2861,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Discrete Structures",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS211",
@@ -2216,7 +2882,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Data Structures and Algorithms",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS241",
@@ -2232,7 +2903,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Object-Oriented Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS201",
@@ -2248,7 +2924,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Foundations of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS211",
@@ -2264,7 +2945,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "File Organization",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS212",
@@ -2280,7 +2966,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS221",
@@ -2296,7 +2987,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS231",
@@ -2312,7 +3008,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Systems Analysis and Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT251",
@@ -2328,7 +3029,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Data Communications",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH201",
@@ -2344,7 +3050,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics III",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH202",
@@ -2360,7 +3071,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Probability and Statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE201",
@@ -2376,7 +3092,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Signal Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM231",
@@ -2392,7 +3113,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM232",
@@ -2408,7 +3134,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Technical Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM241",
@@ -2424,7 +3155,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computers and Ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS310",
@@ -2440,7 +3176,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operation Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS312",
@@ -2456,7 +3197,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Simulation and Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS341",
@@ -2472,7 +3218,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS351",
@@ -2488,7 +3239,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS382",
@@ -2504,7 +3260,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS391",
@@ -2520,7 +3281,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS311",
@@ -2536,7 +3302,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Geographical Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS321",
@@ -2552,7 +3323,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS341",
@@ -2568,7 +3344,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Decision Support Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS342",
@@ -2584,7 +3365,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "IS Strategy, Management and Acquisition",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT351",
@@ -2600,7 +3386,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Networks",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -2616,7 +3407,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM301",
@@ -2632,7 +3428,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Introduction to Multimedia Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH301",
@@ -2648,7 +3449,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Numerical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS411",
@@ -2664,7 +3470,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Database",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS412",
@@ -2680,7 +3491,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Distributed and Object Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS413",
@@ -2696,7 +3512,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS414",
@@ -2712,7 +3533,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Data Mining and Business Intelligence",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS415",
@@ -2728,7 +3554,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Database Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS416",
@@ -2744,7 +3575,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Transaction Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS417",
@@ -2760,7 +3596,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Multimedia Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS441",
@@ -2776,7 +3617,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Quality Assurance of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS442",
@@ -2792,7 +3638,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "IS Application Development",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS451",
@@ -2808,7 +3659,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Social Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS452",
@@ -2824,7 +3680,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS453",
@@ -2840,7 +3701,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT411",
@@ -2856,7 +3722,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Information Assurance and Security",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT441",
@@ -2872,7 +3743,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Enterprise Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT471",
@@ -2888,7 +3764,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "E-commerce",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM412",
@@ -2904,18 +3785,19 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Human Computer Interaction",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     }
    ]
   },
   {
    "id": "information_technology",
    "name": "تخصص تكنولوجيا املعلومات",
-   "department_type": "specialization",
-   "counts": {
-    "courses": 47,
-    "credits": 135
-   },
+   "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
    "courses": [
     {
      "code": "CS201",
@@ -2931,7 +3813,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Discrete Structures",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS211",
@@ -2947,7 +3834,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Data Structures and Algorithms",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS241",
@@ -2963,7 +3855,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Object-Oriented Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS201",
@@ -2979,7 +3876,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Foundations of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS211",
@@ -2995,7 +3897,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "File Organization",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS212",
@@ -3011,7 +3918,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS221",
@@ -3027,7 +3939,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS231",
@@ -3043,7 +3960,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Systems Analysis and Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT251",
@@ -3059,7 +3981,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Data Communications",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE221",
@@ -3075,7 +4002,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH201",
@@ -3091,7 +4023,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics III",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH202",
@@ -3107,7 +4044,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Probability and Statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE201",
@@ -3123,7 +4065,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Signal Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM231",
@@ -3139,7 +4086,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM232",
@@ -3155,7 +4107,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Technical Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM241",
@@ -3171,7 +4128,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computers and Ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS310",
@@ -3187,7 +4149,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operation Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS312",
@@ -3203,7 +4170,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Simulation and Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS321",
@@ -3219,7 +4191,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operating Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS341",
@@ -3235,7 +4212,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS351",
@@ -3251,7 +4233,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS352",
@@ -3267,7 +4254,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Image Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS391",
@@ -3283,7 +4275,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS321",
@@ -3299,7 +4296,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Advanced Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT311",
@@ -3315,7 +4317,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Network Security",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT331",
@@ -3331,7 +4338,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Network Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT351",
@@ -3347,7 +4359,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Networks",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT361",
@@ -3363,7 +4380,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -3379,7 +4401,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM301",
@@ -3395,7 +4422,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Introduction to Multimedia Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH301",
@@ -3411,7 +4443,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Numerical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT431",
@@ -3427,7 +4464,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Wireless and Mobile Computing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT432",
@@ -3443,7 +4485,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Network Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT441",
@@ -3459,7 +4506,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Enterprise Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT471",
@@ -3475,7 +4527,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "E-commerce",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT433",
@@ -3491,7 +4548,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Network Forensics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT452",
@@ -3507,7 +4569,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Networked Embedded Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT461",
@@ -3523,7 +4590,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT462",
@@ -3539,7 +4611,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS451",
@@ -3555,7 +4632,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Animation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS431",
@@ -3571,7 +4653,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Parallel Computation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS452",
@@ -3587,7 +4674,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Vision",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS461",
@@ -3603,7 +4695,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Intelligent Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS411",
@@ -3619,7 +4716,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Advanced Database",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS412",
@@ -3635,7 +4737,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Distributed and Object Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM402",
@@ -3651,7 +4758,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Virtual Reality",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE422",
@@ -3667,18 +4779,19 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Embedded Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     }
    ]
   },
   {
    "id": "multimedia",
    "name": "تخصص تصميم الوسائط املتعددة",
-   "department_type": "specialization",
-   "counts": {
-    "courses": 42,
-    "credits": 119
-   },
+   "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
    "courses": [
     {
      "code": "CS201",
@@ -3694,7 +4807,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Discrete Structures",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS211",
@@ -3710,7 +4828,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Data Structures and Algorithms",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS241",
@@ -3726,7 +4849,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Object-Oriented Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS201",
@@ -3742,7 +4870,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Foundations of Information Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS211",
@@ -3758,7 +4891,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "File Organization",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS212",
@@ -3774,7 +4912,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS221",
@@ -3790,7 +4933,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS231",
@@ -3806,7 +4954,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Systems Analysis and Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT251",
@@ -3822,7 +4975,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Data Communications",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CE221",
@@ -3838,7 +4996,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Architecture",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH201",
@@ -3854,7 +5017,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Mathematics III",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH202",
@@ -3870,7 +5038,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Probability and Statistics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "EE201",
@@ -3886,7 +5059,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Digital Signal Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM231",
@@ -3902,7 +5080,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM232",
@@ -3918,7 +5101,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Technical Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "HUM241",
@@ -3934,7 +5122,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computers and Ethics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS310",
@@ -3950,7 +5143,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operation Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS312",
@@ -3966,7 +5164,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Simulation and Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS321",
@@ -3982,7 +5185,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Operating Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS341",
@@ -3998,7 +5206,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Visual Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS351",
@@ -4014,7 +5227,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS352",
@@ -4030,7 +5248,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Image Processing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS353",
@@ -4046,7 +5269,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Advanced Computer Graphics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS391",
@@ -4062,7 +5290,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Software Engineering",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT351",
@@ -4078,7 +5311,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Networks",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM301",
@@ -4094,7 +5332,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Introduction to Multimedia Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM331",
@@ -4110,7 +5353,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Field Training",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MATH301",
@@ -4126,7 +5374,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Numerical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM401",
@@ -4142,7 +5395,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Interactive Multimedia Development",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM402",
@@ -4158,7 +5416,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Scripting and Storyboarding",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM411",
@@ -4174,7 +5437,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Virtual Reality",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM412",
@@ -4190,7 +5458,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Human Computer Interaction",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM431",
@@ -4206,7 +5479,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM432",
@@ -4222,7 +5500,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Capstone Project II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "MM422",
@@ -4238,7 +5521,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Principles of 2D Animation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS451",
@@ -4254,7 +5542,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Animation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS452",
@@ -4270,7 +5563,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Computer Vision",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS471",
@@ -4286,7 +5584,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)"
+     "note": "الاسم استُكمل من السطر التالي في المصدر (كان ملتفًا)",
+     "title": "Introduction to Computer Security",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS463",
@@ -4302,7 +5605,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Pattern Recognition",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "CS453",
@@ -4318,7 +5626,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Game Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IS417",
@@ -4334,7 +5647,12 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Multimedia Databases",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     },
     {
      "code": "IT371",
@@ -4350,14 +5668,14 @@
      "hours_verified": true,
      "description": null,
      "source": "http://www.fci.bsu.edu.eg/Backend/Uploads/PDF/اللائحة/لائحة حاسبات بنى سويف (2012).pdf",
-     "note": null
+     "note": null,
+     "title": "Web Programming",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ عدد الساعات المعتمدة كما في جدول اللائحة",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "departments": 5,
-  "courses": 268
- },
- "coverage_note": "المستوى الأول مشترك بين التخصصات الأربعة + جداول متطلبات الجامعة/الكلية (6 مواد إنسانية، 7 علوم أساسية، 8 حوسبة أساسية، 13 مشروعات وتدريب) في قسم `shared`. كل تخصص (علوم الحاسب، نظم المعلومات، تكنولوجيا المعلومات، تصميم الوسائط المتعددة) مسجّل بمستوياته 2-4 من جداول 15-26. المقررات المكرّرة بين الجداول (نفس الكود في المستوى والجدول) مسجّلة مرة واحدة في مكانها. المجاميع المطبوعة في اللائحة لا تطابق دائمًا مجموع صفوفها (مثال المستوى الأول: مجموع الصفوف 42 ساعة والمطبوع Subtotal 28 + 8 = 36) — الصفوف سُجّلت كما وردت ولم تُعدّل. جداول «متطلبات التخصص» 9-12 لم تُفرد كأقسام لأنها تتقاطع مع جداول المستويات المسجّلة بالفعل. الترم غير مذكور (التقسيم بالمستوى) فكل الصفوف `unspecified`. المتطلب السابق مسجّل كما في عمود Prerequisites. صفوف ظهرت في المصدر بدون اسم مقرر في نفس السطر (الاسم ملتف على السطر التالي) استُبعدت بدل تسجيلها ناقصة، وكذلك التكرارات لنفس الكود في نفس المستوى. أسماء 34 مقرر كانت ملتفة على السطر التالي فاستُكملت منه، و7 صف بلا اسم أُسقط."
+ ]
 }

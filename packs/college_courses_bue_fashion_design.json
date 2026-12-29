@@ -1,24 +1,23 @@
 {
- "id": "bue_fashion_design",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "fashion_design",
  "college_name": "كلية الفنون والتصميم — برنامج تصميم الأزياء (B.A. Hons Fashion Design)",
- "year": null,
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-  "page": "https://www.bue.edu.eg/faculty/art-and-design/academic-programme",
-  "notes": "وثيقة برنامج Fashion Design على موقع الجامعة (3 صفحات، إنجليزي): جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6."
+ "note": "",
+ "coverage_note": "برنامج تصميم الأزياء (B.A. Hons Fashion Design) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج على موقع الجامعة. 13 وحدة بأكوادها واعتماداتها (20 أو 40 اعتمادًا) مجموعها 280 اعتمادًا: HE4 ست وحدات (120)، HE5 ثلاث (80)، HE6 أربع (80). المصدر لا يوزّع سيمسترات (مستوى HE4/HE5/HE6 فقط) ⇒ term = unspecified. صف «Optional Module 01 & 02» (كود XXXXXXXXX، 40 اعتمادًا، HE5) لم يُسجَّل: صف بديل بلا اسم وحدة ولا كود حقيقي. المصدر لا يذكر ساعات أسبوعية. | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/art-and-design/academic-programme\", \"notes\": \"وثيقة برنامج Fashion Design على موقع الجامعة (3 صفحات، إنجليزي): جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 3,
+  "courses": 13,
+  "with_credits": 13,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "level_4",
    "name": "Level HE4",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
    "courses": [
     {
      "code": "ADFD401",
@@ -42,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Cut, Drape, Make",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD402",
@@ -66,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Concept Research Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD403",
@@ -90,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Fashion Context: Time and Space",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD404",
@@ -114,7 +128,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Fashion Context: Contemporary Issues",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD405",
@@ -138,7 +157,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Applied Technology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD406",
@@ -162,18 +186,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Applied Concept",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5",
    "name": "Level HE5",
-   "department_type": "level",
-   "counts": {
-    "courses": 3
-   },
-   "credits_sum_of_rows": 80,
+   "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
    "courses": [
     {
      "code": "ADFD501",
@@ -197,7 +222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Design Principle",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD504",
@@ -221,7 +251,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Employability, Business & Portfolio",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD505",
@@ -245,18 +280,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Tailoring",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_6",
    "name": "Level HE6",
-   "department_type": "level",
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 80,
+   "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
    "courses": [
     {
      "code": "ADFD601",
@@ -280,7 +316,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Pre Prototype",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD602",
@@ -304,7 +345,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Dissertation / Artefact",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD603",
@@ -328,7 +374,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Portfolio & Professional Practice",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFD604",
@@ -352,19 +403,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Fashion%20Design.pdf",
-     "note": null
+     "note": null,
+     "title": "Final Major Project",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 13,
-  "levels_published": 3,
-  "per_level": {
-   "Level HE4": 6,
-   "Level HE5": 3,
-   "Level HE6": 4
-  }
- },
- "coverage_note": "برنامج تصميم الأزياء (B.A. Hons Fashion Design) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج على موقع الجامعة. 13 وحدة بأكوادها واعتماداتها (20 أو 40 اعتمادًا) مجموعها 280 اعتمادًا: HE4 ست وحدات (120)، HE5 ثلاث (80)، HE6 أربع (80). المصدر لا يوزّع سيمسترات (مستوى HE4/HE5/HE6 فقط) ⇒ term = unspecified. صف «Optional Module 01 & 02» (كود XXXXXXXXX، 40 اعتمادًا، HE5) لم يُسجَّل: صف بديل بلا اسم وحدة ولا كود حقيقي. المصدر لا يذكر ساعات أسبوعية."
+ ]
 }

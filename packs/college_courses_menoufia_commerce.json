@@ -1,20 +1,23 @@
 {
- "id": "menoufia_commerce",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "menoufia",
  "university_name": "جامعة المنوفية",
  "college": "commerce",
  "college_name": "كلية التجارة",
- "year": null,
- "source": {
-  "primary": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-  "files": {},
-  "notes": "جدول المقررات الدراسية لكلية التجارة (كود المادة، اسم عربي، اسم إنجليزي، الفرقة/الفصل) من موقع الكلية الرسمي."
+ "note": "",
+ "coverage_note": "الجدول على موقع الكلية يعرض الكود واسم المقرر والفرقة/الفصل الدراسي فقط: بلا ساعات معتمدة وبلا توزيع على الشعب (محاسبة/إدارة/اقتصاد/إحصاء/تأمين)، لذلك تُركت حقول الساعات والشعبة غير محددة ولم تُخترع. الجدول يحتوي أيضًا مقررات برنامج بمستويات (كود 100-400) مسجّلة بمستوياتها. بعض الأسماء الإنجليزية في المصدر غير مفهومة (حروف عشوائية) فحُذفت من 49 صفًا وتُركت فارغة. الصفوف المكررة حرفيًا سُجّلت مرة واحدة. | مصدر الملف الأصلي: {\"primary\": \"http://www.menofia.edu.eg/com/FacSubjects/ar\", \"files\": {}, \"notes\": \"جدول المقررات الدراسية لكلية التجارة (كود المادة، اسم عربي، اسم إنجليزي، الفرقة/الفصل) من موقع الكلية الرسمي.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 219,
+  "with_credits": 0,
+  "with_term": 219
  },
- "departments": [
+ "programs": [
   {
    "id": "commerce",
    "name": "كلية التجارة (جميع الشعب)",
-   "department_type": "college",
+   "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
    "courses": [
     {
      "code": "2101",
@@ -35,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting principles",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1101",
@@ -56,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "PRINCIPLES OF Mangement",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4103",
@@ -77,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "principles of Macro economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3101",
@@ -98,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4102",
@@ -119,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic resources and the Economic evolution",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6101",
@@ -140,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Law",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2102",
@@ -161,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "corporation accounting 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1102",
@@ -182,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3103",
@@ -203,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Quantitative methods and computer",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3104",
@@ -224,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "principles of risk and insurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1103",
@@ -245,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Organizational behavior",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4103",
@@ -266,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Macroeconomic",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5101",
@@ -287,7 +350,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial terminologies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2201",
@@ -308,7 +376,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "corporation accounting 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1201",
@@ -329,7 +402,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "production and Operations Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3201",
@@ -350,7 +428,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Financail mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4201",
@@ -371,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "analytical Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3202",
@@ -392,7 +480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Insurance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1202",
@@ -413,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2202",
@@ -434,7 +532,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Specialized Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3203",
@@ -455,7 +558,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4202",
@@ -476,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of Money and Banking",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1203",
@@ -497,7 +610,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "human resources Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3204",
@@ -518,7 +636,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics of international finance and stock",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6201",
@@ -539,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial Law",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5201",
@@ -560,7 +688,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial terminologies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2301",
@@ -581,7 +714,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Auditing Principles",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3301",
@@ -602,7 +740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Statistical analysis and computer application",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1301",
@@ -623,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Public and local administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4301",
@@ -644,7 +792,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of International Trade",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2302",
@@ -665,7 +818,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Cost Accounting 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1302",
@@ -686,7 +844,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "negotiation Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4302",
@@ -707,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Public Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2304",
@@ -728,7 +896,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2305",
@@ -749,7 +922,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "government and international Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3302",
@@ -770,7 +948,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied Statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2306",
@@ -791,7 +974,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Cost Accounting 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1404",
@@ -812,7 +1000,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Operations Research in Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1405",
@@ -833,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "stock exchanges of Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1406",
@@ -854,7 +1052,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Production planning and control",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4401",
@@ -875,7 +1078,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Development Economics and Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1401",
@@ -896,7 +1104,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Financial management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1402",
@@ -917,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Management Information Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1407",
@@ -938,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "specialized installations Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1408",
@@ -959,7 +1182,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Public relations and advertising",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1409",
@@ -980,7 +1208,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Marketing Research",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4402",
@@ -1001,7 +1234,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Contemporary Economic Issues",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1403",
@@ -1022,7 +1260,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Strategic planning and managerial policies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5401",
@@ -1043,7 +1286,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Feasibility studies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3401",
@@ -1064,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Insurance people",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3402",
@@ -1085,7 +1338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Insurance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4405",
@@ -1106,7 +1364,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Operations Research in Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3404",
@@ -1127,7 +1390,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Social insurance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4403",
@@ -1148,7 +1416,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economy mathematical",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2401",
@@ -1169,7 +1442,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Advanced auditing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2402",
@@ -1190,7 +1468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Costing systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2407",
@@ -1211,7 +1494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Operations Research in Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2404",
@@ -1232,7 +1520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting Information Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2405",
@@ -1253,7 +1546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "accounting for financial Institutions",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1410",
@@ -1274,7 +1572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Strategic planning and financial policies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2406",
@@ -1295,7 +1598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Taxations Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2101",
@@ -1316,7 +1624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting principles",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3101",
@@ -1337,7 +1650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applied mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1101",
@@ -1358,7 +1676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "PRINCIPLES OF Mangement",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4101",
@@ -1379,7 +1702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "principles of Macro economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4102",
@@ -1400,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic resources and the Economic evolution",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6101",
@@ -1421,7 +1754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Law",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2102",
@@ -1442,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "partnership accounting 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1102",
@@ -1463,7 +1806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3103",
@@ -1484,7 +1832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Quantitative methods and computer",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3104",
@@ -1505,7 +1858,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "principles of risk and insurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1103",
@@ -1526,7 +1884,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Organizational behavior",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4103",
@@ -1547,7 +1910,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Macroeconomic",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5101",
@@ -1568,7 +1936,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial terminologies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2201",
@@ -1589,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "corporation accounting 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1201",
@@ -1610,7 +1988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "production and Operations Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3201",
@@ -1631,7 +2014,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Financail mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4201",
@@ -1652,7 +2040,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "analytical Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1202",
@@ -1673,7 +2066,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3202",
@@ -1694,7 +2092,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Insurance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4203",
@@ -1715,7 +2118,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History of Economic Thought",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4103",
@@ -1736,7 +2144,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "History of Economic Thought",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2202",
@@ -1757,7 +2170,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Specialized Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3203",
@@ -1778,7 +2196,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4202",
@@ -1799,7 +2222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of Money and Banking",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1203",
@@ -1820,7 +2248,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "human resources Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3204",
@@ -1841,7 +2274,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics of international finance and stock",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6201",
@@ -1862,7 +2300,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial Law",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5201",
@@ -1883,7 +2326,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial terminologies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "5101",
@@ -1904,7 +2352,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Commercial terminologies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4203",
@@ -1925,7 +2378,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "economics Labour",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4205",
@@ -1946,7 +2404,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "economics Labour",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4103",
@@ -1967,7 +2430,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles of Macroeconomic",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6102",
@@ -1988,7 +2456,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Rights",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "6102",
@@ -2009,7 +2482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Rights",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4403",
@@ -2030,7 +2508,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economy mathematical",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4404",
@@ -2051,7 +2534,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of financial markets",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3403",
@@ -2072,7 +2560,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Operations Research in Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4406",
@@ -2093,7 +2586,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic policies",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4407",
@@ -2114,7 +2612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Problems of the Egyptian economy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2403",
@@ -2135,7 +2638,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Operations Research in Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4408",
@@ -2156,7 +2664,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of Public Utilities",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4409",
@@ -2177,7 +2690,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Econometrics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4410",
@@ -2198,7 +2716,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Regional economies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4411",
@@ -2219,7 +2742,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Social economy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3405",
@@ -2240,7 +2768,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Contemporary issues of insurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3406",
@@ -2261,7 +2794,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinsurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3408",
@@ -2282,7 +2820,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics life insurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3408",
@@ -2303,7 +2846,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Actuarial statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4410",
@@ -2324,7 +2872,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Econometrics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3407",
@@ -2345,7 +2898,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reinsurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3407",
@@ -2366,7 +2924,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Mathematics life insurance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4303",
@@ -2387,7 +2950,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "International economic organizations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4303",
@@ -2408,7 +2976,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic theory comparison",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4304",
@@ -2429,7 +3002,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic theory comparison",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4305",
@@ -2450,7 +3028,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economics of Industry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3102",
@@ -2471,7 +3054,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pure Mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3102",
@@ -2492,7 +3080,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pure Mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1101",
@@ -2513,7 +3106,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Business Administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "12566",
@@ -2534,7 +3132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fundamentals of the economy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3102",
@@ -2555,7 +3158,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pure Mathematics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "69855",
@@ -2576,7 +3184,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Checkout",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2588",
@@ -2597,7 +3210,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغات أوربيه(أ)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "258",
@@ -2618,7 +3236,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "القانون",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2589",
@@ -2639,7 +3262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic development and economic resources",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "125563",
@@ -2660,7 +3288,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغات أوربيه(ب)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "415498",
@@ -2681,7 +3314,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Administrative Behavior",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1201",
@@ -2702,7 +3340,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Production management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3203",
@@ -2723,7 +3366,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Principles count",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3225",
@@ -2744,7 +3392,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting firms 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "288",
@@ -2765,7 +3418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Insurance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2588",
@@ -2786,7 +3444,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغات أوربيه(أ)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1325",
@@ -2807,7 +3470,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "147",
@@ -2828,7 +3496,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Freight and Commercial Law",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "442",
@@ -2849,7 +3522,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Money and Banking and Foreign Trade",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "144",
@@ -2870,7 +3548,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sports financial and trade",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "125563",
@@ -2891,7 +3574,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغات أوربيه(ب)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "25",
@@ -2912,7 +3600,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting costs",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1234",
@@ -2933,7 +3626,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "The economics of public finance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "258987",
@@ -2954,7 +3652,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Local public administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "9857",
@@ -2975,7 +3678,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Department of Materials",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0558",
@@ -2996,7 +3704,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Agricultural economy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "122",
@@ -3017,7 +3730,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic Development and the National Computing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1478",
@@ -3038,7 +3756,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Governmental Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1765",
@@ -3059,7 +3782,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Management personnel and human relations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "25886",
@@ -3080,7 +3808,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Financial Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1475",
@@ -3101,7 +3834,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "The evolution of economic thought",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2566",
@@ -3122,7 +3860,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Social economy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "23688",
@@ -3143,7 +3886,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Population studies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1455",
@@ -3164,7 +3912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting systems and Accounting him",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "25",
@@ -3185,7 +3938,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting costs",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "7895",
@@ -3206,7 +3964,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting financial institutions,",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "148653",
@@ -3227,7 +3990,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Financial institutions and international finance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1408",
@@ -3248,7 +4016,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Public relations and advertising",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "36978",
@@ -3269,7 +4042,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Planning and production control",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4410",
@@ -3290,7 +4068,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Econometrics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4565",
@@ -3311,7 +4094,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Macroeconomic analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "48652",
@@ -3332,7 +4120,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "International Economy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "987744",
@@ -3353,7 +4146,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Feasibility studies and evaluation of projects",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "68784",
@@ -3374,7 +4172,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Accounting tax",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4765",
@@ -3395,7 +4198,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4788",
@@ -3416,7 +4224,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Review",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2345",
@@ -3437,7 +4250,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Marketing Research",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "48866",
@@ -3458,7 +4276,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Information Systems and Computer",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4786565",
@@ -3479,7 +4302,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Facilities Management specialist",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4154654",
@@ -3500,7 +4328,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Contemporary Economic Problems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "4407",
@@ -3521,7 +4354,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Economic policies",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "14554",
@@ -3542,7 +4380,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "International economic relations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2303",
@@ -3563,7 +4406,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computerized Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "2304",
@@ -3584,7 +4432,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادارة 101",
@@ -3605,7 +4458,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مقدمه فى علم الادارة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 101",
@@ -3626,7 +4484,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اصول محاسبة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد 101",
@@ -3647,7 +4510,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مبادئ العلوم الاقتصادية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 101",
@@ -3668,7 +4536,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "الرياضة التطبيقيه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "لغات 101",
@@ -3689,7 +4562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغة انجليزيه فى المجالات التجاريه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "قانون101",
@@ -3710,7 +4588,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مبادئ القانون والتشريعات القانونيه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 432",
@@ -3731,7 +4614,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تحليل التقاير والقوائم الماليه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 433",
@@ -3752,7 +4640,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المحاسبة القوميه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد 401",
@@ -3773,7 +4666,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "قضايا اقتصاديه معاصرة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادارة 409",
@@ -3794,7 +4692,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تمويل وادراة ماليه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 401",
@@ -3815,7 +4718,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مراجعه متقدمة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 402",
@@ -3836,7 +4744,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "نظريه المحاسبة 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبه 436",
@@ -3857,7 +4770,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تطبيقات محاسبية على الحاسب الآلى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 437",
@@ -3878,7 +4796,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "دراسات محاسبية معاصرة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 403",
@@ -3899,7 +4822,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "محاسبة المنشأت المتخصصة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 404",
@@ -3920,7 +4848,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تطبيقات مناهج البحث العلمى فى المعاملات التجاريه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 405",
@@ -3941,7 +4874,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ghjgyu",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 406",
@@ -3962,7 +4900,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "نظم معلومات محاسبية (متقدم)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اداره 201",
@@ -3983,7 +4926,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "الادارة العامة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 301",
@@ -4004,7 +4952,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اصول محاسبة التكاليف",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "3202",
@@ -4025,7 +4978,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مبادىء تأمين",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد 301",
@@ -4046,7 +5004,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "sarsar",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبه320",
@@ -4067,7 +5030,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المحاسبة عن التدفقات النقدية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 323",
@@ -4088,7 +5056,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المحاسبة فى البنوك وصناديق الاستثمار",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادارة 102",
@@ -4109,7 +5082,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "مدخل العلوم السلوكيه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 102",
@@ -4130,7 +5108,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "التسويات الجردية وتقاير الماليه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1202",
@@ -4151,7 +5134,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "ادارة احتياجات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 102",
@@ -4172,7 +5160,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "ادارة خطر",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "لغات102",
@@ -4193,7 +5186,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "لغة انجليزيه فى المجالات التجاريه (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 103",
@@ -4214,7 +5212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "الدراسات الكميه وتطبيقات حاسب آلى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 302",
@@ -4235,7 +5238,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المراجعة والرقابة المالية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد 102",
@@ -4256,7 +5264,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اقتصاديات الموارد والبيئة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد302",
@@ -4277,7 +5290,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اقتصاد مالى وسياسات مالية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 302",
@@ -4298,7 +5316,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تحليل احصائى وتطبيقات حاسب آلى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 333",
@@ -4319,7 +5342,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "jbhjgju",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادارة 201",
@@ -4340,7 +5368,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "ادارة تسويق",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 201",
@@ -4361,7 +5394,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المحاسبة المتوسطة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 334",
@@ -4382,7 +5420,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "khghuj",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد201",
@@ -4403,7 +5446,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "تحليل اقتصادى كلى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 201",
@@ -4424,7 +5472,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "الرياضة المالية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادارة202",
@@ -4445,7 +5498,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "ادارة الانتاج والعمليات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد202",
@@ -4466,7 +5524,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اقتصاديات تجارة دوليه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ادراة 203",
@@ -4487,7 +5550,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "ادارة موارد بشرية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "اقتصاد 203",
@@ -4508,7 +5576,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "التحليل الاقتصادى الجزئى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء 203",
@@ -4529,7 +5602,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "رياضيات الاستثمار والتمويل الدولى ولالسواق المال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 203",
@@ -4550,7 +5628,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "المحاسبة الحكوميه",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "احصاء202",
@@ -4571,7 +5654,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "اساسيات الطرق الاحصائية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "محاسبة 202",
@@ -4592,7 +5680,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف"
+     "note": "الاسم الإنجليزي في المصدر غير مفهوم فحُذف",
+     "title": "محاسبة متقدمة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "11111",
@@ -4613,18 +5706,14 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/com/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "quality",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 219,
-    "credits": null
-   }
+   ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 219
- },
- "coverage_note": "الجدول على موقع الكلية يعرض الكود واسم المقرر والفرقة/الفصل الدراسي فقط: بلا ساعات معتمدة وبلا توزيع على الشعب (محاسبة/إدارة/اقتصاد/إحصاء/تأمين)، لذلك تُركت حقول الساعات والشعبة غير محددة ولم تُخترع. الجدول يحتوي أيضًا مقررات برنامج بمستويات (كود 100-400) مسجّلة بمستوياتها. بعض الأسماء الإنجليزية في المصدر غير مفهومة (حروف عشوائية) فحُذفت من 49 صفًا وتُركت فارغة. الصفوف المكررة حرفيًا سُجّلت مرة واحدة."
+ ]
 }

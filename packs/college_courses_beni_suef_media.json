@@ -1,24 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "media",
  "college_name": "كلية الإعلام",
  "note": "اللائحة المنشورة على موقع كلية الإعلام بجامعة بني سويف هي لائحة «شعبة الإعلام العام (باللغة الإنجليزية)» — مشروع لائحة منقولة عن لائحة كلية الإعلام جامعة القاهرة ومعتمدة بقرار وزاري 2005. النظام 132 ساعة معتمدة (24 مواد عامة + 45 متطلبات كلية + 18 تخصص + ساعات حرة/اختيارية أخرى)، والجداول فيها المستوى الدراسي فقط من غير تحديد فصل دراسي، فكل المقررات مسجّلة term = unspecified.",
- "coverage_note": "المصدر: https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf (من صفحة الكلية https://www.bsu.edu.eg/Content.aspx?cat_id=21&section_id=17137). الملف 10 صفحات مسح ضوئي بدون طبقة نص، فاتقرأ بصريًا. ص6: المواد العامة (24 ساعة / 8 مقررات: إجباري COM100-COM103 + اختياري COM104-COM110 يختار منهم 4). ص7: متطلبات الكلية الإجبارية (45 ساعة / 15 مقررًا، COM113-COM402). ص8: القرار الوزاري رقم 1111 بتاريخ 2005/3/23 بإنشاء الشعبة واعتماد اللائحة. ص9-10: مواد التخصص الاختيارية (18 ساعة / 6 مقررات) في ثلاث مجموعات: الصحافة (JOR)، الإذاعة والتليفزيون (RTV)، الاتصالات التسويقية (MRK). التحقق: الساعات المعتمدة محسوبة من إجماليات المصدر المطبوعة (24/8 = 45/15 = 18/6 = 3 ساعات لكل مقرر) وطابقت كل صف. أعمدة الساعات الأسبوعية (نظري/تمارين/عملي) في المسح مشوّشة وغير مقروءة بثقة، فاتسجّل hours فاضي. تنبيهات: (1) اللائحة دي للشعبة الإنجليزية وليست اللائحة الأم للكلية بالعربي، وأصلها جامعة القاهرة 2005 — فمينفعش تتقارن بلوائح 2019/2021 الحديثة. (2) الأكواد في ص9-10 مطبوعة بمسافة بين الحروف والأرقام (JOR 321 / RTV 331 / MRK 341) زي ما هي. (3) في ص6 وص9-10 فيه صفوف الاسم العربي فيها مختلف عن الإنجليزي، واتسجل الاتنين زي المصدر مع ملاحظة على الصف.",
+ "coverage_note": "المصدر: https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf (من صفحة الكلية https://www.bsu.edu.eg/Content.aspx?cat_id=21&section_id=17137). الملف 10 صفحات مسح ضوئي بدون طبقة نص، فاتقرأ بصريًا. ص6: المواد العامة (24 ساعة / 8 مقررات: إجباري COM100-COM103 + اختياري COM104-COM110 يختار منهم 4). ص7: متطلبات الكلية الإجبارية (45 ساعة / 15 مقررًا، COM113-COM402). ص8: القرار الوزاري رقم 1111 بتاريخ 2005/3/23 بإنشاء الشعبة واعتماد اللائحة. ص9-10: مواد التخصص الاختيارية (18 ساعة / 6 مقررات) في ثلاث مجموعات: الصحافة (JOR)، الإذاعة والتليفزيون (RTV)، الاتصالات التسويقية (MRK). التحقق: الساعات المعتمدة محسوبة من إجماليات المصدر المطبوعة (24/8 = 45/15 = 18/6 = 3 ساعات لكل مقرر) وطابقت كل صف. أعمدة الساعات الأسبوعية (نظري/تمارين/عملي) في المسح مشوّشة وغير مقروءة بثقة، فاتسجّل hours فاضي. تنبيهات: (1) اللائحة دي للشعبة الإنجليزية وليست اللائحة الأم للكلية بالعربي، وأصلها جامعة القاهرة 2005 — فمينفعش تتقارن بلوائح 2019/2021 الحديثة. (2) الأكواد في ص9-10 مطبوعة بمسافة بين الحروف والأرقام (JOR 321 / RTV 331 / MRK 341) زي ما هي. (3) في ص6 وص9-10 فيه صفوف الاسم العربي فيها مختلف عن الإنجليزي، واتسجل الاتنين زي المصدر مع ملاحظة على الصف. | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
  "counts": {
-  "departments": 5,
+  "programs": 5,
   "courses": 44,
-  "t1": 0,
-  "t2": 0,
-  "unspecified": 44
+  "with_credits": 44,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "general_requirements",
    "name": "المواد العامة (24 ساعة معتمدة / 8 مقررات)",
-   "department_type": "requirements",
+   "source": null,
    "courses": [
     {
      "code": "COM100",
@@ -36,7 +35,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Arabic (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM101",
@@ -54,7 +59,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Arabic (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM102",
@@ -72,7 +83,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "English (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM103",
@@ -90,7 +107,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "English (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM104",
@@ -108,7 +131,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Computer Essentials",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM105",
@@ -126,7 +155,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Business Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM106",
@@ -144,7 +179,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Current Political Issues",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM107",
@@ -162,7 +203,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Principles of Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM108",
@@ -180,7 +227,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Sociology of Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM109",
@@ -198,7 +251,13 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Social Psychology of Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM110",
@@ -216,19 +275,20 @@
      "hours_verified": true,
      "requirement": "اختياري (يختار 4 مقررات من 7)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Principles of Statistical Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 11,
-    "credits_required": 24,
-    "credits_listed_total": 33
-   }
+   ]
   },
   {
    "id": "college_requirements",
    "name": "متطلبات الكلية الإجبارية (45 ساعة معتمدة / 15 مقررًا)",
-   "department_type": "requirements",
+   "source": null,
    "courses": [
     {
      "code": "COM113",
@@ -246,7 +306,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Principles of Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM114",
@@ -264,7 +330,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Introduction to Journalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM115",
@@ -282,7 +354,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Introduction to Radio and TV",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM116",
@@ -300,7 +378,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Introduction to Marketing Comm.",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM200",
@@ -318,7 +402,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Photojournalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM201",
@@ -336,7 +426,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Wordprocessing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM202",
@@ -354,7 +450,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Interpersonal Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM203",
@@ -372,7 +474,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Communication Research Methods",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM204",
@@ -390,7 +498,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Media Literacy",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM205",
@@ -408,7 +522,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Public Opinion",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM206",
@@ -426,7 +546,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Media and Society",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM301",
@@ -444,7 +570,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "International Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM302",
@@ -462,7 +594,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Theories of Communication",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM401",
@@ -480,7 +618,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Media Laws and Regulations",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM402",
@@ -498,19 +642,20 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Social Marketing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 15,
-    "credits_required": 45,
-    "credits_listed_total": 45
-   }
+   ]
   },
   {
    "id": "journalism",
    "name": "تخصص الصحافة — المجموعة الأولى (18 ساعة / 6 مقررات)",
-   "department_type": "specialization",
+   "source": null,
    "courses": [
     {
      "code": "JOR 321",
@@ -528,7 +673,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Advanced Newspaper Reporting",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "JOR 322",
@@ -546,7 +697,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Advanced Newspaper Writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "JOR 323",
@@ -564,7 +721,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Magazine Writing and Reporting",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "JOR 421",
@@ -582,7 +745,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Press Translation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "JOR 422",
@@ -600,7 +769,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Newspaper Mang. and Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "JOR 423",
@@ -618,19 +793,20 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Research Methods in Journalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 6,
-    "credits_required": 18,
-    "credits_listed_total": 18
-   }
+   ]
   },
   {
    "id": "radio_tv",
    "name": "تخصص الإذاعة والتليفزيون — المجموعة الثانية (18 ساعة / 6 مقررات)",
-   "department_type": "specialization",
+   "source": null,
    "courses": [
     {
      "code": "RTV 331",
@@ -648,7 +824,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Broadcast Journalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "RTV 332",
@@ -666,7 +848,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Directing Radio and TV Programs",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "RTV 333",
@@ -684,7 +872,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Radio and TV Editing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "RTV 431",
@@ -702,7 +896,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Radio and TV Drama",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "RTV 432",
@@ -720,7 +920,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Radio and TV Performance",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "RTV 433",
@@ -738,19 +944,20 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Radio & TV Research Methods",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 6,
-    "credits_required": 18,
-    "credits_listed_total": 18
-   }
+   ]
   },
   {
    "id": "marketing_communication",
    "name": "تخصص الاتصالات التسويقية — المجموعة الثالثة (18 ساعة / 6 مقررات)",
-   "department_type": "specialization",
+   "source": null,
    "courses": [
     {
      "code": "MRK 341",
@@ -768,7 +975,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Integrated Marketing Comm.",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MRK 342",
@@ -786,7 +999,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Marketing and Media Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MRK 343",
@@ -804,7 +1023,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Consumer Behavior",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MRK 441",
@@ -822,7 +1047,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "International Marketing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MRK 442",
@@ -840,7 +1071,13 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Creative and Media Strategies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MRK 443",
@@ -858,14 +1095,15 @@
      "hours_verified": true,
      "requirement": "اختياري — 6 مقررات من مجموعة تخصص واحدة (18 ساعة)",
      "description": null,
-     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf"
+     "source": "https://media.bsu.edu.eg/Backend/Uploads/PDF/media/اللائحة الدراسية للشعبة.pdf",
+     "title": "Writing for PR and Advertising",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 6,
-    "credits_required": 18,
-    "credits_listed_total": 18
-   }
+   ]
   }
  ]
 }

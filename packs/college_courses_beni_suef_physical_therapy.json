@@ -1,24 +1,23 @@
 {
- "id": "beni_suef_physical_therapy",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "physical_therapy",
  "college_name": "كلية العلاج الطبيعي",
- "year": null,
- "source": {
-  "primary": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-  "files": {},
-  "notes": "صفحة «القواعد واللوائح التنظيمية والأكاديمية للدرجة الجامعية الأولى» على موقع الجامعة (cat_id=22) — جداول المقررات للفرق الخمسة."
+ "note": "",
+ "coverage_note": "الفرق الخمسة، فصلان لكل فرقة، مسجّلة من جداول اللائحة المنشورة على موقع الجامعة. **اللائحة المنشورة لا تذكر ساعات معتمدة** — الأعمدة هي ساعات أسبوعية (نظري/معملي/إجمالي)، فحقل credits فارغ لكل صف ولم يُستنتج. الترم مسجّل من عنوان الجدول في المصدر (الفصل الدراسي الأول/الثاني) فهو t1/t2 صريح. جدول الفرقة الرابعة/الفصل الأول منشور ناقصًا في المصدر (4 صفوف فقط، وبعض خلاياه مُزاحة) فسُجّلت الصفوف المقروءة فقط؛ الفرقة الرابعة/الفصل الثاني فيه 4 صفوف منشورة. المقررات المكرّرة بين جداول الفصلين (نفس الكود يظهر في الفصل الأول والثاني) مسجّلة كما وردت في كل جدول. الكلية تعمل حاليًا بنظام الساعات المعتمدة لكن جداول الساعات المعتمدة غير منشورة على الموقع (صفحة المقررات الدراسية ترجع صفحة فارغة). | مصدر الملف الأصلي: {\"primary\": \"https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811\", \"files\": {}, \"notes\": \"صفحة «القواعد واللوائح التنظيمية والأكاديمية للدرجة الجامعية الأولى» على موقع الجامعة (cat_id=22) — جداول المقررات للفرق الخمسة.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 81,
+  "with_credits": 0,
+  "with_term": 81
  },
- "departments": [
+ "programs": [
   {
    "id": "program",
    "name": "برنامج بكالوريوس العلاج الطبيعي",
-   "department_type": "program",
-   "counts": {
-    "courses": 81,
-    "credits": null
-   },
+   "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
    "courses": [
     {
      "code": "101 M",
@@ -38,7 +37,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "التشريح ( 1 )",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "102 M",
@@ -58,7 +62,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم وظائف الأعضاء",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "103 M",
@@ -78,7 +87,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأنسجة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "104 M",
@@ -98,7 +112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "كيمياء حيوية ( 1 )",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "105 PT",
@@ -118,7 +137,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "العلاج الكهربائى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "106 G",
@@ -138,7 +162,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ الحاسب الألى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "107 G",
@@ -158,7 +187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الطبيعة الحيوية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "108 G",
@@ -178,7 +212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الحياة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "109 G",
@@ -198,7 +237,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم نفس",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "110 G",
@@ -218,7 +262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "لغة انجليزية ومصطلحات طبية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "101 M",
@@ -238,7 +287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "التشريح ( 1 )",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "102 M",
@@ -258,7 +312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم وظائف الأعضاء",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "103 M",
@@ -278,7 +337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأنسجة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "104 M",
@@ -298,7 +362,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "كيمياء حيوية ( 1 )",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "105 PT",
@@ -318,7 +387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "العلاج الكهربائي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "106 G",
@@ -338,7 +412,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ الحاسب الآلي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "111 PT",
@@ -358,7 +437,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "العلاج المائى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "112 G",
@@ -378,7 +462,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ الجودة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "113 G",
@@ -398,7 +487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "قوانين وأداب المهنة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "201 M",
@@ -418,7 +512,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "تشريح الجهاز العصبى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "202 M",
@@ -438,7 +537,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "فسيولوجيا الجهاز العصبى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "203 M",
@@ -458,7 +562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "كيمياء حيوية ( 2 )",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "204 PT",
@@ -478,7 +587,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الحركة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "205 PT",
@@ -498,7 +612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "اختبارات ومقاييس",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "206 PT",
@@ -518,7 +637,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "التمارين العلاجية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "208 G",
@@ -538,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ علم الاجتماع",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "209 G",
@@ -558,7 +687,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ العلوم السياسية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "202 M",
@@ -578,7 +712,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "فسيولوجيا الجهاز العصبى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "203 M",
@@ -598,7 +737,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "كيمياء حيوية ( 2 )",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "204 PT",
@@ -618,7 +762,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الحركة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "205 PT",
@@ -638,7 +787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "اختبارات ومقاييس",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "206 PT",
@@ -658,7 +812,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "التمارين العلاجية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "210 M",
@@ -678,7 +837,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "التشريح ( 2 )",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "211 PT",
@@ -698,7 +862,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ العلاج اليدوى",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "212 PT",
@@ -718,7 +887,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "فسيولوجيا التمرينات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "213 G",
@@ -738,7 +912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ الكتابة العلمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "301 M",
@@ -758,7 +937,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأدوية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "302 M",
@@ -778,7 +962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأمراض",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "303 PT",
@@ -798,7 +987,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ميكانيكا حيوية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "304 M",
@@ -818,7 +1012,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "أمراض قلب و صدر",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "305 M",
@@ -838,7 +1037,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "جراحة القلب والصدر",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "306 M",
@@ -858,7 +1062,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الأشعة ( 1 )",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "307 PT",
@@ -878,7 +1087,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط قلب وصدر",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "308 PT",
@@ -898,7 +1112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط جراحة قلب وصدر",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "309 G",
@@ -918,7 +1137,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ إدارة الأعمال",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "301 M",
@@ -938,7 +1162,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأدوية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "302 M",
@@ -958,7 +1187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأمراض",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "303 PT",
@@ -978,7 +1212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ميكانيكا حيوية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "310 M",
@@ -998,7 +1237,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "أمراض باطنه ومسنين",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "311 PT",
@@ -1018,7 +1262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط لأمراض الباطنة والمسنين",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "312 M",
@@ -1038,7 +1287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الأمراض الروماتيزمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "313 M",
@@ -1058,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "طب المجتمع",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "314 G",
@@ -1078,7 +1337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مهارات الاتصال الفعال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "315 G",
@@ -1098,7 +1362,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ ادارة المستشفيات",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "316 G",
@@ -1118,7 +1387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ التغذية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "317 M",
@@ -1138,7 +1412,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الأسعافات الاولية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "401 PT",
@@ -1158,7 +1437,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط للعظام",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "402 M",
@@ -1178,7 +1462,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الاشعة ( 2 )",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "403 M",
@@ -1198,7 +1487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأصابات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "404 M",
@@ -1218,7 +1512,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "جراحة عامة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "401 PT",
@@ -1238,7 +1537,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط للعظام",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "402 M",
@@ -1258,7 +1562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الاشعة ( 2 )",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "410 M",
@@ -1278,7 +1587,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "أمراض النساء والتوليد",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "411 PT",
@@ -1298,7 +1612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط لصحة المرأة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "501 M",
@@ -1318,7 +1637,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "أمراض عصبية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "502 PT",
@@ -1338,7 +1662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط للأعصاب",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "503 M",
@@ -1358,7 +1687,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الأشعة (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "504 PT",
@@ -1378,7 +1712,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط لجراحة الاعصاب",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "505 M",
@@ -1398,7 +1737,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "جراحة المخ والأعصاب",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "506 M",
@@ -1418,7 +1762,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "الأمراض النفسية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "507 M",
@@ -1438,7 +1787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم الأمراض الإكلينيكى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "508 PT",
@@ -1458,7 +1812,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادىْ التحكم الحركى",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "509 M",
@@ -1478,7 +1837,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "أمراض الأطفال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "510 M",
@@ -1498,7 +1862,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "جراحة الأطفال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "511 M",
@@ -1518,7 +1887,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "جينات أدمية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "512 M",
@@ -1538,7 +1912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ علم التخاطب",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "513 M",
@@ -1558,7 +1937,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ التقييم الكهربائي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "514 PT",
@@ -1578,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "ع.ط أطفال",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "515 PT",
@@ -1598,7 +1987,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "العلاج الوظائفي الإكلينيكي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "516 G",
@@ -1618,7 +2012,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "علم النفس للمعاقين",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     },
     {
      "code": "517 G",
@@ -1638,14 +2037,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bsu.edu.eg/Content.aspx?cat_id=22&section_id=2811",
-     "note": null
+     "note": null,
+     "title": "مبادئ البحث العلمي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية (نظري/معملي) كما في جدول اللائحة؛ اللائحة المنشورة لا تذكر ساعات معتمدة",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 81
- },
- "coverage_note": "الفرق الخمسة، فصلان لكل فرقة، مسجّلة من جداول اللائحة المنشورة على موقع الجامعة. **اللائحة المنشورة لا تذكر ساعات معتمدة** — الأعمدة هي ساعات أسبوعية (نظري/معملي/إجمالي)، فحقل credits فارغ لكل صف ولم يُستنتج. الترم مسجّل من عنوان الجدول في المصدر (الفصل الدراسي الأول/الثاني) فهو t1/t2 صريح. جدول الفرقة الرابعة/الفصل الأول منشور ناقصًا في المصدر (4 صفوف فقط، وبعض خلاياه مُزاحة) فسُجّلت الصفوف المقروءة فقط؛ الفرقة الرابعة/الفصل الثاني فيه 4 صفوف منشورة. المقررات المكرّرة بين جداول الفصلين (نفس الكود يظهر في الفصل الأول والثاني) مسجّلة كما وردت في كل جدول. الكلية تعمل حاليًا بنظام الساعات المعتمدة لكن جداول الساعات المعتمدة غير منشورة على الموقع (صفحة المقررات الدراسية ترجع صفحة فارغة)."
+ ]
 }

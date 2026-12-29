@@ -1,24 +1,23 @@
 {
- "id": "beni_suef_medicine",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "medicine",
  "college_name": "كلية الطب",
- "year": null,
- "source": {
-  "primary": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-  "files": {},
-  "notes": "لائحة بكالوريوس الطب والجراحة بنظام النقاط المعتمدة (BSIS) — 61 صفحة؛ جداول المستويات الخمسة مقروءة بصريًا."
+ "note": "",
+ "coverage_note": "المستويات الخمسة كاملة (5 جداول): 60+60+64+70+70 = 324 نقطة معتمدة، وهو نفس الإجمالي المطبوع في اللائحة ✓. الوحدات مسجّلة كما في جداول اللائحة (اسم الوحدة، الأسابيع، النقاط المعتمدة، الساعات الكلية/التواصل/غير التواصل، الدرجة الكلية). المقررات الطولية (Longitudinal) مسجّلة بدون عدد أسابيع لأن الجدول يطبعها داخل خلية مدمجة «Longitudinal courses». الترم غير مذكور في اللائحة (التقسيم بالمستوى لا بالفصل) فكل الصفوف `unspecified`. أكواد الصفوف هي أكواد الموديولات من قائمة أكواد البرنامج (INTRO، D&T، HEM …)، وليست أكواد مقررات فردية. صف «Human rights and anti-corruption» مطبوع في اللائحة كمتطلب جامعة بدون نقاط معتمدة فسُجّل بدون ساعات. المتطلب السابق غير مذكور في الجداول. | مصدر الملف الأصلي: {\"primary\": \"https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf\", \"files\": {}, \"notes\": \"لائحة بكالوريوس الطب والجراحة بنظام النقاط المعتمدة (BSIS) — 61 صفحة؛ جداول المستويات الخمسة مقروءة بصريًا.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 59,
+  "with_credits": 58,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "program",
    "name": "برنامج بكالوريوس الطب والجراحة (نظام النقاط المعتمدة التكاملي)",
-   "department_type": "program",
-   "counts": {
-    "courses": 59,
-    "credits": 324.0
-   },
+   "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
    "courses": [
     {
      "code": "INTRO",
@@ -41,7 +40,12 @@
      "description": null,
      "marks_total": 220,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Human Structural and Functional Principles, Cell biology and Introduction to medical biochemistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "D&T",
@@ -64,7 +68,12 @@
      "description": null,
      "marks_total": 200,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": "الوحدة تضم ثلاثة موضوعات في صف واحد كما في الجدول"
+     "note": "الوحدة تضم ثلاثة موضوعات في صف واحد كما في الجدول",
+     "title": "Introduction on Infectious Agents and Defense Mechanisms / Principles of Drug Therapy / Principles of Disease",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "HEM",
@@ -87,7 +96,12 @@
      "description": null,
      "marks_total": 200,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Hematopoietic, lymphatic and immunology module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "M/Skel",
@@ -110,7 +124,12 @@
      "description": null,
      "marks_total": 300,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Musculoskeletal and Integumentary module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MOL",
@@ -133,7 +152,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Molecular principles",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MT(1)",
@@ -156,7 +180,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Metabolism 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EMB",
@@ -179,7 +208,12 @@
      "description": null,
      "marks_total": 30,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Embryology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EPE(1)",
@@ -202,7 +236,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Early patient encounter (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "Lang",
@@ -225,7 +264,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": "الدرجات موزعة داخل متطلب الكلية في المصدر"
+     "note": "الدرجات موزعة داخل متطلب الكلية في المصدر",
+     "title": "Languages (English including medical terminology, Arabic)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "COMP",
@@ -248,7 +292,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Computing skills",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "PRES",
@@ -271,7 +320,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Presentation skills",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EL(1)",
@@ -294,7 +348,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective 1",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "GIT",
@@ -317,7 +376,12 @@
      "description": null,
      "marks_total": 240,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "GIT, Liver and Nutrition",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "REP",
@@ -340,7 +404,12 @@
      "description": null,
      "marks_total": 80,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Reproduction (including female genital system) module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "URO",
@@ -363,7 +432,12 @@
      "description": null,
      "marks_total": 160,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Urogenital module (including male genital system)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "CVS",
@@ -386,7 +460,12 @@
      "description": null,
      "marks_total": 220,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Cardiovascular module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "RSP",
@@ -409,7 +488,12 @@
      "description": null,
      "marks_total": 160,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Respiratory module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "ENDO",
@@ -432,7 +516,12 @@
      "description": null,
      "marks_total": 120,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Endocrine module",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MT(2)",
@@ -455,7 +544,12 @@
      "description": null,
      "marks_total": 80,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Metabolism 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "VIT",
@@ -478,7 +572,12 @@
      "description": null,
      "marks_total": 10,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Vitamins",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EPE(2)",
@@ -501,7 +600,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Early patient encounter (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "CMS(1)",
@@ -524,7 +628,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Communication Skills (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MP(1)",
@@ -547,7 +656,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical Professionalism (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "ME&L(1)",
@@ -570,7 +684,12 @@
      "description": null,
      "marks_total": 30,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical ethics and law (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EL(2)",
@@ -593,7 +712,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective 2",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "N/OPH",
@@ -616,7 +740,12 @@
      "description": null,
      "marks_total": 300,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Neuroscience I & Special senses I (Ophthalmology)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "TOX",
@@ -639,7 +768,12 @@
      "description": null,
      "marks_total": 140,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Clinical Toxicology & Legal Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "INV",
@@ -662,7 +796,12 @@
      "description": null,
      "marks_total": 60,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Investigative Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "I&C",
@@ -685,7 +824,12 @@
      "description": null,
      "marks_total": 120,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Infectious diseases and infection control",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "N/ENT",
@@ -708,7 +852,12 @@
      "description": null,
      "marks_total": 280,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Neuroscience II & Special senses II (ENT)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "Psych",
@@ -731,7 +880,12 @@
      "description": null,
      "marks_total": 100,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Cognitive & Behavioral Principles",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "PBA",
@@ -754,7 +908,12 @@
      "description": null,
      "marks_total": 60,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "PBA (principles of business administration)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MARKET",
@@ -777,7 +936,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Marketing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EPE(3)",
@@ -800,7 +964,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Early patient encounter (3)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "CMS(2)",
@@ -823,7 +992,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Communication Skills (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MP(2)",
@@ -846,7 +1020,12 @@
      "description": null,
      "marks_total": 40,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical Professionalism (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MR(1)",
@@ -869,7 +1048,12 @@
      "description": null,
      "marks_total": 30,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical research (1)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "WRIT",
@@ -892,7 +1076,12 @@
      "description": null,
      "marks_total": 10,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Professional writing",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EL(3)",
@@ -915,7 +1104,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Elective 3",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "COMM",
@@ -938,7 +1132,12 @@
      "description": null,
      "marks_total": 120,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Community Medicine & Global Health Care",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MENT",
@@ -961,7 +1160,12 @@
      "description": null,
      "marks_total": 60,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Mental Health",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "FAM",
@@ -984,7 +1188,12 @@
      "description": null,
      "marks_total": 60,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Family Health",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "ONCO",
@@ -1007,7 +1216,12 @@
      "description": null,
      "marks_total": 60,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Oncology and palliative Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "B/MED",
@@ -1030,7 +1244,12 @@
      "description": null,
      "marks_total": 140,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Basics of Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "B/SUR",
@@ -1053,7 +1272,12 @@
      "description": null,
      "marks_total": 140,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Basic Surgery",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "PED",
@@ -1076,7 +1300,12 @@
      "description": null,
      "marks_total": 300,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Child Health",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "WRH",
@@ -1099,7 +1328,12 @@
      "description": null,
      "marks_total": 300,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Women & Reproductive Health",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MP(3)",
@@ -1122,7 +1356,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical Professionalism (3)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MR(2)",
@@ -1145,7 +1384,12 @@
      "description": null,
      "marks_total": 80,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical research (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EL(4)",
@@ -1168,7 +1412,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Selected in depth studies 1 (elective 4)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "Med",
@@ -1191,7 +1440,12 @@
      "description": null,
      "marks_total": 520,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Clerkship of Internal Medicine and its Specialties",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EM(1)",
@@ -1214,7 +1468,12 @@
      "description": null,
      "marks_total": 80,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Emergency Medicine (1) & ICU",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "SUR",
@@ -1237,7 +1496,12 @@
      "description": null,
      "marks_total": 520,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Clerkship of General Surgery and its Specialties",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EM(2)",
@@ -1260,7 +1524,12 @@
      "description": null,
      "marks_total": 80,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Emergency 2, Burns and Trauma",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MP(4)",
@@ -1283,7 +1552,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical Professionalism (4)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "MR(3)",
@@ -1306,7 +1580,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical research (3)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "ME&L(2)",
@@ -1329,7 +1608,12 @@
      "description": null,
      "marks_total": 20,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Medical ethics and law (2)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "EL(5)",
@@ -1352,7 +1636,12 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": null
+     "note": null,
+     "title": "Selected in depth studies 2 (elective 5)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     },
     {
      "code": "-",
@@ -1375,14 +1664,14 @@
      "description": null,
      "marks_total": null,
      "source": "https://www.med.bsu.edu.eg/Backend/Uploads/PDF/النظام التكاملي BSIS/Credit points.BSIS bylaws.pdf",
-     "note": "صف مطبوع بدون نقاط معتمدة في جدول اللائحة"
+     "note": "صف مطبوع بدون نقاط معتمدة في جدول اللائحة",
+     "title": "Human rights and anti-corruption",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ ساعات إجمالية/تواصل/غير تواصل كما في جدول المستوى باللائحة (النقطة المعتمدة = 25 ساعة عمل)",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 59
- },
- "coverage_note": "المستويات الخمسة كاملة (5 جداول): 60+60+64+70+70 = 324 نقطة معتمدة، وهو نفس الإجمالي المطبوع في اللائحة ✓. الوحدات مسجّلة كما في جداول اللائحة (اسم الوحدة، الأسابيع، النقاط المعتمدة، الساعات الكلية/التواصل/غير التواصل، الدرجة الكلية). المقررات الطولية (Longitudinal) مسجّلة بدون عدد أسابيع لأن الجدول يطبعها داخل خلية مدمجة «Longitudinal courses». الترم غير مذكور في اللائحة (التقسيم بالمستوى لا بالفصل) فكل الصفوف `unspecified`. أكواد الصفوف هي أكواد الموديولات من قائمة أكواد البرنامج (INTRO، D&T، HEM …)، وليست أكواد مقررات فردية. صف «Human rights and anti-corruption» مطبوع في اللائحة كمتطلب جامعة بدون نقاط معتمدة فسُجّل بدون ساعات. المتطلب السابق غير مذكور في الجداول."
+ ]
 }

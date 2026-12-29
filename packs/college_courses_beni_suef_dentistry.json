@@ -1,24 +1,23 @@
 {
- "id": "beni_suef_dentistry",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "dentistry",
  "college_name": "كلية طب الأسنان",
- "year": 2022,
- "source": {
-  "primary": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-  "files": {},
-  "notes": "لائحة بكالوريوس طب الأسنان بنظام الساعات المعتمدة (58 صفحة، 2022)، PDF بطبقة نص؛ جداول الفصول الخمسة مسجّلة كما هي."
+ "note": "",
+ "coverage_note": "اللائحة كاملة: 5 مستويات × فصلان = 10 جداول فصلية، إجمالي الساعات المعتمدة المطبوع في اللائحة 185 ساعة. صفوف «Elective» في الجداول (2+1+1 ساعة) استُبدلت بقائمة المقررات الاختيارية الفعلية من جدول متطلبات الكلية (8 مقررات ELC) لأنها الصفوف المسماة؛ الترم والمستوى للمقررات الاختيارية غير محددين في اللائحة فمسجّلان unspecified. المتطلب السابق غير مذكور في جداول الفصول فحقل prerequisite فارغ. أسماء المقررات بالإنجليزية كما في الجداول، واللائحة تعرض مقابلها العربي في جدول منفصل غير مقترن بكود لكل صف. | مصدر الملف الأصلي: {\"primary\": \"https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf\", \"files\": {}, \"notes\": \"لائحة بكالوريوس طب الأسنان بنظام الساعات المعتمدة (58 صفحة، 2022)، PDF بطبقة نص؛ جداول الفصول الخمسة مسجّلة كما هي.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 80,
+  "with_credits": 80,
+  "with_term": 72
  },
- "departments": [
+ "programs": [
   {
    "id": "dentistry",
    "name": "برنامج بكالوريوس طب الأسنان (نظام الساعات المعتمدة)",
-   "department_type": "program",
-   "counts": {
-    "courses": 80,
-    "credits": 191
-   },
+   "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
    "courses": [
     {
      "code": "DOB 111",
@@ -39,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Dental anatomy and physiology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MAN111",
@@ -60,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Anatomy 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MHS111",
@@ -81,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Histology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MPS111",
@@ -102,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Physiology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MBC111",
@@ -123,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Biochemistry 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "UNHS1101",
@@ -144,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "English Language",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOB122",
@@ -165,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Dental anatomy and Physiology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MAN122",
@@ -186,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Anatomy 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MHS122",
@@ -207,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Histology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MPS122",
@@ -228,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Physiology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MBC122",
@@ -249,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Biochemistry 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "UNHS1102",
@@ -270,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Human Rights and fight against corruption",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOB 213",
@@ -291,7 +350,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Histology and Embryology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DBM211",
@@ -312,7 +376,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Dental Biomaterials 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MPH211",
@@ -333,7 +402,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Pharmacology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGP211",
@@ -354,7 +428,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Pathology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MMB211",
@@ -375,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Microbiology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOB 224",
@@ -396,7 +480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Histology and Embryology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DBM222",
@@ -417,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Dental Biomaterials 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MPH222",
@@ -438,7 +532,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Pharmacology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGP222",
@@ -459,7 +558,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Pathology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MMB222",
@@ -480,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Microbiology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOP221",
@@ -501,7 +610,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Pathology 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DNT221",
@@ -522,7 +636,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Infection control",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP311",
@@ -543,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP311",
@@ -564,7 +688,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed prosthodontics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD311",
@@ -585,7 +714,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRA311",
@@ -606,7 +740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Radiology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOR311",
@@ -627,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Orthodontics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOP312",
@@ -648,7 +792,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Pathology 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGM311",
@@ -669,7 +818,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Medicine I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGS311",
@@ -690,7 +844,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Surgery",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD322",
@@ -711,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP322",
@@ -732,7 +896,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed Prosthodontics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP322",
@@ -753,7 +922,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRA322",
@@ -774,7 +948,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Radiology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOR322",
@@ -795,7 +974,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Orthodontics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOP323",
@@ -816,7 +1000,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Pathology 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM321",
@@ -837,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Diagnosis",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGM322",
@@ -858,7 +1052,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "MGS322",
@@ -879,7 +1078,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "General Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD413",
@@ -900,7 +1104,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP413",
@@ -921,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed Prosthodontics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP413",
@@ -942,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM412",
@@ -963,7 +1182,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Medicine 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DEN411",
@@ -984,7 +1208,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Endodontics 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPD411",
@@ -1005,7 +1234,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Preventive Dentistry and Dental Public Health",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOS411",
@@ -1026,7 +1260,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Surgery 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD424",
@@ -1047,7 +1286,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP424",
@@ -1068,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed Prosthodontics 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP424",
@@ -1089,7 +1338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM423",
@@ -1110,7 +1364,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Medicine 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DEN422",
@@ -1131,7 +1390,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Endodontics 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRA423",
@@ -1152,7 +1416,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Radiology 3",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOS422",
@@ -1173,7 +1442,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Surgery 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM424",
@@ -1194,7 +1468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Periodontology 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD515",
@@ -1215,7 +1494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 5",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP515",
@@ -1236,7 +1520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed Prosthodontics 5",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP515",
@@ -1257,7 +1546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 5",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DEN513",
@@ -1278,7 +1572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Endodontics 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOS513",
@@ -1299,7 +1598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and maxillofacial surgery 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPD512",
@@ -1320,7 +1624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Pediatric Dentistry 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DNT512",
@@ -1341,7 +1650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Implantology 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM515",
@@ -1362,7 +1676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Periodontology 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRD526",
@@ -1383,7 +1702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Operative Dentistry 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DFP526",
@@ -1404,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Fixed Prosthodontics 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DRP526",
@@ -1425,7 +1754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Removable Prosthodontics 6",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DEN524",
@@ -1446,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Endodontics 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DOS524",
@@ -1467,7 +1806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral and Maxillofacial Surgery 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPD523",
@@ -1488,7 +1832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Pediatric Dentistry 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DPM526",
@@ -1509,7 +1858,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Special Care Dentistry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "DNT523",
@@ -1530,7 +1884,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)"
+     "note": "منقول من جدول الفصل في لائحة البرنامج (نظام الساعات المعتمدة)",
+     "title": "Oral Implantology 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ ساعات أسبوعية كما في جدول البرنامج (محاضرات / عملي-إكلينيكي / تواصل)",
+     "source_page": null
     },
     {
      "code": "ELC 111",
@@ -1551,7 +1910,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Hospital Management",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC 112",
@@ -1572,7 +1936,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Computer Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC211",
@@ -1593,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Conference Managment",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC221",
@@ -1614,7 +1988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Resaerch Methodology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC311",
@@ -1635,7 +2014,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Communication and presentation skills",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC 325",
@@ -1656,7 +2040,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Dental Photography",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC 421",
@@ -1677,7 +2066,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Digital Dentistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     },
     {
      "code": "ELC 422",
@@ -1698,14 +2092,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.dent.bsu.edu.eg/Backend/Uploads/PDF/الارشاد الاكاديمي/لإئحة بكالوريوس طب الأسنان الساعات المعتمدة.pdf",
-     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة"
+     "note": "من جدول مقررات الكلية الاختيارية؛ الطالب يختار 4 ساعات معتمدة بمقرر واحد على الأقل من كل مجموعة، والترم غير محدد في اللائحة",
+     "title": "Laser application in Dentistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات الاختيارية؛ الساعات المعتمدة فقط",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 80
- },
- "coverage_note": "اللائحة كاملة: 5 مستويات × فصلان = 10 جداول فصلية، إجمالي الساعات المعتمدة المطبوع في اللائحة 185 ساعة. صفوف «Elective» في الجداول (2+1+1 ساعة) استُبدلت بقائمة المقررات الاختيارية الفعلية من جدول متطلبات الكلية (8 مقررات ELC) لأنها الصفوف المسماة؛ الترم والمستوى للمقررات الاختيارية غير محددين في اللائحة فمسجّلان unspecified. المتطلب السابق غير مذكور في جداول الفصول فحقل prerequisite فارغ. أسماء المقررات بالإنجليزية كما في الجداول، واللائحة تعرض مقابلها العربي في جدول منفصل غير مقترن بكود لكل صف."
+ ]
 }

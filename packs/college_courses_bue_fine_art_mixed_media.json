@@ -1,24 +1,23 @@
 {
- "id": "bue_fine_art_mixed_media",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "fine_art_mixed_media",
  "college_name": "كلية الفنون والتصميم — برنامج الفنون الجميلة والوسائط المختلطة (BA Hons Fine Art & Mixed Media)",
- "year": null,
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-  "page": "https://www.bue.edu.eg/faculty/art-and-design/academic-programme",
-  "notes": "وثيقة برنامج Fine Art & Mixed Media المنشورة على صفحة البرامج بكلية الفنون والتصميم: جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6."
+ "note": "",
+ "coverage_note": "برنامج الفنون الجميلة والوسائط المختلطة (BA Hons Fine Art & Mixed Media) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج (صفحتان). 11 وحدة: HE4 خمس (120 اعتمادًا)، HE5 ثلاث (80)، HE6 ثلاث (120) = 320 اعتمادًا. صف «Optional Module 01 & 02» (كود XXXXXXXXX، 40 اعتمادًا، HE5) لم يُسجَّل لأنه بديل بلا اسم وحدة ولا كود حقيقي. الاسم «Introduction th Practice Based Research» مسجّل كما هو مطبوع. لا توزيع سيمسترات في المصدر ⇒ term = unspecified، ولا ساعات أسبوعية. | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/art-and-design/academic-programme\", \"notes\": \"وثيقة برنامج Fine Art & Mixed Media المنشورة على صفحة البرامج بكلية الفنون والتصميم: جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 3,
+  "courses": 11,
+  "with_credits": 11,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "level_4",
    "name": "Level HE4",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_sum_of_rows": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
    "courses": [
     {
      "code": "ADFAM084",
@@ -42,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Intro to Fine Art Mixed Media Practice",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM094",
@@ -66,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Introduction to Fine Art Context",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM104",
@@ -90,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Studio Practice Development",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM114",
@@ -114,7 +128,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "World Art in 21st Century",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM124",
@@ -138,18 +157,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Material Light",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5",
    "name": "Level HE5",
-   "department_type": "level",
-   "counts": {
-    "courses": 3
-   },
-   "credits_sum_of_rows": 80,
+   "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
    "courses": [
     {
      "code": "ADFAM135",
@@ -173,7 +193,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": "الاسم مطبوع في المصدر «Introduction th Practice Based Research» (سقط حرف) وسُجّل كما هو"
+     "note": "الاسم مطبوع في المصدر «Introduction th Practice Based Research» (سقط حرف) وسُجّل كما هو",
+     "title": "Introduction th Practice Based Research",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM145",
@@ -197,7 +222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Create & Curate",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM155",
@@ -221,18 +251,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Modern & Contemporary Fine Art Theory",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_6",
    "name": "Level HE6",
-   "department_type": "level",
-   "counts": {
-    "courses": 3
-   },
-   "credits_sum_of_rows": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
    "courses": [
     {
      "code": "ADFAM206",
@@ -256,7 +287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Consolidating Fine Art Practice",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM216",
@@ -280,7 +316,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Contribution to Fine Art Theory",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADFAM226",
@@ -304,19 +345,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/B.A.%20(Hons)%20Fine%20Art%20%26%20Mixed%20Media.pdf",
-     "note": null
+     "note": null,
+     "title": "Contemporary Fine Art Graduation Exhibition",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 11,
-  "levels_published": 3,
-  "per_level": {
-   "Level HE4": 5,
-   "Level HE5": 3,
-   "Level HE6": 3
-  }
- },
- "coverage_note": "برنامج الفنون الجميلة والوسائط المختلطة (BA Hons Fine Art & Mixed Media) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج (صفحتان). 11 وحدة: HE4 خمس (120 اعتمادًا)، HE5 ثلاث (80)، HE6 ثلاث (120) = 320 اعتمادًا. صف «Optional Module 01 & 02» (كود XXXXXXXXX، 40 اعتمادًا، HE5) لم يُسجَّل لأنه بديل بلا اسم وحدة ولا كود حقيقي. الاسم «Introduction th Practice Based Research» مسجّل كما هو مطبوع. لا توزيع سيمسترات في المصدر ⇒ term = unspecified، ولا ساعات أسبوعية."
+ ]
 }

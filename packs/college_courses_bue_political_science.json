@@ -1,28 +1,23 @@
 {
- "id": "bue_political_science",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "political_science",
  "college_name": "كلية إدارة الأعمال والاقتصاد والعلوم السياسية — قسم العلوم السياسية",
- "year": null,
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
-  "secondary": "https://www.bue.edu.eg/uploads/editor/11%20facs/PS%20Programme%20.pdf",
-  "page": "https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme",
-  "notes": "ملف «Political Science» (4 صفحات، إنجليزي) القسم 11 «Programme structure, levels, modules, credits, and awards»: جداول Preparatory Year (Level S) ثم Year 1 (Level 4) ثم Year 2 (Level 5) ثم Year 3 (Level 6) + قوائم الوحدات الاختيارية لكل مستوى. وملف تكميلي «PS Programme» (6 صفحات) على نفس صفحة البرامج."
+ "note": "",
+ "coverage_note": "برنامج العلوم السياسية (Political Science, Honours) بكلية إدارة الأعمال والاقتصاد والعلوم السياسية — BUE، من ملف البرنامج على موقع الجامعة. 77 وحدة: 12 تحضيري + 20 في Level 4 (8 إجبارية + 12 اختيارية) + 17 في Level 5 (6 إجبارية + 11 اختيارية) + 28 في Level 6 (5 إجبارية + 23 اختيارية). الاعتمادات: التحضيري 120 إجباري بالكامل؛ Level 4 الإجباري 90 (40+50) والطالب يختار 30 من قائمة الاختياري (12 وحدة)؛ Level 5 الإجباري 90 (60+30) والطالب يختار 30 من 11 وحدة؛ Level 6 الإجباري 70 (20+20+30) والطالب يختار 50 من 23 وحدة. مشروع السنة النهائية (25POLS05H) 30 اعتمادًا على مدار السنة (10 في السيمستر الأول + 20 في الثاني) — term = unspecified. قوائم الاختياري مطبوعة كقائمة واحدة لكل مستوى غير موزّعة على سيمسترات ⇒ term = unspecified لها. المصدر يذكر أن الطالب يختار الاختياري داخل أحد الفروع: Comparative Politics / Thought and Theory / International Relations / General، وأن فتح أي اختياري يحتاج 5 طلاب على الأقل، وأنه يمكن أخذ 30 اعتمادًا في فصل الصيف. المصدر لا يذكر ساعات أسبوعية (اعتمادات فقط). | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf\", \"secondary\": \"https://www.bue.edu.eg/uploads/editor/11%20facs/PS%20Programme%20.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme\", \"notes\": \"ملف «Political Science» (4 صفحات، إنجليزي) القسم 11 «Programme structure, levels, modules, credits, and  | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 4,
+  "courses": 77,
+  "with_credits": 77,
+  "with_term": 30
  },
- "departments": [
+ "programs": [
   {
    "id": "level_prep",
    "name": "Preparatory Year — Level S",
-   "department_type": "level",
-   "counts": {
-    "courses": 12,
-    "compulsory": 12,
-    "optional": 0
-   },
-   "credits_compulsory": 120,
-   "credits_optional_listed": 0,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
    "courses": [
     {
      "code": "25POLSENGL01",
@@ -45,7 +40,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English for Academic Purposes",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS01P",
@@ -68,7 +68,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Political Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS02P",
@@ -91,7 +96,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Information Technology for Political Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS03P",
@@ -114,7 +124,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Research Methods for Political Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS04P",
@@ -137,7 +152,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Academic Writing for Political Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS05P",
@@ -160,7 +180,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Economics for Political Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS06P",
@@ -183,7 +208,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Comparative Politics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS07P",
@@ -206,7 +236,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Humanities: History of International Relations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS08P",
@@ -229,7 +264,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Issues in Political Sociology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS09P",
@@ -252,7 +292,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Statistics for Political Science",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS10P",
@@ -275,7 +320,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Public Speaking and Personal Effectiveness",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLSENGL02",
@@ -298,21 +348,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English and Academic Writing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level4",
    "name": "Year 1 — Level 4 (Certificate)",
-   "department_type": "level",
-   "counts": {
-    "courses": 20,
-    "compulsory": 8,
-    "optional": 12
-   },
-   "credits_compulsory": 90,
-   "credits_optional_listed": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
    "courses": [
     {
      "code": "25POLS01C",
@@ -335,7 +383,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Classical Political Thought",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS02C",
@@ -358,7 +411,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Introduction to International Relations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS03C",
@@ -381,7 +439,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Theory of Comparative Political Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS04C",
@@ -404,7 +467,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Egyptian Politics, Government, and Society",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS05C",
@@ -427,7 +495,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "International Organizations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS06C",
@@ -450,7 +523,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Political Theory",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS07C",
@@ -473,7 +551,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Western Political Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS08C",
@@ -496,7 +579,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Theory of International Relations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS09C",
@@ -519,7 +607,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Theories of Nationalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS10C",
@@ -542,7 +635,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Theories and Practices of Leadership",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS11C",
@@ -565,7 +663,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Public Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS12C",
@@ -588,7 +691,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Political Anthropology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS13C",
@@ -611,7 +719,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Introduction to Identity Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS14C",
@@ -634,7 +747,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Political Geography",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS15C",
@@ -657,7 +775,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Politics of the Gulf",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS16C",
@@ -680,7 +803,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Comparative Party and Electoral Systems",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS17C",
@@ -703,7 +831,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Theories of Ethics and Justice",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS18C",
@@ -726,7 +859,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Political Psychology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS19C",
@@ -749,7 +887,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Constitutional Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS20C",
@@ -772,21 +915,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Macroeconomics for Political Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level5",
    "name": "Year 2 — Level 5 (Intermediate)",
-   "department_type": "level",
-   "counts": {
-    "courses": 17,
-    "compulsory": 6,
-    "optional": 11
-   },
-   "credits_compulsory": 90,
-   "credits_optional_listed": 110,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
    "courses": [
     {
      "code": "25POLS01I",
@@ -809,7 +950,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Foreign Policy: Theories and Analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS02I",
@@ -832,7 +978,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Social Quantitative Research Methods Seminars",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS03I",
@@ -855,7 +1006,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Contemporary Public Policy Making and Analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS04I",
@@ -878,7 +1034,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Arab Political Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS05I",
@@ -901,7 +1062,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Contemporary Issues in Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS06I",
@@ -924,7 +1090,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Environmental Policies, Sustainability, and Climate Change",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS07I",
@@ -947,7 +1118,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Theories and Practices of Negotiations and Conflict Resolution",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS08I",
@@ -970,7 +1146,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Politics of Cybersecurity",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS09I",
@@ -993,7 +1174,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Peace Studies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS10I",
@@ -1016,7 +1202,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Post-Colonial Theories of World Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS11I",
@@ -1039,7 +1230,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Theories and Practices of Political Islam",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS12I",
@@ -1062,7 +1258,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Art and Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS13I",
@@ -1085,7 +1286,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Egyptian Political Thought",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS14I",
@@ -1108,7 +1314,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Political Ideologies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS15I",
@@ -1131,7 +1342,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Epistemology for Political Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS16I",
@@ -1154,7 +1370,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Introduction to Entrepreneurship for Political Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS17I",
@@ -1177,21 +1398,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Introduction to International Business for Political Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level6",
    "name": "Year 3 — Level 6 (Honours)",
-   "department_type": "level",
-   "counts": {
-    "courses": 28,
-    "compulsory": 5,
-    "optional": 23
-   },
-   "credits_compulsory": 70,
-   "credits_optional_listed": 230,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
    "courses": [
     {
      "code": "25POLS01H",
@@ -1214,7 +1433,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Global Political Economy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS02H",
@@ -1237,7 +1461,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "African Political Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS03H",
@@ -1260,7 +1489,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Modern and Contemporary Political Thought",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS04H",
@@ -1283,7 +1517,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Contemporary International Issues",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS05H",
@@ -1306,7 +1545,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": "مشروع السنة النهائية على مدار السنة: 10 اعتمادات في السيمستر الأول و20 في الثاني",
-     "year": 6
+     "year": 6,
+     "title": "Final Year Project",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS06H",
@@ -1329,7 +1573,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Politics and Governance of the European Union",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS07H",
@@ -1352,7 +1601,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS08H",
@@ -1375,7 +1629,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "American Studies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS09H",
@@ -1398,7 +1657,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Government and Politics of Modern Asia",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS10H",
@@ -1421,7 +1685,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Latin American Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS11H",
@@ -1444,7 +1713,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Gender in Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS12H",
@@ -1467,7 +1741,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Political Journalism",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS13H",
@@ -1490,7 +1769,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Comparative Local Government and Governance",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS14H",
@@ -1513,7 +1797,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Comparative Approaches to Political Power and Discourses",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS15H",
@@ -1536,7 +1825,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Transitional Justice and Memory Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS16H",
@@ -1559,7 +1853,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Democracy, Citizenship, and Human Rights",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS17H",
@@ -1582,7 +1881,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Political Science (Arabic)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS18H",
@@ -1605,7 +1909,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Modern British Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS19H",
@@ -1628,7 +1937,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Comparative Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS20H",
@@ -1651,7 +1965,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Security Studies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS21H",
@@ -1674,7 +1993,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Migration and Refugee Studies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS22H",
@@ -1697,7 +2021,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Diplomatic and Consular Affairs",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS23H",
@@ -1720,7 +2049,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Egyptian Foreign Policy",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS24H",
@@ -1743,7 +2077,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Relations of the Middle East",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS25H",
@@ -1766,7 +2105,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Human Rights Law",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS26H",
@@ -1789,7 +2133,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Critical Theories in Political Analysis",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS27H",
@@ -1812,7 +2161,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Urban Politics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "25POLS28H",
@@ -1835,24 +2189,14 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Political%20Science.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Introduction to Project Management for Political Science",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 77,
-  "levels_published": 4,
-  "per_level": {
-   "Preparatory Year — Level S": 12,
-   "Year 1 — Level 4 (Certificate)": 20,
-   "Year 2 — Level 5 (Intermediate)": 17,
-   "Year 3 — Level 6 (Honours)": 28
-  }
- },
- "credits_total": {
-  "value": 480,
-  "source_note": "120 اعتمادًا في كل سنة من السنوات الأربع (تحضيرية + 3)"
- },
- "coverage_note": "برنامج العلوم السياسية (Political Science, Honours) بكلية إدارة الأعمال والاقتصاد والعلوم السياسية — BUE، من ملف البرنامج على موقع الجامعة. 77 وحدة: 12 تحضيري + 20 في Level 4 (8 إجبارية + 12 اختيارية) + 17 في Level 5 (6 إجبارية + 11 اختيارية) + 28 في Level 6 (5 إجبارية + 23 اختيارية). الاعتمادات: التحضيري 120 إجباري بالكامل؛ Level 4 الإجباري 90 (40+50) والطالب يختار 30 من قائمة الاختياري (12 وحدة)؛ Level 5 الإجباري 90 (60+30) والطالب يختار 30 من 11 وحدة؛ Level 6 الإجباري 70 (20+20+30) والطالب يختار 50 من 23 وحدة. مشروع السنة النهائية (25POLS05H) 30 اعتمادًا على مدار السنة (10 في السيمستر الأول + 20 في الثاني) — term = unspecified. قوائم الاختياري مطبوعة كقائمة واحدة لكل مستوى غير موزّعة على سيمسترات ⇒ term = unspecified لها. المصدر يذكر أن الطالب يختار الاختياري داخل أحد الفروع: Comparative Politics / Thought and Theory / International Relations / General، وأن فتح أي اختياري يحتاج 5 طلاب على الأقل، وأنه يمكن أخذ 30 اعتمادًا في فصل الصيف. المصدر لا يذكر ساعات أسبوعية (اعتمادات فقط)."
+ ]
 }

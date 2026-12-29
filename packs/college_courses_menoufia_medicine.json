@@ -1,20 +1,23 @@
 {
- "id": "menoufia_medicine",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "menoufia",
  "university_name": "جامعة المنوفية",
  "college": "medicine",
  "college_name": "كلية الطب",
- "year": null,
- "source": {
-  "primary": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-  "files": {},
-  "notes": "جدول المقررات الدراسية لكلية الطب من موقع الكلية الرسمي (كود، اسم عربي، اسم إنجليزي، الفرقة/الفصل)."
+ "note": "",
+ "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط، وبعض الفرق مكتوب لها «الفصل الدراسي الكامل» — سُجّل term=unspecified في هذه الحالات لأن المصدر لا يفصل ترمين. الصفحة تحتوي نظامين لعرض المقررات (أكواد مثل ANAT11 بفرق «الفصل الدراسي الكامل»، وأكواد مثل MMIP-ANAT 101 بمستويات وفصلين) وكلاهما مُدرج كما هو. في نهاية الصفحة 14 صفًا بأكواد A10/A20/A30/A40 ومقرر «المادة الاختيارية» لا تخص كلية الطب (مقررات مثل «رسم وتصوير» و«مشغولات يدوية» تحت «المستوى الأول») — يبدو أنها من جدول آخر على نفس الصفحة ولم تُدرج. | مصدر الملف الأصلي: {\"primary\": \"http://www.menofia.edu.eg/med/FacSubjects/ar\", \"files\": {}, \"notes\": \"جدول المقررات الدراسية لكلية الطب من موقع الكلية الرسمي (كود، اسم عربي، اسم إنجليزي، الفرقة/الفصل).\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 99,
+  "with_credits": 0,
+  "with_term": 71
  },
- "departments": [
+ "programs": [
   {
    "id": "medicine",
    "name": "كلية الطب",
-   "department_type": "college",
+   "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
    "courses": [
     {
      "code": "ANAT11",
@@ -35,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Anatomy & Embryology( includes Biology )",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "HIST12",
@@ -56,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Histology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PHYS13",
@@ -77,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiology( includes biophysics )",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BIO14",
@@ -98,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Biochemistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ENG15",
@@ -119,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ANAT21",
@@ -140,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Anatomy &Embryology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "HIST22",
@@ -161,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Histology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PHYS23",
@@ -182,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BIO24",
@@ -203,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Biochemistry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "BEHV25",
@@ -224,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Behavioral & Human Sciences",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PATH31",
@@ -245,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pathology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PHAR32",
@@ -266,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pharmacology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MICR33",
@@ -287,7 +350,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Microbiology & Medical Immunity",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PARA34",
@@ -308,7 +376,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Parasites",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "OPHT41",
@@ -329,7 +402,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Ophthalmology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ENT42",
@@ -350,7 +428,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Ear and Nose and Throat",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "FORE43",
@@ -371,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forensics medicine& Toxicology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "COM44",
@@ -392,7 +480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Community Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "INTM51",
@@ -413,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Internal Diseases & its branches",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "PEDI52",
@@ -434,7 +532,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "SURG61",
@@ -455,7 +558,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Surgery & its branches",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "OBSGN62",
@@ -476,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Gynecology& Obstetrics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "FAML53",
@@ -497,7 +610,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Family Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "FAML63",
@@ -518,7 +636,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Family Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "U000",
@@ -539,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Rights",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "Comp16",
@@ -560,7 +688,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "FAML45",
@@ -581,7 +714,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Family Medicine",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-ANAT 101",
@@ -602,7 +740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "anatomy embryology1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-ANAT107",
@@ -623,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "anatomy2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-PHYS102",
@@ -644,7 +792,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "physiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-PHYS108",
@@ -665,7 +818,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "physiology2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-HIST103",
@@ -686,7 +844,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Histology1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-HIST109",
@@ -707,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Histology2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-BIO104",
@@ -728,7 +896,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "biochemistry1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-BIO110",
@@ -749,7 +922,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "biochemistry 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-EN105",
@@ -770,7 +948,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ENGLISH",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-UN01",
@@ -791,7 +974,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "COMPUTER",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-CBL106",
@@ -812,7 +1000,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "community based learning 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-E01",
@@ -833,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "professional development1 communication and presentation skills",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-E02",
@@ -854,7 +1052,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "quality and managerial and administrative skills",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-E 03",
@@ -875,7 +1078,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "basics of medical research",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "MMIP-E04",
@@ -896,7 +1104,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "perspectives and history of medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "M",
@@ -917,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "QUALITY",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "intro-anat/emb/hist1101",
@@ -938,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "foundation1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "intro-rphys/bio1102",
@@ -959,7 +1182,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "foundation2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "intro-path/phar1103",
@@ -980,7 +1208,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "foundation3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "intro-para/micro1104",
@@ -1001,7 +1234,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "foundation4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "cvs2101",
@@ -1022,7 +1260,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "cardiovascular system",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "un01",
@@ -1043,7 +1286,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Quality and accreditation in higher education institutions",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "res2012",
@@ -1064,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "respiratory system",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "nut2013",
@@ -1085,7 +1338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "nutrition",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ebm/bmr/b2014",
@@ -1106,7 +1364,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ebm basics of medical research and biostatistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1127,7 +1390,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1148,7 +1416,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "git2201",
@@ -1169,7 +1442,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "gastrointestinal system",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "msi1201",
@@ -1190,7 +1468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "musculoskeletal1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "msii1202",
@@ -1211,7 +1494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "musculoskeletal2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "urin2202",
@@ -1232,7 +1520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "renalurinary system",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "rep/br2203",
@@ -1253,7 +1546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "repoductive system breast",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "pl/lym1203",
@@ -1274,7 +1572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "bloodlymphtics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "pc1204",
@@ -1295,7 +1598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "medical professionalism and communication skill",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1316,7 +1624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "endo3101",
@@ -1337,7 +1650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "endorine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "un02",
@@ -1358,7 +1676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human Rights Human Rights and Combating Corruption",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "cns/spi3102",
@@ -1379,7 +1702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "cns speciql senses1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "cns/spii3103",
@@ -1400,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "cns special senses2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1421,7 +1754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "bls 3104",
@@ -1442,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "basic life support",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "cvs/chest4101",
@@ -1463,7 +1806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "heart and chest diseases",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1484,7 +1832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "bme3201",
@@ -1505,7 +1858,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "basic clinical examination",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "endo/br4102",
@@ -1526,7 +1884,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "endocrinology and breast",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "derma3202",
@@ -1547,7 +1910,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "dermatology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "com3203",
@@ -1568,7 +1936,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "community medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "hema4103",
@@ -1589,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "hematology and lymphatics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "phc/eld3204",
@@ -1610,7 +1988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "primary health care and elderrly care",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "cyn4104",
@@ -1631,7 +2014,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "cynecology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "child3205",
@@ -1652,7 +2040,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "child health",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ps/ic4105",
@@ -1673,7 +2066,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "patient safety and infection",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "onco3207",
@@ -1694,7 +2092,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ohchology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1715,7 +2118,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "psych3208",
@@ -1736,7 +2144,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "clinical psychology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ge/urin 4201",
@@ -1757,7 +2170,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "renal and urinary disesses and andrology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1778,7 +2196,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "obs/faml 4202",
@@ -1799,7 +2222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "obstetrics and family medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "invest3206",
@@ -1820,7 +2248,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "investigations",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "git/hept/id4203",
@@ -1841,7 +2274,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "gastroentrology hepatology and infectious diseases",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "psych/neue/neus5101",
@@ -1862,7 +2300,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "psychiatry and neurology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ent 5102",
@@ -1883,7 +2326,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ear nose and throat",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -1904,7 +2352,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "pedia/plast5103",
@@ -1925,7 +2378,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "pediatric and plastic surgery",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "ophth5104",
@@ -1946,7 +2404,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ophthalmology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "emerg5201",
@@ -1967,7 +2430,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "emergency and critical care",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "elthics 5105",
@@ -1988,7 +2456,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "ethical and legal issues in medical practice",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "vas 5202",
@@ -2009,7 +2482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "vascular surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -2030,7 +2508,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "orth/rhem 5203",
@@ -2051,7 +2534,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "orthopedics and rhematology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "0",
@@ -2072,7 +2560,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Materials of vertical integration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "fore/tox5204",
@@ -2093,18 +2586,14 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/med/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "forensic medicine and toxicology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 99,
-    "credits": null
-   }
+   ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 99
- },
- "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط، وبعض الفرق مكتوب لها «الفصل الدراسي الكامل» — سُجّل term=unspecified في هذه الحالات لأن المصدر لا يفصل ترمين. الصفحة تحتوي نظامين لعرض المقررات (أكواد مثل ANAT11 بفرق «الفصل الدراسي الكامل»، وأكواد مثل MMIP-ANAT 101 بمستويات وفصلين) وكلاهما مُدرج كما هو. في نهاية الصفحة 14 صفًا بأكواد A10/A20/A30/A40 ومقرر «المادة الاختيارية» لا تخص كلية الطب (مقررات مثل «رسم وتصوير» و«مشغولات يدوية» تحت «المستوى الأول») — يبدو أنها من جدول آخر على نفس الصفحة ولم تُدرج."
+ ]
 }

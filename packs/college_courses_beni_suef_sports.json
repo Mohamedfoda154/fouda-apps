@@ -1,24 +1,23 @@
 {
- "id": "beni_suef_sports",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "sports",
  "college_name": "كلية علوم الرياضة",
- "year": 2024,
- "source": {
-  "primary": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-  "files": {},
-  "notes": "اللائحة الداخلية لمرحلة البكالوريوس بنظام الساعات المعتمدة 2024 (53 صفحة)؛ الجداول مقروءة بصريًا لأن أرقام طبقة النص تالفة."
+ "note": "",
+ "coverage_note": "المستويات 1-3 مشتركة (جداول 24-29). المستوى الرابع فيه ثلاثة برامج تخصص: الرياضة المدرسية (30، 32)، الإدارة الرياضية والترويح (33، 35)، التدريب الرياضي (36، 38) — كل برنامج مسجّل صفوفه كاملة بملاحظة اسم البرنامج. المقررات الاختيارية (من خارج القسم) مسجّلة كما في الجداول بأكوادها المطبوعة غير المكتملة. جداول الاختياري التفصيلية (31، 34، 37) لم تُفرد كصفوف مستقلة لأنها قوائم بدائل تُختار منها، والبرنامج يسجّل الاختيار كصف واحد. طبقة نص الـPDF تالفة الأرقام (كل الأرقام تظهر خاطئة) فكل الأكواد والساعات منقولة بصريًا من صور الصفحات. المتطلب السابق غير مذكور في الجداول فحقل prerequisite فارغ. مقررات «اختياري جامعة» مسجّلة كما وردت مع ملاحظة أن درجاتها لا تُضاف لمجموع الطالب (حاشية اللائحة). | مصدر الملف الأصلي: {\"primary\": \"https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf\", \"files\": {}, \"notes\": \"اللائحة الداخلية لمرحلة البكالوريوس بنظام الساعات المعتمدة 2024 (53 صفحة)؛ الجداول مقروءة بصريًا لأن أرقام طبقة النص تالفة.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 102,
+  "with_credits": 102,
+  "with_term": 102
  },
- "departments": [
+ "programs": [
   {
    "id": "sports",
    "name": "برنامج بكالوريوس علوم الرياضة (نظام الساعات المعتمدة) — بنين/بنات",
-   "department_type": "program",
-   "counts": {
-    "courses": 102,
-    "credits": 220
-   },
+   "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
    "courses": [
     {
      "code": "ص20111",
@@ -38,7 +37,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التشريح الوصفى والوظيفي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه40111",
@@ -58,7 +62,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مدخل تاريخ وفلسفة التربية البدنية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د50111",
@@ -78,7 +87,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مبادي الادارة الرياضية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80111",
@@ -98,7 +112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التمرينات (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ق100111",
@@ -118,7 +137,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "العاب قوى (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60111",
@@ -138,7 +162,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة السلة (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60411",
@@ -158,7 +187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة اليد (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70611",
@@ -178,7 +212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كاراتيه",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك س خ 120-19",
@@ -198,7 +237,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "اختياري علوم اساسية (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه40221",
@@ -218,7 +262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مناهج التربية الرياضية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه30121",
@@ -238,7 +287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مقدمة فى علم النفس الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ص20221",
@@ -258,7 +312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التربية الصحية و القوام",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60321",
@@ -278,7 +337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة قدم (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60621",
@@ -298,7 +362,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة الطائرة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80321",
@@ -318,7 +387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "جمباز (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م90121",
@@ -338,7 +412,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "رياضات مائية (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70221",
@@ -358,7 +437,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطلاب (بنين) فقط"
+     "note": "للطلاب (بنين) فقط",
+     "title": "مصارعة (بنين)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80521",
@@ -378,7 +462,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطالبات (بنات) فقط"
+     "note": "للطالبات (بنات) فقط",
+     "title": "ايقاع (بنات)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70521",
@@ -398,7 +487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "المبارزة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه40312",
@@ -418,7 +512,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "تكنولوجيا التعليم فى التربية الرياضية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د50212",
@@ -438,7 +537,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "أصول الترويح الرياضي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ن30212",
@@ -458,7 +562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مبادئ البحث العلمى في المجال الرياضي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60512",
@@ -478,7 +587,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة يد (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ق100212",
@@ -498,7 +612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "العاب قوى (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80412",
@@ -518,7 +637,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "جمباز (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م90212",
@@ -538,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "رياضات مائية (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ص20312",
@@ -558,7 +687,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "علم وظائف الاعضاء",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك ن خ 120-50",
@@ -578,7 +712,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "اختياري علوم انسانية (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ح10122",
@@ -598,7 +737,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "علم الحركة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د50322",
@@ -618,7 +762,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "القياس في المجال الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60822",
@@ -638,7 +787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "هوكي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60222",
@@ -658,7 +812,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة سلة (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80222",
@@ -678,7 +837,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التمرينات (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70422",
@@ -698,7 +862,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "تايكوندو",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70322",
@@ -718,7 +887,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطلاب (بنين) فقط"
+     "note": "للطلاب (بنين) فقط",
+     "title": "رقم (بنين)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80622",
@@ -738,7 +912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطالبات (بنات) فقط"
+     "note": "للطالبات (بنات) فقط",
+     "title": "تعبير حركي (1) (بنات)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ن30323",
@@ -758,7 +937,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "الاختبارات والمقاييس في المجال الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك ن خ 120-50",
@@ -778,7 +962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "الاسم مطبوع كما هو في الجدول"
+     "note": "الاسم مطبوع كما هو في الجدول",
+     "title": "اختياري علوم انسانية (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك - ك ج 120152",
@@ -798,7 +987,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "مقدمة التدريب الرياضي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ح10213",
@@ -818,7 +1012,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "الميكانيكا الحيوية في المجال الرياضي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70113",
@@ -838,7 +1037,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطلاب (بنين) فقط"
+     "note": "للطلاب (بنين) فقط",
+     "title": "ملاكمة (بنين)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت80713",
@@ -858,7 +1062,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "للطالبات (بنات) فقط"
+     "note": "للطالبات (بنات) فقط",
+     "title": "تعبير حركي (2) (بنات)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60913",
@@ -878,7 +1087,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "اسكواش",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ز70813",
@@ -898,7 +1112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "جودو",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض601013",
@@ -918,7 +1137,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "العاب مضرب",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض602213",
@@ -938,7 +1162,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة قدم (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ي300",
@@ -958,7 +1187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التدريب الميداني الداخلي (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك س ج 120-510",
@@ -978,7 +1212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "اختياري علوم أساسية (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه40423",
@@ -998,7 +1237,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "طرق تدريس التربية الرياضية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د50423",
@@ -1018,7 +1262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "تنظيم وادارة المسابقات الرياضية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ت805",
@@ -1038,7 +1287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "جمباز (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مك - ك ج 120265",
@@ -1058,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "علم التدريب الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ض60823",
@@ -1078,7 +1337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "كرة طائرة (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ق100323",
@@ -1098,7 +1362,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "العاب قوى (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م90323",
@@ -1118,7 +1387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "رياضات مائية (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ن30714",
@@ -1138,7 +1412,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "علم الاجتماع الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ي301",
@@ -1158,7 +1437,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": null
+     "note": null,
+     "title": "التدريب الميداني الداخلي (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه409 14",
@@ -1178,7 +1462,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "الكفايات المهنية لمعلم التربية البدنية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه4010 14",
@@ -1198,7 +1487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "اقتصاديات التعليم",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه4011 14",
@@ -1218,7 +1512,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "تطبيقات تكنولوجية في الرياضة المدرسية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ص20724",
@@ -1238,7 +1537,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "الاصابات والاسعافات الاولية للرياضيين",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه4017 14",
@@ -1258,7 +1562,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "التدريب الميداني (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج خ 140-14",
@@ -1278,7 +1587,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "اختياري من خارج القسم (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت أس خ 140-14",
@@ -1298,7 +1612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "اختياري من خارج القسم (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-77",
@@ -1318,7 +1637,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية؛ درجاتها لا تُضاف لمجموع الطالب"
+     "note": "برنامج الرياضة المدرسية؛ درجاتها لا تُضاف لمجموع الطالب",
+     "title": "اختياري جامعة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه401224",
@@ -1338,7 +1662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "تدريس التربية البدنية لذوي الاحتياجات الخاصة",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه401324",
@@ -1358,7 +1687,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "فلسفة التربية البدنية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه401424",
@@ -1378,7 +1712,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "الاشراف والتوجية في التربية البدنية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ه401824",
@@ -1398,7 +1737,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "التدريب الميداني (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت رب خ",
@@ -1418,7 +1762,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "اختياري من خارج القسم (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت رب خ",
@@ -1438,7 +1787,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية"
+     "note": "برنامج الرياضة المدرسية",
+     "title": "اختياري من خارج القسم (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-87",
@@ -1458,7 +1812,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الرياضة المدرسية؛ درجاتها لا تُضاف لمجموع الطالب"
+     "note": "برنامج الرياضة المدرسية؛ درجاتها لا تُضاف لمجموع الطالب",
+     "title": "اختياري جامعة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د507 14",
@@ -1478,7 +1837,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اقتصاديات الرياضة",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د508 14",
@@ -1498,7 +1862,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "ادارة الاحداث الرياضية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د509 14",
@@ -1518,7 +1887,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "البرامج الترويحية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ص20724",
@@ -1538,7 +1912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "الاصابات والاسعافات الاولية للرياضيين",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د5013 14",
@@ -1558,7 +1937,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "التدريب الميداني (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج خ",
@@ -1578,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري من خارج القسم (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج خ",
@@ -1598,7 +1987,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري من خارج القسم (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-77",
@@ -1618,7 +2012,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري جامعة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د5010 24",
@@ -1638,7 +2037,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "التشريعات والقوانين الرياضية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د5011 24",
@@ -1658,7 +2062,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "التنمية الادارية في المجال الرياضي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د5012 24",
@@ -1678,7 +2087,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "المسكرات والانشطة الخلاء",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "د5014 24",
@@ -1698,7 +2112,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "التدريب الميداني (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت رب خ 130-24",
@@ -1718,7 +2137,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري من خارج القسم (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت رب خ 130-24",
@@ -1738,7 +2162,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري من خارج القسم (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-87",
@@ -1758,7 +2187,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج الإدارة الرياضية والترويح"
+     "note": "برنامج الإدارة الرياضية والترويح",
+     "title": "اختياري جامعة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-14",
@@ -1778,7 +2212,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "التقاء المواهب في رياضة التخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-14",
@@ -1798,7 +2237,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "تطبيقات عملية لرياضة التخصص (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-14",
@@ -1818,7 +2262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "التكيف البدني في رياضة التخصص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "ص20724",
@@ -1838,7 +2287,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "الاصابات والاسعافات الاولية للرياضيين",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-14",
@@ -1858,7 +2312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "التدريب الميداني (3)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 140-14",
@@ -1878,7 +2337,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري من خارج القسم (1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 140-14",
@@ -1898,7 +2362,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري من خارج القسم (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-77",
@@ -1918,7 +2387,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري جامعة (2)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-24",
@@ -1938,7 +2412,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "تخطيط برامج التدريب رياضة التخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-24",
@@ -1958,7 +2437,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "مبادي تدريب الناشئين في رياضة التخصص",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-24",
@@ -1978,7 +2462,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "تطبيقات عملية في رياضة التخصص (2)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 130-24",
@@ -1998,7 +2487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "التدريب الميداني (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 140-24",
@@ -2018,7 +2512,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري من خارج القسم (3)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "مت ج ج 140-24",
@@ -2038,7 +2537,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري من خارج القسم (4)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     },
     {
      "code": "م ج 110-87",
@@ -2058,14 +2562,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.sport.bsu.edu.eg/Backend/Uploads/PDF/لائحة الساعات المعتمدة/لائحة الساعات المعتمدة كلية علوم الرياضة 9-21-2.pdf",
-     "note": "برنامج التدريب الرياضي"
+     "note": "برنامج التدريب الرياضي",
+     "title": "اختياري جامعة (1)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات في جدول اللائحة (نظري/تطبيقي أسبوعيًا)",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 102
- },
- "coverage_note": "المستويات 1-3 مشتركة (جداول 24-29). المستوى الرابع فيه ثلاثة برامج تخصص: الرياضة المدرسية (30، 32)، الإدارة الرياضية والترويح (33، 35)، التدريب الرياضي (36، 38) — كل برنامج مسجّل صفوفه كاملة بملاحظة اسم البرنامج. المقررات الاختيارية (من خارج القسم) مسجّلة كما في الجداول بأكوادها المطبوعة غير المكتملة. جداول الاختياري التفصيلية (31، 34، 37) لم تُفرد كصفوف مستقلة لأنها قوائم بدائل تُختار منها، والبرنامج يسجّل الاختيار كصف واحد. طبقة نص الـPDF تالفة الأرقام (كل الأرقام تظهر خاطئة) فكل الأكواد والساعات منقولة بصريًا من صور الصفحات. المتطلب السابق غير مذكور في الجداول فحقل prerequisite فارغ. مقررات «اختياري جامعة» مسجّلة كما وردت مع ملاحظة أن درجاتها لا تُضاف لمجموع الطالب (حاشية اللائحة)."
+ ]
 }

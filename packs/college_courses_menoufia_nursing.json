@@ -1,20 +1,23 @@
 {
- "id": "menoufia_nursing",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "menoufia",
  "university_name": "جامعة المنوفية",
  "college": "nursing",
  "college_name": "كلية التمريض",
- "year": null,
- "source": {
-  "primary": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-  "files": {},
-  "notes": "جدول المقررات الدراسية لكلية التمريض من موقع الكلية الرسمي (كود المادة، الاسم العربي، الاسم الإنجليزي، الفرقة/الفصل)."
+ "note": "",
+ "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط: بلا ساعات معتمدة ولا متطلبات سابقة، فتُركت فارغة. الجدول يغطي الفرق الأربع (فصلان لكل فرقة) كما هو منشور على صفحة الكلية. الصفوف المتكررة حرفيًا اتحادت. | مصدر الملف الأصلي: {\"primary\": \"http://www.menofia.edu.eg/nur/FacSubjects/ar\", \"files\": {}, \"notes\": \"جدول المقررات الدراسية لكلية التمريض من موقع الكلية الرسمي (كود المادة، الاسم العربي، الاسم الإنجليزي، الفرقة/الفصل).\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 1,
+  "courses": 156,
+  "with_credits": 0,
+  "with_term": 156
  },
- "departments": [
+ "programs": [
   {
    "id": "nursing",
    "name": "كلية التمريض",
-   "department_type": "college",
+   "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
    "courses": [
     {
      "code": "103 N",
@@ -35,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical Terminology Level I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "110 M",
@@ -56,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Microbiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "104 M",
@@ -77,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Anatomy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "105 S",
@@ -98,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Psychology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "106 L",
@@ -119,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "100",
@@ -140,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Adult Health Nursing part II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "102 N",
@@ -161,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "First aid",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "107 M",
@@ -182,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "108 M",
@@ -203,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Parasitology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "112N",
@@ -224,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Primary Health Care",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "113 N",
@@ -245,7 +298,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Health Education",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "S 111",
@@ -266,7 +324,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sociology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "109 L",
@@ -287,7 +350,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "200 N",
@@ -308,7 +376,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Medical Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "202 N",
@@ -329,7 +402,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Special Medical Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "205 N",
@@ -350,7 +428,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical and Nursing Terminology Part II",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "211 M",
@@ -371,7 +454,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Pharmacology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "207 M",
@@ -392,7 +480,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "209 M",
@@ -413,7 +506,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Special Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "212 M",
@@ -434,7 +532,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pathophysiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201 N",
@@ -455,7 +558,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "203 N",
@@ -476,7 +584,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "special Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "204 N",
@@ -497,7 +610,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "206 N",
@@ -518,7 +636,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "surgricall and Nursing Terminology Part III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "208 M",
@@ -539,7 +662,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Surgery General",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "210 M",
@@ -560,7 +688,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Special Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "213 M",
@@ -581,7 +714,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Therapeutic Nutrition",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "214 L",
@@ -602,7 +740,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "301 (N)",
@@ -623,7 +766,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Maternity and Newborn Health Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "303 (N)",
@@ -644,7 +792,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Maternal and Newborn Critical Care Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "305 (N)",
@@ -665,7 +818,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical and Nursing Terminology Part IV",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "309 (M)",
@@ -686,7 +844,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Obstetrics and Gynecology Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "313 (N)",
@@ -707,7 +870,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Population Studies and Family Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "311 (N)",
@@ -728,7 +896,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Teaching Methods In Nusing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "307 (C)",
@@ -749,7 +922,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Application of computer part(1)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "315 (L)",
@@ -770,7 +948,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level level 4",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "314 (S)",
@@ -791,7 +974,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Psychology of Growth and Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "302(N)",
@@ -812,7 +1000,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "304 (N)",
@@ -833,7 +1026,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care and Emergency of Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "308 (M)",
@@ -854,7 +1052,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatrics Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "310 (N)",
@@ -875,7 +1078,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "312 (N)",
@@ -896,7 +1104,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forensic Medicine and Toxicology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "306 (N)",
@@ -917,7 +1130,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical and Nursing Terminology Part V",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "400 N",
@@ -938,7 +1156,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Community Health Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "407 N",
@@ -959,7 +1182,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Geriatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "409N",
@@ -980,7 +1208,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing Administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "415",
@@ -1001,7 +1234,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "406 M",
@@ -1022,7 +1260,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Community Medicine and Epidemiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "405",
@@ -1043,7 +1286,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level V",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "406 (C)",
@@ -1064,7 +1312,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications level II",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "403(N)",
@@ -1085,7 +1338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Psychiatric Mental Health Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "408(M)",
@@ -1106,7 +1364,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Psychiatric medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "409",
@@ -1127,7 +1390,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing Services Adminstration",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "410(N)",
@@ -1148,7 +1416,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Nursing Research",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "413",
@@ -1169,7 +1442,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications level III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "412L",
@@ -1190,7 +1468,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level VI",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "516(N)",
@@ -1211,7 +1494,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Health Promotion",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "1",
@@ -1232,7 +1520,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing professional development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "515N",
@@ -1253,7 +1546,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reproductive health",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "101 N",
@@ -1274,7 +1572,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Adult Health Nursing part I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "000",
@@ -1295,7 +1598,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human rights",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "100 ت",
@@ -1316,7 +1624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Medical Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "100 ت",
@@ -1337,7 +1650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Medical Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "107 ت",
@@ -1358,7 +1676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Quality in Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "104 ط",
@@ -1379,7 +1702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "108 ط",
@@ -1400,7 +1728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Parasitology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "109 ط",
@@ -1421,7 +1754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Histology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "105 م",
@@ -1442,7 +1780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer applications and information systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "106 م",
@@ -1463,7 +1806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "106 م",
@@ -1484,7 +1832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "105 م",
@@ -1505,7 +1858,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer applications and information systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "104 ط",
@@ -1526,7 +1884,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "101 ط",
@@ -1547,7 +1910,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Microbiologist",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "102 ط",
@@ -1568,7 +1936,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Anatomy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "103 ع",
@@ -1589,7 +1962,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Introduction to Psychology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "200ت",
@@ -1610,7 +1988,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201 ت",
@@ -1631,7 +2014,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "202 ط",
@@ -1652,7 +2040,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Internists and general specialties",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "203 ط",
@@ -1673,7 +2066,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pharmacology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "204 ط",
@@ -1694,7 +2092,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pathology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "205م",
@@ -1715,7 +2118,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applications Alkmpiotro information systems third level",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "200ت",
@@ -1736,7 +2144,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical Surgical Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201 ت",
@@ -1757,7 +2170,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "206 ط",
@@ -1778,7 +2196,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General surgery and specialties",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "207 م",
@@ -1799,7 +2222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Therapeutic Feeding",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "208م",
@@ -1820,7 +2248,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "205 م",
@@ -1841,7 +2274,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer applications and information systems fourth level",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "209ع",
@@ -1862,7 +2300,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sociology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "300ت",
@@ -1883,7 +2326,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing health of the mother and newborn",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "301ت",
@@ -1904,7 +2352,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing critical cases of mother",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "302 ط",
@@ -1925,7 +2378,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Obstetrics and Gynecology Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "303 ت",
@@ -1946,7 +2404,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Population Studies and Family Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "304 ت",
@@ -1967,7 +2430,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Teaching Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "305 ت",
@@ -1988,7 +2456,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Reproductive Health",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "306 م",
@@ -2009,7 +2482,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level IV",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "315ت",
@@ -2030,7 +2508,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Adolescent Health",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "307 ت",
@@ -2051,7 +2534,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "308 ت",
@@ -2072,7 +2560,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care in Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "309 ط",
@@ -2093,7 +2586,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatrics Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "310 ط",
@@ -2114,7 +2612,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "311 ط",
@@ -2135,7 +2638,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forensic Medicine and Toxicology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "312 ع",
@@ -2156,7 +2664,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Developmental Psychology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "313ت",
@@ -2177,7 +2690,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Hospital Administration Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "314ت",
@@ -2198,7 +2716,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Health education",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "400 ت",
@@ -2219,7 +2742,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Family health nursing and community",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "401 ت",
@@ -2240,7 +2768,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Geriatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "402 ط",
@@ -2261,7 +2794,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Elderly Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "403 ط",
@@ -2282,7 +2820,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical Statistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "404 ط",
@@ -2303,7 +2846,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Community Medicine and Epidemiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "405 ت",
@@ -2324,7 +2872,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Research Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "406 ت",
@@ -2345,7 +2898,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Psychiatric nursing and mental health",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "407 ت",
@@ -2366,7 +2924,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Treatment of psychiatric nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "408 ط",
@@ -2387,7 +2950,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Psychiatric medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "409 ت",
@@ -2408,7 +2976,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Management of hospitals and health institutions",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "410م",
@@ -2429,7 +3002,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level V",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "411 ع",
@@ -2450,7 +3028,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Human relationships and the dynamics of the group",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "555",
@@ -2471,7 +3054,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Entrance to the quality and accreditation in higher education institution",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "100ت",
@@ -2492,7 +3080,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Fundamentals of Nursing first part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "101ط",
@@ -2513,7 +3106,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Microbiological",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "102ط",
@@ -2534,7 +3132,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Anatomy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "106 م",
@@ -2555,7 +3158,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "105ط",
@@ -2576,7 +3184,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Physiological",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "105 م",
@@ -2597,7 +3210,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer applications and information systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "100ت2",
@@ -2618,7 +3236,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing Essentials Part 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "108م",
@@ -2639,7 +3262,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General Nutrition",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "109ط",
@@ -2660,7 +3288,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Parasitology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "110ت",
@@ -2681,7 +3314,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Health education",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "111م",
@@ -2702,7 +3340,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer Applications level II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "112م",
@@ -2723,7 +3366,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English Second Level",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201805",
@@ -2744,7 +3392,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "e",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201806",
@@ -2765,7 +3418,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "f",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201ت",
@@ -2786,7 +3444,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care Nursing",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "202ط",
@@ -2807,7 +3470,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care medical",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "203'ط",
@@ -2828,7 +3496,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Internists and general specialties",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "204ط",
@@ -2849,7 +3522,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pharmacology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "205ط",
@@ -2870,7 +3548,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pathophysiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "206م",
@@ -2891,7 +3574,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Applications Alkmpiotro information systems third level",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "200 ت",
@@ -2912,7 +3600,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Medical Surgical Nursing 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "201 ت",
@@ -2933,7 +3626,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care Nursing 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "207ط",
@@ -2954,7 +3652,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "General surgery and specialties",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "208م",
@@ -2975,7 +3678,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "applications Nutrition",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "209م",
@@ -2996,7 +3704,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "English level III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "210م",
@@ -3017,7 +3730,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Computer applications and information systems fourth level",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "211ع",
@@ -3038,7 +3756,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Sociology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "302ط",
@@ -3059,7 +3782,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Obstetrics and Gynecology Medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "303ت",
@@ -3080,7 +3808,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Population Studies and Family Planning",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "304ت",
@@ -3101,7 +3834,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Teaching Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "307م",
@@ -3122,7 +3860,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Adolescent Health",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "308ت",
@@ -3143,7 +3886,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "309 ت",
@@ -3164,7 +3912,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Critical Care in Pediatric Nursing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "310 ط",
@@ -3185,7 +3938,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatrics Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "311 ط",
@@ -3206,7 +3964,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Pediatric Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "312 ط",
@@ -3227,7 +3990,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Forensic Medicine and Toxicology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "315ع",
@@ -3248,7 +4016,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Developmental Psychology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "313 ت",
@@ -3269,7 +4042,12 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Rehabilitation nursing for children",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     },
     {
      "code": "314 ت",
@@ -3290,18 +4068,14 @@
      "prerequisite": null,
      "description": null,
      "source": "http://www.menofia.edu.eg/nur/FacSubjects/ar",
-     "note": null
+     "note": null,
+     "title": "Nursing management first level",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ غير مذكورة في جدول المقررات (الصفحة تعرض الكود والاسم والفرقة/الفصل فقط)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 156,
-    "credits": null
-   }
+   ]
   }
- ],
- "counts": {
-  "departments": 1,
-  "courses": 156
- },
- "coverage_note": "الجدول يعرض الكود والاسم والفرقة/الفصل فقط: بلا ساعات معتمدة ولا متطلبات سابقة، فتُركت فارغة. الجدول يغطي الفرق الأربع (فصلان لكل فرقة) كما هو منشور على صفحة الكلية. الصفوف المتكررة حرفيًا اتحادت."
+ ]
 }

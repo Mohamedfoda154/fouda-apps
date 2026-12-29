@@ -1,30 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "university": "beni_suef",
  "university_name": "جامعة بني سويف",
  "college": "veterinary",
  "college_name": "كلية الطب البيطري",
  "note": "خطة الدراسة الرسمية لكلية الطب البيطري — جداول (1) إلى (10) للفرق الخمسة (فصل أول/ثاني) من اللائحة الداخلية للكلية. اللائحة بتعطي ساعات أسبوعية (نظري/عملي) ودرجات، ومفيش ساعات معتمدة في الجداول، فحقل credits فاضي.",
- "coverage_note": "المصدر: اللائحة الداخلية لكلية الطب البيطري جامعة بني سويف المنشورة على موقع الكلية (vet.bsu.edu.eg) — الملف 54 صفحة: الجداول ص15-24، والتوصيف الإنجليزي للمقررات ص31-54. أسماء المقررات الإنجليزية منقولة من عمود الاسم الإنجليزي في الجداول وبتظهر مختصرة/مبعترة الترتيب في بعض الصفوف لأن الخلية مقسومة على أكتر من سطر في الـPDF (مثال «Basics Veterinary Medical Terminology»). عمود الاسم العربي في الـPDF بترميز قديم غير قابل للاستخراج الآمن فاتسجل name_ar فاضي. التحقق: مجموع الساعات الأسبوعية (نظري/عملي) لكل جدول طابق إجمالي المصدر في 9 جداول من 10؛ جدول (6) إجمالي المصدر فيه 15 ساعة نظري والصفوف بتجمع 14 — تناقض في المصدر نفسه ومسجّل زي ما هو. المقررات الاختيارية (3 مقررات اختيارية × 6 ساعات) مذكورة في نص اللائحة مش في الجداول فمش مسجّلة كمقررات.",
+ "coverage_note": "المصدر: اللائحة الداخلية لكلية الطب البيطري جامعة بني سويف المنشورة على موقع الكلية (vet.bsu.edu.eg) — الملف 54 صفحة: الجداول ص15-24، والتوصيف الإنجليزي للمقررات ص31-54. أسماء المقررات الإنجليزية منقولة من عمود الاسم الإنجليزي في الجداول وبتظهر مختصرة/مبعترة الترتيب في بعض الصفوف لأن الخلية مقسومة على أكتر من سطر في الـPDF (مثال «Basics Veterinary Medical Terminology»). عمود الاسم العربي في الـPDF بترميز قديم غير قابل للاستخراج الآمن فاتسجل name_ar فاضي. التحقق: مجموع الساعات الأسبوعية (نظري/عملي) لكل جدول طابق إجمالي المصدر في 9 جداول من 10؛ جدول (6) إجمالي المصدر فيه 15 ساعة نظري والصفوف بتجمع 14 — تناقض في المصدر نفسه ومسجّل زي ما هو. المقررات الاختيارية (3 مقررات اختيارية × 6 ساعات) مذكورة في نص اللائحة مش في الجداول فمش مسجّلة كمقررات. | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
  "counts": {
-  "departments": 1,
+  "programs": 1,
   "courses": 78,
-  "t1": 33,
-  "t2": 45,
-  "unspecified": 0
+  "with_credits": 0,
+  "with_term": 78
  },
- "departments": [
+ "programs": [
   {
    "id": "veterinary",
    "name": "كلية الطب البيطري",
-   "department_type": "كلية",
-   "counts": {
-    "courses": 78,
-    "t1": 33,
-    "t2": 45,
-    "unspecified": 0
-   },
+   "source": null,
    "courses": [
     {
      "code": "ANE:1101",
@@ -42,7 +35,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Anatomy and Embryology General",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "HIS:1102",
@@ -60,7 +59,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Histology General",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BST:1103",
@@ -78,7 +83,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Biostatistics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BIO:1104",
@@ -96,7 +107,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Biology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHS:1105",
@@ -114,7 +131,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Biophysics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "CHM:1106",
@@ -132,7 +155,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "General Chemistry",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "VMT:1107",
@@ -150,7 +179,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Basics Veterinary Medical Terminology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ANE:1208",
@@ -168,7 +203,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Anatomy and Embryology Special",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "HIS:1209",
@@ -186,7 +227,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Histology Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BIC:1210",
@@ -204,7 +251,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Basic Biochemistry",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHY:1211",
@@ -222,7 +275,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Physiology General",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "GEN:1212",
@@ -240,7 +299,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Genetics And Genetic Engineering",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "EPV:1213",
@@ -258,7 +323,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Veterinary Economies and Projects Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ANC:2114",
@@ -276,7 +347,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Comparative Anatomy Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "HIS:2115",
@@ -294,7 +371,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Histology Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BIM:2116",
@@ -312,7 +395,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Biochemistry Metabolism",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHY:2117",
@@ -330,7 +419,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Systematic Physiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ABM:2118",
@@ -348,7 +443,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal and Poultry Behavior and Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "APR:2119",
@@ -366,7 +467,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal Poultry and Fish Production Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ANC:2220",
@@ -384,7 +491,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Comparative Anatomy Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BIC:2221",
@@ -402,7 +515,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Biochemistry and Body Fluids",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHY:2222",
@@ -420,7 +539,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Physiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ABM:2223",
@@ -438,7 +563,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal Poultry and Fish Production Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "APR:2224",
@@ -456,7 +587,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal Poultry and Fish Production Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MOL:2225",
@@ -474,7 +611,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Molecular Biology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "EVR:2226",
@@ -492,7 +635,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Ethics Veterinary Practice and Research",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAT:3127",
@@ -510,7 +659,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Pathology Genera",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BMI:3128",
@@ -528,7 +683,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Bacteriology Mycology General and Immunology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAR:3129",
@@ -546,7 +707,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Parasitology Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHA:3130",
@@ -564,7 +731,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Pharmacology Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "NUT:3131",
@@ -582,7 +755,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Basics Nutrition",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "VIR:3132",
@@ -600,7 +779,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Virology General",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "COM:1133",
@@ -618,7 +803,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Applied uses computer",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAT:3234",
@@ -636,7 +827,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Systematic Pathology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "BMI:3235",
@@ -654,7 +851,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Bacteriology and Mycology Special",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAR:3236",
@@ -672,7 +875,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Parasitology Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PHA:3237",
@@ -690,7 +899,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Pharmacology Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "NUT:3238",
@@ -708,7 +923,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Nutrition Special",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "VIR:3239",
@@ -726,7 +947,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Virology Special",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "EPD:3240",
@@ -744,7 +971,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Principles Epidemiology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:3241",
@@ -762,7 +995,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Gynaecology Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAT:4142",
@@ -780,7 +1019,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Pathology Part and Postmortem Examination",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "IMD:4143",
@@ -798,7 +1043,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Internal Medicine Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "SUR:4144",
@@ -816,7 +1067,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Anaesthesa and Surgery General Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:4145",
@@ -834,7 +1091,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Gynaecology Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "TFM:4146",
@@ -852,7 +1115,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Toxicology and Forensic Medicine Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:4147",
@@ -870,7 +1139,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Milk Safety and Technology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "FDM:4148",
@@ -888,7 +1163,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Fish Diseases and Management Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "CPA:4149",
@@ -906,7 +1187,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Clinical Pathology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "PAT:4250",
@@ -924,7 +1211,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Pathology Part and postmortem",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "IMD:4251",
@@ -942,7 +1235,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Internal Medicine Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "SUR:4252",
@@ -960,7 +1259,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "General Surgery Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:4253",
@@ -978,7 +1283,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Andrology Sire Selection and Abortion",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "TFM:4254",
@@ -996,7 +1307,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Toxicology and Forensic Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:4255",
@@ -1014,7 +1331,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Milk Products Safety and Technology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "FDM:4256",
@@ -1032,7 +1355,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Fish Diseases and Management Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "INF:4257",
@@ -1050,7 +1379,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Infectious Diseases Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:4258",
@@ -1068,7 +1403,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal By-Products",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "AHY:5159",
@@ -1086,7 +1427,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Environmental Hygiene",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "IMD:5160",
@@ -1104,7 +1451,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Internal Medicine Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "SUR:5161",
@@ -1122,7 +1475,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Special Surgery and Radiology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:5162",
@@ -1140,7 +1499,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Obstetrics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:5163",
@@ -1158,7 +1523,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Safety and Technology Meat Poultry and Fish",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:5164",
@@ -1176,7 +1547,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Table Egg Edible Fat and Oil Safety and Technology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "POD:5165",
@@ -1194,7 +1571,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Poultry Diseases Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "INF:5166",
@@ -1212,7 +1595,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Infectious Diseases Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "IMD:5167",
@@ -1230,7 +1619,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Application Endoscopy and Ultrasonography",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:5168",
@@ -1248,7 +1643,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Application Endoscopy and Ultrasonography",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ZOO:5169",
@@ -1266,7 +1667,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Zoonosis Part",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "AHY:5270",
@@ -1284,7 +1691,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Animal Hygiene and Preventive Medicine",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "VIM:5271",
@@ -1302,7 +1715,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Veterinary Internal Medicine Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "SUR:5272",
@@ -1320,7 +1739,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Systematic Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "THR:5273",
@@ -1338,7 +1763,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Artificial Insemination Vitro Fertilization and",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "MST:5274",
@@ -1356,7 +1787,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Safety and Technology Meat Poultry and Fish",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "POD:5275",
@@ -1374,7 +1811,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Poultry Diseases Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "INF:5276",
@@ -1392,7 +1835,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Infectious Diseases Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "ZOO:5277",
@@ -1410,7 +1859,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Zoonoses Part",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "code": "SUR:5278",
@@ -1428,7 +1883,13 @@
      "hours_verified": true,
      "requirement": "إجباري",
      "description": null,
-     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200"
+     "source": "https://www.vet.bsu.edu.eg/Content.aspx?cat_id=11&section_id=1200",
+     "title": "Application Endoscopy and Ultrasonography Surgery",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛",
+     "prerequisite": null,
+     "source_page": null
     }
    ]
   }

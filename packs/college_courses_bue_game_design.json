@@ -1,24 +1,23 @@
 {
- "id": "bue_game_design",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "game_design",
  "college_name": "كلية الفنون والتصميم — برنامج تصميم الألعاب (BA Hons Game Design)",
- "year": null,
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-  "page": "https://www.bue.edu.eg/faculty/art-and-design/academic-programme",
-  "notes": "وثيقة برنامج Game Design المنشورة على صفحة البرامج بكلية الفنون والتصميم: جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6."
+ "note": "",
+ "coverage_note": "برنامج تصميم الألعاب (BA Hons Game Design) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج (4 صفحات). 16 وحدة بأكوادها: HE4 ست وحدات، HE5 ست، HE6 أربع. وحدة ADGMG054 «3D Modeling» عمود اعتماداتها فاضي في المصدر ⇒ credits = null. وحدة ADGMA206 مكتوبة ببادئة ADGMA داخل وثيقة Game Design (سُجّلت كما هي). لا توزيع سيمسترات في المصدر ⇒ term = unspecified، ولا ساعات أسبوعية. | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/art-and-design/academic-programme\", \"notes\": \"وثيقة برنامج Game Design المنشورة على صفحة البرامج بكلية الفنون والتصميم: جدول Module Title / Code / Credits / Summary مع مستوى الوحدة HE4/HE5/HE6.\"} | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 3,
+  "courses": 16,
+  "with_credits": 15,
+  "with_term": 0
  },
- "departments": [
+ "programs": [
   {
    "id": "level_4",
    "name": "Level HE4",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 100,
+   "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
    "courses": [
     {
      "code": "ADGMG014",
@@ -42,7 +41,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "2D Game Design Development",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG024",
@@ -66,7 +70,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Art & Sound Design",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG034",
@@ -90,7 +99,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Memory Games",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG044",
@@ -114,7 +128,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Industry & Professional Practice",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG054",
@@ -138,7 +157,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": "عمود الاعتمادات فاضي في المصدر لهذه الوحدة (الخلية مطبوعة بلا رقم)"
+     "note": "عمود الاعتمادات فاضي في المصدر لهذه الوحدة (الخلية مطبوعة بلا رقم)",
+     "title": "3D Modeling",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG064",
@@ -162,18 +186,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Game Specialism-I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5",
    "name": "Level HE5",
-   "department_type": "level",
-   "counts": {
-    "courses": 6
-   },
-   "credits_sum_of_rows": 80,
+   "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
    "courses": [
     {
      "code": "ADGMG075",
@@ -197,7 +222,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Story Design & 3D Level",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG085",
@@ -221,7 +251,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Game Programming-I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG095",
@@ -245,7 +280,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Creation-I",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG105",
@@ -269,7 +309,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Game Programming-II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG115",
@@ -293,7 +338,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Creation-II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG125",
@@ -317,18 +367,19 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "Game Specialism-II",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_6",
    "name": "Level HE6",
-   "department_type": "level",
-   "counts": {
-    "courses": 4
-   },
-   "credits_sum_of_rows": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
    "courses": [
     {
      "code": "ADGMA206",
@@ -352,7 +403,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": "الكود مطبوع «ADGMA206» (بادئة ADGMA) داخل وثيقة Game Design؛ سُجّل كما هو"
+     "note": "الكود مطبوع «ADGMA206» (بادئة ADGMA) داخل وثيقة Game Design؛ سُجّل كما هو",
+     "title": "Organic Modeling & Animation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG156",
@@ -376,7 +432,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "GMG Dissertation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG166",
@@ -400,7 +461,12 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "GMG Graduation Project–Enquiry & Development",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     },
     {
      "code": "ADGMG176",
@@ -424,19 +490,14 @@
      "prerequisite": null,
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/Game%20Design%20.pdf",
-     "note": null
+     "note": null,
+     "title": "GMG Graduation Project–Realisation & Refinement",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/40) ومستوى HE4/HE5/HE6. لا توجد ساعات أسبوعية ولا توزيع سيمسترات.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 16,
-  "levels_published": 3,
-  "per_level": {
-   "Level HE4": 6,
-   "Level HE5": 6,
-   "Level HE6": 4
-  }
- },
- "coverage_note": "برنامج تصميم الألعاب (BA Hons Game Design) بكلية الفنون والتصميم — BUE، من وثيقة البرنامج (4 صفحات). 16 وحدة بأكوادها: HE4 ست وحدات، HE5 ست، HE6 أربع. وحدة ADGMG054 «3D Modeling» عمود اعتماداتها فاضي في المصدر ⇒ credits = null. وحدة ADGMA206 مكتوبة ببادئة ADGMA داخل وثيقة Game Design (سُجّلت كما هي). لا توزيع سيمسترات في المصدر ⇒ term = unspecified، ولا ساعات أسبوعية."
+ ]
 }

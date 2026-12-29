@@ -1,25 +1,23 @@
 {
- "id": "merit_medicine",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "merit",
  "university_name": "جامعة ميريت",
  "college": "medicine",
  "college_name": "كلية الطب",
- "year": "2020/2021",
- "source": {
-  "primary": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
-  "page": "https://med.merit.edu.eg/الخطة-الدراسية/",
-  "notes": "Program Specification 2020-2021 لكلية الطب جامعة ميريت (39 صفحة، إنجليزي)، القسم «6- Courses contributing to the program» ص 15-23 من الملف: جداول البلوكات لكل مستوى/فصل بالأكواد والنقاط ودرجات الامتحان. البرنامج MBBCh، 318 نقطة، 40 مقررًا إجباريًا (301 نقطة) + 6 مقررات اختيارية (17 نقطة)، ثم سنتان امتياز."
+ "note": "",
+ "coverage_note": "المصدر: Program Specification 2020-2021 المنشور على موقع كلية الطب جامعة ميريت (ملف واحد، 39 صفحة). الخطة مقسّمة بلوكات (Blocks) لا مقررات منفصلة، وبعض البلوكات تشترك فيها أقسام متعددة (مسجّلة في departments_contributing). الأكواد مسجّلة كما هي؛ في المستوى الأول فصل أول والمستوى الثالث فصل أول كُتب الكود كبادئة قسم بلا رقم (PSM- / PMS- / CBF- / PPS- / NEU- / ERD- / IDP-). بلوكات «Surgery 3a» و«Surgery 3b» في المستوى الخامس مكتوبة بنفس الكود «SUR-»، وكذلك «FAM-» في المستويين الرابع والخامس — أُضيفت لاحقة تمييز (SUR-G / SUR-E / FAM-5) في حقل code فقط، والكود المطبوع محفوظ في code_printed. المستويان الرابع والخامس غير مقسّمين إلى فصول في المصدر، لذلك term = unspecified. مجموع نقاط كل مستوى يطابق المطبوع في المصدر (30/30/30/30/30/33/65/70 = 318). إجمالي المقررات 46 = 40 إجباري + 6 اختياري كما في الملف. المصدر لا يذكر ساعات أسبوعية (نظري/عملي) بل مدة البلوك ومجموع الساعات/الدرجات وساعات الامتحان النهائي. ملاحظة: هذا ملف توصيف برنامج (Program Specification) وليس «لائحة» بالمعنى الإداري؛ هو المستند الرسمي الوحيد المنشور للخطة على موقع الكلية، وروابط «الخطة الدراسية» في كليات ميريت الأخرى (صيدلة/علاج طبيعي/تكنولوجيا حيوية) مكسورة (404). | مصدر الملف الأصلي: {\"primary\": \"https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf\", \"page\": \"https://med.merit.edu.eg/الخطة-الدراسية/\", \"notes\": \"Program Specification 2020-2021 لكلية الطب جامعة ميريت (39 صفحة، إنجليزي)، القسم «6- Courses contributing to the program» ص 15-23 من الملف: جداول البلوكات لكل مستوى/فصل بالأكواد والنقاط ودرجات الامتحان. البرنامج M | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 8,
+  "courses": 46,
+  "with_credits": 46,
+  "with_term": 27
  },
- "departments": [
+ "programs": [
   {
    "id": "level_1_t1",
    "name": "Level 1 — 1st semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 4
-   },
-   "credits_printed_total": 30,
-   "credits_sum_of_rows": 30,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "PSM",
@@ -46,7 +44,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 1,
-     "term": "t1"
+     "term": "t1",
+     "title": "Principles of studying medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "PMS",
@@ -73,7 +76,12 @@
      "note": null,
      "departments_contributing": "Human Anatomy & Embryology; Histology",
      "year": 1,
-     "term": "t1"
+     "term": "t1",
+     "title": "Principles of microscopic and macroscopic structures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "CBF",
@@ -100,7 +108,12 @@
      "note": null,
      "departments_contributing": "Medical Physiology; Medical Biochemistry",
      "year": 1,
-     "term": "t1"
+     "term": "t1",
+     "title": "Cell biology and function",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "PPS",
@@ -127,19 +140,19 @@
      "note": null,
      "departments_contributing": "Forensic Medicine & Clinical Toxicology; Neurology & Psychiatry",
      "year": 1,
-     "term": "t1"
+     "term": "t1",
+     "title": "Patient, Physician & Society: introduction to being a physician; ethics, law & professionalism; behavioral medicine",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_1_t2",
    "name": "Level 1 — 2nd semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 3
-   },
-   "credits_printed_total": 30,
-   "credits_sum_of_rows": 30.0,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "MPT-104",
@@ -166,7 +179,12 @@
      "note": null,
      "departments_contributing": "Pathology; Medical Pharmacology",
      "year": 1,
-     "term": "t2"
+     "term": "t2",
+     "title": "Mechanisms and principles of diseases & therapy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "INI-105",
@@ -193,7 +211,12 @@
      "note": null,
      "departments_contributing": "Medical Microbiology & Immunology; Medical Parasitology",
      "year": 1,
-     "term": "t2"
+     "term": "t2",
+     "title": "Infection and immunity",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "IPC-133",
@@ -220,19 +243,19 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 1,
-     "term": "t2"
+     "term": "t2",
+     "title": "Introduction to Patient Care 1: medical interviewing; introduction to physical examination 1; clinical experiences 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t1",
    "name": "Level 2 — 3rd semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_printed_total": 30,
-   "credits_sum_of_rows": 30,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "CAS-206",
@@ -259,7 +282,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 2,
-     "term": "t1"
+     "term": "t1",
+     "title": "Cardiovascular system",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "GIT-207",
@@ -286,7 +314,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 2,
-     "term": "t1"
+     "term": "t1",
+     "title": "GIT, gastrointestinal system",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SMU-208",
@@ -313,7 +346,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 2,
-     "term": "t1"
+     "term": "t1",
+     "title": "Skin & musculoskeletal system",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "IPC-234",
@@ -340,7 +378,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 2,
-     "term": "t1"
+     "term": "t1",
+     "title": "Introduction to Patient Care 2: advanced physical examination 2; clinical experiences 2; advanced medical interviewing; clinical procedures",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE1",
@@ -367,19 +410,19 @@
      "note": null,
      "departments_contributing": null,
      "year": 2,
-     "term": "t1"
+     "term": "t1",
+     "title": "Elective 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_2_t2",
    "name": "Level 2 — 4th semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_printed_total": 30,
-   "credits_sum_of_rows": 30.0,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "RRS-209",
@@ -406,7 +449,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 2,
-     "term": "t2"
+     "term": "t2",
+     "title": "Respiratory and renal systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "HEM-210",
@@ -433,7 +481,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 2,
-     "term": "t2"
+     "term": "t2",
+     "title": "Hematology: blood & lymph system",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "HIC-211",
@@ -460,7 +513,12 @@
      "note": null,
      "departments_contributing": "Public Health & Community Medicine",
      "year": 2,
-     "term": "t2"
+     "term": "t2",
+     "title": "Health & illness in the community",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "IPC-235",
@@ -487,7 +545,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 2,
-     "term": "t2"
+     "term": "t2",
+     "title": "Introduction to Patient Care 3: advanced physical examination 2; clinical experiences 2; advanced medical interviewing; clinical procedures",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE2",
@@ -514,19 +577,19 @@
      "note": null,
      "departments_contributing": null,
      "year": 2,
-     "term": "t2"
+     "term": "t2",
+     "title": "Elective 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t1",
    "name": "Level 3 — 5th semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_printed_total": 30,
-   "credits_sum_of_rows": 30.0,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "NEU",
@@ -553,7 +616,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 3,
-     "term": "t1"
+     "term": "t1",
+     "title": "Neurosciences",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ERD",
@@ -580,7 +648,12 @@
      "note": null,
      "departments_contributing": "All departments of Basic Sciences",
      "year": 3,
-     "term": "t1"
+     "term": "t1",
+     "title": "Endocrinology, reproduction & developmental biology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "EBM",
@@ -607,7 +680,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 3,
-     "term": "t1"
+     "term": "t1",
+     "title": "Evidence based medicine - fundamentals",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "IDP",
@@ -634,7 +712,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 3,
-     "term": "t1"
+     "term": "t1",
+     "title": "Investigation and discovery / scholarly project; epidemiology and data management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE3",
@@ -661,19 +744,19 @@
      "note": null,
      "departments_contributing": null,
      "year": 3,
-     "term": "t1"
+     "term": "t1",
+     "title": "Elective 3",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_3_t2",
    "name": "Level 3 — 6th semester",
-   "department_type": "level",
-   "counts": {
-    "courses": 5
-   },
-   "credits_printed_total": 33,
-   "credits_sum_of_rows": 33,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "MED-314",
@@ -700,7 +783,12 @@
      "note": null,
      "departments_contributing": "Internal Medicine",
      "year": 3,
-     "term": "t2"
+     "term": "t2",
+     "title": "Medicine 1: introduction to general medicine, hematology, endocrinology, nephrology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SUR-315",
@@ -727,7 +815,12 @@
      "note": null,
      "departments_contributing": "General Surgery; Oncology",
      "year": 3,
-     "term": "t2"
+     "term": "t2",
+     "title": "Surgery I: wound healing, bleeding, shock, blood transfusion, hemostasis, surgical infections, postoperative complications, abdominal trauma, emergencies, surgical anuria, surgical nutrition, surgery of head and neck, lymphatic system, thyroid and parathyroid, suprarenal gland, abdominal wall and hernias, breast, oncology principles",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "FMT-316",
@@ -754,7 +847,12 @@
      "note": null,
      "departments_contributing": "Forensic Medicine & Clinical Toxicology",
      "year": 3,
-     "term": "t2"
+     "term": "t2",
+     "title": "Forensic medicine and toxicology",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "IDP-338",
@@ -781,7 +879,12 @@
      "note": null,
      "departments_contributing": "Medical Education Development & Training Center",
      "year": 3,
-     "term": "t2"
+     "term": "t2",
+     "title": "Investigation and discovery / scholarly project; epidemiology and data management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE4",
@@ -808,19 +911,19 @@
      "note": null,
      "departments_contributing": null,
      "year": 3,
-     "term": "t2"
+     "term": "t2",
+     "title": "Elective 4",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_4",
    "name": "Level 4 (clinical rotations, full academic year)",
-   "department_type": "level",
-   "counts": {
-    "courses": 7
-   },
-   "credits_printed_total": 65,
-   "credits_sum_of_rows": 65,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "MTR",
@@ -847,7 +950,12 @@
      "note": "النقاط مطبوعة «15 (3.5 tropical)»، ودرجة الامتحان «4 - 2 papers»",
      "departments_contributing": "Internal Medicine; Tropical Medicine and Gastrointestinal Tract",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Medicine II: liver–biliary system (2 weeks); nutrition, GIT (2 weeks); rheumatology and clinical immunology (2 weeks); tropical medicine (2 weeks)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "OBG",
@@ -874,7 +982,12 @@
      "note": "درجة الامتحان مطبوعة «5 - 2 papers»",
      "departments_contributing": "Gynecology & Obstetrics",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Gynecology & obstetrics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "PED",
@@ -901,7 +1014,12 @@
      "note": "درجة الامتحان مطبوعة «5 - 2 papers»",
      "departments_contributing": "Pediatrics",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Pediatrics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "PYS",
@@ -928,7 +1046,12 @@
      "note": null,
      "departments_contributing": "Neurology & Psychiatry",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Psychiatry",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SUR",
@@ -955,7 +1078,12 @@
      "note": null,
      "departments_contributing": "Anesthesia & Intensive Care",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery II: anesthesia, pain management, intensive care, fluids and electrolytes and body response to trauma",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE5",
@@ -982,7 +1110,12 @@
      "note": null,
      "departments_contributing": null,
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Elective 5",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "FAM",
@@ -1009,19 +1142,19 @@
      "note": null,
      "departments_contributing": "Pediatrics; Internal Medicine; Gynecology & Obstetrics; General Surgery",
      "year": 4,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Family medicine (at end of year)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_5",
    "name": "Level 5 (clinical rotations, full academic year)",
-   "department_type": "level",
-   "counts": {
-    "courses": 12
-   },
-   "credits_printed_total": 70,
-   "credits_sum_of_rows": 70.0,
+   "source": "https://med.merit.edu.eg/wp-content/uploads/2026/05/Original-Merit-Programe-Specification_-Feruary-2021-1.pdf",
    "courses": [
     {
      "code": "OPH",
@@ -1048,7 +1181,12 @@
      "note": "معلَّم بـ# في المصدر",
      "departments_contributing": "Ophthalmology",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Ophthalmology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ENT",
@@ -1075,7 +1213,12 @@
      "note": null,
      "departments_contributing": "Ear, Nose & Throat",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Ear, nose & throat",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "MCI",
@@ -1102,7 +1245,12 @@
      "note": null,
      "departments_contributing": "Clinical Pathology; Diagnostic Radiology",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Medicine 3: clinical investigations (laboratory and infection control: 2 weeks; radiology: 2 weeks)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SSS",
@@ -1129,7 +1277,12 @@
      "note": null,
      "departments_contributing": "Brain & Neurosurgery; Plastic Surgery; Cardiothoracic Surgery; Vascular Surgery",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery 4: cardiothoracic surgery, plastic surgery, neurosurgery, vascular surgery (one week each)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ORT",
@@ -1156,7 +1309,12 @@
      "note": null,
      "departments_contributing": "Orthopedics Surgery & Traumatology",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery 4: orthopedics & trauma",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "URO",
@@ -1183,7 +1341,12 @@
      "note": null,
      "departments_contributing": "Urology",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery 4: urology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SUR-G",
@@ -1210,7 +1373,12 @@
      "note": null,
      "departments_contributing": "General Surgery",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery 3a: GIT, liver–biliary system, pancreas, abdomen and peritoneum",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "MND",
@@ -1237,7 +1405,12 @@
      "note": null,
      "departments_contributing": "Neurology & Psychiatry; Dermatology & Venereology",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Medicine 4: neurology & dermatology",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "MCC",
@@ -1264,7 +1437,12 @@
      "note": null,
      "departments_contributing": "Cardiology; Chest Diseases",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Medicine 4: cardiology & chest",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "ELE6",
@@ -1291,7 +1469,12 @@
      "note": null,
      "departments_contributing": null,
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Elective 6",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "SUR-E",
@@ -1318,7 +1501,12 @@
      "note": null,
      "departments_contributing": "General Surgery",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Surgery 3b: acute emergencies",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     },
     {
      "code": "FAM-5",
@@ -1345,26 +1533,14 @@
      "note": null,
      "departments_contributing": "Pediatrics; Internal Medicine; Obstetrics & Gynecology; General Surgery",
      "year": 5,
-     "term": "unspecified"
+     "term": "unspecified",
+     "title": "Family medicine (2 hours/week for 36 weeks)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر برنامج طبي قائم على البلوكات: عمود Points = النقاط/الساعات المعتمدة، وعمود Hours\\Week = مدة البلوك (أسابيع أو ساعات/أسبوع)، وعمود Total marks = إجمالي الساعات/الدرجات، وعمود Final exam hours = ساعات الامتحان النهائي. لا توجد ساعات أسبوعية (نظري/عملي) منفصلة.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 46,
-  "levels_published": 5,
-  "levels_total": 5,
-  "per_level": {
-   "Level 1": 7,
-   "Level 2": 10,
-   "Level 3": 10,
-   "Level 4": 7,
-   "Level 5": 12
-  }
- },
- "credits_total": {
-  "value": 318,
-  "source_note": "5-4 في الملف: No. of Credit points: 318 points"
- },
- "coverage_note": "المصدر: Program Specification 2020-2021 المنشور على موقع كلية الطب جامعة ميريت (ملف واحد، 39 صفحة). الخطة مقسّمة بلوكات (Blocks) لا مقررات منفصلة، وبعض البلوكات تشترك فيها أقسام متعددة (مسجّلة في departments_contributing). الأكواد مسجّلة كما هي؛ في المستوى الأول فصل أول والمستوى الثالث فصل أول كُتب الكود كبادئة قسم بلا رقم (PSM- / PMS- / CBF- / PPS- / NEU- / ERD- / IDP-). بلوكات «Surgery 3a» و«Surgery 3b» في المستوى الخامس مكتوبة بنفس الكود «SUR-»، وكذلك «FAM-» في المستويين الرابع والخامس — أُضيفت لاحقة تمييز (SUR-G / SUR-E / FAM-5) في حقل code فقط، والكود المطبوع محفوظ في code_printed. المستويان الرابع والخامس غير مقسّمين إلى فصول في المصدر، لذلك term = unspecified. مجموع نقاط كل مستوى يطابق المطبوع في المصدر (30/30/30/30/30/33/65/70 = 318). إجمالي المقررات 46 = 40 إجباري + 6 اختياري كما في الملف. المصدر لا يذكر ساعات أسبوعية (نظري/عملي) بل مدة البلوك ومجموع الساعات/الدرجات وساعات الامتحان النهائي. ملاحظة: هذا ملف توصيف برنامج (Program Specification) وليس «لائحة» بالمعنى الإداري؛ هو المستند الرسمي الوحيد المنشور للخطة على موقع الكلية، وروابط «الخطة الدراسية» في كليات ميريت الأخرى (صيدلة/علاج طبيعي/تكنولوجيا حيوية) مكسورة (404)."
+ ]
 }

@@ -1,27 +1,23 @@
 {
- "id": "bue_economics",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "economics",
  "college_name": "كلية إدارة الأعمال والاقتصاد والعلوم السياسية — قسم الاقتصاد",
- "year": "2025/2026",
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
-  "page": "https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme",
-  "notes": "Programme Specification 2025-26 لبرنامج الاقتصاد (BSc Honours) — 18 صفحة إنجليزي، القسم 8 «Programme structure, levels, modules, credits and awards» فيه جداول الوحدات لكل مستوى: Preparatory Level ثم DY1 (Level 4) ثم DY2 (Level 5) ثم DY3 (Level 6)، بأكواد الوحدات والسيمستر والاعتمادات (C/O)."
+ "note": "",
+ "coverage_note": "برنامج الاقتصاد بكلية إدارة الأعمال والاقتصاد والعلوم السياسية (BUE)، من Programme Specification 2025-26 المنشور على صفحة البرنامج بموقع الجامعة. البنية بريطانية: سنة تحضيرية + ثلاث سنوات (Levels 4/5/6)، 120 اعتمادًا لكل سنة، وكل وحدة Module بـ10 أو 20 اعتمادًا. الوحدات مسجّلة كما في الجداول: 61 وحدة (10 تحضيري + 9 + 18 + 24 للسنوات الثلاث). الوحدات الاختيارية في Level 5 وLevel 6 أكثر من 120 اعتمادًا لأن الطالب يختار منها (مسجّلة كلها بـrequirement=اختياري). عمود «Concentration» (B&EE / BE / ED&S / FE / PEME) مسجّل في حقل concentration، والنجمة (*) معناها إلزامية داخل التركيز المعني كما في المصدر. صفوف «Optional module from list» المطبوعة بلا كود ولا اسم لم تُسجّل. حقل term = t1/t2 من عمود Sem، و«1&2» صارت unspecified. المصدر لا يذكر ساعات أسبوعية (نظري/عملي) — الوحدات معرّفة بالاعتمادات فقط. التخصصات/التركزات: Behavioural & Experimental Economics، Business Economics، Economic Development & Sustainability، Financial Economics، Political Economy of the Middle East. | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme\", \"notes\": \"Programme Specification 2025-26 لبرنامج الاقتصاد (BSc Honours) — 18 صفحة إنجليزي، القسم 8 «Programme structure, levels, modules, credits and awards» فيه جداول الوحدات لكل مستوى | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 4,
+  "courses": 61,
+  "with_credits": 61,
+  "with_term": 56
  },
- "departments": [
+ "programs": [
   {
    "id": "level_prep",
    "name": "Preparatory Level (السنة التحضيرية)",
-   "department_type": "level",
-   "counts": {
-    "courses": 10,
-    "compulsory": 10,
-    "optional": 0
-   },
-   "credits_required_per_year": 120,
-   "credits_compulsory_listed": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
    "courses": [
     {
      "code": "XXECONENGL01",
@@ -48,7 +44,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English for Academic Purposes",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON01P",
@@ -75,7 +76,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON05P",
@@ -102,7 +108,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Mathematics for Economists",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON08P",
@@ -129,7 +140,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Research Methods I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON07P",
@@ -156,7 +172,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Behavioural Sciences",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXEBBST03P",
@@ -183,7 +204,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Business Communication",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECONENGL02",
@@ -210,7 +236,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English and Academic Writing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON03P",
@@ -237,7 +268,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Current and Future Economic Issues",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON06P",
@@ -264,7 +300,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Statistics for Economists I",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXEBACC01P",
@@ -291,21 +332,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Accounting Fundamentals I",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_dy1",
    "name": "DY1 — Level 4: Certificate Level Year One",
-   "department_type": "level",
-   "counts": {
-    "courses": 9,
-    "compulsory": 9,
-    "optional": 0
-   },
-   "credits_required_per_year": 120,
-   "credits_compulsory_listed": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
    "courses": [
     {
      "code": "XXECON01C",
@@ -332,7 +371,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Financial Economics I",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON03C",
@@ -359,7 +403,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Microeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON10C",
@@ -386,7 +435,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Mathematical Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM02C",
@@ -413,7 +467,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Personal Effectiveness",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON02C",
@@ -440,7 +499,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Macroeconomics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON05C",
@@ -467,7 +531,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Law and Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON06C",
@@ -494,7 +563,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Public Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON09C",
@@ -521,7 +595,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Introduction to Survey Design and Analysis",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON11C",
@@ -548,21 +627,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Statistics for Economists II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_dy2",
    "name": "DY2 — Level 5: Intermediate Level Year Two",
-   "department_type": "level",
-   "counts": {
-    "courses": 18,
-    "compulsory": 7,
-    "optional": 11
-   },
-   "credits_required_per_year": 120,
-   "credits_compulsory_listed": 100,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
    "courses": [
     {
      "code": "XXECON01I",
@@ -589,7 +666,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping with LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Introduction to Econometrics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON03I",
@@ -616,7 +698,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping with LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Intermediate Microeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON05I",
@@ -643,7 +730,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Agricultural Economics and Water Resources",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON09I",
@@ -670,7 +762,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Labour Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON08I",
@@ -697,7 +794,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Energy Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT02I",
@@ -724,7 +826,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Core in Business Department",
-     "year": 5
+     "year": 5,
+     "title": "E-Business",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBENS02I",
@@ -751,7 +858,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Core in Business Department",
-     "year": 5
+     "year": 5,
+     "title": "Entrepreneurial Business and Innovation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON81I",
@@ -778,7 +890,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "The Analytical Economist",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON82I",
@@ -805,7 +922,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Professional and Digital Skills",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON83I",
@@ -832,7 +954,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Operations, Logistics, and Supply Chain Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON84I",
@@ -859,7 +986,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Effective Business Negotiations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON85I",
@@ -886,7 +1018,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Responsible Business",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON86I",
@@ -913,7 +1050,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Mapping LSBU semester abroad",
-     "year": 5
+     "year": 5,
+     "title": "Projects and People",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON02I",
@@ -940,7 +1082,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Intermediate Macroeconomics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON04I",
@@ -967,7 +1114,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Economic Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON13I",
@@ -994,7 +1146,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Research Methods II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON07I",
@@ -1021,7 +1178,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Financial Economics II",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON06I",
@@ -1048,21 +1210,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Money and Banking",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_dy3",
    "name": "DY3 — Level 6: Honours Level Year Three",
-   "department_type": "level",
-   "counts": {
-    "courses": 24,
-    "compulsory": 10,
-    "optional": 14
-   },
-   "credits_required_per_year": 120,
-   "credits_compulsory_listed": 120,
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
    "courses": [
     {
      "code": "XXECON09H",
@@ -1089,7 +1249,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON10H",
@@ -1116,7 +1281,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Behavioural Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON13H",
@@ -1143,7 +1313,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Applied Econometrics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON15H",
@@ -1170,7 +1345,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Monetary and Fiscal Theory and Policy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON03H",
@@ -1197,7 +1377,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Institutional Economics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON04H",
@@ -1224,7 +1409,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Economics of Egypt",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON11H",
@@ -1251,7 +1441,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "History of Economic Thought",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON14H",
@@ -1278,7 +1473,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Delivered for Track one students only",
-     "year": 6
+     "year": 6,
+     "title": "Project Appraisal",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON06H",
@@ -1305,7 +1505,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Track one",
-     "year": 6
+     "year": 6,
+     "title": "Honours Dissertation",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON16H",
@@ -1332,7 +1537,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": "Track two",
-     "year": 6
+     "year": 6,
+     "title": "Graduation Project",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON02H",
@@ -1359,7 +1569,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Environmental Economic Analysis",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON17H",
@@ -1386,7 +1601,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Decision Science",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON18H",
@@ -1413,7 +1633,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Middle East Economics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON19H",
@@ -1440,7 +1665,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Economics of Business Strategy",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON20H",
@@ -1467,7 +1697,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Advanced Corporate Finance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT11H",
@@ -1494,7 +1729,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Digital Marketing Communications",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON01H",
@@ -1521,7 +1761,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Economics",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "ترم غير محدد حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON07H",
@@ -1548,7 +1793,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Financial Economics III",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON08H",
@@ -1575,7 +1825,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Experimental Economics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON12H",
@@ -1602,7 +1857,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Sustainable Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXECON23H",
@@ -1629,7 +1889,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Global Political Economy",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN07H",
@@ -1656,7 +1921,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Behavioural Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN11H",
@@ -1683,7 +1953,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Islamic Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBINB04H",
@@ -1710,24 +1985,14 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Economics%202025-26%20-%20Updated.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Cross-Cultural Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20/30) وسemesتر (1 أو 2 أو 1&2). لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 61,
-  "levels_published": 4,
-  "per_level": {
-   "Preparatory Level (السنة التحضيرية)": 10,
-   "DY1 — Level 4: Certificate Level Year One": 9,
-   "DY2 — Level 5: Intermediate Level Year Two": 18,
-   "DY3 — Level 6: Honours Level Year Three": 24
-  }
- },
- "credits_total": {
-  "value": 480,
-  "source_note": "120 اعتمادًا في كل سنة من السنوات الأربع (سنة تحضيرية + 3 سنوات درجة)"
- },
- "coverage_note": "برنامج الاقتصاد بكلية إدارة الأعمال والاقتصاد والعلوم السياسية (BUE)، من Programme Specification 2025-26 المنشور على صفحة البرنامج بموقع الجامعة. البنية بريطانية: سنة تحضيرية + ثلاث سنوات (Levels 4/5/6)، 120 اعتمادًا لكل سنة، وكل وحدة Module بـ10 أو 20 اعتمادًا. الوحدات مسجّلة كما في الجداول: 61 وحدة (10 تحضيري + 9 + 18 + 24 للسنوات الثلاث). الوحدات الاختيارية في Level 5 وLevel 6 أكثر من 120 اعتمادًا لأن الطالب يختار منها (مسجّلة كلها بـrequirement=اختياري). عمود «Concentration» (B&EE / BE / ED&S / FE / PEME) مسجّل في حقل concentration، والنجمة (*) معناها إلزامية داخل التركيز المعني كما في المصدر. صفوف «Optional module from list» المطبوعة بلا كود ولا اسم لم تُسجّل. حقل term = t1/t2 من عمود Sem، و«1&2» صارت unspecified. المصدر لا يذكر ساعات أسبوعية (نظري/عملي) — الوحدات معرّفة بالاعتمادات فقط. التخصصات/التركزات: Behavioural & Experimental Economics، Business Economics، Economic Development & Sustainability، Financial Economics، Political Economy of the Middle East."
+ ]
 }

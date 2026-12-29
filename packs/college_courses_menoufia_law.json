@@ -1,25 +1,23 @@
 {
- "id": "menoufia_law",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "menoufia",
+ "university_name": null,
  "college": "law",
- "title": "مقررات كلية الحقوق – جامعة المنوفية",
- "source": {
-  "page": "https://www.menofia.edu.eg/LAW/View/65763/ar",
-  "used": "http://mu.menofia.edu.eg/PrtlFiles/Faculties/LAW/Portal/Files/دليل كلية الحقوق 2024-2025.pdf",
-  "bylaw_pdf": "http://mu.menofia.edu.eg/PrtlFiles/Faculties/LAW/Portal/Files/اااللائحة_الداخلية_للكلية1(1).pdf",
-  "bylaw_note": "اللائحة الداخلية (قرار وزاري 1652 لسنة 2004) منشورة كـPDF قديم بترميز خطوط تالف: النص المستخرج غير مقروء (حروف مبعثرة)، ولا يمكن تنزيل الملف لقراءته بصريًا لأن الموقع يرفض الاتصال المباشر من الخارج.",
-  "text_layer": true
- },
+ "college_name": null,
+ "note": "مقررات كلية الحقوق – جامعة المنوفية",
+ "coverage_note": "المصدر المستخدم هو «دليل كلية الحقوق 2024/2025» المنشور على موقع الكلية نفسه، لأنه يعرض توزيع المقررات الدراسية على الفرق الأربع والفصلين بعدد الساعات الفصلية الأسبوعية، وموافَق عليه من مجلس الكلية بحسب نص الدليل. أما اللائحة الداخلية الرسمية (2004) فالملف المنشور لها نصه غير قابل للاستخراج (ترميز خطوط قديم) ولم يمكن قراءته بصريًا لأن الموقع يرفض تنزيل الملف. لذلك: (1) لا توجد أكواد مقررات في المصدر فسُجل code = null. (2) لا يوجد نظام ساعات معتمدة في كلية الحقوق؛ الأرقام هي ساعات فصلية أسبوعية كما هي مطبوعة، وcredits = null. (3) الترم t1/t2 مأخوذ صريحًا من عنواني «الفصل الدراسي الأول/الثاني». (4) مادة «التدريب القانوني» مذكورة في الدليل بأنها لا تُحسب ضمن مواد الرسوب — نُقلت كما هي مع note. (5) أسماء المقررات نُقلت من نص الدليل مع إصلاح تشويه الحروف المقطّعة فقط، من غير تغيير أي كلمة. | مصدر الملف الأصلي: {\"page\": \"https://www.menofia.edu.eg/LAW/View/65763/ar\", \"used\": \"http://mu.menofia.edu.eg/PrtlFiles/Faculties/LAW/Portal/Files/دليل كلية الحقوق 2024-2025.pdf\", \"bylaw_pdf\": \"http://mu.menofia.edu.eg/PrtlFiles/Faculties/LAW/Portal/Files/اااللائحة_الداخلية_للكلية1(1).pdf\", \"bylaw_note\": \"اللائحة الداخلية (قرار وزاري 1652 لسنة 2004) منشورة كـPDF قديم بترميز خطوط تالف: النص المستخرج غير مقروء (حروف م | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
  "counts": {
-  "departments": 4,
-  "courses": 43
+  "programs": 4,
+  "courses": 43,
+  "with_credits": 0,
+  "with_term": 43
  },
- "coverage_note": "المصدر المستخدم هو «دليل كلية الحقوق 2024/2025» المنشور على موقع الكلية نفسه، لأنه يعرض توزيع المقررات الدراسية على الفرق الأربع والفصلين بعدد الساعات الفصلية الأسبوعية، وموافَق عليه من مجلس الكلية بحسب نص الدليل. أما اللائحة الداخلية الرسمية (2004) فالملف المنشور لها نصه غير قابل للاستخراج (ترميز خطوط قديم) ولم يمكن قراءته بصريًا لأن الموقع يرفض تنزيل الملف. لذلك: (1) لا توجد أكواد مقررات في المصدر فسُجل code = null. (2) لا يوجد نظام ساعات معتمدة في كلية الحقوق؛ الأرقام هي ساعات فصلية أسبوعية كما هي مطبوعة، وcredits = null. (3) الترم t1/t2 مأخوذ صريحًا من عنواني «الفصل الدراسي الأول/الثاني». (4) مادة «التدريب القانوني» مذكورة في الدليل بأنها لا تُحسب ضمن مواد الرسوب — نُقلت كما هي مع note. (5) أسماء المقررات نُقلت من نص الدليل مع إصلاح تشويه الحروف المقطّعة فقط، من غير تغيير أي كلمة.",
- "departments": [
+ "programs": [
   {
    "id": "year1",
    "name": "الفرقة الأولى",
-   "department_type": "study_year",
+   "source": "https://www.menofia.edu.eg/LAW/View/65763/ar",
    "courses": [
     {
      "code": null,
@@ -40,7 +38,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "مدخل للعلوم القانونية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -61,7 +64,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الشريعة الإسلامية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -82,7 +90,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الاقتصاد",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -103,7 +116,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ومصطلحات قانونية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -124,7 +142,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الأحوال الشخصية لغير المسلمين",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -145,7 +168,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "النظم السياسية والقانون الدستوري",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -166,7 +194,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "علم الإجرام والعقاب",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -187,7 +220,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "التنظيم الدولي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -208,7 +246,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "لا تعتبر مادة رسوب بحسب الدليل"
+     "note": "لا تعتبر مادة رسوب بحسب الدليل",
+     "title": "التدريب القانوني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -229,7 +272,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "تاريخ النظم الاجتماعية والقانونية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -250,20 +298,19 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "ساعتان نظري + ساعتان عملي"
+     "note": "ساعتان نظري + ساعتان عملي",
+     "title": "الحاسب الآلي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 11,
-    "t1": 5,
-    "t2": 6,
-    "weekly_hours_sum": 48
-   }
+   ]
   },
   {
    "id": "year2",
    "name": "الفرقة الثانية",
-   "department_type": "study_year",
+   "source": "https://www.menofia.edu.eg/LAW/View/65763/ar",
    "courses": [
     {
      "code": null,
@@ -284,7 +331,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "تاريخ القانون المصري بما فيه القانون الروماني",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -305,7 +357,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون المدني (مصادر الالتزام)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -326,7 +383,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "ساعتان نظري + ساعتان عملي"
+     "note": "ساعتان نظري + ساعتان عملي",
+     "title": "الحاسب الآلي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -347,7 +409,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الدولي العام",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -368,7 +435,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الجنائي (النظرية العامة)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -389,7 +461,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الإداري",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -410,7 +487,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الشريعة الإسلامية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -431,7 +513,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون المدني (أحكام الالتزام والإثبات)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -452,7 +539,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الاقتصاد",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -473,7 +565,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "لغة أجنبية ومصطلحات قانونية",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -494,20 +591,19 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "لا تعتبر مادة رسوب بحسب الدليل"
+     "note": "لا تعتبر مادة رسوب بحسب الدليل",
+     "title": "التدريب القانوني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 11,
-    "t1": 6,
-    "t2": 5,
-    "weekly_hours_sum": 52
-   }
+   ]
   },
   {
    "id": "year3",
    "name": "الفرقة الثالثة",
-   "department_type": "study_year",
+   "source": "https://www.menofia.edu.eg/LAW/View/65763/ar",
    "courses": [
     {
      "code": null,
@@ -528,7 +624,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الشريعة الإسلامية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -549,7 +650,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "قانون المرافعات",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -570,7 +676,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "علاقات العمل والتأمينات الاجتماعية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -591,7 +702,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "المالية العامة والتشريع الضريبي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -612,7 +728,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "دراسة قانونية بلغة أجنبية (إنجليزية أو فرنسية)",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -633,7 +754,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القضاء الإداري",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -654,7 +780,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الجنائي",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -675,7 +806,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون التجاري",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -696,7 +832,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون المدني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -717,20 +858,19 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "لا تعتبر مادة رسوب بحسب الدليل"
+     "note": "لا تعتبر مادة رسوب بحسب الدليل",
+     "title": "تدريب قانوني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 10,
-    "t1": 5,
-    "t2": 5,
-    "weekly_hours_sum": 54
-   }
+   ]
   },
   {
    "id": "year4",
    "name": "الفرقة الرابعة",
-   "department_type": "study_year",
+   "source": "https://www.menofia.edu.eg/LAW/View/65763/ar",
    "courses": [
     {
      "code": null,
@@ -751,7 +891,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "قانون الإجراءات الجنائية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -772,7 +917,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الزراعي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -793,7 +943,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون الدولي الخاص",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -814,7 +969,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون البحري والجوي",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -835,7 +995,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "دراسة قانونية بلغة أجنبية - إنجليزية أو فرنسية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -856,7 +1021,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "عقود إدارية",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -877,7 +1047,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "قانون المرافعات (طرق التنفيذ)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -898,7 +1073,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون التجاري",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -919,7 +1099,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "الشريعة الإسلامية \"أصول الفقه\"",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -940,7 +1125,12 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": null
+     "note": null,
+     "title": "القانون المدني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     },
     {
      "code": null,
@@ -961,15 +1151,14 @@
      "prerequisite": null,
      "description": null,
      "source": "دليل كلية الحقوق – جامعة المنوفية 2024/2025 (صفحة الكلية الرسمية)",
-     "note": "لا تعتبر مادة رسوب بحسب الدليل"
+     "note": "لا تعتبر مادة رسوب بحسب الدليل",
+     "title": "تدريب قانوني",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ عدد الساعات الفصلية الأسبوعية كما في الدليل (لا يوجد نظام ساعات معتمدة)",
+     "source_page": null
     }
-   ],
-   "counts": {
-    "courses": 11,
-    "t1": 6,
-    "t2": 5,
-    "weekly_hours_sum": 52
-   }
+   ]
   }
  ]
 }

@@ -1,55 +1,23 @@
 {
- "id": "bue_business_administration",
+ "version": 1,
+ "updated": "2026-12-29",
  "university": "bue",
  "university_name": "الجامعة البريطانية في مصر",
  "college": "business_administration",
  "college_name": "كلية إدارة الأعمال والاقتصاد والعلوم السياسية — قسم إدارة الأعمال",
- "year": "2024/2025",
- "source": {
-  "primary": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
-  "page": "https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme",
-  "notes": "وثيقة «Business Department Programme 2024-25» المنشورة على صفحة البرامج بكلية إدارة الأعمال والاقتصاد والعلوم السياسية (9 صفحات، إنجليزي). الجداول لكل سنة مع مصفوفة تخصصات: أعمدة E&S / IB / FIN&ACC / MKT / HRM / BIS، والحرف C = إلزامي داخل التخصص، O = اختياري، - = غير مطروح على التخصص."
+ "note": "",
+ "coverage_note": "برنامج إدارة الأعمال (Business Administration) بكلية إدارة الأعمال والاقتصاد والعلوم السياسية — BUE، من وثيقة البرنامج 2024-25 على موقع الجامعة. البرنامج له 6 تخصصات (Specialisations): E&S، IB، FIN&ACC، MKT، HRM، BIS، والجدول في المصدر مصفوفة: كل وحدة لها C (إلزامي داخل التخصص) أو O (اختياري) أو - (غير مطروحة). لذلك سُجّلت كل وحدة مرة واحدة فقط داخل قسم المستوى، وحقل specialisations بيقول وضعها في كل تخصص؛ ومجاميع كل تخصص في per_specialisation. السنة التحضيرية وLevel 4 مشتركتان بين كل التخصصات (كل وحداتهما إلزامية للجميع). المجموع 97 وحدة: 12 تحضيري + 12 (Level 4) + 18 (Level 5) + 55 (Level 6). مجاميع الاعتمادات الإجبارية لكل تخصص مطابقة لصفوف «Total Compulsory» المطبوعة في المصدر: Level 5 (سيمستر1 = 60 للجميع، سيمستر2 = 50/50/60/50/60/50) ⇒ 110/110/120/110/120/110، Level 6 (سيمستر1 = 30/40/30/40/50/50، سيمستر2 = 30/50/10/40/50/50) ⇒ 60/90/40/80/100/100. ملاحظات المصدر: بعض الوحدات مكافئة لوحدات LSBU (BBS_5_BET / BBS_5_MBI / BBS_5_MPB) — مسجّلة في note. وحدة «General Business Studies (in Arabic)» عمودها مطبوع «_» لتخصص BIS وسُجّلت اختياريًا. المصدر لا يذكر ساعات أسبوعية (اعتمادات فقط). | مصدر الملف الأصلي: {\"primary\": \"https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf\", \"page\": \"https://www.bue.edu.eg/faculty/business-administration-economics-political-science/academic-programme\", \"notes\": \"وثيقة «Business Department Programme 2024-25» المنشورة على صفحة البرامج بكلية إدارة الأعمال والاقتصاد والعلوم السياسية (9 صفحات، إنجليزي). الجداول لكل سنة مع مصفوفة تخصصات: أعم | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "counts": {
+  "programs": 4,
+  "courses": 97,
+  "with_credits": 97,
+  "with_term": 97
  },
- "departments": [
+ "programs": [
   {
    "id": "level_prep",
    "name": "Year One — Preparatory Level",
-   "department_type": "level",
-   "counts": {
-    "courses": 12
-   },
-   "per_specialisation": {
-    "E&S": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "IB": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "FIN&ACC": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "MKT": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "HRM": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "BIS": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    }
-   },
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
    "courses": [
     {
      "code": "XXBBST01P",
@@ -81,7 +49,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Business",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST02P",
@@ -113,7 +86,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Behavioural Sciences",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST03P",
@@ -145,7 +123,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Business Communication",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST04P",
@@ -177,7 +160,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Business Math",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST05P",
@@ -209,7 +197,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Information Technology",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBAENGL01",
@@ -241,7 +234,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English for Academic Purposes",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST06P",
@@ -273,7 +271,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Introduction to Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC01P",
@@ -305,7 +308,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Accounting Fundamentals 1",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST07P",
@@ -337,7 +345,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Business Information Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST08P",
@@ -369,7 +382,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Statistics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBECO01P",
@@ -401,7 +419,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "Macroeconomics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBAENGL02",
@@ -433,49 +456,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 0
+     "year": 0,
+     "title": "English and Academic Writing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level4",
    "name": "Year Two — Level 4 (Certificate)",
-   "department_type": "level",
-   "counts": {
-    "courses": 12
-   },
-   "per_specialisation": {
-    "E&S": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "IB": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "FIN&ACC": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "MKT": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "HRM": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "BIS": {
-     "compulsory_modules": 12,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    }
-   },
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
    "courses": [
     {
      "code": "XXBHRM01C",
@@ -507,7 +500,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Organisational Behaviour",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBECO02C",
@@ -539,7 +537,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Microeconomics",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC02C",
@@ -571,7 +574,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Accounting Fundamentals 2",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST09C",
@@ -603,7 +611,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Innovation Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN01C",
@@ -635,7 +648,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Principles of Finance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST10C",
@@ -667,7 +685,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Research Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT01C",
@@ -699,7 +722,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Principles of Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM02C",
@@ -731,7 +759,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Personal Effectiveness",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN02C",
@@ -763,7 +796,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Financial Markets & Institutions",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST11C",
@@ -795,7 +833,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Business Law",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC03C",
@@ -827,7 +870,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Introduction to Cost & Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBENS01C",
@@ -859,49 +907,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 4
+     "year": 4,
+     "title": "Introduction to Entrepreneurship",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level5",
    "name": "Year Three — Level 5 (Intermediate)",
-   "department_type": "level",
-   "counts": {
-    "courses": 18
-   },
-   "per_specialisation": {
-    "E&S": {
-     "compulsory_modules": 7,
-     "compulsory_credits": 110,
-     "optional_modules": 4
-    },
-    "IB": {
-     "compulsory_modules": 7,
-     "compulsory_credits": 110,
-     "optional_modules": 4
-    },
-    "FIN&ACC": {
-     "compulsory_modules": 8,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "MKT": {
-     "compulsory_modules": 8,
-     "compulsory_credits": 110,
-     "optional_modules": 3
-    },
-    "HRM": {
-     "compulsory_modules": 8,
-     "compulsory_credits": 120,
-     "optional_modules": 0
-    },
-    "BIS": {
-     "compulsory_modules": 8,
-     "compulsory_credits": 110,
-     "optional_modules": 2
-    }
-   },
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
    "courses": [
     {
      "code": "XXBBST12I",
@@ -933,7 +951,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": "Equivalent to Business Ethics Today: Social & Legal Foundations BBS_5_BET",
-     "year": 5
+     "year": 5,
+     "title": "Business Ethics & Social Responsibility",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBENS02I",
@@ -965,7 +988,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": "Equivalent to Managing Business & Innovation at LSBU BBS_5_MBI",
-     "year": 5
+     "year": 5,
+     "title": "Entrepreneurial Businesses & Innovation",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBINB01I",
@@ -994,7 +1022,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "International Business",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT03I",
@@ -1022,7 +1055,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Customer Relationship Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT04I",
@@ -1049,7 +1087,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Consumer Behaviour",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN03I",
@@ -1076,7 +1119,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Banking Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN04I",
@@ -1103,7 +1151,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Investment & Portfolio Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS01I",
@@ -1130,7 +1183,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Fundamentals of Programming",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST13I",
@@ -1162,7 +1220,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Operations Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT02I",
@@ -1194,7 +1257,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": "Equivalent to The Principles of Managing E-Business at LSBU BBS_5_MPB",
-     "year": 5
+     "year": 5,
+     "title": "E-Business",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST14I",
@@ -1226,7 +1294,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Quantitative Methods",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM03I",
@@ -1256,7 +1329,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Human Resource Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT05I",
@@ -1283,7 +1361,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Creative & Media Planning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT06I",
@@ -1312,7 +1395,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Services Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT07I",
@@ -1342,7 +1430,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Retail Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM04I",
@@ -1371,7 +1464,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Leadership",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC04I",
@@ -1398,7 +1496,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Intermediate Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS02I",
@@ -1428,49 +1531,19 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 5
+     "year": 5,
+     "title": "Fundamentals of System Analysis & Design",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   },
   {
    "id": "level_level6",
    "name": "Year Four — Level 6 (Honours)",
-   "department_type": "level",
-   "counts": {
-    "courses": 55
-   },
-   "per_specialisation": {
-    "E&S": {
-     "compulsory_modules": 6,
-     "compulsory_credits": 60,
-     "optional_modules": 16
-    },
-    "IB": {
-     "compulsory_modules": 9,
-     "compulsory_credits": 90,
-     "optional_modules": 13
-    },
-    "FIN&ACC": {
-     "compulsory_modules": 4,
-     "compulsory_credits": 40,
-     "optional_modules": 22
-    },
-    "MKT": {
-     "compulsory_modules": 8,
-     "compulsory_credits": 80,
-     "optional_modules": 15
-    },
-    "HRM": {
-     "compulsory_modules": 10,
-     "compulsory_credits": 100,
-     "optional_modules": 12
-    },
-    "BIS": {
-     "compulsory_modules": 10,
-     "compulsory_credits": 100,
-     "optional_modules": 11
-    }
-   },
+   "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
    "courses": [
     {
      "code": "XXBBST15H",
@@ -1500,7 +1573,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Supply Chain Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBINB02H",
@@ -1529,7 +1607,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Management of Multinational Companies",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST16H",
@@ -1558,7 +1641,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Public Administration",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST17H",
@@ -1588,7 +1676,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Advanced Research Methods",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT08H",
@@ -1615,7 +1708,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Brand Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT09H",
@@ -1642,7 +1740,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Marketing Research",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT10H",
@@ -1669,7 +1772,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Integrated Marketing Communications",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT11H",
@@ -1701,7 +1809,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Digital Marketing Communications",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST18H",
@@ -1732,7 +1845,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Strategic Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM05H",
@@ -1760,7 +1878,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Human Resource Information Systems",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM06H",
@@ -1791,7 +1914,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Employee Relations",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM07H",
@@ -1818,7 +1946,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Human Resource Development",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN05H",
@@ -1845,7 +1978,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Advanced Corporate Finance",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST19H",
@@ -1872,7 +2010,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Business Modelling & Forecasting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN06H",
@@ -1899,7 +2042,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Financial Management",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC05H",
@@ -1926,7 +2074,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Auditing 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC06H",
@@ -1953,7 +2106,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Advanced Financial Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC07H",
@@ -1980,7 +2138,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Cost & Managerial Accounting",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS03H",
@@ -2012,7 +2175,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Database",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS04H",
@@ -2042,7 +2210,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Fundamentals of User Interface and User Experience",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS05H",
@@ -2074,7 +2247,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Data Mining for Business Intelligence",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS06H",
@@ -2101,7 +2279,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Fundamentals of Cybersecurity in Business",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS07H",
@@ -2128,7 +2311,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in BIS",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS08H",
@@ -2155,7 +2343,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "BIS Graduation Project 1",
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "ترم t1 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBENS03H",
@@ -2186,7 +2379,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Sustainable Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT12H",
@@ -2213,7 +2411,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST20H",
@@ -2243,7 +2446,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Project Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBINB03H",
@@ -2270,7 +2478,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in International Business",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBENS04H",
@@ -2297,7 +2510,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Entrepreneurship",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBINB04H",
@@ -2326,7 +2544,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Cross Cultural Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT13H",
@@ -2354,7 +2577,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Marketing",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM08H",
@@ -2381,7 +2609,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Human Resources",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM09H",
@@ -2408,7 +2641,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Strategic Human Resources Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM10H",
@@ -2437,7 +2675,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Organisational Change & Development",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBHRM11H",
@@ -2464,7 +2707,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Reward & Talent Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST21H",
@@ -2495,7 +2743,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Dissertation",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT14H",
@@ -2523,7 +2776,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Marketing Analytics",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBMKT15H",
@@ -2551,7 +2809,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Marketing Strategy & Planning",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC08H",
@@ -2578,7 +2841,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Auditing 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN07H",
@@ -2605,7 +2873,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Behavioural Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN08H",
@@ -2632,7 +2905,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN09H",
@@ -2659,7 +2937,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Financial Risk Management",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC09H",
@@ -2686,7 +2969,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Tax Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN10H",
@@ -2713,7 +3001,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Business Valuation",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC10H",
@@ -2741,7 +3034,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Accounting Information Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC11H",
@@ -2768,7 +3066,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "International Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBACC12H",
@@ -2795,7 +3098,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Special Topics in Accounting",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBFIN11H",
@@ -2822,7 +3130,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Islamic Finance",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBST22H",
@@ -2854,7 +3167,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": "العمود مطبوع «_» لتخصص BIS؛ سُجّل اختياريًا كما هو الحال لبقية التخصصات",
-     "year": 6
+     "year": 6,
+     "title": "General Business Studies (in Arabic)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS09H",
@@ -2886,7 +3204,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Enterprise Resource Planning (ERP)",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS10H",
@@ -2918,7 +3241,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Artificial Intelligence (AI) for Business",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS11H",
@@ -2950,7 +3278,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Decision Support Systems",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS12H",
@@ -2982,7 +3315,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Advanced Database",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS13H",
@@ -3009,7 +3347,12 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "Data Visualisation & Storytelling",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     },
     {
      "code": "XXBBIS14H",
@@ -3036,32 +3379,14 @@
      "description": null,
      "source": "https://www.bue.edu.eg/uploads/editor/11%20facs/Business%20Department%20Programme.pdf",
      "note": null,
-     "year": 6
+     "year": 6,
+     "title": "BIS Graduation Project 2",
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "ترم t2 حسب المصدر؛ المصدر بريطاني: كل وحدة Module لها Credits (10/20) وسيمستر. لا توجد ساعات أسبوعية.",
+     "source_page": null
     }
    ]
   }
- ],
- "counts": {
-  "courses": 97,
-  "levels_published": 4,
-  "specialisations": [
-   "E&S",
-   "IB",
-   "FIN&ACC",
-   "MKT",
-   "HRM",
-   "BIS"
-  ],
-  "per_level": {
-   "Year One — Preparatory Level": 12,
-   "Year Two — Level 4 (Certificate)": 12,
-   "Year Three — Level 5 (Intermediate)": 18,
-   "Year Four — Level 6 (Honours)": 55
-  }
- },
- "credits_total": {
-  "value": 480,
-  "source_note": "120 اعتمادًا لكل سنة (سنة تحضيرية + 3 سنوات)، وكل تخصص 60 اعتمادًا في كل سيمستر من Level 5 وLevel 6"
- },
- "coverage_note": "برنامج إدارة الأعمال (Business Administration) بكلية إدارة الأعمال والاقتصاد والعلوم السياسية — BUE، من وثيقة البرنامج 2024-25 على موقع الجامعة. البرنامج له 6 تخصصات (Specialisations): E&S، IB، FIN&ACC، MKT، HRM، BIS، والجدول في المصدر مصفوفة: كل وحدة لها C (إلزامي داخل التخصص) أو O (اختياري) أو - (غير مطروحة). لذلك سُجّلت كل وحدة مرة واحدة فقط داخل قسم المستوى، وحقل specialisations بيقول وضعها في كل تخصص؛ ومجاميع كل تخصص في per_specialisation. السنة التحضيرية وLevel 4 مشتركتان بين كل التخصصات (كل وحداتهما إلزامية للجميع). المجموع 97 وحدة: 12 تحضيري + 12 (Level 4) + 18 (Level 5) + 55 (Level 6). مجاميع الاعتمادات الإجبارية لكل تخصص مطابقة لصفوف «Total Compulsory» المطبوعة في المصدر: Level 5 (سيمستر1 = 60 للجميع، سيمستر2 = 50/50/60/50/60/50) ⇒ 110/110/120/110/120/110، Level 6 (سيمستر1 = 30/40/30/40/50/50، سيمستر2 = 30/50/10/40/50/50) ⇒ 60/90/40/80/100/100. ملاحظات المصدر: بعض الوحدات مكافئة لوحدات LSBU (BBS_5_BET / BBS_5_MBI / BBS_5_MPB) — مسجّلة في note. وحدة «General Business Studies (in Arabic)» عمودها مطبوع «_» لتخصص BIS وسُجّلت اختياريًا. المصدر لا يذكر ساعات أسبوعية (اعتمادات فقط)."
+ ]
 }
