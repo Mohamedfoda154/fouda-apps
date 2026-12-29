@@ -5,12 +5,12 @@
  "university_name": "جامعة أسيوط",
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة أسيوط",
- "note": "مقررات برنامج بكالوريوس الصيدلة (فارم دي) بجامعة أسيوط من اللائحة الداخلية: الكود والاسم الإنجليزي والساعات المعتمدة وساعات المحاضرات والعملية، موزعة على ١٠ فصول دراسية.",
- "coverage_note": "المصدر: https://www.aun.edu.eg/pharmacy/sites/default/files/qu_ass/fac_bylaw_clin.pdf (٥٠ صفحة). استُخرج 71 مقررًا من جداول الخطة الدراسية (مرفق ١، صفحات ٢٠–٢٩) بكل الكود والساعات. حدود: (١) اللائحة تطبع أسماء المقررات بالإنجليزية فقط — مفيش أسماء عربية في الجداول. (٢) الساعات في الجدول أعمدة Lect. و Pract./tut؛ العمود التاني فاضي لبعض المقررات لأن اللائحة تطبع «-». (٣) أسماء المقررات الطويلة اتقطعت على سطرين في الطبقة النصية واتوصلت. (٤) المتطلب السابق (Prerequisite) مش مسجّل هنا.",
+ "note": "مقررات برنامج بكالوريوس الصيدلة (فارم دي) بجامعة أسيوط من اللائحة الداخلية: الكود والاسم الإنجليزي والساعات المعتمدة وساعات المحاضرات والعملية، موزعة على ١٠ فصول دراسية. اتضافت مقررات أقسام من موقع الكلية (أسماء عربية + إنجليزية) في برنامج منفصل.",
+ "coverage_note": "المصدر: https://www.aun.edu.eg/pharmacy/sites/default/files/qu_ass/fac_bylaw_clin.pdf (٥٠ صفحة). استُخرج 71 مقررًا من جداول الخطة الدراسية (مرفق ١، صفحات ٢٠–٢٩) بكل الكود والساعات. حدود: (١) اللائحة تطبع أسماء المقررات بالإنجليزية فقط — مفيش أسماء عربية في الجداول. (٢) الساعات في الجدول أعمدة Lect. و Pract./tut؛ العمود التاني فاضي لبعض المقررات لأن اللائحة تطبع «-». (٣) أسماء المقررات الطويلة اتقطعت على سطرين في الطبقة النصية واتوصلت. (٤) المتطلب السابق (Prerequisite) مش مسجّل هنا. — أُضيف: 12 مقررًا من جداول صفحات أقسام الكلية على b.aun.edu.eg (IDs 208، 209، 210، 211، 212، 246) بأسماء عربية وإنجليزية وكود وساعات معتمدة، في برنامج منفصل في آخر الملف. قبل الدمج: 71 مقررًا (اللائحة). بعد الدمج: 83. اتشال 25 مقرر مكرر كان موجود بالكود في اللائحة. ملاحظة: صفحات الأقسام دي مش اللائحة الكاملة، فالتغطية ممكن تكون أقل من مقررات الكلية الفعلية، لكن مفيش حاجة اتشالت من الملف القديم.",
  "counts": {
-  "own_source": 71,
+  "own_source": 83,
   "shared_source": 0,
-  "total": 71
+  "total": 83
  },
  "programs": [
   {
@@ -802,6 +802,148 @@
      "source": "https://www.aun.edu.eg/pharmacy/sites/default/files/qu_ass/fac_bylaw_clin.pdf",
      "prerequisite": null,
      "source_page": 29
+    }
+   ]
+  },
+  {
+   "name": "مقررات أقسام الكلية — موقع كلية الصيدلة جامعة أسيوط",
+   "program_type": "أقسام",
+   "note": "مقررات ظهرت في جداول صفحات الأقسام على موقع الكلية ومش موجودة في اللائحة المستخرجة قبل كده — كلها بكود وساعات معتمدة مطبوعة.",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/208",
+     "source_page": null,
+     "code": "PT 607",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Biopharmaceutics and pharmacokinetics - صيدلة حيوية وحركية دواء"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/208",
+     "source_page": null,
+     "code": "PT 008",
+     "prerequisite": null,
+     "credits": 2,
+     "title": "Advanced drug delivery systems - أنظمة توصيل الدواء المتقدمة"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/209",
+     "source_page": null,
+     "code": "PI 701",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Industrial Pharmacy I - صيدلة صناعية I"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/209",
+     "source_page": null,
+     "code": "PI 802",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Industrial Pharmacy II - صيدلة صناعية II"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/209",
+     "source_page": null,
+     "code": "PI 903",
+     "prerequisite": null,
+     "credits": 2,
+     "title": "Good manufacturing practice - ممارسة صناعية جيدة"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/210",
+     "source_page": null,
+     "code": "PR 404",
+     "prerequisite": null,
+     "credits": 1,
+     "title": "Basic Spectroscopy - أساسيات التحليل الطيفى"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/211",
+     "source_page": null,
+     "code": "PC 804",
+     "prerequisite": null,
+     "credits": 2,
+     "title": "Drug Design - تصميم الادوية"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/212",
+     "source_page": null,
+     "code": "PG 706",
+     "prerequisite": null,
+     "credits": 2,
+     "title": "Applied and Forensic Pharmacognosy - عقاقير تطبيقى وشرعى"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/212",
+     "source_page": null,
+     "code": "PG 907",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Phytotherapy and Aromatherapy - التداوى بالاعشاب والعلاج العطرى"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/246",
+     "source_page": null,
+     "code": "PA 303",
+     "prerequisite": null,
+     "credits": 2,
+     "title": "Pharmaceutical Analytical Chemistry III - كيمياء تحليلية صيدلية&nbsp; &nbsp;III"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/246",
+     "source_page": null,
+     "code": "PA 404",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Instrumental Analysis - تحليل آلى"
+    },
+    {
+     "term_evidence": "جدول المقررات في صفحة القسم (Course code / Course title / Credit hours) — الجدول مش مقسوم على فصول دراسية.",
+     "term_scope": null,
+     "source_kind": "own",
+     "source": "https://b.aun.edu.eg/pharmacy/ar/department/undergraduates/246",
+     "source_page": null,
+     "code": "PA 005",
+     "prerequisite": null,
+     "credits": 3,
+     "title": "Quality Control of Pharmaceuticals - مراقبة الجودة للمستحضرات الصيدلية"
     }
    ]
   }
