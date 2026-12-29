@@ -1,0 +1,1403 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "miu",
+ "university_name": "جامعة مصر الدولية",
+ "college": "computer_science",
+ "college_name": "كلية علوم الحاسب — Faculty of Computer Science",
+ "note": "مقررات برنامج علوم الحاسب (قسم هندسة البرمجيات) بجامعة مصر الدولية، لائحة 2025، من الصفحة الرسمية للبرنامج.",
+ "coverage_note": "المصدر صفحة البرنامج الرسمية على miuegypt.edu.eg. الصفحة بتقسّم المقررات على مجموعات (متطلبات جامعة، متطلبات كلية، تخصص هندسة البرمجيات، وتخصصات فرعية) مش على ترمات، فالمجموعات هي programs[] وterm_scope = null لكل صف. الأكواد والعناوين والساعات المعتمدة والمتطلب السابق منقولة زي ما هي. إجمالي الصفوف 121، أكواد فريدة 108، مجموعات 11.",
+ "programs": [
+  {
+   "name": "University Requirements Courses",
+   "courses": [
+    {
+     "title": "English for Academic Purposes",
+     "code": "ENG100",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Freshman English I",
+     "code": "ENG101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "ENG100",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to computer Science",
+     "code": "CSC101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "2. Faculty Elective courses (9 credit hours equivalent to 3 courses)",
+   "courses": [
+    {
+     "title": "Environmental Awareness",
+     "code": "SOC102",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Principles of Sociology",
+     "code": "SOC103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Contemporary Issues",
+     "code": "SOC106",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Music",
+     "code": "MUS103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Social Psychology",
+     "code": "PSY104",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Modern Arabic Literature",
+     "code": "ARS101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Arabic Composition and Style 1",
+     "code": "ARB105",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "History of Ancient Egypt",
+     "code": "HIS101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "History of Islamic Egypt",
+     "code": "HIS102",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Modern History of Egypt",
+     "code": "HIS106",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Intr. to Political Sc. & International Relations",
+     "code": "POL200",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Desktop Publishing",
+     "code": "COM200",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Scientific Thinking",
+     "code": "SCT101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Professional Ethics",
+     "code": "ETH101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Principles of Political Geography",
+     "code": "GEO101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Theatre",
+     "code": "THT101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Writing Specialized Research",
+     "code": "ENG300",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Mathematics",
+     "code": "MAT100",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "German I",
+     "code": "GER101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Principles of Nutrition",
+     "code": "NUT101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Entrepreneurship and Innovation",
+     "code": "ENR101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Digital Media Marketing",
+     "code": "MRK100",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Business Modeling",
+     "code": "BUS100",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Applied Arts",
+     "code": "ART101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "History of Arts",
+     "code": "HOA101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Digital Photography",
+     "code": "DPH101",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "None",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Faculty Requirements Courses",
+   "courses": [
+    {
+     "title": "Supplementary math",
+     "code": "BAS002",
+     "credits": 0,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Mathematics",
+     "code": "BAS111",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS002",
+     "source_page": null
+    },
+    {
+     "title": "Physics",
+     "code": "BAS121",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Probability & Statistics",
+     "code": "BAS131",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Discrete Mathematics & linear algebra",
+     "code": "BAS212",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS111",
+     "source_page": null
+    },
+    {
+     "title": "Digital Logic Design",
+     "code": "CSC120",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS121",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Computer Science & Programming",
+     "code": "SWE110",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Computer Programming & Problem Solving",
+     "code": "SWE111",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE110",
+     "source_page": null
+    },
+    {
+     "title": "Data Structures & Algorithms",
+     "code": "SWE210",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE111",
+     "source_page": null
+    },
+    {
+     "title": "Object Oriented Programming",
+     "code": "SWE211",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE111",
+     "source_page": null
+    },
+    {
+     "title": "Algorithms Analysis & Design",
+     "code": "SWE212",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE210",
+     "source_page": null
+    },
+    {
+     "title": "Operating Systems",
+     "code": "CSC210",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Computer Architecture and Organization",
+     "code": "CSC220",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC120",
+     "source_page": null
+    },
+    {
+     "title": "Computer Networks",
+     "code": "CSC230",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Database Management Systems",
+     "code": "INF230",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE110",
+     "source_page": null
+    },
+    {
+     "title": "Web Development",
+     "code": "SWE230",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    },
+    {
+     "title": "Software Engineering",
+     "code": "SWE320",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE230",
+     "source_page": null
+    },
+    {
+     "title": "Artificial Intelligence",
+     "code": "CSC340",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE111",
+     "source_page": null
+    },
+    {
+     "title": "Mobile Device Programming",
+     "code": "SWE410",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Major of Software Engineering (SE)",
+   "courses": [
+    {
+     "title": "Business Process Management",
+     "code": "SWE317",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Systems Analysis & Design",
+     "code": "INF319",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Software Project Management",
+     "code": "SWE321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Human Computer Interaction",
+     "code": "SWE330",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    },
+    {
+     "title": "Software Validation and Testing",
+     "code": "SWE337",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Principles of Software Architecture",
+     "code": "SWE411",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Software Testing Automation",
+     "code": "SWE427",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE337",
+     "source_page": null
+    },
+    {
+     "title": "0",
+     "code": "SWE320",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Graduation Project in Software Engineering",
+     "code": "SWE491",
+     "credits": 5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE 491A",
+     "source_page": null
+    },
+    {
+     "title": "Practical Training",
+     "code": "SWE390",
+     "credits": 0,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Artificial Intelligence (Specialty: AI)",
+   "courses": [
+    {
+     "title": "Data Mining & Business Intelligence",
+     "code": "INF331",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Knowledge Representation and Reasoning",
+     "code": "INF332",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC340",
+     "source_page": null
+    },
+    {
+     "title": "Game theory",
+     "code": "CSC435",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    },
+    {
+     "title": "Generative Artificial Intelligence",
+     "code": "CSC344",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC340",
+     "source_page": null
+    },
+    {
+     "title": "Designing Intelligent Agents",
+     "code": "SWE412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC350",
+     "source_page": null
+    },
+    {
+     "title": "Data Science",
+     "code": "INF431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS131",
+     "source_page": null
+    },
+    {
+     "title": "Foundation of Natural Language Processing",
+     "code": "CSC441",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC311",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in AI",
+     "code": "CSC446",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Games Development",
+   "courses": [
+    {
+     "title": "Games Culture",
+     "code": "CSC335",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Game theory",
+     "code": "CSC435",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    },
+    {
+     "title": "Graphics and Game Programming",
+     "code": "CSC422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE211",
+     "source_page": null
+    },
+    {
+     "title": "Gamification",
+     "code": "CSC345",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC340",
+     "source_page": null
+    },
+    {
+     "title": "Game Design Studio",
+     "code": "CSC445",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC422",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in Games development",
+     "code": "CSC447",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "UI Design Patterns",
+     "code": "SWE435",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Foundation of Natural Language Processing",
+     "code": "CSC441",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC311",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Information Systems (INT)",
+   "courses": [
+    {
+     "title": "Decision Support Systems",
+     "code": "INF314",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Network Based Information Systems",
+     "code": "INF316",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC230",
+     "source_page": null
+    },
+    {
+     "title": "Geographical Information Systems",
+     "code": "INF317",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Data Warehouse",
+     "code": "INF334",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in Information Systems",
+     "code": "INF415",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Multimedia Information Systems",
+     "code": "SWE430",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF311",
+     "source_page": null
+    },
+    {
+     "title": "Data Science",
+     "code": "INF431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS131",
+     "source_page": null
+    },
+    {
+     "title": "Enterprise Resource Planning",
+     "code": "INF433",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE321",
+     "source_page": null
+    },
+    {
+     "title": "Intelligent Information Systems",
+     "code": "INF434",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF319",
+     "source_page": null
+    },
+    {
+     "title": "Cloud service management",
+     "code": "INF440",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF330",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Cyber Security (Cy-Sec)",
+   "courses": [
+    {
+     "title": "Introduction to Cybercrime",
+     "code": "INF321",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Foundations of Cyber Security",
+     "code": "INF322",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC230",
+     "source_page": null
+    },
+    {
+     "title": "Development of Secure Software Systems",
+     "code": "INF323",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Cryptography",
+     "code": "INF324",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF321",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in Cyber Security",
+     "code": "INF410",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Cloud infrastructures and Services",
+     "code": "CSC412",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC210",
+     "source_page": null
+    },
+    {
+     "title": "Security in Distributed and Network Systems",
+     "code": "INF421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC230",
+     "source_page": null
+    },
+    {
+     "title": "Forensic and Incident Response Plan",
+     "code": "INF422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF321",
+     "source_page": null
+    },
+    {
+     "title": "Information Security Management",
+     "code": "INF423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF322",
+     "source_page": null
+    },
+    {
+     "title": "Security of Internet-Enabled Technologies",
+     "code": "CSC431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC230",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Data Science: (DSC)",
+   "courses": [
+    {
+     "title": "Data Mining & Business Intelligence",
+     "code": "INF331",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in Data Science",
+     "code": "INF418",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Big Data Management",
+     "code": "INF432",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Data Science",
+     "code": "INF431",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS131",
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Data Analytics for Business",
+     "code": "INF435",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "BAS331",
+     "source_page": null
+    },
+    {
+     "title": "Advanced Business Analytics",
+     "code": "INF436",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF435",
+     "source_page": null
+    },
+    {
+     "title": "Machine Learning",
+     "code": "CSC341",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC340",
+     "source_page": null
+    },
+    {
+     "title": "Information Visualization",
+     "code": "SWE313",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE230",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Software Development (SWD)",
+   "courses": [
+    {
+     "title": "Development of Secure Software Systems",
+     "code": "INF323",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Advanced Software Engineering",
+     "code": "SWE325",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Software Quality Assurance & Evolution",
+     "code": "SWE328",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE317",
+     "source_page": null
+    },
+    {
+     "title": "Software Maintenance & Evolution",
+     "code": "SWE329",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Software User Experience",
+     "code": "SWE335",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "New Methods of Software Development",
+     "code": "SWE405",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Business Intelligence and Analysis",
+     "code": "INF411",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "INF230",
+     "source_page": null
+    },
+    {
+     "title": "Integrated Development and Operation",
+     "code": "SWE426",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in software Engineering",
+     "code": "SWE429",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Enterprise Resource Planning",
+     "code": "INF433",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE321",
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "Specialty: Human Computer Interaction: (HCI)",
+   "courses": [
+    {
+     "title": "Information Visualization",
+     "code": "SWE313",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE230",
+     "source_page": null
+    },
+    {
+     "title": "Software Quality Assurance & Evolution",
+     "code": "SWE328",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE317",
+     "source_page": null
+    },
+    {
+     "title": "Augmented and Virtual Reality Design",
+     "code": "SWE331",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "CSC340",
+     "source_page": null
+    },
+    {
+     "title": "Software User Experience",
+     "code": "SWE335",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Usability Testing",
+     "code": "SWE432",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Enterprise Resource Planning",
+     "code": "INF433",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE321",
+     "source_page": null
+    },
+    {
+     "title": "Visual Perception and Design",
+     "code": "SWE433",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE330",
+     "source_page": null
+    },
+    {
+     "title": "UI Design Patterns",
+     "code": "SWE435",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE320",
+     "source_page": null
+    },
+    {
+     "title": "Selected Topics in HCI",
+     "code": "SWE436",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة البرنامج بتقسّم المقررات على متطلبات وتخصصات، مفيش جدول فصلي لكل ترم.",
+     "source": "https://www.miuegypt.edu.eg/faculties/computer-science/academic-programs/department-of-software-engineering-se/",
+     "prerequisite": "SWE330",
+     "source_page": null
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "total": 121,
+  "unique_codes": 108,
+  "programs": 11
+ }
+}
