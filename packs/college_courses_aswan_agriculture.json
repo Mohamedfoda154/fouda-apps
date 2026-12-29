@@ -1,0 +1,827 @@
+{
+ "version": 2,
+ "updated": "2026-12-29",
+ "university": "aswan",
+ "university_name": "جامعة أسوان",
+ "college": "agriculture",
+ "college_name": "كلية الزراعة والموارد الطبيعية — جامعة أسوان",
+ "note": "مقررات كلية الزراعة والموارد الطبيعية جامعة أسوان من جداول «توصيف المقررات» لكل قسم على موقع الكلية: الرمز والرقم الكودي والاسم والساعات النظرية والعملية والساعات المعتمدة والمتطلب السابق.",
+ "coverage_note": "المصدر: agr.aswu.edu.eg — صفحات «توصيف المقررات» لأقسام: الاقتصاد الزراعي والإرشاد، الوراثة، البساتين (كل مقرر في الملف شايل رابط قسمه في source). الإجمالي 71 مقررًا في 3 أقسام: قسم الاقتصاد الزراعي والإرشاد 35، قسم الوراثة 13، قسم البساتين 23. الساعات المعتمدة مطبوعة لكل مقرر (70/71)، والمتطلب السابق مطبوع في قسمين (5 مقرر له متطلب مسجل، والباقي null). term_scope = null لكل المقررات: الجداول مش مقسومة على فصول دراسية (فيها «المستوى الأول/الثاني» كعناوين صفوف فقط، ومحولتهاش لتخمين). الناقص: أقسام الكلية التانية (الإنتاج النباتي، الإنتاج الحيواني، وقاية النبات، الأراضي والمياه، الهندسة الزراعية، التكنولوجيا الحيوية) — صفحات مقرراتها مش منشورة بنفس الشكل وقت السحب. ملاحظة: في المصدر نفس الكود مكرر بعنوانين مختلفين (مثال أ ق ز 103 لمقررين) — سيبته زي ما هو لأن العنوانين مقررين مختلفين فعلًا.",
+ "counts": {
+  "programs": 3,
+  "courses": 71
+ },
+ "programs": [
+  {
+   "name": "قسم الاقتصاد الزراعي والإرشاد — كلية الزراعة والموارد الطبيعية جامعة أسوان",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 35
+   },
+   "courses": [
+    {
+     "title": "اقتصاد زراعي (مدخل)",
+     "code": "أ ق ز 103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ارشاد زراعي",
+     "code": "أ ق ز 205",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديات موارد طبيعية وبيئية",
+     "code": "أ ق ز 103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "احصاء اقتصادي واجتماعي",
+     "code": "أ ق ز 307",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تمويل زراعي",
+     "code": "أ ق ز 308",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديات الانتاج الزراعي",
+     "code": "أ ق ز 309",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تسويق المنتجات الزراعية",
+     "code": "أ ق ز 310",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تنمية اقتصادية وسياسة زراعية",
+     "code": "أ ق ز 311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تحليل الاسعار المزرعية",
+     "code": "أ ق ز 312",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ادارة المزارع",
+     "code": "أ ق ز 419",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تقييم المشروعات الزراعية",
+     "code": "أ ق ز 420",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "محاسبة تكاليف مزراعية",
+     "code": "أ ق ز 421",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تنمية الموارد البشرية والطبيعية بالريف",
+     "code": "أ ق ز 422",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تخطيط وتقيم البرامج الإرشادية",
+     "code": "أ ق ز 423",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التجارة الزراعية الدولية",
+     "code": "أ ق ز 424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إدارة المحميات الطبيعية",
+     "code": "م ط ع 424",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "منتجات لبنية عامة",
+     "code": "أ ل ب 307",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إنتاج خضر",
+     "code": "ب س ن 311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إنشاء مزارع الدواجن",
+     "code": "أ ن ح 316",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الإ تجاىات الحديثة لمكافحة الآفات",
+     "code": "و ق ن 430",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تكنولوجيا اللحوم والاسماك ومنتجاتها",
+     "code": "ص ن ع 415",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديات الموارد المائية والارضية",
+     "code": "أ ق ز 314",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديات الدول العربية",
+     "code": "أ ق ز 316",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اقتصاديات العمالة الزراعية",
+     "code": "أ ق ز 317",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "محاسبة وتسويق",
+     "code": "أ ق ز 318",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "استخدام الحاسب الآلي في االتحليل الإقتصادي",
+     "code": "أ ق ز 425",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إقتصاديات الدول الأفريقية",
+     "code": "أ ق ز 427",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نظم التسويق الزراعي",
+     "code": "أ ق ز 428",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تنمية المجتمع الريفي المحلي",
+     "code": "أ ق ز 313",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تخطيط وتقيم مشروعات التنمية الريفية",
+     "code": "أ ق ز 315",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الإ رشاد الريفي",
+     "code": "أ ق ز 331",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "منظمات ومؤسسات ريفية",
+     "code": "أ ق ز 426",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطبيقات الحاسب الآلي في مجال العلوم الاجتماعية",
+     "code": "أ ق ز 429",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النظريات الإجتماعية المعاصرة",
+     "code": "أ ق ز 430",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مهارات الأتصال الإ رشادي",
+     "code": "أ ق ز 432",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/agricultural-economics-and-extension/course-descriptions-1/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "قسم الوراثة — كلية الزراعة والموارد الطبيعية جامعة أسوان",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 13
+   },
+   "courses": [
+    {
+     "title": "وراثة تطبيقية (مقرر اختياري)",
+     "code": "و ر ث 202",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "وراثة عام",
+     "code": "و ر ث 201",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": "كيماء حيوية",
+     "source_page": null
+    },
+    {
+     "title": "الوراثة الجزيئية",
+     "code": "و ر ث 303",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "وراثة الطفرات والكائنات الدقيقة",
+     "code": "و ر ث 304",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الوراثة السيتولوجية",
+     "code": "و ر ث 305",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تكنولوجيا زراعة الأنسجة عام",
+     "code": "و ر ث 311",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التحسين الوراثي في الحيوان",
+     "code": "و ر ث 415",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تدريب ميداني",
+     "code": "ز 405",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "لغة انجليزية فنية متخصصة",
+     "code": "ز 304",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطبيقات التقنية الحيوية في الصناعات الغذائية",
+     "code": "و ر ث 413 أ",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطبيقات التقنية الحيوية في التحسين الوراثي للحيوان",
+     "code": "و ر ث 413 ب",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطبيقات التقنية الحيوية في مجال مكافحة أمراض النبات",
+     "code": "و ر ث 413 ت",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تطبيقات التقنية الحيوية في المخلفات الزراعية",
+     "code": "و ر ث 413 ث",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/genetics/course-descriptions/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "قسم البساتين — كلية الزراعة والموارد الطبيعية جامعة أسوان",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 23
+   },
+   "courses": [
+    {
+     "title": "مبادئ في علم الإقتصاد والإحصاء",
+     "code": "أ ق ز 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نبات زراعي ( مورفولوجي- تشريح – تقسيم)",
+     "code": "أ م ن 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "حيوان زراعي عام",
+     "code": "و ق ن 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "فيزياء التربة والأرصاد الجوية",
+     "code": "م ط ع 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات الإنتاج الحيواني والداجني والأسماك",
+     "code": "أ ن ح 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الكيمياء الفيزيائية (الطبيعية)",
+     "code": "ك ي ز 102",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات الصناعات الغذائية",
+     "code": "ص ن ع 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات المحاصيل",
+     "code": "م ح ص 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": "نبات زراعي",
+     "source_page": null
+    },
+    {
+     "title": "أساسيات البساتين",
+     "code": "ب س ن 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": "نبات زراعي",
+     "source_page": null
+    },
+    {
+     "title": "كيمياء عضوية 1",
+     "code": "ك ي ز 101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات وقاية نبات",
+     "code": "و ق ن 103",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات علم الألبان",
+     "code": "أ ل ب 201",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ميكروبولوجيا زراعية عام",
+     "code": "م ك ز 201",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": "كيمياء حيوية زراعية1",
+     "source_page": null
+    },
+    {
+     "title": "وراثة عام",
+     "code": "و ر ث 201",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": "كيمياء حيوية زراعية1",
+     "source_page": null
+    },
+    {
+     "title": "إجتماع ريفي وإرشاد زراعي",
+     "code": "أ ق ز 202",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تشريعات وقوانين زراعية",
+     "code": "م ح ص 202",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "حشرات عام",
+     "code": "و ق ن 202",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات علم البيئة والموارد الطبيعية",
+     "code": "م ط ع 202",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "كيمياء حيوية زراعية 1",
+     "code": "ك ي ز 203",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات علوم الأراضي والمياه",
+     "code": "م ط ع 204",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إنتاج محاصيل الحقل",
+     "code": "م ح ص 202",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إنتاج البساتين",
+     "code": "ب س ن 202",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أساسيات تربية النبات",
+     "code": "م ح ص 103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول مقررات القسم في صفحة «توصيف المقررات» على موقع كلية الزراعة جامعة أسوان — أعمدة: الرمز والرقم الكودي / المقرر / الساعات (نظري، عملي، ساعات معتمدة) / المتطلب السابق.",
+     "source": "https://agr.aswu.edu.eg/sections/horticulture/course-descriptions3/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}
