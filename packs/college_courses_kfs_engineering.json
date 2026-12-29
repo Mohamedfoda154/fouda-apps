@@ -6,14 +6,15 @@
  "college": "engineering",
  "college_name": "كلية الهندسة",
  "note": "مقررات كلية الهندسة من اللائحة الأكاديمية الرسمية بنظام الساعات المعتمدة — الكود والاسم الإنجليزي والساعات المعتمدة وساعات التدريس منقولة من جدول كل مقرر، والتجميع على البرامج حسب عنوان القسم في اللائحة.",
- "coverage_note": "اللائحة منشورة كصفحة لكل مقرر؛ السنة/المستوى والفصل مقروءين من عنوان القسم، وحيث العنوان مش واضح في الاستخراج سُجّل unspecified. إجباري/اختياري مش مذكور في صفحة المقرر. المحتوى العلمي العربي موجود في اللائحة لكن طبقة النص بتطلعه بترتيب معكوس، فحقل description سايب فاضي. | تصحيح: term_scope كان قيمة نصية غير قياسية في 56 صف → null.",
+ "coverage_note": "اللائحة منشورة كصفحة لكل مقرر؛ السنة/المستوى والفصل مقروءين من عنوان القسم، وحيث العنوان مش واضح في الاستخراج سُجّل unspecified. إجباري/اختياري مش مذكور في صفحة المقرر. المحتوى العلمي العربي موجود في اللائحة لكن طبقة النص بتطلعه بترتيب معكوس، فحقل description سايب فاضي. | تصحيح: term_scope كان قيمة نصية غير قياسية في 56 صف → null. | تنظيف: 0 صف مكرر حرفيًا اتشال، و209 صف اتضاف له source_page:null.",
  "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
  "counts": {
   "own_source": 209,
   "shared_source": 0,
   "total": 209,
   "unique_codes": 175,
-  "programs": 4
+  "programs": 4,
+  "courses": 209
  },
  "programs": [
   {
@@ -39,7 +40,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (1)",
@@ -59,7 +61,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (1)",
@@ -79,7 +82,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Chemistry (1)",
@@ -99,7 +103,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "societal issues",
@@ -119,7 +124,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computers Technology and Programming with Python",
@@ -139,7 +145,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mathematics (2)",
@@ -159,7 +166,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (2)",
@@ -179,7 +187,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (2)",
@@ -199,7 +208,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering drawing with computer",
@@ -219,7 +229,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Principles of Manufacturing Engineering",
@@ -239,7 +250,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Foreign Language",
@@ -259,7 +271,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "History of Engineering and Technology",
@@ -279,7 +292,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Ordinary Differential Equations",
@@ -299,7 +313,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Programming",
@@ -319,7 +334,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electrical circuits (1)",
@@ -339,7 +355,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electronics engineering basics",
@@ -359,7 +376,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Logic circuits",
@@ -379,7 +397,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Professional Ethics",
@@ -399,7 +418,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mathematic Transformation s",
@@ -419,7 +439,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Operations Research",
@@ -439,7 +460,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electrical and electronic measurements",
@@ -459,7 +481,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electronic circuit 1",
@@ -479,7 +502,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced logic design",
@@ -499,7 +523,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Technical reports Writing",
@@ -519,7 +544,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Economy",
@@ -539,7 +565,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Complex Analysis",
@@ -559,7 +586,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Data Structures and Design & analysis of algorithms",
@@ -579,7 +607,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Organization",
@@ -599,7 +628,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Power and electric machines",
@@ -619,7 +649,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Signal Analysis",
@@ -639,7 +670,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "System dynamics",
@@ -659,7 +691,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Energy, water and climate change issues",
@@ -679,7 +712,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial safety",
@@ -699,7 +733,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Numerical Analysis and Special Functions",
@@ -719,7 +754,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electronic Measurements & Testing (1)",
@@ -739,7 +775,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Software Engineering",
@@ -759,7 +796,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Automatic control",
@@ -779,7 +817,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Introduction to Artificial Intelligence",
@@ -799,7 +838,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Object Oriented Programming",
@@ -819,7 +859,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Pattern recognition & Image Processing",
@@ -839,7 +880,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Database Management Systems",
@@ -859,7 +901,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Statistics and Probabilities",
@@ -879,7 +922,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Neural Networks and deep learning",
@@ -899,7 +943,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Robotics",
@@ -919,7 +964,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Digital Control",
@@ -939,7 +985,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Feasibility Study",
@@ -959,7 +1006,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Information Retrieval",
@@ -979,7 +1027,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer networks",
@@ -999,7 +1048,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Project 1 in artificial intelligent engineering",
@@ -1019,7 +1069,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer vision processing",
@@ -1039,7 +1090,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "intelligent Robotics Systems",
@@ -1059,7 +1111,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Data Mining and Predictive Analytics",
@@ -1079,7 +1132,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial sensors",
@@ -1099,7 +1153,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Field programmabl e Gate Array FPGA",
@@ -1119,7 +1174,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Intelligent control systems",
@@ -1139,7 +1195,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced Embedded Systems",
@@ -1159,7 +1216,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Project 2 in artificial intelligent engineering",
@@ -1179,7 +1237,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Machine",
@@ -1199,7 +1258,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Human-AI Interaction",
@@ -1219,7 +1279,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Natural Language Processing",
@@ -1239,7 +1300,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Big Data Analytics",
@@ -1259,7 +1321,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Virtual and Augmented Reality",
@@ -1279,7 +1342,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial control systems",
@@ -1299,7 +1363,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Modeling &",
@@ -1319,7 +1384,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Biomedical",
@@ -1339,7 +1405,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Distributed Computer Systems and Digital Transformatio n",
@@ -1359,7 +1426,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "High Performance Computing",
@@ -1379,7 +1447,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Embedded Systems",
@@ -1399,7 +1468,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Optimal & Robust Control",
@@ -1419,7 +1489,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Cybersecurity and Cryptography",
@@ -1439,7 +1510,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Nano- computing",
@@ -1459,7 +1531,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Intelligent Decision Support Systems",
@@ -1479,7 +1552,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Machine learning text mining",
@@ -1499,7 +1573,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Digital Communicatio n",
@@ -1519,7 +1594,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Robotics Modeling & Control",
@@ -1539,7 +1615,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "elec",
@@ -1559,7 +1636,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     }
    ],
    "counts": {
@@ -1590,7 +1668,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (1)",
@@ -1610,7 +1689,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (1)",
@@ -1630,7 +1710,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Chemistry (1)",
@@ -1650,7 +1731,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "societal issues",
@@ -1670,7 +1752,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Differential Equations",
@@ -1690,7 +1773,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Principles of Architectural Construction",
@@ -1710,7 +1794,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Surveying (1)",
@@ -1730,7 +1815,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Theory of structures (1)",
@@ -1750,7 +1836,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Properties and Testing of construction materials (1)",
@@ -1770,7 +1857,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Drawing by computers",
@@ -1790,7 +1878,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Architectural Construction",
@@ -1810,7 +1899,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Theory of structures (2)",
@@ -1830,7 +1920,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Properities and Testing of construction materials (2)",
@@ -1850,7 +1941,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Surveying (2)",
@@ -1870,7 +1962,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Geology",
@@ -1890,7 +1983,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Communication skills",
@@ -1910,7 +2004,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Architectural design and construction",
@@ -1930,7 +2025,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Architectural construction and finishing materials",
@@ -1950,7 +2046,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of Reinforced concrete",
@@ -1970,7 +2067,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Fluid Mechanics",
@@ -1990,7 +2088,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Laws and legislations in civil engineering",
@@ -2010,7 +2109,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Statical applications in engineering",
@@ -2030,7 +2130,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "sanitary installations indoor",
@@ -2050,7 +2151,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Architectural construction and building technology",
@@ -2070,7 +2172,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Theory of structures (3)",
@@ -2090,7 +2193,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Economy",
@@ -2110,7 +2214,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of Reinforced concrete (2)",
@@ -2130,7 +2235,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Geotechnical Engineering (1)",
@@ -2150,7 +2256,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Professional Ethics",
@@ -2170,7 +2277,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "working drawings",
@@ -2190,7 +2298,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of Reinforced concrete (3)",
@@ -2210,7 +2319,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of Steel Structures (1)",
@@ -2230,7 +2340,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Geotechnical Engineering (2)",
@@ -2250,7 +2361,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Transportation &Traffic Engineering",
@@ -2270,7 +2382,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Technical Reports writing in civil engineering",
@@ -2290,7 +2403,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Executive Designs",
@@ -2310,7 +2424,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced construction materials",
@@ -2330,7 +2445,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Tenders and construction contracts",
@@ -2350,7 +2466,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Construction and building equipment",
@@ -2370,7 +2487,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Sanitary Engineering (1)",
@@ -2390,7 +2508,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Geotechnical Engineering (3)",
@@ -2410,7 +2529,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Inspection and Quality Control",
@@ -2430,7 +2550,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Specification and Quantities",
@@ -2450,7 +2571,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Graduation Project",
@@ -2470,7 +2592,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "History of Architecture",
@@ -2490,7 +2613,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "landscape",
@@ -2510,7 +2634,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Regional and City Planning",
@@ -2530,7 +2655,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of pre- stressed Reinforced concrete",
@@ -2550,7 +2676,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computerized Structural Analysis",
@@ -2570,7 +2697,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of RC water tank",
@@ -2590,7 +2718,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Systems of Traffic Management",
@@ -2610,7 +2739,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Soil Improvement",
@@ -2630,7 +2760,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Methods of Repair and strengthening of R.C Structures",
@@ -2650,7 +2781,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Earthquake and Wind Engineering",
@@ -2670,7 +2802,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced Structural Design of Highway Engineering",
@@ -2690,7 +2823,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Quality and safety management",
@@ -2710,7 +2844,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Construction and Project Management",
@@ -2730,7 +2865,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Claims and Dispute Resolution",
@@ -2750,7 +2886,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Water and Sanitary Network",
@@ -2770,7 +2907,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Technical English Language",
@@ -2790,7 +2928,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Technology nd programming in Python",
@@ -2810,7 +2949,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering History and technology",
@@ -2830,7 +2970,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Drawing & Projection (1)",
@@ -2850,7 +2991,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Drawing & Projection (2)",
@@ -2870,7 +3012,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Production Technology",
@@ -2890,7 +3033,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (2)",
@@ -2910,7 +3054,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mathematics (2)",
@@ -2930,7 +3075,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (2)",
@@ -2950,7 +3096,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     }
    ],
    "counts": {
@@ -2981,7 +3128,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mathematics (2)",
@@ -3001,7 +3149,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (2)",
@@ -3021,7 +3170,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (2)",
@@ -3041,7 +3191,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering drawing with computer",
@@ -3061,7 +3212,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Foreign Language",
@@ -3081,7 +3233,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Principles of Manufacturing Engineering",
@@ -3101,7 +3254,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "History of Engineering and Technology",
@@ -3121,7 +3275,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     }
    ],
    "counts": {
@@ -3152,7 +3307,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mathematics (1)",
@@ -3172,7 +3328,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (1)",
@@ -3192,7 +3349,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (1)",
@@ -3212,7 +3370,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Chemistry (1)",
@@ -3232,7 +3391,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computers Technology and Programming",
@@ -3252,7 +3412,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mathematics (2)",
@@ -3272,7 +3433,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Physics (2)",
@@ -3292,7 +3454,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Principles of Manufacturing Engineering",
@@ -3312,7 +3475,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Engineering Mechanics (2)",
@@ -3332,7 +3496,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Foreign Language",
@@ -3352,7 +3517,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "History of Engineering and Technology",
@@ -3372,7 +3538,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Aided Mechanical Drawing",
@@ -3392,7 +3559,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Applied Engineering Mechanics",
@@ -3412,7 +3580,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Thermodynamics (1)",
@@ -3432,7 +3601,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electrical and Electronic Circuits",
@@ -3452,7 +3622,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Differential equations",
@@ -3472,7 +3643,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Digital Circuits Design and Microprocessors",
@@ -3492,7 +3664,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Stress analysis",
@@ -3512,7 +3685,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechanics of Materials Testing",
@@ -3532,7 +3706,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Fluid Mechanics (1)",
@@ -3552,7 +3727,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mathematical Transformations",
@@ -3572,7 +3748,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechanics of Machines",
@@ -3592,7 +3769,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Aided Mechanical Design (1)",
@@ -3612,7 +3790,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Automatic control (1)",
@@ -3632,7 +3811,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechatronics Engineering",
@@ -3652,7 +3832,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Data Structures and Design & analysis of algorithms",
@@ -3672,7 +3853,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Aided Mechanical Design (2)",
@@ -3692,7 +3874,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Digital Control",
@@ -3712,7 +3895,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Electric Motors and Special Electric Machine s",
@@ -3732,7 +3916,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Sensors and Measurement Devices",
@@ -3752,7 +3937,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechanica l Vibration",
@@ -3772,7 +3958,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Power Electronics (1)",
@@ -3792,7 +3979,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Hydraulic and Pneumati c Circuits",
@@ -3812,7 +4000,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial Automatio n and Control",
@@ -3832,7 +4021,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Microcontrolle rs and Interfaces",
@@ -3852,7 +4042,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Introductio n to Robotics",
@@ -3872,7 +4063,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Computer Aided Modeling and Simulation",
@@ -3892,7 +4084,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechatronic s Systems (1)",
@@ -3912,7 +4105,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Compute r Vision",
@@ -3932,7 +4126,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Project (1)",
@@ -3952,7 +4147,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechatronics Systems (2)",
@@ -3972,7 +4168,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Robots Dynamic and Control",
@@ -3992,7 +4189,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced Control using PLC",
@@ -4012,7 +4210,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Project (2)",
@@ -4032,7 +4231,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Artificial Intelligence and applications",
@@ -4052,7 +4252,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Statistic s and Quality Control",
@@ -4072,7 +4273,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial Sensors Applications",
@@ -4092,7 +4294,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Industrial Automation Applications",
@@ -4112,7 +4315,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Introduction to UGV Systems",
@@ -4132,7 +4336,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Mechanics of Mobile Robots",
@@ -4152,7 +4357,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Advanced Electro- Pneumatics",
@@ -4172,7 +4378,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "CNC Machines",
@@ -4192,7 +4399,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Control of Mobile Robots",
@@ -4212,7 +4420,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     },
     {
      "title": "Design of UGV",
@@ -4232,7 +4441,8 @@
      "prerequisite": "",
      "description": null,
      "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source"
+     "source_kind": "own_source",
+     "source_page": null
     }
    ],
    "counts": {

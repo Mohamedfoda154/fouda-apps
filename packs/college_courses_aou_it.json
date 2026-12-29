@@ -9,11 +9,12 @@
  "source_kind": "official_study_plan_pdfs",
  "source_note": "5 خطط PDF رسمية على aou.edu.eg معتمدة من الجامعة المفتوحة OU، بتوزيع صريح على فصول دراسية",
  "term_scope_note": "كل خطة تطبع الفصول صريحة: 1st/2nd مع «(NN CHs)» لكل فصل، فـ term_scope = semester لكل صف.",
- "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdfplumber). تحقّق: مجموع كل فصل مطابق لعدد الساعات المطبوع بجواره في أربع خطط من الخمس (AI, CS, Data Science, Web Development) — 13/14/18/15/16/20/20/15 للذكاء الاصطناعي وعلوم الكمبيوتر، و13/14/14/20/16/19/20/15 لعلوم البيانات، و13/14/14/19/16/20/20/15 لتطوير الويب. الأمن السيبراني: الصفوف كاملة لكن المصدر نفسه يطبع فصلًا رابعًا بـ20 ساعة ومجموع صفوفه 19، وفصلًا سادسًا بـ19 ساعة ومجموع صفوفه 20 (تبادل مطبوع) — سجّلته كما هو ولم أعدّل رقمًا. صفوف بلا كود (خانات اختيارية مثل «Faculty Elective» أو «A module from University Requirement/Elective») سُجّلت بـ source_kind = bylaw_slot_placeholder وبلا كود.  | تصحيح: term_scope كان قيمة نصية غير قياسية في 132 صف → null.",
+ "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdfplumber). تحقّق: مجموع كل فصل مطابق لعدد الساعات المطبوع بجواره في أربع خطط من الخمس (AI, CS, Data Science, Web Development) — 13/14/18/15/16/20/20/15 للذكاء الاصطناعي وعلوم الكمبيوتر، و13/14/14/20/16/19/20/15 لعلوم البيانات، و13/14/14/19/16/20/20/15 لتطوير الويب. الأمن السيبراني: الصفوف كاملة لكن المصدر نفسه يطبع فصلًا رابعًا بـ20 ساعة ومجموع صفوفه 19، وفصلًا سادسًا بـ19 ساعة ومجموع صفوفه 20 (تبادل مطبوع) — سجّلته كما هو ولم أعدّل رقمًا. صفوف بلا كود (خانات اختيارية مثل «Faculty Elective» أو «A module from University Requirement/Elective») سُجّلت بـ source_kind = bylaw_slot_placeholder وبلا كود.  | تصحيح: term_scope كان قيمة نصية غير قياسية في 132 صف → null. | تنظيف: 1 صف مكرر حرفيًا اتشال، و0 صف اتضاف له source_page:null.",
  "counts": {
   "total": 132,
   "unique_codes": 49,
-  "programs": 5
+  "programs": 5,
+  "courses": 131
  },
  "programs": [
   {
@@ -331,18 +332,6 @@
      "term_evidence": "جدول الخطة يطبع «2nd (15 CHs)» لكل فصل — ص 1",
      "source": "https://www.aou.edu.eg/admission/PublishingImages/Lists/UndergraduatePrograms/AllItems/Artificial%20intelligence%20%20Plan.pdf",
      "prerequisite": "TM471A",
-     "source_page": 1,
-     "semester_label": "2nd"
-    },
-    {
-     "title": "Faculty Elective",
-     "code": null,
-     "credits": 3,
-     "source_kind": "bylaw_slot_placeholder",
-     "term_scope": null,
-     "term_evidence": "جدول الخطة يطبع «2nd (15 CHs)» لكل فصل — ص 1",
-     "source": "https://www.aou.edu.eg/admission/PublishingImages/Lists/UndergraduatePrograms/AllItems/Artificial%20intelligence%20%20Plan.pdf",
-     "prerequisite": null,
      "source_page": 1,
      "semester_label": "2nd"
     }

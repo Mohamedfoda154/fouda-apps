@@ -7,7 +7,7 @@
  "updated": "2026-12-29",
  "counts": {
   "programs": 1,
-  "courses": 68
+  "courses": 67
  },
  "programs": [
   {
@@ -285,17 +285,6 @@
      "title": "clinical ECX1106- SIM1107- SIM1213",
      "code": "ECX2223",
      "credits": 4,
-     "source_kind": "own_source",
-     "term_scope": null,
-     "term_evidence": "المصدر يسمّي الفصل صريحًا: «Level 2 - Second Semester».",
-     "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
-     "prerequisite": null,
-     "source_page": null
-    },
-    {
-     "title": "University ---- *",
-     "code": null,
-     "credits": 1,
      "source_kind": "own_source",
      "term_scope": null,
      "term_evidence": "المصدر يسمّي الفصل صريحًا: «Level 2 - Second Semester».",
@@ -768,6 +757,6 @@
    ]
   }
  ],
- "coverage_note": "كلية الطب البشري — جامعة بدر بالقاهرة، من «Med-departments-programs.pdf» على buc.edu.eg. 68 مقررًا في 5 مستويات × فصلين، بالكود والاسم الإنجليزي والساعات المعتمدة والمتطلبات السابقة. كل فصل طابق صف «Total» المطبوع في المصدر (نظري/عملي/معتمد). صفوف المقررات الاختيارية مطبوعة بلا كود («---») فسُجّلت code كما هو مطبوع وcredits من العمود. term_scope = semester لأن المصدر يسمّي الفصل صريحًا لكل مستوى. المصدر لا يطبع وصفًا للمقررات. | تصحيح: term_scope كان قيمة نصية غير قياسية في 68 صف → null.",
+ "coverage_note": "كلية الطب البشري — جامعة بدر بالقاهرة، من «Med-departments-programs.pdf» على buc.edu.eg. 68 مقررًا في 5 مستويات × فصلين، بالكود والاسم الإنجليزي والساعات المعتمدة والمتطلبات السابقة. كل فصل طابق صف «Total» المطبوع في المصدر (نظري/عملي/معتمد). صفوف المقررات الاختيارية مطبوعة بلا كود («---») فسُجّلت code كما هو مطبوع وcredits من العمود. term_scope = semester لأن المصدر يسمّي الفصل صريحًا لكل مستوى. المصدر لا يطبع وصفًا للمقررات. | تصحيح: term_scope كان قيمة نصية غير قياسية في 68 صف → null. | تنظيف: 1 صف مكرر حرفيًا اتشال، و0 صف اتضاف له source_page:null.",
  "note": "مصدر واحد لكل الملف: Med-departments-programs.pdf (13 صفحة، طبقة نص)."
 }
