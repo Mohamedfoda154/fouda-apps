@@ -1,0 +1,880 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "benha",
+ "university_name": "جامعة بنها",
+ "college": "physical_therapy",
+ "college_name": "كلية العلاج الطبيعي — جامعة بنها",
+ "note": "مقررات كلية العلاج الطبيعي جامعة بنها (بكالوريوس العلاج الطبيعي) من الخطة الدراسية الرسمية على موقع الكلية: كود المقرر والاسم العربي والإنجليزي والساعات المعتمدة، موزعة على 5 مستويات وفصلين.",
+ "coverage_note": "المصدر: mail.fpt.bu.edu.eg/images/study_plan.pdf — الخطة الدراسية الرسمية (10 فصول على 5 مستويات). الإجمالي 74 مقررًا بكود مطبوع: المستوى 1 18، المستوى 2 15، المستوى 3 16، المستوى 4 12، المستوى 5 13. الساعات المعتمدة مطبوعة (71/74)، ومكتوبة كسور (3.5، 2.5) زي ما هي في المصدر. term_scope لكل مقرر من عنوان الفصل (First/Second Semester). **الأسماء العربية**: 38 مقرر كان اسمه العربي متقطع/ناقص في طبقة النص، فاتحفظ بالاسم الإنجليزي اللي في نفس الصف بدل التخمين. **المتطلب السابق**: مش مسحوب في الملف (مطبوع في جدول منفصل «المتطلبات السابقة» في ملف اللائحة الكاملة) فـ prerequisite = null. **ملاحظة**: ملف اللائحة الكاملة (Bachlor_degree_of_physical_therapy_arabic_edition_1.pdf) فيه 206 ساعة معتمدة و5 مستويات بنفس المقررات تقريبًا — الخطة الدراسية دي هي الأوضح في الطبقة النصية فاعتمدتها.",
+ "counts": {
+  "programs": 5,
+  "courses": 74
+ },
+ "programs": [
+  {
+   "name": "المستوى 1 — كلية العلاج الطبيعي جامعة بنها",
+   "program_type": "مستوى",
+   "note": "",
+   "counts": {
+    "courses": 18
+   },
+   "courses": [
+    {
+     "title": "التشريح الآدمى (Human Anatomy I)",
+     "code": "017101",
+     "credits": 3.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم وظائف الأعضاء (Physiology I)",
+     "code": "017105",
+     "credits": 3.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الأنسجة (Histology I)",
+     "code": "017109",
+     "credits": 2.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "صحة عامة (Public Health)",
+     "code": "017122",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "لغة إنجليزية (English)",
+     "code": "017148",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "آداب وقوانين المهنة",
+     "code": "017132",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الطبيعة الحيوية (Biophysics)",
+     "code": "017112",
+     "credits": 3.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مهارات الكمبيوتر (Computer skills)",
+     "code": "017133",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم النفس (Psychology)",
+     "code": "017139",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Human Anatomy II",
+     "code": "017102",
+     "credits": 3.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم وظائف الأعضاء (Physiology II)",
+     "code": "017106",
+     "credits": 2.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "كيمياء حيوية (Biochemistry I)",
+     "code": "017113",
+     "credits": 2.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الانسجة (Histology II)",
+     "code": "017110",
+     "credits": 1.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الأمراض (Pathology I)",
+     "code": "017115",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دراسة حركة (Kinesiology)",
+     "code": "017134",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "حقوق الانسان (Human rights)",
+     "code": "017149",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مهارات الاتصال (Communication skills)",
+     "code": "017140",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الاجتماع (Sociology)",
+     "code": "017141",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 1 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "المستوى 2 — كلية العلاج الطبيعي جامعة بنها",
+   "program_type": "مستوى",
+   "note": "",
+   "counts": {
+    "courses": 15
+   },
+   "courses": [
+    {
+     "title": "Neuroanatomy",
+     "code": "017104",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Physiology III",
+     "code": "017107",
+     "credits": 2.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "كيمياء حيوية (Biochemistry II)",
+     "code": "017114",
+     "credits": 2.5,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إختبارات ومقاييس",
+     "code": "017117",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العالج المائي (Hydrotherapy)",
+     "code": "017119",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ميكانيكا حيوية (Biomechanics)",
+     "code": "017135",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العالج الكهربائي (Electrotherapy I)",
+     "code": "017120",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم نفس معاقيين",
+     "code": "017111",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Human Anatomy III",
+     "code": "017103",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Exercise Physiology",
+     "code": "017123",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Physiology IV",
+     "code": "017108",
+     "credits": 1.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Electrotherapy II",
+     "code": "017121",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العالج اليدوي (Manual Therapy)",
+     "code": "017126",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "health professions",
+     "code": "017142",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ميكانيكا حيويه (Biomechanics II)",
+     "code": "017136",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 2 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "المستوى 3 — كلية العلاج الطبيعي جامعة بنها",
+   "program_type": "مستوى",
+   "note": "",
+   "counts": {
+    "courses": 16
+   },
+   "courses": [
+    {
+     "title": "علم الأمراض (Pathology II)",
+     "code": "017116",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دموية",
+     "code": "017201",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قلب وأوعية دموية",
+     "code": "017202",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم المناعة (Immunology)",
+     "code": "017203",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تمرينات عالجية",
+     "code": "017125",
+     "credits": 3,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مبادىء التأهيل",
+     "code": "017138",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التغذية العالجية (Nutrition)",
+     "code": "017204",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التعليم والتعلم",
+     "code": "017143",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الادوية (Pharmacology)",
+     "code": "017127",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أمرض باطنة وعناية",
+     "code": "017205",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "and Intensive Care",
+     "code": "017206",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Organization and",
+     "code": "017303",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أمراض نساء وتوليد",
+     "code": "017301",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تقييم وعالج السمنة (Obesity Management)",
+     "code": "017309",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الأشعة والتصوير",
+     "code": "017211",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التفكير العلمي (Scientific thinking)",
+     "code": "017244",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 3 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "المستوى 4 — كلية العلاج الطبيعي جامعة بنها",
+   "program_type": "مستوى",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "علم الاصابات (Traumatology)",
+     "code": "017401",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أمراض العظام",
+     "code": "017402",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العضلى الهيكلى",
+     "code": "017403",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إحصاء طبى (Biostatistics)",
+     "code": "017128",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب المجتمع (Community Medicine)",
+     "code": "017129",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Hospitals - -",
+     "code": "017408",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الإكلينيكى فى",
+     "code": "017407",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أمراض جلدية (Dermatology)",
+     "code": "017501",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Burn and Plastic",
+     "code": "017503",
+     "credits": 3.5,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الإكلينيكية المعتمدة (Evidence Based)",
+     "code": "017130",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ميكانيكا العمل (Ergonomics)",
+     "code": "017137",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مبادئ الجودة (Quality principles)",
+     "code": "017306",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 4 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "المستوى 5 — كلية العلاج الطبيعي جامعة بنها",
+   "program_type": "مستوى",
+   "note": "",
+   "counts": {
+    "courses": 13
+   },
+   "courses": [
+    {
+     "title": "إلضطرابات (for Neuromuscular)",
+     "code": "017602",
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Electrodiagnosis",
+     "code": "017603",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Psychiatry",
+     "code": "017604",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التحكم الحركي (Motor Control)",
+     "code": "017606",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تأهيل الاتزان",
+     "code": "017609",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "عالج الألم (Pain management)",
+     "code": "017607",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول الفصل الأول للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النمو والتطور (Motor Development)",
+     "code": "017702",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Therapy And Its",
+     "code": "017703",
+     "credits": 6,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تأهيل الأطفال",
+     "code": "017704",
+     "credits": 4,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "أمراض مسنين (Geriatric)",
+     "code": "017207",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تأهيل مسنيين",
+     "code": "017208",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Diagnosis in",
+     "code": "017705",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "ومشروع البحث (Project)",
+     "code": "017131",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول الفصل الثاني للمستوى 5 في الخطة الدراسية الرسمية — عمود «الساعات المعتمدة».",
+     "source": "https://mail.fpt.bu.edu.eg/images/study_plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}
