@@ -1,0 +1,1347 @@
+{
+  "id": "buc_biotechnology_nano",
+  "university": "buc",
+  "university_name": "جامعة بدر بالقاهرة",
+  "college": "biotechnology_nano",
+  "college_name": "كلية التكنولوجيا الحيوية — برنامج بيوتكنولوجيا النانو",
+  "year": "2021/2022",
+  "source": {
+    "primary": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+    "page": "https://buc.edu.eg/new-undergraduate/biotechnology-new/",
+    "notes": "«اللائحة الداخلية لكلية التكنولوجيا الحيوية — مرحلة البكالوريوس بنظام الساعات المعتمدة» (57 صفحة، PDF بطبقة نص). المستوى الأول والثاني موحّد لكل الشعب (جداول 1–4)، ثم لكل برنامج جداول مقررات إجبارية تخصصية (10 ساعات لكل فصل دراسي) وجداول مقررات اختيارية تخصصية (pool)."
+  },
+  "counts": {
+    "courses": 55,
+    "compulsory": 39,
+    "optional": 16,
+    "levels": 4
+  },
+  "credits_total": {
+    "value": 136,
+    "sum_of_rows": 164,
+    "source_note": "اللائحة تنص على 136 ساعة معتمدة. كل فصل في المستويات 3–4 = 16 ساعة (10 إجباري + 6 من الاختياري)، والمستوى 1–2 = 19/20/19/18 كما يطبع كل جدول. مجموع الصفوف في الملف يشمل كل صفوف قوائم الاختياري (pool) لا الستة المختارة فقط، فالمجموع أكبر من 136 بطبيعته."
+  },
+  "coverage_note": "برنامج بيوتكنولوجيا النانو (Nano Biotechnology) — كلية التكنولوجيا الحيوية، جامعة بدر بالقاهرة، من اللائحة الداخلية المنشورة على buc.edu.eg. 55 صفًا: 39 إجباري (المستوى 1–2 المشترك + إجباري التخصص) و16 في قوائم الاختياري. **المستوى الأول والثاني مشترك بين كل شعب الكلية** (المصدر ينص على ذلك) وسُجّل كما هو في كل ملف برنامج. كل فصل في المستويين 3–4: 10 ساعات إجبارية مطابقة لصف «إجمالي» المطبوع، + الطالب يختار مقررين اختياريين (6 ساعات) من جدول الاختياري للوصول إلى 16 ساعة المطبوعة. لذلك صفوف الاختياري مسجّلة كقائمة كاملة (pool) وrequirement = اختياري، وليست الستة المختارة. term = t1/t2 حسب «الفصل الدراسي الأول/الثاني». المصدر لا يطبع متطلبات سابقة لكل مقرر في هذه الجداول، ولا يطبع وصفًا للمقررات. ملاحظة توفيق: مجموع الجداول (76 للمستوى 1–2 + 40 إجباري تخصصي + 24 اختياري) = 140، بينما اللائحة تذكر 136 ساعة — الفرق 4 ساعات غير مفسّر في المصدر، وسُجّلت الأرقام كما هي.",
+  "programs": [
+    {
+      "id": "level_1_t1",
+      "name": "المستوى 1 — الفصل الدراسي الأول",
+      "counts": {
+        "courses": 7
+      },
+      "credits_sum_of_rows": 19,
+      "printed_total_credits": 19,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "Bio-1101",
+          "name_en": "Cell biology I",
+          "name": "Cell biology I",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Cell biology I"
+        },
+        {
+          "code": "F/R-0001",
+          "name_en": "English I",
+          "name": "English I",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "English I"
+        },
+        {
+          "code": "F/R-0003",
+          "name_en": "Computer I",
+          "name": "Computer I",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Computer I"
+        },
+        {
+          "code": "InB-1101",
+          "name_en": "Instrumentation",
+          "name": "Instrumentation",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Instrumentation"
+        },
+        {
+          "code": "NaB-1101",
+          "name_en": "Biophysics",
+          "name": "Biophysics",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Biophysics"
+        },
+        {
+          "code": "NaB-1102",
+          "name_en": "Mathematics",
+          "name": "Mathematics",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Mathematics"
+        },
+        {
+          "code": "UnR-110/0",
+          "name_en": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)",
+          "name": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)"
+        }
+      ]
+    },
+    {
+      "id": "level_1_t2",
+      "name": "المستوى 1 — الفصل الدراسي الثاني",
+      "counts": {
+        "courses": 8
+      },
+      "credits_sum_of_rows": 20,
+      "printed_total_credits": 20,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "Bio-1202",
+          "name_en": "Genetics",
+          "name": "Genetics",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Genetics"
+        },
+        {
+          "code": "Bio-1203",
+          "name_en": "Cell physiology",
+          "name": "Cell physiology",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Cell physiology"
+        },
+        {
+          "code": "F/R-0002",
+          "name_en": "English II",
+          "name": "English II",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "English II"
+        },
+        {
+          "code": "F/R-0004",
+          "name_en": "Computer II",
+          "name": "Computer II",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Computer II"
+        },
+        {
+          "code": "F/R-0006",
+          "name_en": "Introduction to Biotechnology",
+          "name": "Introduction to Biotechnology",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Introduction to Biotechnology"
+        },
+        {
+          "code": "PhB-1202",
+          "name_en": "Chemistry",
+          "name": "Chemistry",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Chemistry"
+        },
+        {
+          "code": "PhB-1203",
+          "name_en": "General Microbiology",
+          "name": "General Microbiology",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "General Microbiology"
+        },
+        {
+          "code": "UnR-120/0",
+          "name_en": "أحد المقررات الجامعية الإجبارية من الجدول (A)",
+          "name": "أحد المقررات الجامعية الإجبارية من الجدول (A)",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "أحد المقررات الجامعية الإجبارية من الجدول (A)"
+        }
+      ]
+    },
+    {
+      "id": "level_2_t1",
+      "name": "المستوى 2 — الفصل الدراسي الأول",
+      "counts": {
+        "courses": 6
+      },
+      "credits_sum_of_rows": 19,
+      "printed_total_credits": 19,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "Bio-2105",
+          "name_en": "Cellular & Molecular Biology",
+          "name": "Cellular & Molecular Biology",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Cellular & Molecular Biology"
+        },
+        {
+          "code": "Bio-2106",
+          "name_en": "Gene Expression",
+          "name": "Gene Expression",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Gene Expression"
+        },
+        {
+          "code": "Bio-2107",
+          "name_en": "Immunology",
+          "name": "Immunology",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Immunology"
+        },
+        {
+          "code": "EnB-2101",
+          "name_en": "Toxicology",
+          "name": "Toxicology",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Toxicology"
+        },
+        {
+          "code": "PhB-2104",
+          "name_en": "Organic Chemistry",
+          "name": "Organic Chemistry",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Organic Chemistry"
+        },
+        {
+          "code": "UnR-210/0",
+          "name_en": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
+          "name": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
+        }
+      ]
+    },
+    {
+      "id": "level_2_t2",
+      "name": "المستوى 2 — الفصل الدراسي الثاني",
+      "counts": {
+        "courses": 6
+      },
+      "credits_sum_of_rows": 18,
+      "printed_total_credits": 18,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "Bio-2208",
+          "name_en": "Genetic Engineering",
+          "name": "Genetic Engineering",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Genetic Engineering"
+        },
+        {
+          "code": "Bio-2209",
+          "name_en": "Bioinformatics",
+          "name": "Bioinformatics",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Bioinformatics"
+        },
+        {
+          "code": "F/R-2205",
+          "name_en": "Basis of Biosafety",
+          "name": "Basis of Biosafety",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Basis of Biosafety"
+        },
+        {
+          "code": "MdB-2201",
+          "name_en": "Pathophysiology",
+          "name": "Pathophysiology",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Pathophysiology"
+        },
+        {
+          "code": "UnR-220/0",
+          "name_en": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
+          "name": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
+        },
+        {
+          "code": "UnR-220/1",
+          "name_en": "مقرر جامعة اختياري من الجدول (B)",
+          "name": "مقرر جامعة اختياري من الجدول (B)",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": null,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "مقرر جامعة اختياري من الجدول (B)"
+        }
+      ]
+    },
+    {
+      "id": "level_3_t1",
+      "name": "المستوى 3 — الفصل الدراسي الأول",
+      "counts": {
+        "courses": 3
+      },
+      "credits_sum_of_rows": 10,
+      "printed_total_credits": 16,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "NaB-3103",
+          "name_en": "Nano materials synthesis",
+          "name": "Nano materials synthesis",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano materials synthesis"
+        },
+        {
+          "code": "NaB-3104",
+          "name_en": "Nano characterization techniques",
+          "name": "Nano characterization techniques",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano characterization techniques"
+        },
+        {
+          "code": "NaB-3105",
+          "name_en": "Nano chemistry",
+          "name": "Nano chemistry",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano chemistry"
+        }
+      ]
+    },
+    {
+      "id": "level_3_t2",
+      "name": "المستوى 3 — الفصل الدراسي الثاني",
+      "counts": {
+        "courses": 3
+      },
+      "credits_sum_of_rows": 10,
+      "printed_total_credits": 16,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "NaB-3206",
+          "name_en": "Nano material applications",
+          "name": "Nano material applications",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano material applications"
+        },
+        {
+          "code": "NaB-3207",
+          "name_en": "Economics of Nano technology",
+          "name": "Economics of Nano technology",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Economics of Nano technology"
+        },
+        {
+          "code": "NaB-3208",
+          "name_en": "Nanophysics",
+          "name": "Nanophysics",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nanophysics"
+        }
+      ]
+    },
+    {
+      "id": "level_4_t1",
+      "name": "المستوى 4 — الفصل الدراسي الأول",
+      "counts": {
+        "courses": 3
+      },
+      "credits_sum_of_rows": 10,
+      "printed_total_credits": 16,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "NaB-4118",
+          "name_en": "Nano Quantum Mechanics",
+          "name": "Nano Quantum Mechanics",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano Quantum Mechanics"
+        },
+        {
+          "code": "NaB-4119",
+          "name_en": "Integrated circuit design",
+          "name": "Integrated circuit design",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Integrated circuit design"
+        },
+        {
+          "code": "NaB-4120",
+          "name_en": "Semiconductor physics",
+          "name": "Semiconductor physics",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Semiconductor physics"
+        }
+      ]
+    },
+    {
+      "id": "level_4_t2",
+      "name": "المستوى 4 — الفصل الدراسي الثاني",
+      "counts": {
+        "courses": 3
+      },
+      "credits_sum_of_rows": 10,
+      "printed_total_credits": 16,
+      "program_type": "level_term",
+      "courses": [
+        {
+          "code": "NaB-4221",
+          "name_en": "Nano-composite Technology",
+          "name": "Nano-composite Technology",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Nano-composite Technology"
+        },
+        {
+          "code": "NaB-4222",
+          "name_en": "Energy conversion materials",
+          "name": "Energy conversion materials",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Energy conversion materials"
+        },
+        {
+          "code": "NaB-4223",
+          "name_en": "Chemistry of nanostructures",
+          "name": "Chemistry of nanostructures",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": null,
+          "title": "Chemistry of nanostructures"
+        }
+      ]
+    },
+    {
+      "id": "elective_pool",
+      "name": "قائمة المقررات الاختيارية التخصصية (يختار الطالب مقررين لكل فصل = 6 ساعات)",
+      "counts": {
+        "courses": 16
+      },
+      "credits_sum_of_rows": 48,
+      "program_type": "elective_pool",
+      "courses": [
+        {
+          "code": "NaB-3209",
+          "name_en": "Nano Technology I",
+          "name": "Nano Technology I",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano Technology I"
+        },
+        {
+          "code": "NaB-3210",
+          "name_en": "Management of Nano- technology",
+          "name": "Management of Nano- technology",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Management of Nano- technology"
+        },
+        {
+          "code": "NaB-3211",
+          "name_en": "Semiconductor applications",
+          "name": "Semiconductor applications",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 4,
+            "practical": 1,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Semiconductor applications"
+        },
+        {
+          "code": "NaB-3212",
+          "name_en": "Nano composite science",
+          "name": "Nano composite science",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano composite science"
+        },
+        {
+          "code": "NaB-3213",
+          "name_en": "Nano electrochemistry",
+          "name": "Nano electrochemistry",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano electrochemistry"
+        },
+        {
+          "code": "NaB-3214",
+          "name_en": "Nano application in medicine",
+          "name": "Nano application in medicine",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano application in medicine"
+        },
+        {
+          "code": "NaB-3215",
+          "name_en": "Nano application in pharmaceutics",
+          "name": "Nano application in pharmaceutics",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano application in pharmaceutics"
+        },
+        {
+          "code": "NaB-3216",
+          "name_en": "Nano application in therapeutics",
+          "name": "Nano application in therapeutics",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 4,
+            "practical": 1,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano application in therapeutics"
+        },
+        {
+          "code": "NaB-3217",
+          "name_en": "Nano application in food preservation",
+          "name": "Nano application in food preservation",
+          "name_ar": null,
+          "year": 3,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 4,
+            "practical": 1,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano application in food preservation"
+        },
+        {
+          "code": "NaB-4224",
+          "name_en": "Fabrication of nano materials",
+          "name": "Fabrication of nano materials",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Fabrication of nano materials"
+        },
+        {
+          "code": "NaB-4225",
+          "name_en": "Materials for energy conversion",
+          "name": "Materials for energy conversion",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Materials for energy conversion"
+        },
+        {
+          "code": "NaB-4226",
+          "name_en": "Nano electrochemistry",
+          "name": "Nano electrochemistry",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 4,
+            "practical": 1,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano electrochemistry"
+        },
+        {
+          "code": "NaB-4227",
+          "name_en": "Nano technology damage",
+          "name": "Nano technology damage",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Nano technology damage"
+        },
+        {
+          "code": "NaB-4228",
+          "name_en": "Solid state devices",
+          "name": "Solid state devices",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Solid state devices"
+        },
+        {
+          "code": "NaB-4229",
+          "name_en": "MEMS/NEMS Technology",
+          "name": "MEMS/NEMS Technology",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "MEMS/NEMS Technology"
+        },
+        {
+          "code": "NaB-4230",
+          "name_en": "Bio-Nanotechnology",
+          "name": "Bio-Nanotechnology",
+          "name_ar": null,
+          "year": 4,
+          "term": "unspecified",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
+          "title": "Bio-Nanotechnology"
+        }
+      ]
+    }
+  ],
+  "note": "موحّد الشكل: departments→programs، وكل مقرر خد مفتاح title (من name_en)؛ باقي الحقول زي ما هي. المستوى 1–2 مشترك بين شعب الكلية ومسجّل كما هو، وقوائم الاختياري مسجّلة pool كامل.",
+  "updated": "2026-12-29",
+  "version": 1
+}
