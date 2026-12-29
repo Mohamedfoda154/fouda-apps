@@ -80988,10 +80988,313 @@
     {
      "id": "commerce",
      "name": "كلية التجارة",
-     "site": "https://comm.bu.edu.eg/",
-     "status": "blocked",
-     "note": "اللائحة المنشورة (8 صفحات) صور ممسوحة، وصفحات اللوائح على الموقع وصفية من غير جداول مقررات.",
-     "programs": []
+     "site": "https://www.comm.bu.edu.eg/",
+     "years": 4,
+     "status": "partial",
+     "plans_url": "https://www.comm.bu.edu.eg/students-programs-and-courses",
+     "plans_note": "صفحة «البرامج والمقررات الدراسية» الرسمية على موقع كلية التجارة (جداول HTML لكل فرقة)",
+     "coverage_note": "37 مقرر من جداول الفرقة الأولى والثانية والثالثة (كود + اسم عربي + الفصل). صفحة الفرقة الرابعة منشورة بدون جدول مقررات، فاتسجلت ناقصة.",
+     "note": "المقررات متاحة من جداول الموقع؛ الكتب نفسها مش منشورة.",
+     "programs": [
+      {
+       "id": "p0",
+       "name": "الفرقة الأولى",
+       "groups": [
+        {
+         "id": "g0",
+         "name": "مقررات الفرقة",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "A111",
+           "name": "أصول المحاسبة المالية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "A112",
+           "name": "تطبيقات المحاسبة الإلكترونية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "M113",
+           "name": "أصول الإدارة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "E114",
+           "name": "مبادئ الإقتصاد",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "M115",
+           "name": "سلوك إدارى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "S116",
+           "name": "الرياضة البحتة للتجاريين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "E117",
+           "name": "إقتصاديات الموارد والبيئة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "A121",
+           "name": "محاسبة&nbsp; شركات الأشخاص",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "1126",
+           "name": "دراسات محاسبية وإدارية باللغة الإنجليزية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "M123",
+           "name": "إدارة عامه ومحلية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "E124",
+           "name": "التحليل الإقتصادى الجزئى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "S125",
+           "name": "إحصاء وصفى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "S126",
+           "name": "رياضيات التمويل والإستثمار",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p1",
+       "name": "الفرقة الثانية",
+       "groups": [
+        {
+         "id": "g0",
+         "name": "مقررات الفرقة",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "A211",
+           "name": "محاسبة متوسطة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "M212",
+           "name": "إدارة المشروعات الصغيرة",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "E214",
+           "name": "التحليل الإقتصادى الكلى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "E216",
+           "name": "إقتصاديات النقود والبنوك",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "SE217",
+           "name": "تطبيقات المحاسبة الإلكترونية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "A221",
+           "name": "المحاسبة فى شركات الأموال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "A222",
+           "name": "المحاسبة فى البورصات وأسواق المال",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "M223",
+           "name": "إدارة الإنتاج والعمليات",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "S225",
+           "name": "إحصاء تطبيقى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "S226",
+           "name": "الخطر والتامين",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "AS227",
+           "name": "قانون",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p2",
+       "name": "الفرقة الثالثة",
+       "groups": [
+        {
+         "id": "g0",
+         "name": "مقررات الفرقة",
+         "complete": false,
+         "subjects": [
+          {
+           "code": "A311",
+           "name": "أصول محاسبة التكاليف",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "3316",
+           "name": "تطبيقات محاسبية وإحصائية بإستخدام الحاسب الآلي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "3313",
+           "name": "الإقتصاد الدولي",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "S315",
+           "name": "العينات فى العلوم التجارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "S316",
+           "name": "أساليب التنبؤ الإحصائى فى الدراسات التجارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "AMES316",
+           "name": "فن كتابة التقارير التجارية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t1"
+          },
+          {
+           "code": "A321",
+           "name": "دراسات إحصائية وإقتصادية باللغة الإنجليزية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "M322",
+           "name": "إدارة التمويل والإستثمار",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "M323",
+           "name": "إدارة الموارد البشرية",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "E324",
+           "name": "التنميه والتخطيط الإقتصادى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "E325",
+           "name": "إقتصاديات المالية العامه",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "S326",
+           "name": "التحليل الكمى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          },
+          {
+           "code": "ME326",
+           "name": "تطبيقات إدارية وإقتصادية على الحاسب الإلكترونى",
+           "status": "none",
+           "note": "مفيش منشور",
+           "term": "t2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "pharmacy",
@@ -81036,9 +81339,9 @@
    ],
    "progress": {
     "colleges_total": 11,
-    "colleges_with_subjects": 4,
-    "colleges_blocked": 7,
-    "subjects": 1217
+    "colleges_with_subjects": 5,
+    "colleges_blocked": 6,
+    "subjects": 1254
    }
   },
   {
@@ -107208,22 +107511,22 @@
  ],
  "progress": {
   "colleges_total": 75,
-  "colleges_with_subjects": 37,
-  "colleges_blocked": 38,
-  "subjects_total": 10327,
+  "colleges_with_subjects": 38,
+  "colleges_blocked": 37,
+  "subjects_total": 10364,
   "note": "الحزمة ناقصة: الكليات المقفولة ليها زر صفحة اللوائح الرسمية بدل جدول مقررات.",
   "blocked_reason": "لوائح الكليات مش منشورة كملفات على مواقعها (لينكات «اضغط هنا» بدون عنوان)، أو منشورة بترميز نصي مكسور."
  },
  "counts": {
-  "subjects_total": 10327,
+  "subjects_total": 10364,
   "colleges_total": 75,
-  "colleges_with_subjects": 37,
-  "colleges_blocked": 38,
+  "colleges_with_subjects": 38,
+  "colleges_blocked": 37,
   "subjects_damietta": 515,
   "subjects_cairo": 355,
   "subjects_tanta": 5254,
   "subjects_alexandria": 807,
-  "subjects_benha": 1217,
+  "subjects_benha": 1254,
   "subjects_assiut": 216,
   "subjects_fayoum": 258,
   "subjects_sohag": 427,
