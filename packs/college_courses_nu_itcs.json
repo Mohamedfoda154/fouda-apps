@@ -6,10 +6,10 @@
  "college": "itcs",
  "college_name": "كلية تكنولوجيا المعلومات وعلوم الحاسب — School of Information Technology and Computer Science",
  "note": "مقررات كلية تكنولوجيا المعلومات وعلوم الحاسب بجامعة النيل: الكود والاسم الإنجليزي.",
- "coverage_note": "المصدر: صفحات «Courses» لبرامج كلية تكنولوجيا المعلومات وعلوم الحاسب على موقع جامعة النيل (itcs.nu.edu.eg). ٤ برامج بإجمالي 215 مقررًا. حدود: الصفحة بتعرض كود المقرر واسمه ووصف مختصر، من غير ساعات معتمدة ولا توزيع فصلي، فالساعات null. | **مراجعة 2026-12-29:** اتشال 4 صفوف لأنها مش قابلة للإثبات من أي مصدر منشور: «Mathematics & Basic Sciences» (عنوان قسم في صفحة الذكاء الاصطناعي مش مقرر)، و«Physics I» و«Electric and Electronic Circuits» و«Culculus II» (مش موجودين في أي من صفحات المصادر الأربعة). موقع NU مش بينشر لائحة PDF ولا خطة دراسية (‎/program/<x>/plan و/study-plan بيرجعوا 404)، فكل term_scope = null لأن المصدر مش مقسم فصول، ومش تخمين. صفحتان فقط من الست بيطبعوا كود المقرر (الذكاء الاصطناعي وbiomedical informatics)، والباقي أسماء بلا أكواد فسُجلت code = null.",
+ "coverage_note": "المصدر: صفحات «Courses» للبرامج الأربعة على itcs.nu.edu.eg، مقروءة كارت كارت من الـHTML (العنوان + الكود + اللينك + الوصف) مع كل صفحات الترقيم. ٤ برامج بإجمالي 215 مقررًا. حدود: الصفحة بتعرض الكود والاسم ووصف مختصر، من غير ساعات ولا توزيع فصلي، فالساعات null وكل term_scope = null. **مراجعة 2026-12-29:** (١) الذكاء الاصطناعي: صفحة البرنامج فيها ٢٩ كارت، ٢٨ بكود + كارت «Mathematics & Basic Sciences» بلا كود وبلا وصف وبلا جسم صفحة (عقدة فاضية) → مش مقرر، مش مدرج. AIS421 = «NLP Applications» (من خانة الكود في الكارت نفسه). AIS495 = «Senior Project I» وAIS496 = «Senior Project II»؛ الملف القديم كان حاطط عنوان Senior Project II على AIS495 وناقص AIS496 → اتصحح. MATH112i «Culculus II» موجود ككارت في صفحة الذكاء الاصطناعي بالكود ده فرجع. (٢) علوم الحاسب: «Physics I» = PHYS101C و«Electric and Electronic Circuits» = ECEN101C **موجودين فعلاً** ككارتين في صفحة علوم الحاسب (اتشالوا في مراجعة 12:37 بالغلط) → رجعوا؛ و«English I/II» اتاخدلهم كود ENGL-101/ENGL-102، و«Introduction to Logic and Critical Thinking» مطبوع بكود HUMA001/101. (٣) المعلوماتية الطبية الحيوية: كارت واحد على الموقع حقوله متبادلة (العنوان = BMD323 والكود = BIOMEDICALDATAACQUISITION)؛ سُجل بالكود BMD323 زي ما هو مطبوع في خانة العنوان. (٤) الأمن السيبراني: ٦٤ كارت = ٦٤ صف مطابقة كود بكود وعنوان بعنوان. التطبيع: شيل المسافة الداخلية بس (CSCI 451 → CSCI451)، الشرطة والسلاش زي ما هما مطبوعين.",
  "counts": {
-  "total": 211,
-  "unique_codes": 174,
+  "total": 215,
+  "unique_codes": 180,
   "programs": 4
  },
  "programs": [
@@ -453,6 +453,39 @@
      "source_page": null
     },
     {
+     "title": "Electric and Electronic Circuits",
+     "code": "ECEN101C",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
+     "prerequisite": null,
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-computer-science-cs/courses/electric-and-electronic-circuits"
+    },
+    {
+     "title": "English I",
+     "code": "ENGL-101",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "English II",
+     "code": "ENGL-102",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
      "title": "Intensive English",
      "code": "ENGL001",
      "credits": null,
@@ -486,30 +519,8 @@
      "source_page": null
     },
     {
-     "title": "English I",
-     "code": null,
-     "credits": null,
-     "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
-     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
-     "prerequisite": null,
-     "source_page": null
-    },
-    {
-     "title": "English II",
-     "code": null,
-     "credits": null,
-     "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
-     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
-     "prerequisite": null,
-     "source_page": null
-    },
-    {
      "title": "Introduction to Logic and Critical Thinking",
-     "code": "HUMA001",
+     "code": "HUMA001/101",
      "credits": null,
      "source_kind": "own",
      "term_scope": null,
@@ -640,6 +651,17 @@
      "source_page": null
     },
     {
+     "title": "Physics I",
+     "code": "PHYS101C",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/computer-science/courses",
+     "prerequisite": null,
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-computer-science-cs/courses/physics-i"
+    },
+    {
      "title": "Selected Topics in Egyptian & Arab Heritage",
      "code": "SSCI101",
      "credits": null,
@@ -693,7 +715,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/undergraduate-program-artificial"
     },
     {
      "title": "Machine Learning",
@@ -704,7 +726,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/machine-learning"
     },
     {
      "title": "Artificial Neural Networks",
@@ -715,7 +737,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/artificial-neural-networks"
     },
     {
      "title": "Optimization techniques",
@@ -726,7 +748,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/optimization-techniques"
     },
     {
      "title": "Data Mining and Statistical Analysis",
@@ -737,7 +759,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/data-mining-and-statistical"
     },
     {
      "title": "Digital Image Processing",
@@ -748,7 +770,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/digital-image-processing"
     },
     {
      "title": "Industrial/Research Training I",
@@ -759,7 +781,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/industrialresearch-training-i"
     },
     {
      "title": "Natural Language Processing",
@@ -770,7 +792,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/natural-language-processing"
     },
     {
      "title": "Deep Learning",
@@ -781,7 +803,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/deep-learning"
     },
     {
      "title": "NLP Applications",
@@ -792,7 +814,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/nlp-applications"
     },
     {
      "title": "Intelligent Decision Support Systems",
@@ -803,7 +825,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/intelligent-decision-support"
     },
     {
      "title": "Computer Vision",
@@ -814,7 +836,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/computer-vision"
     },
     {
      "title": "Computational Intelligence",
@@ -825,7 +847,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/computational-intelligence"
     },
     {
      "title": "Knowledge-based Systems",
@@ -836,7 +858,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/knowledge-based-systems"
     },
     {
      "title": "Selected Topics in Undergraduate Program of Artificial Intelligence (AI)",
@@ -847,7 +869,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/selected-topics-undergraduate"
     },
     {
      "title": "Expert Systems",
@@ -858,7 +880,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/expert-systems"
     },
     {
      "title": "Industrial/Research Training II",
@@ -869,10 +891,10 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/industrialresearch-training-ii"
     },
     {
-     "title": "Senior Project II",
+     "title": "Senior Project I",
      "code": "AIS495",
      "credits": null,
      "source_kind": "own",
@@ -880,7 +902,18 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/senior-project-i"
+    },
+    {
+     "title": "Senior Project II",
+     "code": "AIS496",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
+     "prerequisite": null,
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/senior-project-ii"
     },
     {
      "title": "Logic Design",
@@ -891,7 +924,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/logic-design"
     },
     {
      "title": "System Analysis and Design",
@@ -902,7 +935,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/system-analysis-and-design"
     },
     {
      "title": "Cloud Computing and Networking",
@@ -913,7 +946,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/cloud-computing-and-networking"
     },
     {
      "title": "Programming Numerical Methods",
@@ -924,7 +957,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/programming-numerical-methods"
     },
     {
      "title": "Introduction to IoT",
@@ -935,7 +968,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/introduction-iot"
     },
     {
      "title": "High Performance Computing",
@@ -946,7 +979,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/high-performance-computing"
     },
     {
      "title": "Real Time Operating Systems",
@@ -957,7 +990,7 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/real-time-operating-systems"
     },
     {
      "title": "Information and Cyber Security.",
@@ -968,7 +1001,18 @@
      "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
      "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
      "prerequisite": null,
-     "source_page": null
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/information-and-cyber-security"
+    },
+    {
+     "title": "Culculus II",
+     "code": "MATH112I",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "صفحة المقررات مش بتعرض مستوى/فصل لكل مقرر.",
+     "source": "https://itcs.nu.edu.eg/program/artificial-intelligence/courses",
+     "prerequisite": null,
+     "source_page": "https://itcs.nu.edu.eg/program/undergraduate-program-artificial-intelligence-ai/courses/culculus-ii"
     }
    ]
   },
