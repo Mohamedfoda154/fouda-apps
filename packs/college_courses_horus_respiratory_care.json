@@ -1,0 +1,992 @@
+{
+ "id": "horus_respiratory_care",
+ "university": "horus",
+ "university_name": "جامعة حورس",
+ "college": "respiratory_care",
+ "college_name": "كلية تكنولوجيا العلوم الصحية التطبيقية — تكنولوجيا الرعاية التنفسية",
+ "year": "2025/2026",
+ "source": {
+  "primary": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+  "page": "https://ahst.horus.edu.eg/students-student-manual/",
+  "notes": "دليل الطالب 2025 لكلية تكنولوجيا العلوم الصحية التطبيقية — جامعة حورس (34 صفحة، PDF بطبقة نص). جداول المقررات لكل برنامج: Course Code / Course Title / D / P / CH / Total Marks / Written Exam Time / Prerequisite Course(s)."
+ },
+ "departments": [
+  {
+   "id": "level_2_t1",
+   "name": "المستوى 2 — الفصل الدراسي الأول",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 6
+   },
+   "credits_sum_of_rows": 15,
+   "courses": [
+    {
+     "code": "RCT-201",
+     "name_en": "Basic Nutrition and metabolism",
+     "name": "Basic Nutrition and metabolism",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-202",
+     "name_en": "Cardiopulmonary Anatomy",
+     "name": "Cardiopulmonary Anatomy",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-109"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-203",
+     "name_en": "Physiology of Cardiopulmonary system",
+     "name": "Physiology of Cardiopulmonary system",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-108"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-204",
+     "name_en": "Microbiology for respiratory therapist.",
+     "name": "Microbiology for respiratory therapist.",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "UNI-102"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-205",
+     "name_en": "Infection Control",
+     "name": "Infection Control",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "UNI-102"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "FAC-206",
+     "name_en": "Healthcare information technology and artificial intelligence",
+     "name": "Healthcare information technology and artificial intelligence",
+     "name_ar": null,
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "UNI-102"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_2_t2",
+   "name": "المستوى 2 — الفصل الدراسي الثاني",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 7
+   },
+   "credits_sum_of_rows": 15,
+   "courses": [
+    {
+     "code": "RCT-207",
+     "name_en": "Acid-Base Physiology",
+     "name": "Acid-Base Physiology",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 50,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-108"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-208",
+     "name_en": "Patient Monitoring and Instruments",
+     "name": "Patient Monitoring and Instruments",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-209",
+     "name_en": "Principles of Airway Management",
+     "name": "Principles of Airway Management",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-210",
+     "name_en": "Fluid therapy infusion pumps and",
+     "name": "Fluid therapy infusion pumps and",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-211",
+     "name_en": "Pharmacology",
+     "name": "Pharmacology",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-212",
+     "name_en": "General Pathology for respiratory",
+     "name": "General Pathology for respiratory",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-203"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-213",
+     "name_en": "Critical Care Nutrition",
+     "name": "Critical Care Nutrition",
+     "name_ar": null,
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-201"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_3_t1",
+   "name": "المستوى 3 — الفصل الدراسي الأول",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 6
+   },
+   "credits_sum_of_rows": 15,
+   "courses": [
+    {
+     "code": "RCT-301",
+     "name_en": "Intensive Care Equipments",
+     "name": "Intensive Care Equipments",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-302",
+     "name_en": "Patients Records and Legal",
+     "name": "Patients Records and Legal",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-303",
+     "name_en": "Cardiopulmonary Diseases",
+     "name": "Cardiopulmonary Diseases",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-212"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-304",
+     "name_en": "Pharmacology",
+     "name": "Pharmacology",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-107",
+      "RCT-211"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-305",
+     "name_en": "Maintenance of Medical Equipment",
+     "name": "Maintenance of Medical Equipment",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-107"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "FAC-306",
+     "name_en": "Research Methodology and Biostatistics",
+     "name": "Research Methodology and Biostatistics",
+     "name_ar": null,
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-107"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_3_t2",
+   "name": "المستوى 3 — الفصل الدراسي الثاني",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 7
+   },
+   "credits_sum_of_rows": 14,
+   "courses": [
+    {
+     "code": "RCT-307",
+     "name_en": "Intensive Care Equipments",
+     "name": "Intensive Care Equipments",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-301"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-308",
+     "name_en": "Mechanical Ventilation",
+     "name": "Mechanical Ventilation",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-309",
+     "name_en": "ICU protocols for critically-ill patients",
+     "name": "ICU protocols for critically-ill patients",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-310",
+     "name_en": "Patient Monitoring and Instruments",
+     "name": "Patient Monitoring and Instruments",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-208"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-311",
+     "name_en": "Principles of Airway Management",
+     "name": "Principles of Airway Management",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-209"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-312",
+     "name_en": "Field Training",
+     "name": "Field Training",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": null,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 50,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-313",
+     "name_en": "Psychiatric problems in ICU",
+     "name": "Psychiatric problems in ICU",
+     "name_ar": null,
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 50,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_4_t1",
+   "name": "المستوى 4 — الفصل الدراسي الأول",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 7
+   },
+   "credits_sum_of_rows": 16,
+   "courses": [
+    {
+     "code": "RCT-401",
+     "name_en": "Essentials of Critical Care Medicine",
+     "name": "Essentials of Critical Care Medicine",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-309"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-402",
+     "name_en": "Neonatal Respiratory Care",
+     "name": "Neonatal Respiratory Care",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-403",
+     "name_en": "Cardiopulmonary Diseases",
+     "name": "Cardiopulmonary Diseases",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-303"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-404",
+     "name_en": "ECMO applications and technology",
+     "name": "ECMO applications and technology",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-405",
+     "name_en": "Interventional procedures in ICU",
+     "name": "Interventional procedures in ICU",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 50,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-406",
+     "name_en": "Field Training RCT-",
+     "name": "Field Training RCT-",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": null,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "RCT-312"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "FAC-407",
+     "name_en": "Research Ethics",
+     "name": "Research Ethics",
+     "name_ar": null,
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-306"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_4_t2",
+   "name": "المستوى 4 — الفصل الدراسي الثاني",
+   "department_type": "level_term",
+   "counts": {
+    "courses": 6
+   },
+   "credits_sum_of_rows": 15,
+   "courses": [
+    {
+     "code": "RCT-408",
+     "name_en": "Sleep Disorders Polysomnography",
+     "name": "Sleep Disorders Polysomnography",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-409",
+     "name_en": "Advanced Life support",
+     "name": "Advanced Life support",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-410",
+     "name_en": "Pulmonary rehabilitation and",
+     "name": "Pulmonary rehabilitation and",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-306"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-411",
+     "name_en": "Graduation Project",
+     "name": "Graduation Project",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 0,
+      "practical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 150,
+     "requirement": "إجباري",
+     "prerequisite": [
+      "FAC-306"
+     ],
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "RCT-412",
+     "name_en": "Blood Transfusion in critically ill",
+     "name": "Blood Transfusion in critically ill",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": null,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 50,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    },
+    {
+     "code": "FAC-413",
+     "name_en": "First Aid",
+     "name": "First Aid",
+     "name_ar": null,
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 2,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول المقررات في دليل الطالب: D (نظري) / P (عملي) / CH (ساعات معتمدة) / Total Marks.",
+     "hours_verified": true,
+     "total_marks": 100,
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
+     "note": null
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "courses": 39,
+  "levels_published": 3
+ },
+ "credits_total": {
+  "value": null,
+  "sum_of_rows": 90,
+  "source_note": "مجموع ساعات صفوف الجدول = 90. صفحة نظام الدراسة بالكلية تذكر 128 ساعة معتمدة إجمالًا للبرنامج (10 متطلبات جامعة + 30 متطلبات كلية + 88 متطلبات برنامج)، لكن جدول المستوى الأول (متطلبات الجامعة والكلية ومقررات البرنامج في المستوى الأول) غير مطبوع في الدليل — لذلك مجموع الصفوف أقل من 128."
+ },
+ "coverage_note": "برنامج تكنولوجيا الرعاية التنفسية (Respiratory Care Technology Program) — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس، من دليل الطالب 2025 المنشور على موقع الكلية. 39 مقررًا في المستويات 2 و3 و4 (ستة فصول دراسية) بالكود والاسم الإنجليزي والساعات (D/P/CH) والدرجات الكلية والمتطلب السابق. **المستوى الأول غير منشور في الدليل** كجدول مقررات (لا يوجد جدول Level 1 لأي من برامج الكلية الخمسة؛ تُذكر أكواده FAC-1xx وUNI-1xx فقط كمتطلبات سابقة)، فلم تُسجَّل مقرراته بدلًا من اختراعها. الفصل الدراسي مسجّل t1/t2 حسب «Level X: semester 1/2» في المصدر. صفوف المقررات الاختيارية مطبوعة في المصدر بكود عام «FEC-22# / FEC-32# / FEC-42#» وباسم «Elective Course (n)*» وسُجّلت كما هي. الدرجات الكلية (50/100/150) منقولة كما هي في عمود Total Marks. المصدر لا يطبع إجماليات لكل فصل، فلم تُضف أي إجماليات."
+}
