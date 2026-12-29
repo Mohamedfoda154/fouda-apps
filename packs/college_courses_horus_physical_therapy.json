@@ -1,0 +1,2441 @@
+{
+ "id": "horus_physical_therapy",
+ "university": "horus",
+ "university_name": "جامعة حورس",
+ "college": "physical_therapy",
+ "college_name": "كلية العلاج الطبيعي — برنامج بكالوريوس العلاج الطبيعي",
+ "year": "2023/2024",
+ "source": {
+  "primary": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+  "page": "https://phth.horus.edu.eg/bylaws-2022-2023/",
+  "notes": "«لائحة برنامج بكالوريوس العلاج الطبيعي — نموذج للخطة الدراسية» (6 صفحات، PDF بطبقة نص؛ قرئت الجداول بصريًا للتأكد من محاذاة الأعمدة). المستويات الخمسة، كل مستوى فصلان، جداول (5)-(17) للمقررات الإجبارية وجدول (18) للاختيارية. الأعمدة: الكود / المتطلب السابق / اسم المقرر عربي وإنجليزي / عدد الساعات المعتمدة (نظري، عملي، اكلينيكي) / المجموع."
+ },
+ "departments": [
+  {
+   "id": "level_1_t1",
+   "name": "المستوى 1 — الفصل الدراسي الأول (جدول (5))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 9
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 1101",
+     "name_ar": "التشريح (1)",
+     "name_en": "Anatomy (1)",
+     "name": "التشريح (1)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1102",
+     "name_ar": "علم وظائف الأعضاء (1)",
+     "name_en": "Physiology (1)",
+     "name": "علم وظائف الأعضاء (1)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1103",
+     "name_ar": "علم الأنسجة (1)",
+     "name_en": "Histology (1)",
+     "name": "علم الأنسجة (1)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1104",
+     "name_ar": "كيمياء حيوية (1)",
+     "name_en": "Biochemistry (1)",
+     "name": "كيمياء حيوية (1)",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1105",
+     "name_ar": "طبيعة حيوية",
+     "name_en": "Biophysics",
+     "name": "طبيعة حيوية",
+     "year": 1,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1106",
+     "name_ar": "علم الحياة",
+     "name_en": "Biology",
+     "name": "علم الحياة",
+     "year": 1,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1107",
+     "name_ar": "علم الاجتماع",
+     "name_en": "Sociology",
+     "name": "علم الاجتماع",
+     "year": 1,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1108",
+     "name_ar": "مصطلحات طبية",
+     "name_en": "Medical Terminology",
+     "name": "مصطلحات طبية",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "UNI 1",
+     "name_ar": "لغة انجليزية",
+     "name_en": "English Language",
+     "name": "لغة انجليزية",
+     "year": 1,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_1_t2",
+   "name": "المستوى 1 — الفصل الدراسي الثاني (جدول (6))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 9
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 1209",
+     "name_ar": "التشريح (2)",
+     "name_en": "Anatomy (2)",
+     "name": "التشريح (2)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1101",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1210",
+     "name_ar": "علم وظائف الأعضاء (2)",
+     "name_en": "Physiology (2)",
+     "name": "علم وظائف الأعضاء (2)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1102",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1211",
+     "name_ar": "علم الأنسجة (2)",
+     "name_en": "Histology (2)",
+     "name": "علم الأنسجة (2)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1103",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1212",
+     "name_ar": "كيمياء حيوية (2)",
+     "name_en": "Biochemistry (2)",
+     "name": "كيمياء حيوية (2)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1104",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBI 1213",
+     "name_ar": "ميكانيكا حيوية (1)",
+     "name_en": "Biomechanics (1)",
+     "name": "ميكانيكا حيوية (1)",
+     "year": 1,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1101",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1214",
+     "name_ar": "العلاج اليدوى",
+     "name_en": "Manual therapy",
+     "name": "العلاج اليدوى",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1101",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 1215",
+     "name_ar": "آداب وقوانين المهنة",
+     "name_en": "Ethics and Laws",
+     "name": "آداب وقوانين المهنة",
+     "year": 1,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "UNI 2",
+     "name_ar": "قضايا مجتمعية",
+     "name_en": "Social Issues",
+     "name": "قضايا مجتمعية",
+     "year": 1,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "UNI EL X",
+     "name_ar": "مقرر جامعة إختيارى",
+     "name_en": "University Elective Course",
+     "name": "مقرر جامعة إختيارى",
+     "year": 1,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_2_t1",
+   "name": "المستوى 2 — الفصل الدراسي الأول (جدول (7))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 8
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 2116",
+     "name_ar": "تشريح (3)",
+     "name_en": "Anatomy (3)",
+     "name": "تشريح (3)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1209",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2117",
+     "name_ar": "علم وظائف الأعضاء (3)",
+     "name_en": "Physiology (3)",
+     "name": "علم وظائف الأعضاء (3)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1210",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2118",
+     "name_ar": "اختبارات ومقاييس (1)",
+     "name_en": "Test and Measurements (1)",
+     "name": "اختبارات ومقاييس (1)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1101",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2119",
+     "name_ar": "تمرينات علاجية (1)",
+     "name_en": "Therapeutic Exercise (1)",
+     "name": "تمرينات علاجية (1)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1101",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2120",
+     "name_ar": "علاج كهربائى (1)",
+     "name_en": "Electrotherapy (1)",
+     "name": "علاج كهربائى (1)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1106",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBI 2121",
+     "name_ar": "ميكانيكا حيوية (2)",
+     "name_en": "Biomechanics (2)",
+     "name": "ميكانيكا حيوية (2)",
+     "year": 2,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBI 1213",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2122",
+     "name_ar": "علاج مائى",
+     "name_en": "Hydrotherapy",
+     "name": "علاج مائى",
+     "year": 2,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1106",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "UNI EL X",
+     "name_ar": "مقرر جامعة إختيارى",
+     "name_en": "University Elective Course",
+     "name": "مقرر جامعة إختيارى",
+     "year": 2,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_2_t2",
+   "name": "المستوى 2 — الفصل الدراسي الثاني (جدول (8))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 9
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 2223",
+     "name_ar": "تشريح (4)",
+     "name_en": "Anatomy (4)",
+     "name": "تشريح (4)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2224",
+     "name_ar": "علم وظائف الأعضاء (4)",
+     "name_en": "Physiology (4)",
+     "name": "علم وظائف الأعضاء (4)",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2225",
+     "name_ar": "اختبارات ومقاييس (2)",
+     "name_en": "Test and Measurements (2)",
+     "name": "اختبارات ومقاييس (2)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2118",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2226",
+     "name_ar": "تمرينات علاجية (2)",
+     "name_en": "Therapeutic Exercise (2)",
+     "name": "تمرينات علاجية (2)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2119",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2227",
+     "name_ar": "علاج كهربائى (2)",
+     "name_en": "Electrotherapy (2)",
+     "name": "علاج كهربائى (2)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2120",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBI 2228",
+     "name_ar": "ميكانيكا حيوية (3)",
+     "name_en": "Biomechanics (3)",
+     "name": "ميكانيكا حيوية (3)",
+     "year": 2,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBI 2121",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2229",
+     "name_ar": "صحة عامة",
+     "name_en": "Public Health",
+     "name": "صحة عامة",
+     "year": 2,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 2230",
+     "name_ar": "علم نفس",
+     "name_en": "Psychology",
+     "name": "علم نفس",
+     "year": 2,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 2231",
+     "name_ar": "فسيولوجيا التمرينات",
+     "name_en": "Exercise Physiology",
+     "name": "فسيولوجيا التمرينات",
+     "year": 2,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    }
+   ]
+  },
+  {
+   "id": "level_3_t1",
+   "name": "المستوى 3 — الفصل الدراسي الأول (جدول (10))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 10
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 3132",
+     "name_ar": "علم إدارة المستشفيات",
+     "name_en": "Hospital Administration",
+     "name": "علم إدارة المستشفيات",
+     "year": 3,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 3133",
+     "name_ar": "علم الأمراض (1)",
+     "name_en": "Pathology (1)",
+     "name": "علم الأمراض (1)",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1211",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3134",
+     "name_ar": "الأمراض الباطنة والصدر والمسنين",
+     "name_en": "Internal Medicine, Chest and geriatrics",
+     "name": "الأمراض الباطنة والصدر والمسنين",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3135",
+     "name_ar": "العلاج الطبيعى للأمراض الباطنة والصدر والمسنين",
+     "name_en": "Physical Therapy for Internal Medicine, Chest and Geriatrics",
+     "name": "العلاج الطبيعى للأمراض الباطنة والصدر والمسنين",
+     "year": 3,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3136",
+     "name_ar": "أمراض وجراحة القلب والصدر",
+     "name_en": "Cardio-thoracic Diseases and Surgery",
+     "name": "أمراض وجراحة القلب والصدر",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3137",
+     "name_ar": "العلاج الطبيعى لأمراض وجراحة القلب والصدر",
+     "name_en": "Physical Therapy for Cardio-thoracic Diseases and Surgery",
+     "name": "العلاج الطبيعى لأمراض وجراحة القلب والصدر",
+     "year": 3,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3138",
+     "name_ar": "التغذية الإكلينيكية",
+     "name_en": "Clinical Nutrition",
+     "name": "التغذية الإكلينيكية",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1212",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTIM 3139",
+     "name_ar": "علم المناعة",
+     "name_en": "Immunology",
+     "name": "علم المناعة",
+     "year": 3,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2224",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 3,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    },
+    {
+     "code": "UNI EL X",
+     "name_ar": "مقرر جامعة إختيارى",
+     "name_en": "University Elective Course",
+     "name": "مقرر جامعة إختيارى",
+     "year": 3,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_3_t2",
+   "name": "المستوى 3 — الفصل الدراسي الثاني (جدول (11))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 8
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 3240",
+     "name_ar": "علم الأمراض (2)",
+     "name_en": "Pathology (2)",
+     "name": "علم الأمراض (2)",
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 3133",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 3241",
+     "name_ar": "اتخاذ القرار الإكلينيكي",
+     "name_en": "Clinical Decision Making",
+     "name": "اتخاذ القرار الإكلينيكي",
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTSI 3242",
+     "name_ar": "الأمراض الجلدية",
+     "name_en": "Dermatology",
+     "name": "الأمراض الجلدية",
+     "year": 3,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTSI 3243",
+     "name_ar": "الجراحة والحروق",
+     "name_en": "Surgery and Burn",
+     "name": "الجراحة والحروق",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTSI 3244",
+     "name_ar": "العلاج الطبيعى للجراحة والحروق والجلدية",
+     "name_en": "Physical Therapy for Surgery, Burn, and Integumentary system",
+     "name": "العلاج الطبيعى للجراحة والحروق والجلدية",
+     "year": 3,
+     "term": "t2",
+     "credits": 6,
+     "hours": {
+      "theoretical": 3,
+      "practical": 2,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTWH 3245",
+     "name_ar": "أمراض النساء والتوليد",
+     "name_en": "Obstetrics and Gynecology",
+     "name": "أمراض النساء والتوليد",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTWH 3246",
+     "name_ar": "العلاج الطبيعى لصحة المرأة",
+     "name_en": "Physical Therapy for Women's Health",
+     "name": "العلاج الطبيعى لصحة المرأة",
+     "year": 3,
+     "term": "t2",
+     "credits": 6,
+     "hours": {
+      "theoretical": 3,
+      "practical": 2,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 3,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_4_t1",
+   "name": "المستوى 4 — الفصل الدراسي الأول (جدول (13))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 9
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTBA 4147",
+     "name_ar": "بحث علمى",
+     "name_en": "Scientific Research",
+     "name": "بحث علمى",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBI 4148",
+     "name_ar": "ميكانيكا العمل",
+     "name_en": "Ergonomics",
+     "name": "ميكانيكا العمل",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBI 2228",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 4149",
+     "name_ar": "الممارسة القائمة على الأدلة",
+     "name_en": "Evidence Based Practice",
+     "name": "الممارسة القائمة على الأدلة",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 4150",
+     "name_ar": "علم الأدوية",
+     "name_en": "Pharmacology",
+     "name": "علم الأدوية",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 1212",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4151",
+     "name_ar": "علم الإصابات",
+     "name_en": "Traumatology",
+     "name": "علم الإصابات",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4152",
+     "name_ar": "علاج طبيعى الإصابات",
+     "name_en": "Physical Therapy for Traumatology",
+     "name": "علاج طبيعى الإصابات",
+     "year": 4,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4153",
+     "name_ar": "علاج طبيعى لإصابات الملاعب",
+     "name_en": "Physical Therapy for Sports Injuries",
+     "name": "علاج طبيعى لإصابات الملاعب",
+     "year": 4,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4154",
+     "name_ar": "علم الأشعة (1)",
+     "name_en": "Radiology (1)",
+     "name": "علم الأشعة (1)",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 4,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_4_t2",
+   "name": "المستوى 4 — الفصل الدراسي الثاني (جدول (14))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 8
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTOR 4255",
+     "name_ar": "أمراض وجراحة العظام",
+     "name_en": "Orthopedics",
+     "name": "أمراض وجراحة العظام",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4256",
+     "name_ar": "علاج طبيعى لأمراض وجراحة العظام",
+     "name_en": "Orthopedic Physical Therapy",
+     "name": "علاج طبيعى لأمراض وجراحة العظام",
+     "year": 4,
+     "term": "t2",
+     "credits": 6,
+     "hours": {
+      "theoretical": 3,
+      "practical": 2,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4257",
+     "name_ar": "الجبائر والأطراف الصناعية",
+     "name_en": "Orthotics and Prosthetics",
+     "name": "الجبائر والأطراف الصناعية",
+     "year": 4,
+     "term": "t2",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTOR 4258",
+     "name_ar": "التشخيص المتباين لإضطرابات الجهاز العضلى الهيكلى",
+     "name_en": "Differential Diagnosis for Musculoskeletal Disorders",
+     "name": "التشخيص المتباين لإضطرابات الجهاز العضلى الهيكلى",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2223",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 4259",
+     "name_ar": "إحصاء طبى",
+     "name_en": "Biostatistics",
+     "name": "إحصاء طبى",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 4260",
+     "name_ar": "الكتابة العلمية",
+     "name_en": "Scientific Writing",
+     "name": "الكتابة العلمية",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTBA 4261",
+     "name_ar": "التوثيق فى العلاج الطبيعى",
+     "name_en": "Documentation in Physical Therapy",
+     "name": "التوثيق فى العلاج الطبيعى",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 4,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_5_t1",
+   "name": "المستوى 5 — الفصل الدراسي الأول (جدول (16))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 9
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTNU 5162",
+     "name_ar": "أمراض عصبية",
+     "name_en": "Neurology",
+     "name": "أمراض عصبية",
+     "year": 5,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5163",
+     "name_ar": "جراحة مخ وأعصاب",
+     "name_en": "Neurosurgery",
+     "name": "جراحة مخ وأعصاب",
+     "year": 5,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5164",
+     "name_ar": "العلاج الطبيعى للأمراض العصبية",
+     "name_en": "Physical Therapy for Neurology",
+     "name": "العلاج الطبيعى للأمراض العصبية",
+     "year": 5,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5165",
+     "name_ar": "العلاج الطبيعى لجراحة الأعصاب",
+     "name_en": "Physical Therapy for Neurosurgery",
+     "name": "العلاج الطبيعى لجراحة الأعصاب",
+     "year": 5,
+     "term": "t1",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5166",
+     "name_ar": "تشخيص كهربائى",
+     "name_en": "Electro Diagnosis",
+     "name": "تشخيص كهربائى",
+     "year": 5,
+     "term": "t1",
+     "credits": 3,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5167",
+     "name_ar": "علم الأشعة (2)",
+     "name_en": "Radiology (2)",
+     "name": "علم الأشعة (2)",
+     "year": 5,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5168",
+     "name_ar": "التشخيص المتباين لإضطرابات الجهاز العصبى",
+     "name_en": "Differential Diagnosis for Neurological Disorders",
+     "name": "التشخيص المتباين لإضطرابات الجهاز العصبى",
+     "year": 5,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTNU 5169",
+     "name_ar": "الأمراض النفسية",
+     "name_en": "Psychiatry",
+     "name": "الأمراض النفسية",
+     "year": 5,
+     "term": "t1",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2230",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 5,
+     "term": "t1",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "level_5_t2",
+   "name": "المستوى 5 — الفصل الدراسي الثاني (جدول (17))",
+   "department_type": "level_term",
+   "printed_total_credits": 21,
+   "counts": {
+    "courses": 10
+   },
+   "credits_sum_of_rows": 21,
+   "courses": [
+    {
+     "code": "PTPD 5270",
+     "name_ar": "أمراض الأطفال",
+     "name_en": "Pediatrics",
+     "name": "أمراض الأطفال",
+     "year": 5,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5271",
+     "name_ar": "العلاج الطبيعى لأمراض الأطفال",
+     "name_en": "Physical Therapy for Pediatrics",
+     "name": "العلاج الطبيعى لأمراض الأطفال",
+     "year": 5,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5272",
+     "name_ar": "النمو والتطور",
+     "name_en": "Growth and Development",
+     "name": "النمو والتطور",
+     "year": 5,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5273",
+     "name_ar": "جراحة الاطفال",
+     "name_en": "Pediatric Surgery",
+     "name": "جراحة الاطفال",
+     "year": 5,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5274",
+     "name_ar": "العلاج الطبيعى لجراحة الأطفال",
+     "name_en": "Physical Therapy for Pediatric Surgery",
+     "name": "العلاج الطبيعى لجراحة الأطفال",
+     "year": 5,
+     "term": "t2",
+     "credits": 4,
+     "hours": {
+      "theoretical": 2,
+      "practical": 1,
+      "clinical": 1,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5275",
+     "name_ar": "مبادئ علم التخاطب",
+     "name_en": "Speech Therapy",
+     "name": "مبادئ علم التخاطب",
+     "year": 5,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5276",
+     "name_ar": "العلاج الوظائفى",
+     "name_en": "Occupational Therapy",
+     "name": "العلاج الوظائفى",
+     "year": 5,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5277",
+     "name_ar": "علم الجينات",
+     "name_en": "Genetics",
+     "name": "علم الجينات",
+     "year": 5,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTPD 5278",
+     "name_ar": "التحكم الحركى",
+     "name_en": "Motor Control",
+     "name": "التحكم الحركى",
+     "year": 5,
+     "term": "t2",
+     "credits": 1,
+     "hours": {
+      "theoretical": 1,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "مقررات الخطة",
+     "requirement": "إجباري",
+     "prerequisite": "PTBA 2116; PTBA 2117",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": null
+    },
+    {
+     "code": "PTEL X",
+     "name_ar": "مقرر كلية إختيارى",
+     "name_en": "Faculty Elective Course",
+     "name": "مقرر كلية إختيارى",
+     "year": 5,
+     "term": "t2",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "خانة اختيار",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "كود عنصري (placeholder) مطبوع في المصدر لخانة المقرر الاختياري داخل الفصل — الطالب يسجّل مقررًا من قائمة الاختياري."
+    }
+   ]
+  },
+  {
+   "id": "electives",
+   "name": "جدول (18) — المقررات الاختيارية (يختار الطالب 12 ساعة)",
+   "department_type": "elective_pool",
+   "counts": {
+    "courses": 8
+   },
+   "credits_sum_of_rows": 16,
+   "courses": [
+    {
+     "code": "PTEL 1",
+     "name_ar": "تأهيل القلب",
+     "name_en": "Cardiac Rehabilitation",
+     "name": "تأهيل القلب",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": "PTBA 2116; PTBA 2226",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 2",
+     "name_ar": "العلاج الطبيعى لإضطرابات الحوض",
+     "name_en": "Physical Therapy for Pelvic floor disorders",
+     "name": "العلاج الطبيعى لإضطرابات الحوض",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": "PTBA 2223; PTBA 2226; PTBA 2227",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 3",
+     "name_ar": "العلاج الطبيعى للجروح",
+     "name_en": "Wound Management",
+     "name": "العلاج الطبيعى للجروح",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": "PTSI 3244",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 4",
+     "name_ar": "التأهيل بعد البتر",
+     "name_en": "Rehabilitation for Amputation",
+     "name": "التأهيل بعد البتر",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": "PTSI 3244",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 5",
+     "name_ar": "التأهيل المتقدم للعمود الفقرى",
+     "name_en": "Advanced Spine Rehabilitation",
+     "name": "التأهيل المتقدم للعمود الفقرى",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": "PTOR 4152; PTOR 4256",
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 6",
+     "name_ar": "التسويق وإدارة الأعمال في العلاج الطبيعي",
+     "name_en": "Marketing and Business Administration in Physical Therapy",
+     "name": "التسويق وإدارة الأعمال في العلاج الطبيعي",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 7",
+     "name_ar": "الإسعافات الأولية",
+     "name_en": "First Aids",
+     "name": "الإسعافات الأولية",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 1,
+      "practical": 1,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    },
+    {
+     "code": "PTEL 8",
+     "name_ar": "ضمان الجودة في الرعاية الصحية",
+     "name_en": "Quality Assurance in Health Care",
+     "name": "ضمان الجودة في الرعاية الصحية",
+     "year": null,
+     "term": "unspecified",
+     "credits": 2,
+     "hours": {
+      "theoretical": 2,
+      "practical": 0,
+      "clinical": 0,
+      "total_weekly": null
+     },
+     "hours_basis": "من جدول الخطة: عدد الساعات المعتمدة (نظري / عملي / اكلينيكي) + المجموع.",
+     "hours_verified": true,
+     "requirement_group": "المقررات الاختيارية",
+     "requirement": "اختياري",
+     "prerequisite": null,
+     "description": null,
+     "source": "https://phth.horus.edu.eg/wp-content/uploads/2024/06/%D8%A7%D9%84%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-2023.pdf",
+     "note": "من جدول (18): يختار الطالب 12 ساعة معتمدة من هذه القائمة خلال الخمس سنوات."
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "courses": 97,
+  "compulsory": 80,
+  "optional": 17,
+  "levels": 5
+ },
+ "credits_total": {
+  "value": 210,
+  "sum_of_rows": 226,
+  "source_note": "اللائحة تنص على 210 ساعة معتمدة في عشر فصول دراسية (5 مستويات × فصلين). مجموع صفوف الجدول للمقررات الإجبارية = 210 بالضبط (21 ساعة لكل فصل كما يطبع صف «المجموع» في كل جدول)، وقائمة الاختياري (8 مقررات × 2 ساعة) خارج الـ210 والطالب يختار منها 12 ساعة."
+ },
+ "printed_semester_totals": [
+  {
+   "semester": "المستوى 1 — الفصل الدراسي الأول (جدول (5))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 1 — الفصل الدراسي الثاني (جدول (6))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 2 — الفصل الدراسي الأول (جدول (7))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 2 — الفصل الدراسي الثاني (جدول (8))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 3 — الفصل الدراسي الأول (جدول (10))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 3 — الفصل الدراسي الثاني (جدول (11))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 4 — الفصل الدراسي الأول (جدول (13))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 4 — الفصل الدراسي الثاني (جدول (14))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 5 — الفصل الدراسي الأول (جدول (16))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  },
+  {
+   "semester": "المستوى 5 — الفصل الدراسي الثاني (جدول (17))",
+   "printed_total_credits": 21,
+   "sum_of_rows": 21
+  }
+ ],
+ "coverage_note": "كلية العلاج الطبيعي — جامعة حورس، من الخطة الدراسية المنشورة على صفحة اللائحة 2022-2023 (PDF بطبقة نص، تحققت منه بصريًا صفحة بصفحة). 89 صفًا في 5 مستويات × فصلين (جداول 5–17) + 8 مقررات اختيارية (جدول 18) = 97 صفًا. كل فصل: 21 ساعة معتمدة كما في صف «المجموع» المطبوع، ومجموع الخمسة مستويات 210 ساعة كما تنص اللائحة — والتحقق تم فصلًا بفصل. الساعات مفصولة إلى نظري/عملي/اكلينيكي كما في الأعمدة، والمتطلب السابق منقول حرفيًا (قد يكون أكثر من كود واحد). term = t1/t2 لأن المصدر يسمّي الفصلين صريحًا لكل مستوى. الرموز «UNI EL X» و«PTEL X» مطبوعة في المصدر كخانات للمقرر الاختياري داخل الفصل (وليست مقررات محددة) — سُجّلت كما هي مع note، والمقررات الاختيارية الفعلية في جدول (18) بأكواد PTEL 1–8. سنة التدريب الإمتياز (السنة السادسة) ليست مقررات بساعات في الجدول فلم تُسجَّل. جدول (18) خارج الـ210 ساعة: 8 مقررات × 2 ساعة، والطالب يختار 12 ساعة منها."
+}
