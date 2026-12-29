@@ -1,0 +1,606 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "aswan",
+ "university_name": "جامعة أسوان",
+ "college": "dar_eloom",
+ "college_name": "كلية دار العلوم — جامعة أسوان",
+ "note": "مقررات كلية دار العلوم جامعة أسوان من جداول المقررات الرسمية على موقع الكلية (اسم المقرر + عدد الساعات الأسبوعية لكل فصل دراسي، للفرق الأربع).",
+ "coverage_note": "المصدر: موقع كلية دار العلوم جامعة أسوان — صفحات الفرق الأربع (the-first-group, the-second-band, third-division, fourth-year). الإجمالي 50 مقررًا: الفرقة الأولى 12، الثانية 13، الثالثة 12، الرابعة 13. الموقع مش بيطبع كود مقرر خالص في الجداول دي، فكل الأكواد null (بدون أي اختراع). عدد الساعات المطبوع ساعات أسبوعية (وفيه مقررات مكتوب جانبها «مادة متصلة/ممتدة»)، فـ credits = null ومحولتهاش لساعات معتمدة — الساعات الأصلية محفوظة نصيًا في term_evidence. المقرر اللي ظاهر في الفصلين مع بعض اتحط مرة واحدة بـ term_scope = null ومكتوب في term_evidence إنه ممتد على الفصلين. صفر تكرار (عنوان) داخل أي فرقة. الناقص: أكواد المقررات والساعات المعتمدة والمتطلبات السابقة.",
+ "counts": {
+  "programs": 4,
+  "courses": 50
+ },
+ "programs": [
+  {
+   "name": "الفرقة الأولى — كلية دار العلوم جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "الأدب فى العصر الجاهلى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النحو(1)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 3 مادة متصلـة / 3 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأخلاق والفلسفة العامة",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نصوص من العصر الجاهلى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "البلاغة العربية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النقد الادبى القديم",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم اللغة",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تصريف الأفعال",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "السيرة النبوية وتاريخ الراشدين",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة الأوربية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تدريبات نحوية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القران الكريم والعبادات",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الأولى — عدد الساعات (أسبوعية): 6",
+     "source": "https://dar.aswu.edu.eg/the-first-group/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثانية — كلية دار العلوم جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 13
+   },
+   "courses": [
+    {
+     "title": "النحو(1)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 3 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأدب فى عصر الإسلام وبنى أمية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نصوص من الادب الاسلامى والاموى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة العبرية/اللغة الفارسية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المعاجم وعلم الأصوات",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التاريخ الأموى والعباسى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "بلاغة القران",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النظم والأسلوبية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة الأوربية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العقيدة والمنطق ومناهج البحث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تدريبات لغوية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الصرف والعروض(1)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القران الكريم والأحوال الشخصية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثانية — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/the-second-band/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثالثة — كلية دار العلوم جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "النحو (3)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 3 / 3 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأدب المقارن ونظرية الأدب",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 6",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نصوص ادبية من العصر العباسى والأندلسى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأدب العباسى والأندلسى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة العبرية/اللغة الفارسية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تاريخ مصر الاسلامية والمغرب والأندلس",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التفسير والحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الصرف والعروض(2)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الكلام والفلسفة الاسلامية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم اللغة الاجتماعى وعلم الدلالة",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الثالثة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة الأوربية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تدريبات أدبية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 مادة متصله",
+     "source": "https://dar.aswu.edu.eg/third-division/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — كلية دار العلوم جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 13
+   },
+   "courses": [
+    {
+     "title": "النحو(4)",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 3 / 3مادة ممتده",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الحضارة والنظم الإسلامية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الحروب الصليبية وتاريخ الشرق الإسلامى الحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأدب العربى الحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "نصوص من الأدب الحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الاتجاهات اللغوية الحديثة",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم اللغة المقارن والتقابلى",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الصرف والقافية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النقد الأدبى الحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التصوف والفكر الاسلامى الحديث",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «مواد الفصل الدراسي الأول» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اللغة الأوربية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 / 2مادة ممتده",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تدريبات أدبية",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المقرر ممتد على الفصلين الدراسيين في جدول الفرقة — عدد الساعات: 2 / 2مادة ممتده",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "آيات الأحكام وأصول الفقه",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «مواد الفصل الدراسي الثاني» في صفحة الفرقة الرابعة — عدد الساعات (أسبوعية): 4",
+     "source": "https://dar.aswu.edu.eg/fourth-year/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}

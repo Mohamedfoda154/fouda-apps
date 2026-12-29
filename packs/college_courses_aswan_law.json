@@ -1,0 +1,551 @@
+{
+ "version": 1,
+ "updated": "2026-12-29",
+ "university": "aswan",
+ "university_name": "جامعة أسوان",
+ "college": "law",
+ "college_name": "كلية الحقوق — جامعة أسوان",
+ "note": "مقررات كلية الحقوق جامعة أسوان (نظام الفصول الدراسية) من جداول المقررات الرسمية على موقع الكلية: رقم المقرر واسمه لكل فرقة وفصل.",
+ "coverage_note": "المصدر: موقع كلية الحقوق جامعة أسوان — صفحات الفرقة الأولى إلى الرابعة (law.aswu.edu.eg/first-batch, second-batch, third-batch, fourth-batch). اتقرأ 45 مقررًا من 4 صفحات (8 فصول دراسية): الفرقة الأولى 10، الثانية 12، الثالثة 12، الرابعة 11. كل صف ليه رقم مقرر مطبوع (101–411)، وصفر تكرار (كود + عنوان) داخل أي فرقة. الساعات: الصفحة بتطبع «عدد الساعات (أسبوعيًا)» — ساعات أسبوعية مش ساعات معتمدة، فـ credits = null ومحولهاش تخمين. المتطلب السابق مش مطبوع (prerequisite = null). term_scope اتحدد من عناوين الفصلين في كل صفحة. ملاحظة على المصدر: في صفحة الفرقة الثالثة الفصل الثاني، آخر مقرر اختياري مطبوع برقم «212» بدل «312» (خطأ مطبعي في الموقع) — سيبته زي ما هو ومخترعتش رقم.",
+ "counts": {
+  "programs": 4,
+  "courses": 45
+ },
+ "programs": [
+  {
+   "name": "الفرقة الأولى — كلية الحقوق جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 10
+   },
+   "courses": [
+    {
+     "title": "المدخل للعلوم القانونية",
+     "code": "101",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الإجرام والعقاب",
+     "code": "102",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النظم السياسية",
+     "code": "103",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الإسلامية (المدخل للفقه الإسلامي)",
+     "code": "104",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة أجنبية(1)",
+     "code": "105",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مباديء علم الإقتصاد",
+     "code": "106",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المنظمات الدولية",
+     "code": "107",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الدستوري",
+     "code": "108",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تاريخ النظم القانونية والإجتماعية",
+     "code": "109",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقرر اختياري",
+     "code": "110",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/first-batch/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثانية — كلية الحقوق جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "القانون الدولي العام",
+     "code": "201",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة أجنبية (2)",
+     "code": "202",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون المدني (أحكام الإلتزام)",
+     "code": "203",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الجنائي (القسم العام)",
+     "code": "204",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الإسلامية (قانون الأسرة)",
+     "code": "205",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الأحوال الشخصية لغير المسلمين",
+     "code": "206",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النقود والبنوك والأقتصاد الدولي",
+     "code": "207",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة أجنبية",
+     "code": "208",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الإداري",
+     "code": "209",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تاريخ القانون المصري",
+     "code": "210",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مناهج ومشروع البحث القانوني",
+     "code": "211",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقرر اختياري",
+     "code": "212",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/second-batch/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الثالثة — كلية الحقوق جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 12
+   },
+   "courses": [
+    {
+     "title": "المالية العامة",
+     "code": "301",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون التجار(الأعمال التجارية_التاجر_الشركات)",
+     "code": "302",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القضاء الإداري",
+     "code": "303",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الدولي الخاص (الجنسية مركز الأجانب)",
+     "code": "304",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الإسلامية (المواريث والوصايا)",
+     "code": "305",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مادة قانونية بلغة أجنبية(1)",
+     "code": "306",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "النقود والبنوك والإقتصاد الدولي",
+     "code": "307",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مصطلحات قانونية بلغة أجنبية",
+     "code": "308",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون الإداري",
+     "code": "309",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "تاريخ القانون المصري",
+     "code": "310",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مناهج ومشروع البحث القانوني",
+     "code": "311",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقرر اختياري",
+     "code": "212",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/third-batch/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الفرقة الرابعة — كلية الحقوق جامعة أسوان",
+   "program_type": "فرقة",
+   "note": "",
+   "counts": {
+    "courses": 11
+   },
+   "courses": [
+    {
+     "title": "القانون الدولي الخاص (تنازع القوانين والإختصاص القضائي الدولي)",
+     "code": "401",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون الإجراءات الجنائية",
+     "code": "402",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون المدني (الملكية والتأمينات)",
+     "code": "403",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قانون المرافعات (التنفيذ إجباري)",
+     "code": "404",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مادة التدريب العملي",
+     "code": "405",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون البحري والجوي",
+     "code": "406",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "القانون التجاري(العقود التجارية وعمليات البنوك والأوراق التجارية)",
+     "code": "407",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 4 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الشريعة الأسلامية (أصول الفقه)",
+     "code": "408",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مادة قانونية بلغة أجنبية (2)",
+     "code": "409",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "التشريع الضريبي",
+     "code": "410",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 2 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقرر إختياري",
+     "code": "411",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "جدول «الفصل الدراسي الأول/الثاني» في صفحة الفرقة — عمود «عدد الساعات (أسبوعيًا)» = 3 ساعة أسبوعيًا.",
+     "source": "https://law.aswu.edu.eg/fourth-batch/",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}

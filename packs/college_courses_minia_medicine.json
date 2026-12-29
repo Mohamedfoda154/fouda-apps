@@ -1,0 +1,1043 @@
+{
+ "version": 2,
+ "updated": "2026-12-29",
+ "university": "minia",
+ "university_name": "جامعة المنيا",
+ "college": "medicine",
+ "college_name": "كلية الطب — جامعة المنيا",
+ "note": "مقررات كلية الطب بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=5). الصفوف الخام في جدول الكلية: 420. اتشال 66 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و57 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 210 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و13 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 87 مقرر في 7 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "counts": {
+  "programs": 7,
+  "courses": 87
+ },
+ "programs": [
+  {
+   "name": "الاشعة التشخيصية والعلاجية — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 2
+   },
+   "courses": [
+    {
+     "title": "دكتوراة علاج الاورام والطب النووى",
+     "code": "ON100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دكتوراة علاج الاورام والطب النووى الفصل الدراسي الثاني",
+     "code": "ON100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الصحة العامة وطب المجتمع — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 2
+   },
+   "courses": [
+    {
+     "title": "دكتوراة طب الصناعات والصحة المهنية",
+     "code": "IN100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دكتوراة طب الصناعات والصحة المهنية الفصل الدراسي الثاني",
+     "code": "IN100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "التشريح الادمى وعلم الاجنة — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 2
+   },
+   "courses": [
+    {
+     "title": "دكتوراة التشريح الادمى وعلم الاجنه",
+     "code": "AN100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دكتوراة التشريح الادمى وعلم الاجنه الفصل الدراسي الثاني",
+     "code": "AN100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الباثولوجى علم الامراض — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 2
+   },
+   "courses": [
+    {
+     "title": "دكتوراة الباثولوجيا",
+     "code": "PA100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "دكتوراة الباثولوجيا الفصل الدراسي الثاني",
+     "code": "PA100",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "الطب التكاملي — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 73
+   },
+   "courses": [
+    {
+     "title": "الفرقة الاولى -مبادئ دراسة الطب",
+     "code": "PSM-101",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "بيولوجيا الخلية ووظيفتها",
+     "code": "CBF-103",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المريض والطبيب والمجتمع",
+     "code": "PPS-132",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة لرعاية المريض 1",
+     "code": "IPC-133",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجلد والجهاز العضلي الهيكلي",
+     "code": "SMU-208",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جهاز القلب والأوعية الدموية",
+     "code": "CVS-206",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز الهضمي",
+     "code": "GIT-207",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة لرعاية المريض 2",
+     "code": "IPC-234",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "إختياري 1",
+     "code": "ELE1",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز التنفسي والكلوي",
+     "code": "RRS-209",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز الدموي واالليمفاوي",
+     "code": "HEM-210",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الصحة والمرض في المجتمع",
+     "code": "HIC-211",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة عن رعاية المريض 3",
+     "code": "IPC-235",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العدوى والمناعة",
+     "code": "INI- 105",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "آليات ومبادئ الأمراض والعلاج",
+     "code": "MPT-104",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز العصبى",
+     "code": "NEU-312",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الغدد وبيولوجيا التكاثر والتطور",
+     "code": "ERD-313",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اساسيات الطب المبنى على الدليل",
+     "code": "IDP-336",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "البحث والاكتشاف /مشروع علمى",
+     "code": "IDP-337",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الاوبئه وادارة المعلومات",
+     "code": "IDP-337a",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض الباطنة 1",
+     "code": "med-314",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي ثاني»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مبادئ تشريح الانسجة المجهرية والعيانية",
+     "code": "PMS -102",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": "t1",
+     "term_evidence": "عمود النوع في بوابة المقررات: «فصل دراسي أول»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "العدوى والمناعة فصل دراسي ثاني",
+     "code": "INI- 105",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة1",
+     "code": "SUR-315",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الطب الشرعى والسموم الاكلينيكية",
+     "code": "FMT-316",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة لرعاية المريض2 2",
+     "code": "IPC-234",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مبادئ تشريح الانسجة المجهرية والعينة ( PMS portofolio )",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "بيولوجيا الخلية ووظيفتها ( CBF portofolio )",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Ethics Portofilio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جهاز هضمي GIT Portofolio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجلد و الجهاز العضلي و الهيكلي SMU Protofolio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جهاز القلب و الاوعية الدموية CVS Portofolio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة لرعاية المريضIPC-234 Medicine portofilio",
+     "code": "IPC-234 Medicine",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Neuro Portofolio الجهاز العصبي",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الغدد الصماء و الجهاز التناسليERD Protofolio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "IDP Portofolio علم الاوبئة",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الطب المبني علي الدليل EBM Medicine potofilio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "PSM Portofolio مبادئ دراسة الطب",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Behavioral Medicine Portofolio",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض باطنة 2",
+     "code": "MTR-417",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض النساء والتوليد",
+     "code": "OBG-418",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب الاطفال",
+     "code": "PED-419",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الطب النفسى",
+     "code": "PYS-420",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة 2",
+     "code": "SUR-412",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب الاسرة",
+     "code": "FAM-422",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "آليات ومبادئ الأمراض والعلاج الفصل الدراسي الثاني",
+     "code": "MPT-104",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة لرعاية المريض1 الفصل الدراسي الثاني",
+     "code": "IPC-133",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز التنفسي والكلوي الفصل الدراسي الثاني",
+     "code": "RRS-209",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجهاز الدموي واالليمفاوي الفصل الدراسي الثاني",
+     "code": "HEM-210",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الصحة والمرض في المجتمع الفصل الدراسي الثاني",
+     "code": "HIC-211",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "مقدمة عن رعاية المريض 3 الفصل الدراسي الثاني",
+     "code": "IPC-235",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "البحث والاكتشاف /مشروع علمى الفصل الدراسي الثاني",
+     "code": "IDP-337",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض الباطنة 1 الفصل الدراسي الثاني",
+     "code": "med-314",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة1 الفصل الدراسي الثاني",
+     "code": "SUR-315",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الطب الشرعى والسموم الاكلينيكية الفصل الدراسي الثاني",
+     "code": "FMT-316",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "علم الاوبئه وادارة المعلومات",
+     "code": "IDP-338",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "قضايا مجتمعية الطب",
+     "code": "u1",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب وجراحة العيون",
+     "code": "OPH-523",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة الانف والاذن والحنجرة",
+     "code": "ENT-524",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة 4",
+     "code": "sss-526",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة العظام والاصابات",
+     "code": "ORT-527",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة المسالك البولية",
+     "code": "URO-528",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "جراحة 3أ",
+     "code": "SUR-529",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض الباطنة 3",
+     "code": "MCI-525",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض الباطنة4-(جلدية وعصبية)",
+     "code": "MND-530",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "امراض الباطنة4 (قلب وصدر)",
+     "code": "MCC-531",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "اختيارى 6",
+     "code": "ELE6",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "المرض والصحة في المجتمع",
+     "code": "HIC-208",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "test",
+     "code": null,
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "الجلد والجهاز الهيكلى",
+     "code": "SMU-208",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب الاسرة",
+     "code": "Fam 539",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "آليات المرض و العلاج",
+     "code": "104",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «لم يتم التحديد»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب الأسرة",
+     "code": "FAM-539",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "نظام قديم — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 5
+   },
+   "courses": [
+    {
+     "title": "الطب الشرعي والسموم الاكلينيكية - قديم",
+     "code": "ط ش413",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "طب المجتمع",
+     "code": "ط ج 414",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "باطنة خاصة-الروماتيزم",
+     "code": "ب ط-512a",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "باطنة خاصة-الصدر",
+     "code": "ب ط-512c",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "باطنة خاصة-العصبية",
+     "code": "ب ط-512d",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  },
+  {
+   "name": "قضايا مجتمعيه — كلية الطب",
+   "program_type": "قسم",
+   "note": "",
+   "counts": {
+    "courses": 1
+   },
+   "courses": [
+    {
+     "title": "قضايا مجتمعية الطب",
+     "code": "u1",
+     "credits": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "عمود النوع في بوابة المقررات: «مسحوبات /ممتده»",
+     "source": "https://courses.minia.edu.eg/Interface/Courses (FacultyId=5)",
+     "prerequisite": null,
+     "source_page": null
+    }
+   ]
+  }
+ ]
+}

@@ -650,6 +650,24 @@
           "courses": 133,
           "size": 58544,
           "sha": "ec23053538d3474003d8534f4bbf870e73cadf76950d5bb69751db5bfc3535e9"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_aswan_law.json",
+          "departments": 4,
+          "courses": 45,
+          "size": 24301,
+          "sha": "3887485f70fba37180a649353482428967fce7f9c39969d39c886d3d1c234734"
+        },
+        {
+          "college": "dar_eloom",
+          "college_name": "كلية دار العلوم",
+          "file": "packs/college_courses_aswan_dar_eloom.json",
+          "departments": 4,
+          "courses": 50,
+          "size": 24693,
+          "sha": "2f9876b3b04c53072365b40a5202e6d038bbea466601ecf032c6cac31d0643d7"
         }
       ]
     },
@@ -1135,10 +1153,181 @@
           "college": "pharmacy",
           "college_name": "كلية الصيدلة",
           "file": "packs/college_courses_minia_pharmacy.json",
-          "departments": 1,
-          "courses": 68,
-          "size": 26917,
-          "sha": "d213894f1e8fb8f7be0c9ac869f1858036f2bc378f9664274c9bf69022e1a7e7"
+          "departments": 15,
+          "courses": 584,
+          "size": 246037,
+          "sha": "bba65d592212a067ea01350ad37c7a8ad9a720f0dad81197baf7a020e1b5807f"
+        },
+        {
+          "college": "education",
+          "college_name": "كلية التربية",
+          "file": "packs/college_courses_minia_education.json",
+          "departments": 23,
+          "courses": 3932,
+          "size": 1740096,
+          "sha": "1063f980a85c43ab5049bc359c6899c466cbc4399a669e7db38cae1be8d82d65"
+        },
+        {
+          "college": "arts",
+          "college_name": "كلية الآداب",
+          "file": "packs/college_courses_minia_arts.json",
+          "departments": 35,
+          "courses": 2390,
+          "size": 1030811,
+          "sha": "f7b61941660a9ce526f7d7f722ece666c7b2f4b4bbf4307ff9bcc61f98df1907"
+        },
+        {
+          "college": "fine_arts",
+          "college_name": "كلية الفنون الجميلة",
+          "file": "packs/college_courses_minia_fine_arts.json",
+          "departments": 9,
+          "courses": 600,
+          "size": 252319,
+          "sha": "f89740bf4856860196f5d31fd0d93b724ffb820286a357be24c09798fe0aa2c1"
+        },
+        {
+          "college": "science",
+          "college_name": "كلية العلوم",
+          "file": "packs/college_courses_minia_science.json",
+          "departments": 11,
+          "courses": 1063,
+          "size": 449332,
+          "sha": "54d4800638a03336e4770986900719250de20d563712099f221429780eee504b"
+        },
+        {
+          "college": "engineering",
+          "college_name": "كلية الهندسة",
+          "file": "packs/college_courses_minia_engineering.json",
+          "departments": 14,
+          "courses": 622,
+          "size": 272655,
+          "sha": "8469b4e397d94ab0721308f99c7ed4d0b851be7f568db22d7b76b956bfca12c3"
+        },
+        {
+          "college": "alsun",
+          "college_name": "كلية الألسن",
+          "file": "packs/college_courses_minia_alsun.json",
+          "departments": 8,
+          "courses": 636,
+          "size": 272101,
+          "sha": "44b0489c0c6345ac32e41032f74fe962b6ef8e1e4406eaf44d422489c29e4496"
+        },
+        {
+          "college": "sports_science",
+          "college_name": "كلية علوم الرياضة",
+          "file": "packs/college_courses_minia_sports_science.json",
+          "departments": 14,
+          "courses": 610,
+          "size": 285019,
+          "sha": "f471771ebb0dd3e1f352fc1ccab9e2daef79fed4dd0572f7fb49aa1dca3c1a23"
+        },
+        {
+          "college": "agriculture",
+          "college_name": "كلية الزراعة",
+          "file": "packs/college_courses_minia_agriculture.json",
+          "departments": 14,
+          "courses": 540,
+          "size": 238799,
+          "sha": "cca1094343b3e563e2b3b467666abaa896d52ff7a1ec6946e0326af5bccbc9e9"
+        },
+        {
+          "college": "quality_education",
+          "college_name": "كلية التربية النوعية",
+          "file": "packs/college_courses_minia_quality_education.json",
+          "departments": 6,
+          "courses": 598,
+          "size": 258226,
+          "sha": "efd93f9279374bce212d9aabe14a6d15188ff3bebd3d8522ebb94ac8c2372849"
+        },
+        {
+          "college": "dar_eloom",
+          "college_name": "كلية دار العلوم",
+          "file": "packs/college_courses_minia_dar_eloom.json",
+          "departments": 5,
+          "courses": 185,
+          "size": 81677,
+          "sha": "cb23e61727de8ef6a2fb39ebb0f957c9c5241800c6a6f3140a2261636592820b"
+        },
+        {
+          "college": "tourism_hotels",
+          "college_name": "كلية السياحة والفنادق",
+          "file": "packs/college_courses_minia_tourism_hotels.json",
+          "departments": 5,
+          "courses": 377,
+          "size": 167140,
+          "sha": "1b422e3e15b2dd8d65b211e31f0c4325b4b736ef67ed877eb0eb5aa726e21f46"
+        },
+        {
+          "college": "early_childhood",
+          "college_name": "كلية التربية للطفولة المبكرة",
+          "file": "packs/college_courses_minia_early_childhood.json",
+          "departments": 6,
+          "courses": 868,
+          "size": 388795,
+          "sha": "f80758d0d9e5347e30bcb994ab602eb476e92d1eabb07a5ec1fbd8a9f01b15b9"
+        },
+        {
+          "college": "art_education",
+          "college_name": "كلية التربية الفنية",
+          "file": "packs/college_courses_minia_art_education.json",
+          "departments": 4,
+          "courses": 172,
+          "size": 79380,
+          "sha": "ac7305566082d7e1a7dfdaffb9049c4c441978fd25438be10247d04ee2cb7f85"
+        },
+        {
+          "college": "computers_information",
+          "college_name": "كلية الحاسبات والمعلومات",
+          "file": "packs/college_courses_minia_computers_information.json",
+          "departments": 8,
+          "courses": 451,
+          "size": 186791,
+          "sha": "90f3cce53d7671ca15b61d9a71bb194f31c94653f9f5d6766c826f6760c802be"
+        },
+        {
+          "college": "veterinary_medicine",
+          "college_name": "كلية الطب البيطري",
+          "file": "packs/college_courses_minia_veterinary_medicine.json",
+          "departments": 2,
+          "courses": 103,
+          "size": 48837,
+          "sha": "9baf7ad03dd59b925f47d96406b88bc89d7548e628b041d9abb057f43eb68d5a"
+        },
+        {
+          "college": "nursing",
+          "college_name": "كلية التمريض",
+          "file": "packs/college_courses_minia_nursing.json",
+          "departments": 2,
+          "courses": 127,
+          "size": 54732,
+          "sha": "95f21cb0205f104ec2f6923edb31b86705b1b934cdea344c95a328f5ebb4cfd6"
+        },
+        {
+          "college": "law",
+          "college_name": "كلية الحقوق",
+          "file": "packs/college_courses_minia_law.json",
+          "departments": 2,
+          "courses": 118,
+          "size": 54315,
+          "sha": "78ce76845c363f7513e00d21e0e93d9aa1c267bcd92c9f3b0ba52ff1d847d10e"
+        },
+        {
+          "college": "medicine",
+          "college_name": "كلية الطب",
+          "file": "packs/college_courses_minia_medicine.json",
+          "departments": 7,
+          "courses": 87,
+          "size": 39572,
+          "sha": "b91dde0b643d45b6a54001932c1e2117106ed4fe71095608763c4c81acf5b47f"
+        },
+        {
+          "college": "dentistry",
+          "college_name": "كلية طب الأسنان",
+          "file": "packs/college_courses_minia_dentistry.json",
+          "departments": 4,
+          "courses": 172,
+          "size": 71617,
+          "sha": "620313b12b9e16a18710dd523fed97a8ae2edc6a1520b0bf2d4c40a092f80abe"
         }
       ]
     },
