@@ -1,0 +1,45 @@
+/* صفحة مراجعة — فودة */
+:root{--ink:#15211c;--mut:#5b6b63;--line:#e2e8e4;--accent:#0f6b4f;--accent2:#0b523d;--bg:#fbfcfb;--card:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.95 "Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif}
+a{color:var(--accent2)}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header.site{background:var(--card);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+header.site .brand{font-weight:700;font-size:19px;text-decoration:none;color:var(--ink)}
+header.site .brand span{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:10px;font-size:17px;line-height:1.4}
+.btn:hover{background:var(--accent2)}
+.btn.small{padding:8px 14px;font-size:15px}
+nav.crumbs{font-size:15px;color:var(--mut);padding:14px 0 0}
+nav.crumbs a{color:var(--mut);text-decoration:none}
+nav.crumbs a:hover{text-decoration:underline}
+nav.crumbs span.sep{padding:0 6px;opacity:.6}
+main{padding:6px 0 40px}
+h1{font-size:30px;line-height:1.5;margin:10px 0 6px;font-weight:800;letter-spacing:-.2px}
+.sub{color:var(--mut);font-size:17px;margin:0 0 14px}
+.lede{font-size:19px;margin:14px 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{background:#eef4f1;color:#245243;border:1px solid #dbe7e1;border-radius:999px;padding:5px 12px;font-size:14px;line-height:1.6}
+.cta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:22px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta p{margin:0;font-size:16px;color:var(--mut);max-width:420px}
+.cta b{color:var(--ink);display:block;font-size:17px;margin-bottom:2px}
+details.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:0 0 26px}
+details.toc summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:17px}
+details.toc ol{margin:0 0 14px;padding-inline-start:22px;font-size:16px;line-height:2}
+details.toc li a{text-decoration:none}
+section.s{padding-top:6px;margin-bottom:26px;border-top:1px solid var(--line)}
+section.s:first-of-type{border-top:0}
+h2{font-size:22px;line-height:1.6;margin:22px 0 10px;font-weight:800}
+section.s p{margin:0 0 10px}
+.foot-src{font-size:15px;color:var(--mut);background:#f2f6f4;border-radius:12px;padding:14px 16px;margin:26px 0}
+.foot-src b{color:var(--ink)}
+footer.site{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:15px}
+footer.site a{color:var(--mut)}
+.others{margin:26px 0}
+.others h2{font-size:19px}
+.others ul,ul.others{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.others li a,ul.others li a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-size:16px}
+@media (max-width:560px){h1{font-size:25px}body{font-size:18px}h2{font-size:20px}.wrap{padding:0 14px}}
+@media print{header.site,footer.site,.cta,details.toc{display:none}body{font-size:12pt;background:#fff}section.s{page-break-inside:avoid}}
