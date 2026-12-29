@@ -1,0 +1,1683 @@
+{
+  "version": 1,
+  "updated": "2026-12-29",
+  "university": "buc",
+  "university_name": "جامعة بدر بالقاهرة",
+  "college": "medicine",
+  "college_name": "كلية الطب البشري — School of Medicine",
+  "year": "2022/2023",
+  "source": {
+    "primary": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+    "page": "https://buc.edu.eg/new-undergraduate/medicine-new/",
+    "notes": "«Med-departments-programs.pdf» لكلية الطب — جامعة بدر بالقاهرة (13 صفحة، PDF بطبقة نص؛ رُوجعت الجداول بصريًا). عشرة جداول: Level 1–5 × فصلين، بأعمدة S/N / Module Code / Module Title / Pre-requisites / Theory / Practical-Clinical-Others / Total Credit Hours، مع صف Total لكل فصل."
+  },
+  "note": "موحّد الشكل: departments→programs، وكل مقرر خد مفتاح title (من name_en)؛ باقي الحقول زي ما هي.",
+  "coverage_note": "كلية الطب البشري — جامعة بدر بالقاهرة (BUC)، من ملف «Med-departments-programs.pdf» المنشور على buc.edu.eg. 68 صفًا في 5 مستويات × فصلين (10 فصول)، بالكود والاسم الإنجليزي والساعات النظرية والعملية/الإكلينيكية والساعات المعتمدة والمتطلبات السابقة. **التحقق**: مجموع كل فصل (نظري/عملي/معتمدة) مطابق لصف «Total» المطبوع في المصدر، فصلًا بفصل (matches_printed = true في كل قسم). صفوف المقررات الاختيارية مطبوعة في المصدر بلا كود (خانة الكود «---») فسُجّلت بالكود null مع note. term = t1/t2 حسب «Level X - First/Second Semester». المصدر يضع نجمة على مقررات الجامعة (UNI) لأنها لا تدخل GPA — محفوظة كصفوف كما هي. لا يذكر المصدر وصفًا للمقررات ولا الدرجات.",
+  "counts": {
+    "courses": 68,
+    "levels": 5,
+    "compulsory": 63,
+    "optional": 5
+  },
+  "credits_total": {
+    "value": null,
+    "sum_of_rows": 212,
+    "source_note": "مجموع صفوف الساعات المعتمدة = 212. المصدر لا يطبع إجماليًا نهائيًا للبرنامج، لكن كل فصل يطبع صف Total، وقد طابقت كل الفصول المطبوع (انظر matches_printed في كل قسم)."
+  },
+  "programs": [
+    {
+      "name": "المستوى 1 — الفصل الدراسي الأول",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 7
+      },
+      "courses": [
+        {
+          "code": "TSF1101",
+          "code_note": null,
+          "name_en": "The Human Body (Tissue Structure & Function)",
+          "name": "The Human Body (Tissue Structure & Function)",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "The Human Body (Tissue Structure & Function)"
+        },
+        {
+          "code": "ANA1102",
+          "code_note": null,
+          "name_en": "General Anatomical Principles",
+          "name": "General Anatomical Principles",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "General Anatomical Principles"
+        },
+        {
+          "code": "CBG1103",
+          "code_note": null,
+          "name_en": "Molecular Cell Biology & Genetics",
+          "name": "Molecular Cell Biology & Genetics",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Molecular Cell Biology & Genetics"
+        },
+        {
+          "code": "BIO1104",
+          "code_note": null,
+          "name_en": "Principles of Medical Biochemistry and metabolism",
+          "name": "Principles of Medical Biochemistry and metabolism",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Principles of Medical Biochemistry and metabolism"
+        },
+        {
+          "code": "PDM1105",
+          "code_note": null,
+          "name_en": "Professional Development",
+          "name": "Professional Development",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Professional Development"
+        },
+        {
+          "code": "ECX1106",
+          "code_note": null,
+          "name_en": "Early clinical Exposure 1",
+          "name": "Early clinical Exposure 1",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Early clinical Exposure 1"
+        },
+        {
+          "code": "SIM1107",
+          "code_note": null,
+          "name_en": "Basic Surgical Skills",
+          "name": "Basic Surgical Skills",
+          "name_ar": null,
+          "year": 1,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 0,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Basic Surgical Skills"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 1 — الفصل الدراسي الثاني",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 7
+      },
+      "courses": [
+        {
+          "code": "IPP1208",
+          "code_note": null,
+          "name_en": "to Physiology & Pharmacology",
+          "name": "to Physiology & Pharmacology",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 6,
+          "hours": {
+            "theoretical": 4,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "to Physiology & Pharmacology"
+        },
+        {
+          "code": "PAT1209",
+          "code_note": null,
+          "name_en": "of Diseases",
+          "name": "of Diseases",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "of Diseases"
+        },
+        {
+          "code": "MIC1210",
+          "code_note": null,
+          "name_en": "Infections",
+          "name": "Infections",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Infections"
+        },
+        {
+          "code": "PHE1211",
+          "code_note": null,
+          "name_en": "of Public Health &",
+          "name": "of Public Health &",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "of Public Health &"
+        },
+        {
+          "code": "IMM1212",
+          "code_note": null,
+          "name_en": "system",
+          "name": "system",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "system"
+        },
+        {
+          "code": "SIM1213",
+          "code_note": null,
+          "name_en": "center- 1",
+          "name": "center- 1",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 0,
+            "practical": 8,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "center- 1"
+        },
+        {
+          "code": "SBS1214",
+          "code_note": null,
+          "name_en": "& Behavioral Sciences",
+          "name": "& Behavioral Sciences",
+          "name_ar": null,
+          "year": 1,
+          "term": "t2",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": 0,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "& Behavioral Sciences"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 2 — الفصل الدراسي الأول",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 6
+      },
+      "courses": [
+        {
+          "code": "MSK2115",
+          "code_note": null,
+          "name_en": "CBG1103 BIO1104 Musculoskeletal IPP1208 PAT1209 System MIC1210 IMM1212",
+          "name": "CBG1103 BIO1104 Musculoskeletal IPP1208 PAT1209 System MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 6,
+          "hours": {
+            "theoretical": 3,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "CBG1103 BIO1104 Musculoskeletal IPP1208 PAT1209 System MIC1210 IMM1212"
+        },
+        {
+          "code": "CVS2116",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 CBG1103 BIO1104 Cardiovascular IPP1208 PAT1209 System MIC1210 IMM1212",
+          "name": "TSF1101 ANA1102 CBG1103 BIO1104 Cardiovascular IPP1208 PAT1209 System MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 6,
+          "hours": {
+            "theoretical": 3,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 CBG1103 BIO1104 Cardiovascular IPP1208 PAT1209 System MIC1210 IMM1212"
+        },
+        {
+          "code": "RES2117",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 CBG1103 BIO1104 Respiratory IPP1208 PAT1209 system MIC1210 IMM1212",
+          "name": "TSF1101 ANA1102 CBG1103 BIO1104 Respiratory IPP1208 PAT1209 system MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 CBG1103 BIO1104 Respiratory IPP1208 PAT1209 system MIC1210 IMM1212"
+        },
+        {
+          "code": "ECX2118",
+          "code_note": null,
+          "name_en": "Early clinical ECX1106 SIM1107 exposure-II SIM1213",
+          "name": "Early clinical ECX1106 SIM1107 exposure-II SIM1213",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 1,
+          "hours": {
+            "theoretical": 0,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Early clinical ECX1106 SIM1107 exposure-II SIM1213"
+        },
+        {
+          "code": "UNI-1",
+          "code_note": null,
+          "name_en": "Human Rights *",
+          "name": "Human Rights *",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Human Rights *"
+        },
+        {
+          "code": "UNI-2",
+          "code_note": null,
+          "name_en": "Scientific Thinking ---- & Reporting *",
+          "name": "Scientific Thinking ---- & Reporting *",
+          "name_ar": null,
+          "year": 2,
+          "term": "t1",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Scientific Thinking ---- & Reporting *"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 2 — الفصل الدراسي الثاني",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 7
+      },
+      "courses": [
+        {
+          "code": "GIT2219",
+          "code_note": null,
+          "name_en": "CBG1103 BIO1104 (Including IPP1208 PAT1209 and MIC1210 IMM1212",
+          "name": "CBG1103 BIO1104 (Including IPP1208 PAT1209 and MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 6,
+          "hours": {
+            "theoretical": 3,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "CBG1103 BIO1104 (Including IPP1208 PAT1209 and MIC1210 IMM1212"
+        },
+        {
+          "code": "EDH2220",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212",
+          "name": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212"
+        },
+        {
+          "code": "HEM2221",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212",
+          "name": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 CBG1103 BIO1104 of IPP1208 PAT1209 MIC1210 IMM1212"
+        },
+        {
+          "code": "PHE2222",
+          "code_note": null,
+          "name_en": "of Public & PHE1211",
+          "name": "of Public & PHE1211",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "of Public & PHE1211"
+        },
+        {
+          "code": "ECX2223",
+          "code_note": null,
+          "name_en": "clinical ECX1106- SIM1107- SIM1213",
+          "name": "clinical ECX1106- SIM1107- SIM1213",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 1,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "clinical ECX1106- SIM1107- SIM1213"
+        },
+        {
+          "code": null,
+          "code_note": "الصف مطبوع في المصدر بلا كود (خانة الكود «---»)",
+          "name_en": "University ---- *",
+          "name": "University ---- *",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "University ---- *"
+        },
+        {
+          "code": null,
+          "code_note": "الصف مطبوع في المصدر بلا كود (خانة الكود «---»)",
+          "name_en": "University ---- *",
+          "name": "University ---- *",
+          "name_ar": null,
+          "year": 2,
+          "term": "t2",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "University ---- *"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 3 — الفصل الدراسي الأول",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 6
+      },
+      "courses": [
+        {
+          "code": "REP3124",
+          "code_note": null,
+          "name_en": "CBG1103 BIO1104 Reproductive IPP1208 PAT1209 system MIC1210 IMM1212",
+          "name": "CBG1103 BIO1104 Reproductive IPP1208 PAT1209 system MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "CBG1103 BIO1104 Reproductive IPP1208 PAT1209 system MIC1210 IMM1212"
+        },
+        {
+          "code": "URN3125",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 CBG1103 BIO1104 Urinary system IPP1208 PAT1209 MIC1210 IMM1212",
+          "name": "TSF1101 ANA1102 CBG1103 BIO1104 Urinary system IPP1208 PAT1209 MIC1210 IMM1212",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 CBG1103 BIO1104 Urinary system IPP1208 PAT1209 MIC1210 IMM1212"
+        },
+        {
+          "code": "EBM3126",
+          "code_note": null,
+          "name_en": "Evidence Based PHE 2222 Medicine",
+          "name": "Evidence Based PHE 2222 Medicine",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Evidence Based PHE 2222 Medicine"
+        },
+        {
+          "code": "NHN3127",
+          "code_note": null,
+          "name_en": "TSF1101 ANA1102 Nervous System CBG1103 BIO1104 & Head and IPP1208 PAT1209 MIC1210 IMM1212 Neck",
+          "name": "TSF1101 ANA1102 Nervous System CBG1103 BIO1104 & Head and IPP1208 PAT1209 MIC1210 IMM1212 Neck",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 7,
+          "hours": {
+            "theoretical": 4,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "TSF1101 ANA1102 Nervous System CBG1103 BIO1104 & Head and IPP1208 PAT1209 MIC1210 IMM1212 Neck"
+        },
+        {
+          "code": "SIM3128",
+          "code_note": null,
+          "name_en": "Simulation ECX2118, center -II ECX2223",
+          "name": "Simulation ECX2118, center -II ECX2223",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 1,
+            "practical": 6,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Simulation ECX2118, center -II ECX2223"
+        },
+        {
+          "code": null,
+          "code_note": "الصف مطبوع في المصدر بلا كود (خانة الكود «---»)",
+          "name_en": "Elective ---- University requirement *",
+          "name": "Elective ---- University requirement *",
+          "name_ar": null,
+          "year": 3,
+          "term": "t1",
+          "credits": 1,
+          "hours": {
+            "theoretical": 1,
+            "practical": null,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Elective ---- University requirement *"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 3 — الفصل الدراسي الثاني",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 5
+      },
+      "courses": [
+        {
+          "code": "MED3229",
+          "code_note": null,
+          "name_en": "Medicine I: Introduction to general medicine",
+          "name": "Medicine I: Introduction to general medicine",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine I: Introduction to general medicine"
+        },
+        {
+          "code": "MED3230",
+          "code_note": null,
+          "name_en": "Medicine II: Hematology, endocrinology. Surgery I: (Wound Healing, bleeding",
+          "name": "Medicine II: Hematology, endocrinology. Surgery I: (Wound Healing, bleeding",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine II: Hematology, endocrinology. Surgery I: (Wound Healing, bleeding"
+        },
+        {
+          "code": "SUR3231",
+          "code_note": null,
+          "name_en": "shock, blood transfusion, haemostasis, surgical infections, postoperative complications, surgical nutrition (enteral and parenteral), Surgery of head and neck, lymphatic system",
+          "name": "shock, blood transfusion, haemostasis, surgical infections, postoperative complications, surgical nutrition (enteral and parenteral), Surgery of head and neck, lymphatic system",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "shock, blood transfusion, haemostasis, surgical infections, postoperative complications, surgical nutrition (enteral and parenteral), Surgery of head and neck, lymphatic system"
+        },
+        {
+          "code": "SUR3232",
+          "code_note": null,
+          "name_en": "Surgery II: -Thyroid and Para thyroid, supra renal gland, abdominal wall and hernias. Vascular surgery &",
+          "name": "Surgery II: -Thyroid and Para thyroid, supra renal gland, abdominal wall and hernias. Vascular surgery &",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery II: -Thyroid and Para thyroid, supra renal gland, abdominal wall and hernias. Vascular surgery &"
+        },
+        {
+          "code": "FMT3233",
+          "code_note": null,
+          "name_en": "Plastic surgery Forensic medicine and toxicology",
+          "name": "Plastic surgery Forensic medicine and toxicology",
+          "name_ar": null,
+          "year": 3,
+          "term": "t2",
+          "credits": 5,
+          "hours": {
+            "theoretical": 4,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Plastic surgery Forensic medicine and toxicology"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 4 — الفصل الدراسي الأول",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 6
+      },
+      "courses": [
+        {
+          "code": "MED4134",
+          "code_note": null,
+          "name_en": "Medicine III: -Liver–biliary system -Nutrition, GIT",
+          "name": "Medicine III: -Liver–biliary system -Nutrition, GIT",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine III: -Liver–biliary system -Nutrition, GIT"
+        },
+        {
+          "code": "MED4135",
+          "code_note": null,
+          "name_en": "Medicine IV: -Rheumatology and clinical immunology -Tropical medicine",
+          "name": "Medicine IV: -Rheumatology and clinical immunology -Tropical medicine",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine IV: -Rheumatology and clinical immunology -Tropical medicine"
+        },
+        {
+          "code": "PED4136",
+          "code_note": null,
+          "name_en": "Child Healthcare Pediatrics & Pediatric Surgery -I",
+          "name": "Child Healthcare Pediatrics & Pediatric Surgery -I",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Child Healthcare Pediatrics & Pediatric Surgery -I"
+        },
+        {
+          "code": "PED4137",
+          "code_note": null,
+          "name_en": "Child Healthcare Pediatrics & Pediatric Surgery -II",
+          "name": "Child Healthcare Pediatrics & Pediatric Surgery -II",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Child Healthcare Pediatrics & Pediatric Surgery -II"
+        },
+        {
+          "code": "SUR4138",
+          "code_note": null,
+          "name_en": "Surgery III: GIT, Liver–biliary system, pancreas, abdomen and",
+          "name": "Surgery III: GIT, Liver–biliary system, pancreas, abdomen and",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 3,
+          "hours": {
+            "theoretical": 2,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery III: GIT, Liver–biliary system, pancreas, abdomen and"
+        },
+        {
+          "code": null,
+          "code_note": "الصف مطبوع في المصدر بلا كود (خانة الكود «---»)",
+          "name_en": "peritoneum, breast Faculty Electives *",
+          "name": "peritoneum, breast Faculty Electives *",
+          "name_ar": null,
+          "year": 4,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 2,
+            "practical": 0,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "peritoneum, breast Faculty Electives *"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 4 — الفصل الدراسي الثاني",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 8
+      },
+      "courses": [
+        {
+          "code": "OBG4239",
+          "code_note": null,
+          "name_en": "Maternal Healthcare Obstetrics & Gynecology- I",
+          "name": "Maternal Healthcare Obstetrics & Gynecology- I",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Maternal Healthcare Obstetrics & Gynecology- I"
+        },
+        {
+          "code": "OBG4240",
+          "code_note": null,
+          "name_en": "Maternal Healthcare Obstetrics & Gynecology- II",
+          "name": "Maternal Healthcare Obstetrics & Gynecology- II",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Maternal Healthcare Obstetrics & Gynecology- II"
+        },
+        {
+          "code": null,
+          "code_note": "الصف مطبوع في المصدر بلا كود (خانة الكود «---»)",
+          "name_en": "Faculty Elective II *",
+          "name": "Faculty Elective II *",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 2,
+            "practical": 0,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "اختياري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Faculty Elective II *"
+        },
+        {
+          "code": "MED4241",
+          "code_note": null,
+          "name_en": "Medicine-V: (Cardiology & Chest)",
+          "name": "Medicine-V: (Cardiology & Chest)",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine-V: (Cardiology & Chest)"
+        },
+        {
+          "code": "MED4242",
+          "code_note": null,
+          "name_en": "Medicine-VI: (Clinical Psychiatry)",
+          "name": "Medicine-VI: (Clinical Psychiatry)",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine-VI: (Clinical Psychiatry)"
+        },
+        {
+          "code": "MED4243",
+          "code_note": null,
+          "name_en": "Medicine-VII: (Neurology)",
+          "name": "Medicine-VII: (Neurology)",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine-VII: (Neurology)"
+        },
+        {
+          "code": "SUR4244",
+          "code_note": null,
+          "name_en": "Surgery IV: (Neurosurgery)",
+          "name": "Surgery IV: (Neurosurgery)",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery IV: (Neurosurgery)"
+        },
+        {
+          "code": "EXM4245",
+          "code_note": null,
+          "name_en": "Preparing for USMLE step I*",
+          "name": "Preparing for USMLE step I*",
+          "name_ar": null,
+          "year": 4,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 2,
+            "practical": 0,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Preparing for USMLE step I*"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 5 — الفصل الدراسي الأول",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 8
+      },
+      "courses": [
+        {
+          "code": "MED5146",
+          "code_note": null,
+          "name_en": "Clinical investigations (laboratory, hematology infection control and radiology)",
+          "name": "Clinical investigations (laboratory, hematology infection control and radiology)",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Clinical investigations (laboratory, hematology infection control and radiology)"
+        },
+        {
+          "code": "SUR5147",
+          "code_note": null,
+          "name_en": "Surgery V: Anesthesia (Including pain management and intensive care) Oncology-principles",
+          "name": "Surgery V: Anesthesia (Including pain management and intensive care) Oncology-principles",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery V: Anesthesia (Including pain management and intensive care) Oncology-principles"
+        },
+        {
+          "code": "SUR5148",
+          "code_note": null,
+          "name_en": "Surgery VI: - Orthopedics (Including fractures & dislocations) - Trauma, Cardiothoracic",
+          "name": "Surgery VI: - Orthopedics (Including fractures & dislocations) - Trauma, Cardiothoracic",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery VI: - Orthopedics (Including fractures & dislocations) - Trauma, Cardiothoracic"
+        },
+        {
+          "code": "EXM5149",
+          "code_note": null,
+          "name_en": "surgery Preparing for USMLE step II*",
+          "name": "surgery Preparing for USMLE step II*",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 2,
+            "practical": 0,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "surgery Preparing for USMLE step II*"
+        },
+        {
+          "code": "AGR5150",
+          "code_note": null,
+          "name_en": "Advanced Genetics and regenerative medicine",
+          "name": "Advanced Genetics and regenerative medicine",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Advanced Genetics and regenerative medicine"
+        },
+        {
+          "code": "RPP5151",
+          "code_note": null,
+          "name_en": "Student Research Project I",
+          "name": "Student Research Project I",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Student Research Project I"
+        },
+        {
+          "code": "EXM5152",
+          "code_note": null,
+          "name_en": "Preparing for USMLE step II CS*",
+          "name": "Preparing for USMLE step II CS*",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Preparing for USMLE step II CS*"
+        },
+        {
+          "code": "MED5153",
+          "code_note": null,
+          "name_en": "Medicine-IX: (Dermatology)",
+          "name": "Medicine-IX: (Dermatology)",
+          "name_ar": null,
+          "year": 5,
+          "term": "t1",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine-IX: (Dermatology)"
+        }
+      ]
+    },
+    {
+      "name": "المستوى 5 — الفصل الدراسي الثاني",
+      "program_type": "level_term",
+      "counts": {
+        "courses": 8
+      },
+      "courses": [
+        {
+          "code": "OPT5254",
+          "code_note": null,
+          "name_en": "Ophthalmology",
+          "name": "Ophthalmology",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Ophthalmology"
+        },
+        {
+          "code": "FAM5255",
+          "code_note": null,
+          "name_en": "Family Medicine",
+          "name": "Family Medicine",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Family Medicine"
+        },
+        {
+          "code": "SUR5256",
+          "code_note": null,
+          "name_en": "Surgery VII: Urology (Including surgical anuria)",
+          "name": "Surgery VII: Urology (Including surgical anuria)",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Surgery VII: Urology (Including surgical anuria)"
+        },
+        {
+          "code": "MED5257",
+          "code_note": null,
+          "name_en": "Medicine X: Nephrology",
+          "name": "Medicine X: Nephrology",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Medicine X: Nephrology"
+        },
+        {
+          "code": "ENT5258",
+          "code_note": null,
+          "name_en": "Ear, Nose and Throat",
+          "name": "Ear, Nose and Throat",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 3,
+          "hours": {
+            "theoretical": 1,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Ear, Nose and Throat"
+        },
+        {
+          "code": "GER5259",
+          "code_note": null,
+          "name_en": "Gerontology & Home Care (Integrated Medical/ Surgical Approach)",
+          "name": "Gerontology & Home Care (Integrated Medical/ Surgical Approach)",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Gerontology & Home Care (Integrated Medical/ Surgical Approach)"
+        },
+        {
+          "code": "RPP5260",
+          "code_note": null,
+          "name_en": "Research projects & Students Publication",
+          "name": "Research projects & Students Publication",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 2,
+          "hours": {
+            "theoretical": 1,
+            "practical": 2,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Research projects & Students Publication"
+        },
+        {
+          "code": "EMR5261",
+          "code_note": null,
+          "name_en": "Emergencies (Medical & Surgical - Integrated)",
+          "name": "Emergencies (Medical & Surgical - Integrated)",
+          "name_ar": null,
+          "year": 5,
+          "term": "t2",
+          "credits": 4,
+          "hours": {
+            "theoretical": 2,
+            "practical": 4,
+            "total_weekly": null
+          },
+          "hours_basis": "من جدول الخطة: أعمدة Theory / Practical-Clinical-Others / Total Credit Hours.",
+          "hours_verified": true,
+          "requirement": "إجباري",
+          "prerequisite": null,
+          "description": null,
+          "source": "https://buc.edu.eg/wp-content/uploads/2022/11/Med-departments-programs.pdf",
+          "note": null,
+          "title": "Emergencies (Medical & Surgical - Integrated)"
+        }
+      ]
+    }
+  ]
+}
