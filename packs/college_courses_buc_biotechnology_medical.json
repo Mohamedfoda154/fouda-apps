@@ -1,1347 +1,651 @@
 {
-  "id": "buc_biotechnology_medical",
-  "university": "buc",
-  "university_name": "جامعة بدر بالقاهرة",
-  "college": "biotechnology_medical",
-  "college_name": "كلية التكنولوجيا الحيوية — برنامج التكنولوجيا الحيوية الطبية",
-  "year": "2021/2022",
-  "source": {
-    "primary": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-    "page": "https://buc.edu.eg/new-undergraduate/biotechnology-new/",
-    "notes": "«اللائحة الداخلية لكلية التكنولوجيا الحيوية — مرحلة البكالوريوس بنظام الساعات المعتمدة» (57 صفحة، PDF بطبقة نص). المستوى الأول والثاني موحّد لكل الشعب (جداول 1–4)، ثم لكل برنامج جداول مقررات إجبارية تخصصية (10 ساعات لكل فصل دراسي) وجداول مقررات اختيارية تخصصية (pool)."
-  },
-  "counts": {
-    "courses": 55,
-    "compulsory": 39,
-    "optional": 16,
-    "levels": 4
-  },
-  "credits_total": {
-    "value": 136,
-    "sum_of_rows": 165,
-    "source_note": "اللائحة تنص على 136 ساعة معتمدة. كل فصل في المستويات 3–4 = 16 ساعة (10 إجباري + 6 من الاختياري)، والمستوى 1–2 = 19/20/19/18 كما يطبع كل جدول. مجموع الصفوف في الملف يشمل كل صفوف قوائم الاختياري (pool) لا الستة المختارة فقط، فالمجموع أكبر من 136 بطبيعته."
-  },
-  "coverage_note": "برنامج التكنولوجيا الحيوية الطبية (Medical Biotechnology) — كلية التكنولوجيا الحيوية، جامعة بدر بالقاهرة، من اللائحة الداخلية المنشورة على buc.edu.eg. 55 صفًا: 39 إجباري (المستوى 1–2 المشترك + إجباري التخصص) و16 في قوائم الاختياري. **المستوى الأول والثاني مشترك بين كل شعب الكلية** (المصدر ينص على ذلك) وسُجّل كما هو في كل ملف برنامج. كل فصل في المستويين 3–4: 10 ساعات إجبارية مطابقة لصف «إجمالي» المطبوع، + الطالب يختار مقررين اختياريين (6 ساعات) من جدول الاختياري للوصول إلى 16 ساعة المطبوعة. لذلك صفوف الاختياري مسجّلة كقائمة كاملة (pool) وrequirement = اختياري، وليست الستة المختارة. term = t1/t2 حسب «الفصل الدراسي الأول/الثاني». المصدر لا يطبع متطلبات سابقة لكل مقرر في هذه الجداول، ولا يطبع وصفًا للمقررات. ملاحظة توفيق: مجموع الجداول (76 للمستوى 1–2 + 40 إجباري تخصصي + 24 اختياري) = 140، بينما اللائحة تذكر 136 ساعة — الفرق 4 ساعات غير مفسّر في المصدر، وسُجّلت الأرقام كما هي.",
-  "programs": [
+ "university": "buc",
+ "university_name": "جامعة بدر بالقاهرة",
+ "college": "biotechnology_medical",
+ "college_name": "كلية التكنولوجيا الحيوية — برنامج التكنولوجيا الحيوية الطبية",
+ "version": 1,
+ "updated": "2026-12-29",
+ "counts": {
+  "programs": 1,
+  "courses": 55
+ },
+ "programs": [
+  {
+   "name": "Medical Biotechnology",
+   "program_type": "undergraduate",
+   "counts": {
+    "courses": 55
+   },
+   "courses": [
     {
-      "id": "level_1_t1",
-      "name": "المستوى 1 — الفصل الدراسي الأول",
-      "counts": {
-        "courses": 7
-      },
-      "credits_sum_of_rows": 19,
-      "printed_total_credits": 19,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-1101",
-          "name_en": "Cell biology I",
-          "name": "Cell biology I",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Cell biology I"
-        },
-        {
-          "code": "F/R-0001",
-          "name_en": "English I",
-          "name": "English I",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "English I"
-        },
-        {
-          "code": "F/R-0003",
-          "name_en": "Computer I",
-          "name": "Computer I",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Computer I"
-        },
-        {
-          "code": "InB-1101",
-          "name_en": "Instrumentation",
-          "name": "Instrumentation",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Instrumentation"
-        },
-        {
-          "code": "NaB-1101",
-          "name_en": "Biophysics",
-          "name": "Biophysics",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Biophysics"
-        },
-        {
-          "code": "NaB-1102",
-          "name_en": "Mathematics",
-          "name": "Mathematics",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Mathematics"
-        },
-        {
-          "code": "UnR-110/0",
-          "name_en": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)",
-          "name": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)",
-          "name_ar": null,
-          "year": 1,
-          "term": "t1",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)"
-        }
-      ]
+     "title": "Cell biology I",
+     "code": "Bio-1101",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_1_t2",
-      "name": "المستوى 1 — الفصل الدراسي الثاني",
-      "counts": {
-        "courses": 8
-      },
-      "credits_sum_of_rows": 20,
-      "printed_total_credits": 20,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-1202",
-          "name_en": "Genetics",
-          "name": "Genetics",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Genetics"
-        },
-        {
-          "code": "Bio-1203",
-          "name_en": "Cell physiology",
-          "name": "Cell physiology",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Cell physiology"
-        },
-        {
-          "code": "F/R-0002",
-          "name_en": "English II",
-          "name": "English II",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "English II"
-        },
-        {
-          "code": "F/R-0004",
-          "name_en": "Computer II",
-          "name": "Computer II",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Computer II"
-        },
-        {
-          "code": "F/R-0006",
-          "name_en": "Introduction to Biotechnology",
-          "name": "Introduction to Biotechnology",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Introduction to Biotechnology"
-        },
-        {
-          "code": "PhB-1202",
-          "name_en": "Chemistry",
-          "name": "Chemistry",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Chemistry"
-        },
-        {
-          "code": "PhB-1203",
-          "name_en": "General Microbiology",
-          "name": "General Microbiology",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "General Microbiology"
-        },
-        {
-          "code": "UnR-120/0",
-          "name_en": "أحد المقررات الجامعية الإجبارية من الجدول (A)",
-          "name": "أحد المقررات الجامعية الإجبارية من الجدول (A)",
-          "name_ar": null,
-          "year": 1,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "أحد المقررات الجامعية الإجبارية من الجدول (A)"
-        }
-      ]
+     "title": "Biophysics",
+     "code": "NaB-1101",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_2_t1",
-      "name": "المستوى 2 — الفصل الدراسي الأول",
-      "counts": {
-        "courses": 6
-      },
-      "credits_sum_of_rows": 19,
-      "printed_total_credits": 19,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-2105",
-          "name_en": "Cellular & Molecular Biology",
-          "name": "Cellular & Molecular Biology",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Cellular & Molecular Biology"
-        },
-        {
-          "code": "Bio-2106",
-          "name_en": "Gene Expression",
-          "name": "Gene Expression",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Gene Expression"
-        },
-        {
-          "code": "Bio-2107",
-          "name_en": "Immunology",
-          "name": "Immunology",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Immunology"
-        },
-        {
-          "code": "EnB-2101",
-          "name_en": "Toxicology",
-          "name": "Toxicology",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Toxicology"
-        },
-        {
-          "code": "PhB-2104",
-          "name_en": "Organic Chemistry",
-          "name": "Organic Chemistry",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Organic Chemistry"
-        },
-        {
-          "code": "UnR-210/0",
-          "name_en": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
-          "name": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
-          "name_ar": null,
-          "year": 2,
-          "term": "t1",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
-        }
-      ]
+     "title": "Instrumentation",
+     "code": "InB-1101",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_2_t2",
-      "name": "المستوى 2 — الفصل الدراسي الثاني",
-      "counts": {
-        "courses": 6
-      },
-      "credits_sum_of_rows": 18,
-      "printed_total_credits": 18,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-2208",
-          "name_en": "Genetic Engineering",
-          "name": "Genetic Engineering",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Genetic Engineering"
-        },
-        {
-          "code": "Bio-2209",
-          "name_en": "Bioinformatics",
-          "name": "Bioinformatics",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Bioinformatics"
-        },
-        {
-          "code": "F/R-2205",
-          "name_en": "Basis of Biosafety",
-          "name": "Basis of Biosafety",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Basis of Biosafety"
-        },
-        {
-          "code": "MdB-2201",
-          "name_en": "Pathophysiology",
-          "name": "Pathophysiology",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Pathophysiology"
-        },
-        {
-          "code": "UnR-220/0",
-          "name_en": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
-          "name": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
-        },
-        {
-          "code": "UnR-220/1",
-          "name_en": "مقرر جامعة اختياري من الجدول (B)",
-          "name": "مقرر جامعة اختياري من الجدول (B)",
-          "name_ar": null,
-          "year": 2,
-          "term": "t2",
-          "credits": 2,
-          "hours": {
-            "theoretical": null,
-            "practical": null,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "مقرر جامعة اختياري من الجدول (B)"
-        }
-      ]
+     "title": "Mathematics",
+     "code": "NaB-1102",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_3_t1",
-      "name": "المستوى 3 — الفصل الدراسي الأول",
-      "counts": {
-        "courses": 3
-      },
-      "credits_sum_of_rows": 10,
-      "printed_total_credits": 16,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-3111",
-          "name_en": "Human genome",
-          "name": "Human genome",
-          "name_ar": null,
-          "year": 3,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Human genome"
-        },
-        {
-          "code": "Bio-3112",
-          "name_en": "Cancer biology",
-          "name": "Cancer biology",
-          "name_ar": null,
-          "year": 3,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Cancer biology"
-        },
-        {
-          "code": "MdB-3102",
-          "name_en": "Medical biochemistry",
-          "name": "Medical biochemistry",
-          "name_ar": null,
-          "year": 3,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Medical biochemistry"
-        }
-      ]
+     "title": "Computer I",
+     "code": "F/R-0003",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_3_t2",
-      "name": "المستوى 3 — الفصل الدراسي الثاني",
-      "counts": {
-        "courses": 3
-      },
-      "credits_sum_of_rows": 10,
-      "printed_total_credits": 16,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-3213",
-          "name_en": "Gene therapy",
-          "name": "Gene therapy",
-          "name_ar": null,
-          "year": 3,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Gene therapy"
-        },
-        {
-          "code": "MdB-3203",
-          "name_en": "Molecular hematology",
-          "name": "Molecular hematology",
-          "name_ar": null,
-          "year": 3,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Molecular hematology"
-        },
-        {
-          "code": "MdB-3216",
-          "name_en": "Medical microbiology",
-          "name": "Medical microbiology",
-          "name_ar": null,
-          "year": 3,
-          "term": "t2",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Medical microbiology"
-        }
-      ]
+     "title": "English I",
+     "code": "F/R-0001",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "level_4_t1",
-      "name": "المستوى 4 — الفصل الدراسي الأول",
-      "counts": {
-        "courses": 3
-      },
-      "credits_sum_of_rows": 10,
-      "printed_total_credits": 16,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-4117",
-          "name_en": "Membrane biochemistry",
-          "name": "Membrane biochemistry",
-          "name_ar": null,
-          "year": 4,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Membrane biochemistry"
-        },
-        {
-          "code": "MdB-4106",
-          "name_en": "Chromosomes Syndromes",
-          "name": "Chromosomes Syndromes",
-          "name_ar": null,
-          "year": 4,
-          "term": "t1",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Chromosomes Syndromes"
-        },
-        {
-          "code": "PhB-4108",
-          "name_en": "Monoclonal Antibody",
-          "name": "Monoclonal Antibody",
-          "name_ar": null,
-          "year": 4,
-          "term": "t1",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Monoclonal Antibody"
-        }
-      ]
+     "title": "University requirement course (tables A/B)",
+     "code": "UnR-110/0",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "name_ar": "أحد المقررات الجامعية الإجبارية من الجدول (A) أو (B)"
     },
     {
-      "id": "level_4_t2",
-      "name": "المستوى 4 — الفصل الدراسي الثاني",
-      "counts": {
-        "courses": 3
-      },
-      "credits_sum_of_rows": 10,
-      "printed_total_credits": 16,
-      "program_type": "level_term",
-      "courses": [
-        {
-          "code": "Bio-4218",
-          "name_en": "Immuno-Chemistry",
-          "name": "Immuno-Chemistry",
-          "name_ar": null,
-          "year": 4,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Immuno-Chemistry"
-        },
-        {
-          "code": "Bio-4219",
-          "name_en": "Molecular pathology",
-          "name": "Molecular pathology",
-          "name_ar": null,
-          "year": 4,
-          "term": "t2",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Molecular pathology"
-        },
-        {
-          "code": "MdB-4207",
-          "name_en": "Prenatal genetic diseases",
-          "name": "Prenatal genetic diseases",
-          "name_ar": null,
-          "year": 4,
-          "term": "t2",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "إجباري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": null,
-          "title": "Prenatal genetic diseases"
-        }
-      ]
+     "title": "Chemistry",
+     "code": "PhB-1202",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
-      "id": "elective_pool",
-      "name": "قائمة المقررات الاختيارية التخصصية (يختار الطالب مقررين لكل فصل = 6 ساعات)",
-      "counts": {
-        "courses": 16
-      },
-      "credits_sum_of_rows": 49,
-      "program_type": "elective_pool",
-      "courses": [
-        {
-          "code": "Bio-3214",
-          "name_en": "Cancer genetics",
-          "name": "Cancer genetics",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Cancer genetics"
-        },
-        {
-          "code": "Bio-3215",
-          "name_en": "Genealogy",
-          "name": "Genealogy",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Genealogy"
-        },
-        {
-          "code": "Bio-3216",
-          "name_en": "Molecular diagnoses",
-          "name": "Molecular diagnoses",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 4,
-            "practical": 1,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Molecular diagnoses"
-        },
-        {
-          "code": "Bio-4220",
-          "name_en": "Metabolic Pathways",
-          "name": "Metabolic Pathways",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Metabolic Pathways"
-        },
-        {
-          "code": "Bio-4221",
-          "name_en": "Methods in Immunology",
-          "name": "Methods in Immunology",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Methods in Immunology"
-        },
-        {
-          "code": "MdB-3205",
-          "name_en": "Forensic medicine",
-          "name": "Forensic medicine",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Forensic medicine"
-        },
-        {
-          "code": "MdB-4204",
-          "name_en": "Medical pathology",
-          "name": "Medical pathology",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 4,
-            "practical": 1,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Medical pathology"
-        },
-        {
-          "code": "MdB-4208",
-          "name_en": "Medical toxicology",
-          "name": "Medical toxicology",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Medical toxicology"
-        },
-        {
-          "code": "MdB-4209",
-          "name_en": "Stem cells",
-          "name": "Stem cells",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Stem cells"
-        },
-        {
-          "code": "MdB-4210",
-          "name_en": "Genomics and proteomics of diseases",
-          "name": "Genomics and proteomics of diseases",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Genomics and proteomics of diseases"
-        },
-        {
-          "code": "MdB-4211",
-          "name_en": "Medical biotechnology",
-          "name": "Medical biotechnology",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 2,
-          "hours": {
-            "theoretical": 0,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Medical biotechnology"
-        },
-        {
-          "code": "MdB-4212",
-          "name_en": "Human reproduction",
-          "name": "Human reproduction",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 4,
-          "hours": {
-            "theoretical": 4,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Human reproduction"
-        },
-        {
-          "code": "PhB-3205",
-          "name_en": "Pharmacokinetics",
-          "name": "Pharmacokinetics",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Pharmacokinetics"
-        },
-        {
-          "code": "PhB-3206",
-          "name_en": "Cytokines I",
-          "name": "Cytokines I",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Cytokines I"
-        },
-        {
-          "code": "PhB-3207",
-          "name_en": "Drug resistance",
-          "name": "Drug resistance",
-          "name_ar": null,
-          "year": 3,
-          "term": "unspecified",
-          "credits": 3,
-          "hours": {
-            "theoretical": 2,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Drug resistance"
-        },
-        {
-          "code": "PhB-4209",
-          "name_en": "Molecular therapeutics",
-          "name": "Molecular therapeutics",
-          "name_ar": null,
-          "year": 4,
-          "term": "unspecified",
-          "credits": 2,
-          "hours": {
-            "theoretical": 0,
-            "practical": 2,
-            "total_weekly": null
-          },
-          "hours_basis": "من جدول الخطة: ساعة معتمدة / ساعات التدريس (نظري، تطبيقي).",
-          "hours_verified": true,
-          "requirement": "اختياري",
-          "prerequisite": null,
-          "description": null,
-          "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
-          "note": "من قائمة المقررات الاختيارية التخصصية — الطالب يختار مقررين لكل فصل دراسي (6 ساعات).",
-          "title": "Molecular therapeutics"
-        }
-      ]
+     "title": "General Microbiology",
+     "code": "PhB-1203",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Genetics",
+     "code": "Bio-1202",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Cell physiology",
+     "code": "Bio-1203",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Introduction to Biotechnology",
+     "code": "F/R-0006",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "English II",
+     "code": "F/R-0002",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Computer II",
+     "code": "F/R-0004",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "University requirement course (tables A/B)",
+     "code": "UnR-120/0",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 1.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "name_ar": "أحد المقررات الجامعية الإجبارية من الجدول (A)"
+    },
+    {
+     "title": "Cellular & Molecular Biology",
+     "code": "Bio-2105",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Organic Chemistry",
+     "code": "PhB-2104",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Toxicology",
+     "code": "EnB-2101",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Gene Expression",
+     "code": "Bio-2106",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Immunology",
+     "code": "Bio-2107",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "University requirement course (tables A/B)",
+     "code": "UnR-210/0",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "name_ar": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
+    },
+    {
+     "title": "Basis of Biosafety",
+     "code": "F/R-2205",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Genetic Engineering",
+     "code": "Bio-2208",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Bioinformatics",
+     "code": "Bio-2209",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Pathophysiology",
+     "code": "MdB-2201",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "University requirement course (tables A/B)",
+     "code": "UnR-220/0",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "name_ar": "مقرر جامعة إجباري من الجدول (A) + مقرر من الجدول (B)"
+    },
+    {
+     "title": "University requirement course (tables A/B)",
+     "code": "UnR-220/1",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 2.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "name_ar": "مقرر جامعة اختياري من الجدول (B)"
+    },
+    {
+     "title": "Medical biochemistry",
+     "code": "MdB-3102",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Human genome",
+     "code": "Bio-3111",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Cancer biology",
+     "code": "Bio-3112",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Medical microbiology",
+     "code": "MdB-3216",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Gene therapy",
+     "code": "Bio-3213",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Molecular hematology",
+     "code": "MdB-3203",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Membrane biochemistry",
+     "code": "Bio-4117",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Monoclonal Antibody",
+     "code": "PhB-4108",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Chromosomes Syndromes",
+     "code": "MdB-4106",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الأول» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Immuno-Chemistry",
+     "code": "Bio-4218",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Prenatal genetic diseases",
+     "code": "MdB-4207",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Molecular pathology",
+     "code": "Bio-4219",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null
+    },
+    {
+     "title": "Cancer genetics",
+     "code": "Bio-3214",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Medical pathology",
+     "code": "MdB-4204",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Genealogy",
+     "code": "Bio-3215",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Pharmacokinetics",
+     "code": "PhB-3205",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Molecular diagnoses",
+     "code": "Bio-3216",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Cytokines I",
+     "code": "PhB-3206",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Drug resistance",
+     "code": "PhB-3207",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Forensic medicine",
+     "code": "MdB-3205",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 3.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Medical toxicology",
+     "code": "MdB-4208",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Metabolic Pathways",
+     "code": "Bio-4220",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Methods in Immunology",
+     "code": "Bio-4221",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Stem cells",
+     "code": "MdB-4209",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Molecular therapeutics",
+     "code": "PhB-4209",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Genomics and proteomics of diseases",
+     "code": "MdB-4210",
+     "credits": 3,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Medical biotechnology",
+     "code": "MdB-4211",
+     "credits": 2,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
+    },
+    {
+     "title": "Human reproduction",
+     "code": "MdB-4212",
+     "credits": 4,
+     "source_kind": "own_source",
+     "term_scope": "semester",
+     "term_evidence": "المصدر يسمّي الفصل صريحًا: «الفصل الدراسي الثاني» للمستوى 4.",
+     "source": "https://buc.edu.eg/wp-content/uploads/2021/08/Academic-Plan.pdf",
+     "prerequisite": null,
+     "source_page": null,
+     "note": "من قائمة المقررات الاختيارية التخصصية (pool) — الطالب يختار منها."
     }
-  ],
-  "note": "موحّد الشكل: departments→programs، وكل مقرر خد مفتاح title (من name_en)؛ باقي الحقول زي ما هي. المستوى 1–2 مشترك بين شعب الكلية ومسجّل كما هو، وقوائم الاختياري مسجّلة pool كامل.",
-  "updated": "2026-12-29",
-  "version": 1
+   ]
+  }
+ ],
+ "coverage_note": "برنامج التكنولوجيا الحيوية الطبية (Medical Biotechnology) — كلية التكنولوجيا الحيوية، جامعة بدر بالقاهرة، من اللائحة الداخلية المنشورة على buc.edu.eg. 55 صفًا: المستوى 1–2 المشترك بين كل الشعب (19/20/19/18 ساعة مطابقة للمطبوع) + إجباري التخصص (10 ساعات لكل فصل، مطابق لصف «إجمالي») + قوائم الاختياري كاملة (الطالب يختار مقررين لكل فصل = 6 ساعات). صفوف الاختياري معلَّمة في note وليست المختارة. term_scope = semester لأن المصدر يسمّي الفصل. توفيق: مجموع الجداول 140 ساعة بينما اللائحة تذكر 136 — الفرق 4 ساعات غير مفسّر في المصدر والأرقام كما هي.",
+ "note": "مصدر واحد لكل الملف: Academic-Plan.pdf (57 صفحة، طبقة نص)."
 }
