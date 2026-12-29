@@ -22,7 +22,7 @@
      "code": "IM 1.1",
      "credits": null,
      "source_kind": "own_source",
-     "term_scope": "semester",
+     "term_scope": null,
      "term_evidence": "عمود Semester في جدول NGU BDS يحدد الفصل (1).",
      "source": "https://ngu.edu.eg/ng-academic/school-of-dentistry/",
      "prerequisite": null,
@@ -46,7 +46,7 @@
      "code": "ADS 1.3",
      "credits": null,
      "source_kind": "own_source",
-     "term_scope": "semester",
+     "term_scope": null,
      "term_evidence": "عمود Semester في جدول NGU BDS يحدد الفصل (2).",
      "source": "https://ngu.edu.eg/ng-academic/school-of-dentistry/",
      "prerequisite": null,
@@ -200,6 +200,6 @@
    ]
   }
  ],
- "coverage_note": "مدرسة طب الأسنان — جامعة نيو جيزة (BDS)، من صفحة الكلية الرسمية: جدول «NGU BDS Program Model» بأعمدة Year / Semester / Module code / H or V / Module Title. 15 موديولًا. الساعات المعتمدة غير مطبوعة في الجدول ⇒ credits = null. term_scope = semester حيث يحدد العمود فصلًا واحدًا (1 أو 2)؛ والموديولات الممتدة على فصلين (1:2) سُجّلت term_scope = null مع التوضيح في term_evidence. السنة الدراسية والنوع (H/V) محفوظان في note لكل صف. الصفحة لا تعرض وصفًا للمقررات.",
+ "coverage_note": "مدرسة طب الأسنان — جامعة نيو جيزة (BDS)، من صفحة الكلية الرسمية: جدول «NGU BDS Program Model» بأعمدة Year / Semester / Module code / H or V / Module Title. 15 موديولًا. الساعات المعتمدة غير مطبوعة في الجدول ⇒ credits = null. term_scope = semester حيث يحدد العمود فصلًا واحدًا (1 أو 2)؛ والموديولات الممتدة على فصلين (1:2) سُجّلت term_scope = null مع التوضيح في term_evidence. السنة الدراسية والنوع (H/V) محفوظان في note لكل صف. الصفحة لا تعرض وصفًا للمقررات. | تصحيح: term_scope كان قيمة نصية غير قياسية في 2 صف → null.",
  "note": "مصدر واحد: صفحة School of Dentistry على ngu.edu.eg."
 }
