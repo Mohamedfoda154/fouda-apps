@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "university": "tanta",
  "university_name": "جامعة طنطا",
  "college": "engineering",
  "college_name": "كلية الهندسة — جامعة طنطا (لائحة ٢٠٢٢)",
  "note": "مقررات كلية الهندسة بجامعة طنطا من اللائحة الداخلية ٢٠٢٢: الكود والاسم الإنجليزي والعربي والساعات المعتمدة حيث تُطبع.",
- "coverage_note": "المصدر: الكتالوج الأكاديمي لجامعة طنطا (IDs 708–718، 541، 573، 576، 577) + الملف القديم. 13 برنامجًا و1657 مقررًا. البرامج اللي ظهرت بأكثر من نسخة (تشييد/ميكاترونيات) اتدمجت بالكود في برنامج واحد. الساعات المعتمدة غير معروضة في الكتالوج فكلها null. الناقص: توزيع المقررات على الفصول، وباقي برامج الكلية. | تصحيح أسماء: 34 صف كان اسمه فاضي أو «كود المقرر»، والاسم اتاخد من كتالوج المقررات الرسمي على موقع الجامعة (tdb2.tanta.edu.eg) لأن طبقة النص في اللائحة PDF مكسورة (حروف لا/ال متداخلة، أسماء مقطوعة ومزحلقة بين الصفوف)؛ وللعشرة أكواد اللي مش في الكتالوج اتقرأ كارت المقرر نفسه من صفحات اللائحة كصور. سايب فاضي: EMP035 — الكود ظاهر في اللائحة كـ«متطلب سابق» فقط ومفيش ليه كارت باسم مقرر.",
+ "coverage_note": "المصدر: الكتالوج الأكاديمي لجامعة طنطا (IDs 708–718، 541، 573، 576، 577) + الملف القديم. 13 برنامجًا و1657 مقررًا. البرامج اللي ظهرت بأكثر من نسخة (تشييد/ميكاترونيات) اتدمجت بالكود في برنامج واحد. الساعات المعتمدة غير معروضة في الكتالوج فكلها null. الناقص: توزيع المقررات على الفصول، وباقي برامج الكلية. | تصحيح أسماء: 34 صف كان اسمه فاضي أو «كود المقرر»، والاسم اتاخد من كتالوج المقررات الرسمي على موقع الجامعة (tdb2.tanta.edu.eg) لأن طبقة النص في اللائحة PDF مكسورة (حروف لا/ال متداخلة، أسماء مقطوعة ومزحلقة بين الصفوف)؛ وللعشرة أكواد اللي مش في الكتالوج اتقرأ كارت المقرر نفسه من صفحات اللائحة كصور. سايب فاضي: EMP035 — الكود ظاهر في اللائحة كـ«متطلب سابق» فقط ومفيش ليه كارت باسم مقرر. | تصحيح عرض 2026-12-30: 41 عنوان كان فيه قوس ناقص أو معكوس («()1» و«)(2» و«(A) )»)، اتصلح الشكل بس من غير تغيير الاسم؛ والأرقام اللي كانت ضايعة اتقرت من جداول الخطة في نفس اللائحة (ص 71، 72، 572، 573). | استبدال اسم بكود متعارض (مش تصليح قوس): ARE221 «التصميمات التنفيذية ()» → «التركيبات الصحية وإنشاء المباني» (اللائحة ص 72، قائمة مقررات برنامج الهندسة المعمارية)؛ EAE212 «التصميم الداخلي المستدام ()» → «التصميم المعماري البيئي (4)» (اللائحة ص 573)؛ EAE222 «تصميمات تنفيذية ومراحل تنفيذ البناء ()» → «الإنشاء المعماري ومبادئ التصميمات التنفيذية» (اللائحة ص 573؛ «تصميمات تنفيذية ومراحل تنفيذ البناء (1)» هو كود EAE223).",
  "counts": {
   "programs": 13,
   "courses": 1657
@@ -16,7 +16,7 @@
    "name": "بكالوريوس الهندسة — جامعة طنطا",
    "courses": [
     {
-     "title": "التصميم المعماري ()",
+     "title": "التصميم المعماري (1)",
      "code": "ARE111",
      "credits": null,
      "source_kind": "own",
@@ -27,7 +27,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري ()",
+     "title": "التصميم المعماري (2)",
      "code": "ARE112",
      "credits": null,
      "source_kind": "own",
@@ -38,7 +38,7 @@
      "source_page": null
     },
     {
-     "title": "إنشاء المباني ()",
+     "title": "إنشاء المباني (1)",
      "code": "ARE121",
      "credits": null,
      "source_kind": "own",
@@ -60,7 +60,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ ونظريات العمارة ()",
+     "title": "تاريخ ونظريات العمارة (1)",
      "code": "ARE131",
      "credits": null,
      "source_kind": "own",
@@ -93,7 +93,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري ()",
+     "title": "التصميم المعماري (3)",
      "code": "ARE211",
      "credits": null,
      "source_kind": "own",
@@ -115,7 +115,7 @@
      "source_page": null
     },
     {
-     "title": "التصميمات التنفيذية ()",
+     "title": "التركيبات الصحية وإنشاء المباني",
      "code": "ARE221",
      "credits": null,
      "source_kind": "own",
@@ -126,7 +126,7 @@
      "source_page": null
     },
     {
-     "title": "التصميمات التنفيذية ()",
+     "title": "التصميمات التنفيذية (1)",
      "code": "ARE222",
      "credits": null,
      "source_kind": "own",
@@ -137,7 +137,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ ونظريات العمارة ()",
+     "title": "تاريخ ونظريات العمارة (2)",
      "code": "ARE231",
      "credits": null,
      "source_kind": "own",
@@ -214,7 +214,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري ()",
+     "title": "التصميم المعماري (5)",
      "code": "ARE311",
      "credits": null,
      "source_kind": "own",
@@ -313,7 +313,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع التخرج ()",
+     "title": "مشروع التخرج (1)",
      "code": "ARE481",
      "credits": null,
      "source_kind": "own",
@@ -918,7 +918,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation project (A) )",
+     "title": "Graduation project (A)",
      "code": "CCE461",
      "credits": null,
      "source_kind": "own",
@@ -929,7 +929,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation project (B) )",
+     "title": "Graduation project (B)",
      "code": "CCE462",
      "credits": 3,
      "source_kind": "own",
@@ -940,7 +940,7 @@
      "source_page": null
     },
     {
-     "title": "المساحة المستوية ()1",
+     "title": "المساحة المستوية (1)",
      "code": "CPW111",
      "credits": null,
      "source_kind": "own",
@@ -962,7 +962,7 @@
      "source_page": null
     },
     {
-     "title": "المساحة المستوية ()2",
+     "title": "المساحة المستوية (2)",
      "code": "CPW212",
      "credits": null,
      "source_kind": "own",
@@ -1094,7 +1094,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل الإنشاءات ()1",
+     "title": "تحليل الإنشاءات (1)",
      "code": "CSE111",
      "credits": null,
      "source_kind": "own",
@@ -1105,7 +1105,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل الإنشاءات ()2",
+     "title": "تحليل الإنشاءات (2)",
      "code": "CSE112",
      "credits": null,
      "source_kind": "own",
@@ -1116,7 +1116,7 @@
      "source_page": null
     },
     {
-     "title": "مقاومة وإختبار المواد ()1",
+     "title": "مقاومة وإختبار المواد (1)",
      "code": "CSE121",
      "credits": null,
      "source_kind": "own",
@@ -1127,7 +1127,7 @@
      "source_page": null
     },
     {
-     "title": "مقاومة وإختبار المواد ()2",
+     "title": "مقاومة وإختبار المواد (2)",
      "code": "CSE122",
      "credits": null,
      "source_kind": "own",
@@ -1160,7 +1160,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل الإنشاءات ()3",
+     "title": "تحليل الإنشاءات (3)",
      "code": "CSE213",
      "credits": null,
      "source_kind": "own",
@@ -1182,7 +1182,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم المنشآت الخرسانية ()1",
+     "title": "تصميم المنشآت الخرسانية (1)",
      "code": "CSE231",
      "credits": null,
      "source_kind": "own",
@@ -1193,7 +1193,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم المنشآت الخرسانية ()2",
+     "title": "تصميم المنشآت الخرسانية (2)",
      "code": "CSE232",
      "credits": null,
      "source_kind": "own",
@@ -1215,7 +1215,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم المنشآت المعدنية ()1",
+     "title": "تصميم المنشآت المعدنية (1)",
      "code": "CSE241",
      "credits": null,
      "source_kind": "own",
@@ -1237,7 +1237,7 @@
      "source_page": null
     },
     {
-     "title": "ميكانيكا التربة ()1",
+     "title": "ميكانيكا التربة (1)",
      "code": "CSE252",
      "credits": null,
      "source_kind": "own",
@@ -1248,7 +1248,7 @@
      "source_page": null
     },
     {
-     "title": "ميكانيكا التربة ()2",
+     "title": "ميكانيكا التربة (2)",
      "code": "CSE253",
      "credits": null,
      "source_kind": "own",
@@ -1325,7 +1325,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم المنشآت الخرسانية ()3",
+     "title": "تصميم المنشآت الخرسانية (3)",
      "code": "CSE333",
      "credits": null,
      "source_kind": "own",
@@ -1358,7 +1358,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم المنشآت المعدنية ()2",
+     "title": "تصميم المنشآت المعدنية (2)",
      "code": "CSE342",
      "credits": null,
      "source_kind": "own",
@@ -1402,7 +1402,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم الأساسات ()1",
+     "title": "تصميم الأساسات (1)",
      "code": "CSE354",
      "credits": null,
      "source_kind": "own",
@@ -2007,7 +2007,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري البيئي ()",
+     "title": "التصميم المعماري البيئي (1)",
      "code": "EAE111",
      "credits": null,
      "source_kind": "own",
@@ -2018,7 +2018,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري البيئي ()",
+     "title": "التصميم المعماري البيئي (2)",
      "code": "EAE112",
      "credits": null,
      "source_kind": "own",
@@ -2029,7 +2029,7 @@
      "source_page": null
     },
     {
-     "title": "الإنشاء المعماري ()",
+     "title": "الإنشاء المعماري (1)",
      "code": "EAE121",
      "credits": null,
      "source_kind": "own",
@@ -2051,7 +2051,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ ونظريات العمارة والعمران ()",
+     "title": "تاريخ ونظريات العمارة والعمران (1)",
      "code": "EAE131",
      "credits": null,
      "source_kind": "own",
@@ -2062,7 +2062,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ ونظريات العمارة والعمران()",
+     "title": "تاريخ ونظريات العمارة والعمران (2)",
      "code": "EAE132",
      "credits": null,
      "source_kind": "own",
@@ -2106,7 +2106,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري البيئي ()",
+     "title": "التصميم المعماري البيئي (3)",
      "code": "EAE211",
      "credits": null,
      "source_kind": "own",
@@ -2117,7 +2117,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم الداخلي المستدام ()",
+     "title": "التصميم المعماري البيئي (4)",
      "code": "EAE212",
      "credits": null,
      "source_kind": "own",
@@ -2128,7 +2128,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات تنفيذية ومراحل تنفيذ البناء ()",
+     "title": "الإنشاء المعماري ومبادئ التصميمات التنفيذية",
      "code": "EAE222",
      "credits": null,
      "source_kind": "own",
@@ -2183,7 +2183,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعماري البيئي ()",
+     "title": "التصميم المعماري البيئي (5)",
      "code": "EAE311",
      "credits": null,
      "source_kind": "own",
@@ -2216,7 +2216,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم الداخلي المستدام ()2 EAEX15",
+     "title": "التصميم الداخلي المستدام (2) EAEX15",
      "code": "EAE341",
      "credits": null,
      "source_kind": "own",
@@ -2249,7 +2249,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم عمراني بيئي ()",
+     "title": "تصميم عمراني بيئي (1)",
      "code": "EAE361",
      "credits": null,
      "source_kind": "own",
@@ -2326,7 +2326,7 @@
      "source_page": null
     },
     {
-     "title": "الكترونيات)(1",
+     "title": "الكترونيات (1)",
      "code": "EEC111",
      "credits": null,
      "source_kind": "own",
@@ -2348,7 +2348,7 @@
      "source_page": null
     },
     {
-     "title": "الكترونيات)(2",
+     "title": "الكترونيات (2)",
      "code": "EEC113",
      "credits": null,
      "source_kind": "own",
@@ -2942,7 +2942,7 @@
      "source_page": null
     },
     {
-     "title": "الرياضيات الهندسية ()3",
+     "title": "الرياضيات الهندسية (3)",
      "code": "EMP118",
      "credits": null,
      "source_kind": "own",
@@ -2953,7 +2953,7 @@
      "source_page": null
     },
     {
-     "title": "الرياضيات الهندسية ()4",
+     "title": "الرياضيات الهندسية (4)",
      "code": "EMP119",
      "credits": null,
      "source_kind": "own",
@@ -4251,7 +4251,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation project (A) )",
+     "title": "Graduation project (A)",
      "code": "MPE454",
      "credits": null,
      "source_kind": "own",
@@ -4262,7 +4262,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation project (B) )",
+     "title": "Graduation project (B)",
      "code": "MPE455",
      "credits": 3,
      "source_kind": "own",
