@@ -6,7 +6,7 @@
  "college": "education",
  "college_name": "كلية التربية — جامعة المنيا",
  "note": "مقررات كلية التربية بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=15). الصفوف الخام في جدول الكلية: 14321. اتشال 173 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و891 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 9325 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و209 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 3932 مقرر في 23 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=15). الصفوف الخام في جدول الكلية: 14321. اتشال 173 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و891 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 9325 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و209 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 3932 مقرر في 23 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح ٣٦ عنوان في قسم اللغة إنجليزية كان القوس فيه متزحزح من آخر الاسم لأوله بسبب اتجاه النص في البوابة (مثال: «(English Phonology(1» ← «English Phonology (1)»، «(Poetry(2» ← «Poetry (2)»). الأسماء نفسها من نص البوابة، اللي اتعمل هو إرجاع القوس لمكانه حوالين الرقم، ومفيش حرف من الاسم اتغير. سايب ٦ صفوف زي ما هي في قسمَي الرياضيات والكيمياء (أكواد D-4.1.1 وM-4.1.3 وE-4.1.4) لأن خانة الاسم فيها قوائم اختيار (أ/ب/ج) مش اسم مقرر — محتاجة قرار.",
  "counts": {
   "programs": 23,
   "courses": 3932
@@ -2011,7 +2011,7 @@
      "source_page": null
     },
     {
-     "title": "(English Phonology(1 - الفصل الدراسي الأول",
+     "title": "English Phonology (1) - الفصل الدراسي الأول",
      "code": "E111",
      "credits": null,
      "source_kind": "own",
@@ -2022,7 +2022,7 @@
      "source_page": null
     },
     {
-     "title": "(Listening (1 - الفصل الدراسي الأول",
+     "title": "Listening (1) - الفصل الدراسي الأول",
      "code": "E112 - E",
      "credits": null,
      "source_kind": "own",
@@ -2033,7 +2033,7 @@
      "source_page": null
     },
     {
-     "title": "(Writing (1 - الفصل الدراسي الأول",
+     "title": "Writing (1) - الفصل الدراسي الأول",
      "code": "E113 - E",
      "credits": null,
      "source_kind": "own",
@@ -2077,7 +2077,7 @@
      "source_page": null
     },
     {
-     "title": "(Conversation (1 - الفصل الدراسي الثاني",
+     "title": "Conversation (1) - الفصل الدراسي الثاني",
      "code": "E121",
      "credits": null,
      "source_kind": "own",
@@ -2088,7 +2088,7 @@
      "source_page": null
     },
     {
-     "title": "(Reading (1 - الفصل الدراسي الثاني",
+     "title": "Reading (1) - الفصل الدراسي الثاني",
      "code": "E122",
      "credits": null,
      "source_kind": "own",
@@ -2099,7 +2099,7 @@
      "source_page": null
     },
     {
-     "title": "(Grammar (1 - الفصل الدراسي الثاني",
+     "title": "Grammar (1) - الفصل الدراسي الثاني",
      "code": "E123 - E",
      "credits": null,
      "source_kind": "own",
@@ -2132,7 +2132,7 @@
      "source_page": null
     },
     {
-     "title": "(Translation (1 - الفصل الدراسي الثاني",
+     "title": "Translation (1) - الفصل الدراسي الثاني",
      "code": "E126 - E",
      "credits": null,
      "source_kind": "own",
@@ -2143,7 +2143,7 @@
      "source_page": null
     },
     {
-     "title": "(English Phonology (2 - الفصل الدراسي الأول",
+     "title": "English Phonology (2) - الفصل الدراسي الأول",
      "code": "E211",
      "credits": null,
      "source_kind": "own",
@@ -2154,7 +2154,7 @@
      "source_page": null
     },
     {
-     "title": "(Listening (2 - الفصل الدراسي الأول",
+     "title": "Listening (2) - الفصل الدراسي الأول",
      "code": "E212",
      "credits": null,
      "source_kind": "own",
@@ -2165,7 +2165,7 @@
      "source_page": null
     },
     {
-     "title": "(Writing (2 - الفصل الدراسي الأول",
+     "title": "Writing (2) - الفصل الدراسي الأول",
      "code": "E213 - E",
      "credits": null,
      "source_kind": "own",
@@ -2187,7 +2187,7 @@
      "source_page": null
     },
     {
-     "title": "(Drama (1 - الفصل الدراسي الأول",
+     "title": "Drama (1) - الفصل الدراسي الأول",
      "code": "E215 - E",
      "credits": null,
      "source_kind": "own",
@@ -2198,7 +2198,7 @@
      "source_page": null
     },
     {
-     "title": "(Novel (1 - الفصل الدراسي الأول",
+     "title": "Novel (1) - الفصل الدراسي الأول",
      "code": "E216 - E",
      "credits": null,
      "source_kind": "own",
@@ -2209,7 +2209,7 @@
      "source_page": null
     },
     {
-     "title": "(Grammar (2 - الفصل الدراسي الثاني",
+     "title": "Grammar (2) - الفصل الدراسي الثاني",
      "code": "E221 - E",
      "credits": null,
      "source_kind": "own",
@@ -2220,7 +2220,7 @@
      "source_page": null
     },
     {
-     "title": "(Poetry (1 - الفصل الدراسي الثاني",
+     "title": "Poetry (1) - الفصل الدراسي الثاني",
      "code": "E222",
      "credits": null,
      "source_kind": "own",
@@ -2231,7 +2231,7 @@
      "source_page": null
     },
     {
-     "title": "(Criticism (1 - الفصل الدراسي الثاني",
+     "title": "Criticism (1) - الفصل الدراسي الثاني",
      "code": "E223",
      "credits": null,
      "source_kind": "own",
@@ -2242,7 +2242,7 @@
      "source_page": null
     },
     {
-     "title": "(Translation (2 - الفصل الدراسي الثاني",
+     "title": "Translation (2) - الفصل الدراسي الثاني",
      "code": "E224 - E",
      "credits": null,
      "source_kind": "own",
@@ -2253,7 +2253,7 @@
      "source_page": null
     },
     {
-     "title": "(Conversation (2 - الفصل الدراسي الثاني",
+     "title": "Conversation (2) - الفصل الدراسي الثاني",
      "code": "E225",
      "credits": null,
      "source_kind": "own",
@@ -2264,7 +2264,7 @@
      "source_page": null
     },
     {
-     "title": "(Reading (2 - الفصل الدراسي الثاني",
+     "title": "Reading (2) - الفصل الدراسي الثاني",
      "code": "E226",
      "credits": null,
      "source_kind": "own",
@@ -2275,7 +2275,7 @@
      "source_page": null
     },
     {
-     "title": "(Drama (2 - الفصل الدراسي الأول",
+     "title": "Drama (2) - الفصل الدراسي الأول",
      "code": "E311 - E",
      "credits": null,
      "source_kind": "own",
@@ -2286,7 +2286,7 @@
      "source_page": null
     },
     {
-     "title": "(Novel (2 - الفصل الدراسي الأول",
+     "title": "Novel (2) - الفصل الدراسي الأول",
      "code": "E312",
      "credits": null,
      "source_kind": "own",
@@ -2297,7 +2297,7 @@
      "source_page": null
     },
     {
-     "title": "(Conversation (3 - الفصل الدراسي الأول",
+     "title": "Conversation (3) - الفصل الدراسي الأول",
      "code": "E313",
      "credits": null,
      "source_kind": "own",
@@ -2319,7 +2319,7 @@
      "source_page": null
     },
     {
-     "title": "(English Morphology & English Phonology (3 - الفصل الدراسي الأول",
+     "title": "English Morphology & English Phonology (3) - الفصل الدراسي الأول",
      "code": "E315 - E316",
      "credits": null,
      "source_kind": "own",
@@ -2330,7 +2330,7 @@
      "source_page": null
     },
     {
-     "title": "(Criticism (2 - الفصل الدراسي الأول",
+     "title": "Criticism (2) - الفصل الدراسي الأول",
      "code": "E317",
      "credits": null,
      "source_kind": "own",
@@ -2341,7 +2341,7 @@
      "source_page": null
     },
     {
-     "title": "(Poetry(2 - الفصل الدراسي الثاني",
+     "title": "Poetry (2) - الفصل الدراسي الثاني",
      "code": "E321",
      "credits": null,
      "source_kind": "own",
@@ -2352,7 +2352,7 @@
      "source_page": null
     },
     {
-     "title": "(Translation (3 - الفصل الدراسي الثاني",
+     "title": "Translation (3) - الفصل الدراسي الثاني",
      "code": "E322 - E",
      "credits": null,
      "source_kind": "own",
@@ -2385,7 +2385,7 @@
      "source_page": null
     },
     {
-     "title": "(Writing (3 - الفصل الدراسي الثاني",
+     "title": "Writing (3) - الفصل الدراسي الثاني",
      "code": "E325 - E",
      "credits": null,
      "source_kind": "own",
@@ -2407,7 +2407,7 @@
      "source_page": null
     },
     {
-     "title": "(English Phonology (4 - الفصل الدراسي الأول",
+     "title": "English Phonology (4) - الفصل الدراسي الأول",
      "code": "E411",
      "credits": null,
      "source_kind": "own",
@@ -2418,7 +2418,7 @@
      "source_page": null
     },
     {
-     "title": "(Drama (3 - الفصل الدراسي الأول",
+     "title": "Drama (3) - الفصل الدراسي الأول",
      "code": "E412 - E",
      "credits": null,
      "source_kind": "own",
@@ -2429,7 +2429,7 @@
      "source_page": null
     },
     {
-     "title": "(Novel (3 - الفصل الدراسي الأول",
+     "title": "Novel (3) - الفصل الدراسي الأول",
      "code": "E413 - E",
      "credits": null,
      "source_kind": "own",
@@ -2440,7 +2440,7 @@
      "source_page": null
     },
     {
-     "title": "(Conversation (4 - الفصل الدراسي الأول",
+     "title": "Conversation (4) - الفصل الدراسي الأول",
      "code": "E414",
      "credits": null,
      "source_kind": "own",
@@ -2451,7 +2451,7 @@
      "source_page": null
     },
     {
-     "title": "(Reading (4 - الفصل الدراسي الأول",
+     "title": "Reading (4) - الفصل الدراسي الأول",
      "code": "E415",
      "credits": null,
      "source_kind": "own",
@@ -2462,7 +2462,7 @@
      "source_page": null
     },
     {
-     "title": "(Criticism (3 - الفصل الدراسي الأول",
+     "title": "Criticism (3) - الفصل الدراسي الأول",
      "code": "E416",
      "credits": null,
      "source_kind": "own",
@@ -2495,7 +2495,7 @@
      "source_page": null
     },
     {
-     "title": "(Poetry (3 - الفصل الدراسي الثاني",
+     "title": "Poetry (3) - الفصل الدراسي الثاني",
      "code": "E423",
      "credits": null,
      "source_kind": "own",
@@ -2506,7 +2506,7 @@
      "source_page": null
     },
     {
-     "title": "(Translation (4 - الفصل الدراسي الثاني",
+     "title": "Translation (4) - الفصل الدراسي الثاني",
      "code": "E424 - E",
      "credits": null,
      "source_kind": "own",
@@ -2539,7 +2539,7 @@
      "source_page": null
     },
     {
-     "title": "(Writing (4 - الفصل الدراسي الثاني",
+     "title": "Writing (4) - الفصل الدراسي الثاني",
      "code": "E427 - E",
      "credits": null,
      "source_kind": "own",
@@ -2891,7 +2891,7 @@
      "source_page": null
     },
     {
-     "title": "(Drama (2 - الفصل الدراسي الأول",
+     "title": "Drama (2) - الفصل الدراسي الأول",
      "code": "E313 - E",
      "credits": null,
      "source_kind": "own",
@@ -2902,7 +2902,7 @@
      "source_page": null
     },
     {
-     "title": "(English Phonology (4 - الفصل الدراسي الأول",
+     "title": "English Phonology (4) - الفصل الدراسي الأول",
      "code": "E413",
      "credits": null,
      "source_kind": "own",
