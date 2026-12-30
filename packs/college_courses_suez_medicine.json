@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "suez",
  "university_name": "جامعة قناة السويس",
  "college": "medicine",
@@ -8,9 +8,12 @@
  "note": "لائحة برنامج بكالوريوس الطب والجراحة (2+5) بنظام النقاط المعتمدة 2023 — الموديولات/البلوكات بأكوادها ونقاطها وساعاتها من جداول اللائحة الرسمية.",
  "coverage_note": "٢٤ موديول/بلوك من جداول اللائحة (صفحات ٢٩–٣٣ من الـPDF). الجداول إنجليزية والاستخراج نضيف. ناقص: (١) بعض صفوف الجدول أرقامها متقسمة على عمودين فاتأكدت منها بقاعدة النقاط × ٣٠ = الساعات؛ (٢) أسماء ٣ موديولات مقطوعة في المصدر (GYNOBGY404 / ELT503 / TR502) فسيبتها زي ما هي؛ (٣) صف Elective Study I مستبعد لأن أرقامه طلعت مجموع مش مقرر؛ (٤) باقي برامج الكلية (تمريض/علاج طبيعي...) مش في الملف ده.",
  "counts": {
-  "own_source": 24,
+  "own_source": 39,
   "shared_source": 0,
-  "total": 24
+  "total": 39,
+  "unique_codes": 36,
+  "programs": 1,
+  "courses": 39
  },
  "programs": [
   {
@@ -24,8 +27,8 @@
    },
    "courses": [
     {
-     "title": "HTL101 — How to learn (Introduction to Medicine)",
-     "code": "How to learn (Introduction to Medicine)",
+     "title": "How to learn (Introduction to Medicine)",
+     "code": "HTL101",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t1",
@@ -35,8 +38,8 @@
      "source_page": 29
     },
     {
-     "title": "MS105 — The Musculoskeletal System",
-     "code": "The Musculoskeletal System",
+     "title": "The Musculoskeletal System",
+     "code": "MS105",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t2",
@@ -46,8 +49,8 @@
      "source_page": 29
     },
     {
-     "title": "GIS202 — Gastrointestinal system",
-     "code": "Gastrointestinal system",
+     "title": "Gastrointestinal system",
+     "code": "GIS202",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t1",
@@ -57,8 +60,8 @@
      "source_page": 30
     },
     {
-     "title": "RS203 — Reproductive system",
-     "code": "Reproductive system",
+     "title": "Reproductive system",
+     "code": "RS203",
      "credits": 7.5,
      "source_kind": "own",
      "term_scope": "t1",
@@ -68,8 +71,8 @@
      "source_page": 30
     },
     {
-     "title": "CNS204 — Central Nervous System",
-     "code": "Central Nervous System",
+     "title": "Central Nervous System",
+     "code": "CNS204",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t1",
@@ -79,8 +82,8 @@
      "source_page": 30
     },
     {
-     "title": "SS205 — Special Senses",
-     "code": "Special Senses",
+     "title": "Special Senses",
+     "code": "SS205",
      "credits": 7.5,
      "source_kind": "own",
      "term_scope": "t2",
@@ -90,8 +93,8 @@
      "source_page": 30
     },
     {
-     "title": "US206 — Urinary System",
-     "code": "Urinary System",
+     "title": "Urinary System",
+     "code": "US206",
      "credits": 7.5,
      "source_kind": "own",
      "term_scope": "t2",
@@ -101,8 +104,8 @@
      "source_page": 30
     },
     {
-     "title": "RPII — Research project II",
-     "code": "Research project II",
+     "title": "Research project II",
+     "code": "RPII",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t2",
@@ -112,8 +115,8 @@
      "source_page": 30
     },
     {
-     "title": "FTII — Field training II",
-     "code": "Field training II",
+     "title": "Field training II",
+     "code": "FTII",
      "credits": 4,
      "source_kind": "own",
      "term_scope": "t2",
@@ -123,8 +126,8 @@
      "source_page": 30
     },
     {
-     "title": "E02 — Elective II",
-     "code": "Elective II",
+     "title": "Elective II",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t2",
@@ -134,8 +137,8 @@
      "source_page": 30
     },
     {
-     "title": "EM303 — Endocrine and Metabolism",
-     "code": "Endocrine and Metabolism",
+     "title": "Endocrine and Metabolism",
+     "code": "EM303",
      "credits": 7.5,
      "source_kind": "own",
      "term_scope": "t1",
@@ -145,8 +148,8 @@
      "source_page": 31
     },
     {
-     "title": "RPIII — Research Project III",
-     "code": "Research Project III",
+     "title": "Research Project III",
+     "code": "RPIII",
      "credits": 1,
      "source_kind": "own",
      "term_scope": "t1",
@@ -156,8 +159,8 @@
      "source_page": 31
     },
     {
-     "title": "FTIII — Field Training III",
-     "code": "Field Training III",
+     "title": "Field Training III",
+     "code": "FTIII",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t1",
@@ -167,8 +170,8 @@
      "source_page": 31
     },
     {
-     "title": "PCSIII — Professional skills and communication skills III",
-     "code": "Professional skills and communication skills III",
+     "title": "Professional skills and communication skills III",
+     "code": "PCSIII",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t1",
@@ -178,8 +181,8 @@
      "source_page": 31
     },
     {
-     "title": "ISUR305 — Surgery I (General Surgery, Surgical Anatomy)",
-     "code": "Surgery I (General Surgery, Surgical Anatomy)",
+     "title": "Surgery I (General Surgery, Surgical Anatomy)",
+     "code": "ISUR305",
      "credits": 13.5,
      "source_kind": "own",
      "term_scope": "t2",
@@ -189,8 +192,8 @@
      "source_page": 31
     },
     {
-     "title": "E03 — Elective III",
-     "code": "Elective III",
+     "title": "Elective III",
+     "code": null,
      "credits": 1.5,
      "source_kind": "own",
      "term_scope": "t2",
@@ -200,8 +203,8 @@
      "source_page": 31
     },
     {
-     "title": "IISUR402 — Surgery II",
-     "code": "Surgery II",
+     "title": "Surgery II",
+     "code": "IISUR402",
      "credits": 15,
      "source_kind": "own",
      "term_scope": "t1",
@@ -211,8 +214,8 @@
      "source_page": 32
     },
     {
-     "title": "GYNOBGY404 — PHC / OBS / GYN",
-     "code": "PHC / OBS / GYN",
+     "title": "PHC / OBS / GYN",
+     "code": "OBGY404",
      "credits": 15,
      "source_kind": "own",
      "term_scope": "t1",
@@ -222,8 +225,8 @@
      "source_page": 32
     },
     {
-     "title": "RPIV — Research project IV",
-     "code": "Research project IV",
+     "title": "Research project IV",
+     "code": "RPIV",
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t2",
@@ -233,8 +236,8 @@
      "source_page": 32
     },
     {
-     "title": "IIIMED501 — Medicine III",
-     "code": "Medicine III",
+     "title": "Medicine III",
+     "code": "IIIMED501",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t1",
@@ -244,8 +247,8 @@
      "source_page": 33
     },
     {
-     "title": "TR502 — Traumatology (Orthopaedics, surgical)",
-     "code": "Traumatology (Orthopaedics, surgical)",
+     "title": "Traumatology (Orthopaedics, surgical)",
+     "code": "TR502",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t1",
@@ -255,8 +258,8 @@
      "source_page": 33
     },
     {
-     "title": "ELT503 — Medical Emergency, legal medicine, and clinical",
-     "code": "Medical Emergency, legal medicine, and clinical",
+     "title": "Medical Emergency, legal medicine, and clinical",
+     "code": "ELT503",
      "credits": 9,
      "source_kind": "own",
      "term_scope": "t1",
@@ -266,8 +269,8 @@
      "source_page": 33
     },
     {
-     "title": "CCP504 — Core clinical problem (module I)",
-     "code": "Core clinical problem (module I)",
+     "title": "Core clinical problem (module I)",
+     "code": "CCP504",
      "credits": 15,
      "source_kind": "own",
      "term_scope": "t1",
@@ -277,8 +280,8 @@
      "source_page": 33
     },
     {
-     "title": "CCP505 — Core clinical problem (module II)",
-     "code": "Core clinical problem (module II)",
+     "title": "Core clinical problem (module II)",
+     "code": "CCP505",
      "credits": 15,
      "source_kind": "own",
      "term_scope": "t2",
@@ -286,6 +289,186 @@
      "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
      "prerequisite": null,
      "source_page": 33
+    },
+    {
+     "title": "Foundation for basic sciences I",
+     "code": "FBS102",
+     "credits": 10.5,
+     "credit_points": 10.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Foundation for basic sciences II",
+     "code": "FBS103",
+     "credits": 10.5,
+     "credit_points": 10.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Computer science*",
+     "code": "UNI101",
+     "credits": 15,
+     "credit_points": 15,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "English course*",
+     "code": "UNI102",
+     "credits": 15,
+     "credit_points": 15,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Foundation for basic sciences III",
+     "code": "FBS104",
+     "credits": 13.5,
+     "credit_points": 13.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Human rights*",
+     "code": "UNI103",
+     "credits": 15,
+     "credit_points": 15,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Quality course*",
+     "code": "UNI104",
+     "credits": 15,
+     "credit_points": 15,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص29 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 29
+    },
+    {
+     "title": "Blood and Lymph",
+     "code": "BL201",
+     "credits": 7.5,
+     "credit_points": 7.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص30 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 30
+    },
+    {
+     "title": "Respiratory system",
+     "code": "RS301",
+     "credits": 7.5,
+     "credit_points": 7.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص31 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 31
+    },
+    {
+     "title": "Semester (5) Cardiovascular system",
+     "code": "CS302",
+     "credits": 9,
+     "credit_points": 9,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص31 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 31
+    },
+    {
+     "title": "Medicine I",
+     "code": "MED304",
+     "credits": 13.5,
+     "credit_points": 13.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص31 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 31
+    },
+    {
+     "title": "Surgery I",
+     "code": "SUR305",
+     "credits": 13.5,
+     "credit_points": 13.5,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص31 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 31
+    },
+    {
+     "title": "Medicine II",
+     "code": "MED401",
+     "credits": null,
+     "credit_points": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص32 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 32
+    },
+    {
+     "title": "PHC/Ped",
+     "code": "PED403",
+     "credits": null,
+     "credit_points": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص32 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 32
+    },
+    {
+     "title": "PHC/OBS/GYN",
+     "code": "OBGY404",
+     "credits": null,
+     "credit_points": null,
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "جدول اللائحة الإنجليزية ص32 — الموديول داخل مرحلة/سنة لكن رقم الترم مش مذكور لكل صف",
+     "source": "https://fom.suez.edu.eg/sites/default/files/لائحة%20برنامج%20%28%20%202%20%2B5%20%29%202023.pdf",
+     "prerequisite": null,
+     "source_page": 32
     }
    ]
   }
