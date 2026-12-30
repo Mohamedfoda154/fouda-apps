@@ -6,7 +6,7 @@
  "college": "business",
  "college_name": "كلية إدارة الأعمال",
  "note": "مقررات كلية إدارة الأعمال من كتالوج وصف المقررات الرسمي لجامعة العلمين الدولية.",
- "coverage_note": "نسخة مختصرة: title + code + credits + source_kind + term_scope + term_evidence + source + prerequisite + source_page. بدون sections (الوصف التفصيلي في كتالوج الجامعة، رقم صفحته في source_page). | تصحيح: term_scope كان قيمة نصية غير قياسية في 100 صف → null.",
+ "coverage_note": "نسخة مختصرة: title + code + credits + source_kind + term_scope + term_evidence + source + prerequisite + source_page. بدون sections (الوصف التفصيلي في كتالوج الجامعة، رقم صفحته في source_page). | تصحيح: term_scope كان قيمة نصية غير قياسية في 100 صف → null. تصحيح ٤ صفوف: الاسم كان مقطوع عند قوس مفتوح في آخر السطر. الأسماء الكاملة من الكتالوج الرسمي (aiu.edu.eg — CatalogCourseDescription.pdf): «Strategic planning (For Non-Business Students)» · «Entrepreneurship and Innovation (University requirement)» · «Introduction to Accounting (For Non-Business Students)» · «Introduction to Economics (For Non-Business Students)».",
  "counts": {
   "own_source": 100,
   "shared_source": 0,
@@ -23,7 +23,7 @@
    },
    "courses": [
     {
-     "title": "Strategic planning (For Non-Business — MGT102",
+     "title": "Strategic planning (For Non-Business Students) — MGT102",
      "code": "MGT102",
      "credits": 2,
      "source_kind": "own",
@@ -89,7 +89,7 @@
      "source_page": 9
     },
     {
-     "title": "Entrepreneurship and Innovation (University — MGT222",
+     "title": "Entrepreneurship and Innovation (University requirement) — MGT222",
      "code": "MGT222",
      "credits": 2,
      "source_kind": "own",
@@ -419,7 +419,7 @@
      "source_page": 9
     },
     {
-     "title": "Introduction to Accounting (For Non-Business — ACC113",
+     "title": "Introduction to Accounting (For Non-Business Students) — ACC113",
      "code": "ACC113",
      "credits": 2,
      "source_kind": "own",
@@ -683,7 +683,7 @@
      "source_page": 9
     },
     {
-     "title": "Introduction to Economics (For Non-Business — FIN103",
+     "title": "Introduction to Economics (For Non-Business Students) — FIN103",
      "code": "FIN103",
      "credits": 2,
      "source_kind": "own",
