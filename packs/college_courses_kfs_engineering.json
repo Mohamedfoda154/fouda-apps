@@ -1,20 +1,20 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "university": "kfs",
  "university_name": "جامعة كفر الشيخ",
  "college": "engineering",
  "college_name": "كلية الهندسة",
  "note": "مقررات كلية الهندسة من اللائحة الأكاديمية الرسمية بنظام الساعات المعتمدة — الكود والاسم الإنجليزي والساعات المعتمدة وساعات التدريس منقولة من جدول كل مقرر، والتجميع على البرامج حسب عنوان القسم في اللائحة.",
- "coverage_note": "اللائحة منشورة كصفحة لكل مقرر؛ السنة/المستوى والفصل مقروءين من عنوان القسم، وحيث العنوان مش واضح في الاستخراج سُجّل unspecified. إجباري/اختياري مش مذكور في صفحة المقرر. المحتوى العلمي العربي موجود في اللائحة لكن طبقة النص بتطلعه بترتيب معكوس، فحقل description سايب فاضي. | تصحيح: term_scope كان قيمة نصية غير قياسية في 56 صف → null. | تنظيف: 0 صف مكرر حرفيًا اتشال، و209 صف اتضاف له source_page:null.",
+ "coverage_note": "اللائحة منشورة كصفحة لكل مقرر؛ السنة/المستوى والفصل مقروءين من عنوان القسم، وحيث العنوان مش واضح في الاستخراج سُجّل unspecified. إجباري/اختياري مش مذكور في صفحة المقرر. المحتوى العلمي العربي موجود في اللائحة لكن طبقة النص بتطلعه بترتيب معكوس، فحقل description سايب فاضي. | تصحيح: term_scope كان قيمة نصية غير قياسية في 56 صف → null. | تنظيف: 0 صف مكرر حرفيًا اتشال، و209 صف اتضاف له source_page:null. | اللائحة الرسمية فيها 3 برامج؛ مقررات السنة الإعدادية موزّعة على برامجها.",
  "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
  "counts": {
-  "own_source": 209,
+  "own_source": 201,
   "shared_source": 0,
-  "total": 209,
+  "total": 201,
   "unique_codes": 175,
-  "programs": 4,
-  "courses": 209
+  "programs": 3,
+  "courses": 201
  },
  "programs": [
   {
@@ -3102,185 +3102,6 @@
    ],
    "counts": {
     "own_source": 69,
-    "shared_source": 0
-   }
-  },
-  {
-   "id": "computer_engineering",
-   "name": "هندسة الكمبيوتر والنظم",
-   "program_type": "برنامج",
-   "courses": [
-    {
-     "title": "Computers Technology and Programming with Python",
-     "title_en": "Computers Technology and Programming with Python",
-     "code": "CCE021",
-     "credits": 3,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "1",
-      "total": "1"
-     },
-     "year": null,
-     "year_label": "",
-     "term_scope": null,
-     "term_evidence": "مش محدد في عنوان القسم",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Engineering Mathematics (2)",
-     "title_en": "Engineering Mathematics (2)",
-     "code": "PHM012",
-     "credits": 3,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "2",
-      "total": "4"
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Engineering Physics (2)",
-     "title_en": "Engineering Physics (2)",
-     "code": "PHM022",
-     "credits": 3,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "1",
-      "total": "1"
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Engineering Mechanics (2)",
-     "title_en": "Engineering Mechanics (2)",
-     "code": "MPE042",
-     "credits": 3,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "2",
-      "total": "4"
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Engineering drawing with computer",
-     "title_en": "Engineering drawing with computer",
-     "code": "MDP042",
-     "credits": 2,
-     "hours": {
-      "lecture": "1",
-      "tutorial_lab": "3",
-      "total": "4"
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Foreign Language",
-     "title_en": "Foreign Language",
-     "code": "HUM011",
-     "credits": 2,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "2",
-      "total": ""
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "Principles of Manufacturing Engineering",
-     "title_en": "Principles of Manufacturing Engineering",
-     "code": "MDP061",
-     "credits": 3,
-     "hours": {
-      "lecture": "2",
-      "tutorial_lab": "0",
-      "total": "3"
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    },
-    {
-     "title": "History of Engineering and Technology",
-     "title_en": "History of Engineering and Technology",
-     "code": "HUM041",
-     "credits": 1,
-     "hours": {
-      "lecture": "1",
-      "tutorial_lab": "1",
-      "total": ""
-     },
-     "year": null,
-     "year_label": "المستوى صفر (إعدادي)",
-     "term_scope": "t2",
-     "term_evidence": "عنوان قسم المقرر في اللائحة",
-     "requirement": "مش محدد في المصدر",
-     "prerequisite": "",
-     "description": null,
-     "source": "http://www.kfs.edu.eg/engeng/pdf/211020251594721.pdf",
-     "source_kind": "own_source",
-     "source_page": null
-    }
-   ],
-   "counts": {
-    "own_source": 8,
     "shared_source": 0
    }
   },
