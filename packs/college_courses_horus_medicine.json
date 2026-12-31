@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "horus",
  "university_name": "جامعة حورس",
  "college": "medicine",
  "college_name": "كلية الطب — برنامج الطب البشري (MBBCh)",
  "note": "",
- "coverage_note": "برنامج الطب البشري (MBBCh) — كلية الطب، جامعة حورس (المنصورة/دمياط الجديدة)، من «Program Map» و«Study System of the Program» على med.horus.edu.eg. 44 مقررًا في 10 فصول دراسية (5 مستويات). المصدر يرقّم الفصول SEM 1–10 صريحًا ولا يستخدم خريف/ربيع، لذلك term = unspecified وsemester_printed محفوظ. الساعات المعتمدة في عمود CH والدرجات في CW/OSPE-OSCE/FR/T محفوظة كما هي. التحقق: مجموع CH لكل فصل يطابق صف Total المطبوع (18/21/20/20/22/20/24/24/24/24) والمجموع 217 يطابق جدول «Study System»؛ ومجموع الدرجات لكل فصل يطابق أيضًا (375/500/500/500/500/540/660/720/660/720). صف «PW — Preparatory week» في SEM 1 ليس مقررًا (أسبوع تحضيري بلا ساعات ولا درجات) فلم يُسجَّل كمقرر. المقررات الاختيارية E-I وE-2 وE-3 وE-4 مطبوعة بالاسم العام فقط (Elective (I)…) بساعتين لكل منها، والقائمة السنوية تُقرّها مجالس الكلية. الكود MED-10-3 مطبوع في المصدر مقسومًا على سطرين («MED-10-» ثم «3») وجُمع هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر. | مصدر الملف الأصلي: {\"primary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf\", \"page\": \"https://med.horus.edu.eg/mp-program-map/\", \"secondary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Study-System-of-the-Program.pdf\", \"notes\": \"«Program Map» لكلية الطب جامعة حورس (5 صفحات، PDF بطبقة نص). عشرة فصول دراسية في مرحلتين: Pre-Clinical (SEM 1–5) وClinical (SEM 6–10). كل فصل: Course code  | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد.",
+ "coverage_note": "برنامج الطب البشري (MBBCh) — كلية الطب، جامعة حورس (المنصورة/دمياط الجديدة)، من «Program Map» و«Study System of the Program» على med.horus.edu.eg. 44 مقررًا في 10 فصول دراسية (5 مستويات). المصدر يرقّم الفصول SEM 1–10 صريحًا ولا يستخدم خريف/ربيع، لذلك term = unspecified وsemester_printed محفوظ. الساعات المعتمدة في عمود CH والدرجات في CW/OSPE-OSCE/FR/T محفوظة كما هي. التحقق: مجموع CH لكل فصل يطابق صف Total المطبوع (18/21/20/20/22/20/24/24/24/24) والمجموع 217 يطابق جدول «Study System»؛ ومجموع الدرجات لكل فصل يطابق أيضًا (375/500/500/500/500/540/660/720/660/720). صف «PW — Preparatory week» في SEM 1 ليس مقررًا (أسبوع تحضيري بلا ساعات ولا درجات) فلم يُسجَّل كمقرر. المقررات الاختيارية E-I وE-2 وE-3 وE-4 مطبوعة بالاسم العام فقط (Elective (I)…) بساعتين لكل منها، والقائمة السنوية تُقرّها مجالس الكلية. الكود MED-10-3 مطبوع في المصدر مقسومًا على سطرين («MED-10-» ثم «3») وجُمع هنا. المصدر لا يذكر متطلبات سابقة لكل مقرر. | مصدر الملف الأصلي: {\"primary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Program-Map.pdf\", \"page\": \"https://med.horus.edu.eg/mp-program-map/\", \"secondary\": \"https://med.horus.edu.eg/wp-content/uploads/2025/08/Study-System-of-the-Program.pdf\", \"notes\": \"«Program Map» لكلية الطب جامعة حورس (5 صفحات، PDF بطبقة نص). عشرة فصول دراسية في مرحلتين: Pre-Clinical (SEM 1–5) وClinical (SEM 6–10). كل فصل: Course code  | تحويل شكل فقط (departments→programs) بدون أي فقدان: نفس الصفوف ونفس الأكواد. | 2026-12-31: term_scope اتحدد لكل مقرر من الفصل اللي بيحدده Program Map (SEM 1..SEM 10) بدل null. الـ44 صف بيغطوا كل أكواد الخريطة (35 كود) + 9 صفوف في SEM 10 بأكواد مختلفة الشكل (SUR-10-1, NPS-10-2, MED-10-3, DAN-10-4, GP-10) + الانتخابيين E-I/E-2/E-3/E-4.",
  "counts": {
   "programs": 10,
   "courses": 44,
@@ -44,9 +44,10 @@
      "note": null,
      "title": "Principles of Anatomy, Embryology, Histology & Cell Biology",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t1",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 1 (SEM 1) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "PPG-102",
@@ -73,9 +74,10 @@
      "note": null,
      "title": "Principles of Physiology, & Pharmacology Molecular biology",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t1",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 1 (SEM 1) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "PMB-103",
@@ -102,9 +104,10 @@
      "note": null,
      "title": "Principles of Pathology, Microbiology, Parasitology & Biochemistry",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t1",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 1 (SEM 1) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "MT-104",
@@ -126,9 +129,10 @@
      "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
      "title": "Medical Terminology *",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t1",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 1 (SEM 1) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "UNI-105",
@@ -150,9 +154,10 @@
      "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
      "title": "English Language **",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t1",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 1 (SEM 1) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     }
    ]
   },
@@ -186,9 +191,10 @@
      "note": null,
      "title": "Respiratory system",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t2",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 2 (SEM 2) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "CVS-202",
@@ -215,9 +221,10 @@
      "note": null,
      "title": "Cardio-vascular system",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t2",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 2 (SEM 2) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "RAU-203",
@@ -244,9 +251,10 @@
      "note": null,
      "title": "Renal and urinary system",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t2",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 2 (SEM 2) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "IBL-204",
@@ -273,9 +281,10 @@
      "note": null,
      "title": "Immune, Blood & Lymphatic systems",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t2",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 2 (SEM 2) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     },
     {
      "code": "UNI-205",
@@ -297,9 +306,10 @@
      "note": "مقرر «Long study» بلا درجات مطبوعة في الجدول (CW/OSPE/FR فارغة في المصدر).",
      "title": "القضايا المجتمعية",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t2",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 2 (SEM 2) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 1"
     }
    ]
   },
@@ -333,9 +343,10 @@
      "note": null,
      "title": "Endocrine System",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t3",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 3 (SEM 3) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "MSS-302",
@@ -362,9 +373,10 @@
      "note": null,
      "title": "Musculoskeletal system",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t3",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 3 (SEM 3) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "GIS-303",
@@ -391,9 +403,10 @@
      "note": null,
      "title": "Gastro-intestinal System",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t3",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 3 (SEM 3) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "NM-304",
@@ -420,9 +433,10 @@
      "note": null,
      "title": "Nutrition and Metabolism",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t3",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 3 (SEM 3) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     }
    ]
   },
@@ -456,9 +470,10 @@
      "note": null,
      "title": "Central Nervous System and Special Senses",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t4",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 4 (SEM 4) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "MSS-402",
@@ -485,9 +500,10 @@
      "note": null,
      "title": "Reproductive system",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t4",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 4 (SEM 4) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "GIS-403",
@@ -514,9 +530,10 @@
      "note": null,
      "title": "Research Methodology, evidence-based Medicine, and Biostatistics.",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t4",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 4 (SEM 4) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     },
     {
      "code": "NMS-404",
@@ -543,9 +560,10 @@
      "note": null,
      "title": "Early Clinical Experience, Communication Skills, and ethics",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t4",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 4 (SEM 4) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 2"
     }
    ]
   },
@@ -579,9 +597,10 @@
      "note": null,
      "title": "Epidemiology of infectious diseases and preventive medicine",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t5",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 5 (SEM 5) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "INF-502",
@@ -608,9 +627,10 @@
      "note": null,
      "title": "Infectious agents and principles of management",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t5",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 5 (SEM 5) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "TRP-503",
@@ -637,9 +657,10 @@
      "note": null,
      "title": "Tropical Medicine and liver diseases",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t5",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 5 (SEM 5) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "BSP-504",
@@ -666,9 +687,10 @@
      "note": null,
      "title": "Basic Medical Skills and professionalism",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t5",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 5 (SEM 5) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "E-I",
@@ -690,9 +712,10 @@
      "note": null,
      "title": "Elective (I)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t5",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 5 (SEM 5) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     }
    ]
   },
@@ -726,9 +749,10 @@
      "note": null,
      "title": "Community Medicine and Public health",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t6",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 6 (SEM 6) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "CTF-602",
@@ -755,9 +779,10 @@
      "note": null,
      "title": "Clinical Toxicology& Forensic Medicine",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t6",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 6 (SEM 6) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "MS-603",
@@ -784,9 +809,10 @@
      "note": null,
      "title": "Medicine (I) & Surgery (I)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t6",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 6 (SEM 6) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     },
     {
      "code": "E-2",
@@ -808,9 +834,10 @@
      "note": null,
      "title": "Elective (II)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t6",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 6 (SEM 6) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 3"
     }
    ]
   },
@@ -844,9 +871,10 @@
      "note": null,
      "title": "Surgery (II) and Medicine (II)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t7",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 7 (SEM 7) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     },
     {
      "code": "PED-702",
@@ -873,9 +901,10 @@
      "note": null,
      "title": "Pediatrics (I)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t7",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 7 (SEM 7) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     },
     {
      "code": "OGY-703",
@@ -902,9 +931,10 @@
      "note": null,
      "title": "Obstetrics and Gynecology (I)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t7",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 7 (SEM 7) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     },
     {
      "code": "E-3",
@@ -926,9 +956,10 @@
      "note": null,
      "title": "Elective (III)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t7",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 7 (SEM 7) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     }
    ]
   },
@@ -962,9 +993,10 @@
      "note": null,
      "title": "Surgery (III) and Medicine (III)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t8",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 8 (SEM 8) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     },
     {
      "code": "PED-802",
@@ -991,9 +1023,10 @@
      "note": null,
      "title": "Pediatrics (II)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t8",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 8 (SEM 8) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     },
     {
      "code": "OGY-803",
@@ -1020,9 +1053,10 @@
      "note": null,
      "title": "Obstetrics and Gynecology (II)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t8",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 8 (SEM 8) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 4"
     }
    ]
   },
@@ -1056,9 +1090,10 @@
      "note": null,
      "title": "Ear, Nose and Throat",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t9",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 9 (SEM 9) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "OPT-902",
@@ -1085,9 +1120,10 @@
      "note": null,
      "title": "Ophthalmology",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t9",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 9 (SEM 9) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "FMI-903",
@@ -1114,9 +1150,10 @@
      "note": null,
      "title": "Family Medicine and Integrated Management of common illnesses",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t9",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 9 (SEM 9) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "LMR-904",
@@ -1143,9 +1180,10 @@
      "note": null,
      "title": "Laboratory Medicine and Radiology",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t9",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 9 (SEM 9) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "E-4",
@@ -1167,9 +1205,10 @@
      "note": null,
      "title": "Elective (IV)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t9",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 9 (SEM 9) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     }
    ]
   },
@@ -1203,9 +1242,10 @@
      "note": null,
      "title": "Surgery (IV): Surgical Oncology – Anesthesia and Intensive care - Accident and Emergency",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t10",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 10 (SEM 10) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "NPS-10-2",
@@ -1232,9 +1272,10 @@
      "note": null,
      "title": "Neuroscience and Psychiatry",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t10",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 10 (SEM 10) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "MED-10-3",
@@ -1261,9 +1302,10 @@
      "note": null,
      "title": "Medicine (IV): Medical Oncology - Critical care and patient's safety",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t10",
+     "term_evidence": "جدول SEM 10 (Clinical Practice IV) في Program Map — الكود مقطوع على سطرين في الـPDF (MED-10- / 3) لكنه في نفس الجدول.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "DAN-10-4",
@@ -1290,9 +1332,10 @@
      "note": null,
      "title": "Dermatology and Andrology",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t10",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 10 (SEM 10) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     },
     {
      "code": "GP-10",
@@ -1319,9 +1362,10 @@
      "note": "مشروع التخرج: 4 ساعات معتمدة، 120 درجة، يُنفَّذ 4 أسابيع بعد نهاية الدراسة.",
      "title": "Graduation Project (4 weeks after the end of the study)",
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "ترم غير محدد حسب المصدر؛ من جدول البرنامج: Weeks + CH (Credit Hours) + Marks (CW / OSPE-OSCE / FR / T).",
-     "source_page": null
+     "term_scope": "t10",
+     "term_evidence": "جدول Program Map بيحط المقرر ده في الفصل الدراسي 10 (SEM 10) بالاسم والكود.",
+     "source_page": null,
+     "level": "Year 5"
     }
    ]
   }
