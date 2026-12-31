@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "fine_arts",
  "college_name": "كلية الفنون الجميلة — جامعة المنيا",
  "note": "مقررات كلية الفنون الجميلة بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=12). الصفوف الخام في جدول الكلية: 3896. اتشال 254 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و114 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2928 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 600 مقرر في 9 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=12). الصفوف الخام في جدول الكلية: 3896. اتشال 254 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و114 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2928 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 600 مقرر في 9 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 349 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 9,
   "courses": 600
@@ -21,7 +21,7 @@
    },
    "courses": [
     {
-     "title": "التصميم المعمارى-فصل اول",
+     "title": "التصميم المعمارى-فصل اول (عم 0001)",
      "code": "عم 0001",
      "credits": null,
      "source_kind": "own",
@@ -32,7 +32,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم-فصل اول",
+     "title": "التشكيل و أسس التصميم-فصل اول (عم 0002)",
      "code": "عم 0002",
      "credits": null,
      "source_kind": "own",
@@ -87,7 +87,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل اول",
+     "title": "لغة أجنبية-فصل اول (عم 0007)",
      "code": "عم 0007",
      "credits": null,
      "source_kind": "own",
@@ -98,7 +98,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل ثاني",
+     "title": "التصميم المعمارى-فصل ثاني (عم 0008)",
      "code": "عم 0008",
      "credits": null,
      "source_kind": "own",
@@ -109,7 +109,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم-فصل ثاني",
+     "title": "التشكيل و أسس التصميم-فصل ثاني (عم 0009)",
      "code": "عم 0009",
      "credits": null,
      "source_kind": "own",
@@ -164,7 +164,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل اول",
+     "title": "التصميم المعمارى-فصل اول (عم 1013)",
      "code": "عم 1013",
      "credits": null,
      "source_kind": "own",
@@ -186,7 +186,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم-فصل اول",
+     "title": "التشكيل و أسس التصميم-فصل اول (عم 1015)",
      "code": "عم 1015",
      "credits": null,
      "source_kind": "own",
@@ -219,7 +219,7 @@
      "source_page": null
     },
     {
-     "title": "نظريات عمارة-فصل اول",
+     "title": "نظريات عمارة-فصل اول (عم 1018)",
      "code": "عم 1018",
      "credits": null,
      "source_kind": "own",
@@ -230,7 +230,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ عمارة-فصل اول",
+     "title": "تاريخ عمارة-فصل اول (عم 1019)",
      "code": "عم 1019",
      "credits": null,
      "source_kind": "own",
@@ -241,7 +241,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل ثاني",
+     "title": "التصميم المعمارى-فصل ثاني (عم 1020)",
      "code": "عم 1020",
      "credits": null,
      "source_kind": "own",
@@ -263,7 +263,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم-فصل ثاني",
+     "title": "التشكيل و أسس التصميم-فصل ثاني (عم 1022)",
      "code": "عم 1022",
      "credits": null,
      "source_kind": "own",
@@ -318,7 +318,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل اول",
+     "title": "التصميم المعمارى-فصل اول (عم 2027)",
      "code": "عم 2027",
      "credits": null,
      "source_kind": "own",
@@ -362,7 +362,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ عمارة-فصل اول",
+     "title": "تاريخ عمارة-فصل اول (عم 2031)",
      "code": "عم 2031",
      "credits": null,
      "source_kind": "own",
@@ -395,7 +395,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل اول",
+     "title": "لغة أجنبية-فصل اول (جم2034)",
      "code": "جم2034",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل ثاني",
+     "title": "التصميم المعمارى-فصل ثاني (عم 2035)",
      "code": "عم 2035",
      "credits": null,
      "source_kind": "own",
@@ -450,7 +450,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات تنفيذية-فصل ثاني",
+     "title": "تصميمات تنفيذية-فصل ثاني (عم 2039)",
      "code": "عم 2039",
      "credits": null,
      "source_kind": "own",
@@ -494,7 +494,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل اول",
+     "title": "التصميم المعمارى-فصل اول (عم 3043)",
      "code": "عم 3043",
      "credits": null,
      "source_kind": "own",
@@ -560,7 +560,7 @@
      "source_page": null
     },
     {
-     "title": "نظريات عمارة-فصل اول",
+     "title": "نظريات عمارة-فصل اول (عم 3049)",
      "code": "عم 3049",
      "credits": null,
      "source_kind": "own",
@@ -571,7 +571,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ عمارة-فصل اول",
+     "title": "تاريخ عمارة-فصل اول (عم 3050)",
      "code": "عم 3050",
      "credits": null,
      "source_kind": "own",
@@ -582,7 +582,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى-فصل ثاني",
+     "title": "التصميم المعمارى-فصل ثاني (عم 3051)",
      "code": "عم 3051",
      "credits": null,
      "source_kind": "own",
@@ -615,7 +615,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات تنفيذية-فصل ثاني",
+     "title": "تصميمات تنفيذية-فصل ثاني (عم 3054)",
      "code": "عم 3054",
      "credits": null,
      "source_kind": "own",
@@ -681,7 +681,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم",
+     "title": "التشكيل و أسس التصميم (عم 0002)",
      "code": "عم 0002",
      "credits": null,
      "source_kind": "own",
@@ -725,7 +725,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى",
+     "title": "التصميم المعمارى (عم 3043)",
      "code": "عم 3043",
      "credits": null,
      "source_kind": "own",
@@ -736,7 +736,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط مدن",
+     "title": "تخطيط مدن (عم 4059)",
      "code": "عم 4059",
      "credits": null,
      "source_kind": "own",
@@ -780,7 +780,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط مدن",
+     "title": "تخطيط مدن (عم 3045)",
      "code": "عم 3045",
      "credits": null,
      "source_kind": "own",
@@ -791,7 +791,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى",
+     "title": "التصميم المعمارى (عم 0008)",
      "code": "عم 0008",
      "credits": null,
      "source_kind": "own",
@@ -802,7 +802,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى",
+     "title": "التصميم المعمارى (عم 1013)",
      "code": "عم 1013",
      "credits": null,
      "source_kind": "own",
@@ -846,7 +846,7 @@
      "source_page": null
     },
     {
-     "title": "التشكيل و أسس التصميم",
+     "title": "التشكيل و أسس التصميم (عم 1015)",
      "code": "عم 1015",
      "credits": null,
      "source_kind": "own",
@@ -879,7 +879,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات تنفيذية",
+     "title": "تصميمات تنفيذية (عم 3046)",
      "code": "عم 3046",
      "credits": null,
      "source_kind": "own",
@@ -901,7 +901,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى",
+     "title": "التصميم المعمارى (عم 2027)",
      "code": "عم 2027",
      "credits": null,
      "source_kind": "own",
@@ -912,7 +912,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات تنفيذية",
+     "title": "تصميمات تنفيذية (عم 4060)",
      "code": "عم 4060",
      "credits": null,
      "source_kind": "own",
@@ -934,7 +934,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى",
+     "title": "التصميم المعمارى (عم 4058)",
      "code": "عم 4058",
      "credits": null,
      "source_kind": "own",
@@ -1032,7 +1032,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات - فصل ثاني",
+     "title": "تصميمات - فصل ثاني (دك 0008)",
      "code": "دك 0008",
      "credits": null,
      "source_kind": "own",
@@ -1076,7 +1076,7 @@
      "source_page": null
     },
     {
-     "title": "لغة اجنبية - فصل ثاني",
+     "title": "لغة اجنبية - فصل ثاني (جم0012)",
      "code": "جم0012",
      "credits": null,
      "source_kind": "own",
@@ -1098,7 +1098,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات - فصل اول",
+     "title": "تصميمات - فصل اول (دك 1014)",
      "code": "دك 1014",
      "credits": null,
      "source_kind": "own",
@@ -1142,7 +1142,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الفن العام - فصل اول",
+     "title": "تاريخ الفن العام - فصل اول (دك 1018)",
      "code": "دك 1018",
      "credits": null,
      "source_kind": "own",
@@ -1175,7 +1175,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات - فصل ثاني",
+     "title": "تصميمات - فصل ثاني (دك 1021)",
      "code": "دك 1021",
      "credits": null,
      "source_kind": "own",
@@ -1186,7 +1186,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات تحليلية - فصل ثاني",
+     "title": "دراسات تحليلية - فصل ثاني (دك 1022)",
      "code": "دك 1022",
      "credits": null,
      "source_kind": "own",
@@ -1219,7 +1219,7 @@
      "source_page": null
     },
     {
-     "title": "لغة اجنبية - فصل ثاني",
+     "title": "لغة اجنبية - فصل ثاني (جم 1025)",
      "code": "جم 1025",
      "credits": null,
      "source_kind": "own",
@@ -1252,7 +1252,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات - فصل اول",
+     "title": "تصميمات - فصل اول (دك 2028)",
      "code": "دك 2028",
      "credits": null,
      "source_kind": "own",
@@ -1307,7 +1307,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الفن العام - فصل اول",
+     "title": "تاريخ الفن العام - فصل اول (دك 2033)",
      "code": "دك 2033",
      "credits": null,
      "source_kind": "own",
@@ -1329,7 +1329,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات - فصل ثاني",
+     "title": "تصميمات - فصل ثاني (دك 2035)",
      "code": "دك 2035",
      "credits": null,
      "source_kind": "own",
@@ -1340,7 +1340,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات تحليلية - فصل ثاني",
+     "title": "دراسات تحليلية - فصل ثاني (دك 2036)",
      "code": "دك 2036",
      "credits": null,
      "source_kind": "own",
@@ -1373,7 +1373,7 @@
      "source_page": null
     },
     {
-     "title": "لغة اجنبية - فصل ثاني",
+     "title": "لغة اجنبية - فصل ثاني (جم 2039)",
      "code": "جم 2039",
      "credits": null,
      "source_kind": "own",
@@ -1406,7 +1406,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات العمارة الداخلية - فصل اول",
+     "title": "تصميمات العمارة الداخلية - فصل اول (دك 3142)",
      "code": "دك 3142",
      "credits": null,
      "source_kind": "own",
@@ -1417,7 +1417,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل اول",
+     "title": "دراسة المرئيات-فصل اول (دك 3143)",
      "code": "دك 3143",
      "credits": null,
      "source_kind": "own",
@@ -1439,7 +1439,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الديكور التنفيذية - فصل اول",
+     "title": "تصميمات الديكور التنفيذية - فصل اول (دك 3145)",
      "code": "دك 3145",
      "credits": null,
      "source_kind": "own",
@@ -1461,7 +1461,7 @@
      "source_page": null
     },
     {
-     "title": "تجهيزات فنية - فصل اول",
+     "title": "تجهيزات فنية - فصل اول (دك 3147)",
      "code": "دك 3147",
      "credits": null,
      "source_kind": "own",
@@ -1494,7 +1494,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات العمارة الداخلية - فصل ثاني",
+     "title": "تصميمات العمارة الداخلية - فصل ثاني (دك 3150)",
      "code": "دك 3150",
      "credits": null,
      "source_kind": "own",
@@ -1505,7 +1505,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل ثاني",
+     "title": "دراسة المرئيات-فصل ثاني (دك 3151)",
      "code": "دك 3151",
      "credits": null,
      "source_kind": "own",
@@ -1516,7 +1516,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى - فصل ثاني",
+     "title": "التصميم المعمارى - فصل ثاني (دك 3152)",
      "code": "دك 3152",
      "credits": null,
      "source_kind": "own",
@@ -1527,7 +1527,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الديكور التنفيذية - فصل ثاني",
+     "title": "تصميمات الديكور التنفيذية - فصل ثاني (دك 3153)",
      "code": "دك 3153",
      "credits": null,
      "source_kind": "own",
@@ -1560,7 +1560,7 @@
      "source_page": null
     },
     {
-     "title": "اعلان - فصل ثاني",
+     "title": "اعلان - فصل ثاني (دك 3156)",
      "code": "دك 3156",
      "credits": null,
      "source_kind": "own",
@@ -1582,7 +1582,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الفنون التعبيرية - فصل اول",
+     "title": "تصميمات الفنون التعبيرية - فصل اول (دك 3242)",
      "code": "دك 3242",
      "credits": null,
      "source_kind": "own",
@@ -1593,7 +1593,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل اول",
+     "title": "دراسة المرئيات-فصل اول (دك 3243)",
      "code": "دك 3243",
      "credits": null,
      "source_kind": "own",
@@ -1604,7 +1604,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة المناظر - فصل اول",
+     "title": "هندسة المناظر - فصل اول (دك 3244)",
      "code": "دك 3244",
      "credits": null,
      "source_kind": "own",
@@ -1615,7 +1615,7 @@
      "source_page": null
     },
     {
-     "title": "أزياء - فصل اول",
+     "title": "أزياء - فصل اول (دك 3245)",
      "code": "دك 3245",
      "credits": null,
      "source_kind": "own",
@@ -1670,7 +1670,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الفنون التعبيرية - فصل ثاني",
+     "title": "تصميمات الفنون التعبيرية - فصل ثاني (دك 3250)",
      "code": "دك 3250",
      "credits": null,
      "source_kind": "own",
@@ -1692,7 +1692,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة المناظر - فصل ثاني",
+     "title": "هندسة المناظر - فصل ثاني (دك 3252)",
      "code": "دك 3252",
      "credits": null,
      "source_kind": "own",
@@ -1714,7 +1714,7 @@
      "source_page": null
     },
     {
-     "title": "اعلان - فصل ثاني",
+     "title": "اعلان - فصل ثاني (دك 3254)",
      "code": "دك 3254",
      "credits": null,
      "source_kind": "own",
@@ -1747,7 +1747,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل نصوص - فصل ثاني",
+     "title": "تحليل نصوص - فصل ثاني (خج 3257)",
      "code": "خج 3257",
      "credits": null,
      "source_kind": "own",
@@ -1758,7 +1758,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات العمارة الداخلية - فصل اول",
+     "title": "تصميمات العمارة الداخلية - فصل اول (دك 3158)",
      "code": "دك 3158",
      "credits": null,
      "source_kind": "own",
@@ -1769,7 +1769,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل اول",
+     "title": "دراسة المرئيات-فصل اول (دك 3159)",
      "code": "دك 3159",
      "credits": null,
      "source_kind": "own",
@@ -1780,7 +1780,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الديكور التنفيذية - فصل اول",
+     "title": "تصميمات الديكور التنفيذية - فصل اول (دك 3161)",
      "code": "دك 3161",
      "credits": null,
      "source_kind": "own",
@@ -1813,7 +1813,7 @@
      "source_page": null
     },
     {
-     "title": "تجهيزات فنية - فصل اول",
+     "title": "تجهيزات فنية - فصل اول (دك 3164)",
      "code": "دك 3164",
      "credits": null,
      "source_kind": "own",
@@ -1824,7 +1824,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات العمارة الداخلية - فصل ثاني",
+     "title": "تصميمات العمارة الداخلية - فصل ثاني (دك 3165)",
      "code": "دك 3165",
      "credits": null,
      "source_kind": "own",
@@ -1835,7 +1835,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل ثاني",
+     "title": "دراسة المرئيات-فصل ثاني (دك 3166)",
      "code": "دك 3166",
      "credits": null,
      "source_kind": "own",
@@ -1846,7 +1846,7 @@
      "source_page": null
     },
     {
-     "title": "التصميم المعمارى - فصل ثاني",
+     "title": "التصميم المعمارى - فصل ثاني (دك 3167)",
      "code": "دك 3167",
      "credits": null,
      "source_kind": "own",
@@ -1857,7 +1857,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الديكور التنفيذية - فصل ثاني",
+     "title": "تصميمات الديكور التنفيذية - فصل ثاني (دك 3168)",
      "code": "دك 3168",
      "credits": null,
      "source_kind": "own",
@@ -1868,7 +1868,7 @@
      "source_page": null
     },
     {
-     "title": "اعلان - فصل ثاني",
+     "title": "اعلان - فصل ثاني (دك 3169)",
      "code": "دك 3169",
      "credits": null,
      "source_kind": "own",
@@ -1879,7 +1879,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الفنون التعبيرية - فصل اول",
+     "title": "تصميمات الفنون التعبيرية - فصل اول (دك 3258)",
      "code": "دك 3258",
      "credits": null,
      "source_kind": "own",
@@ -1901,7 +1901,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة المناظر - فصل اول",
+     "title": "هندسة المناظر - فصل اول (دك 3260)",
      "code": "دك 3260",
      "credits": null,
      "source_kind": "own",
@@ -1934,7 +1934,7 @@
      "source_page": null
     },
     {
-     "title": "أزياء - فصل اول",
+     "title": "أزياء - فصل اول (دك 3263)",
      "code": "دك 3263",
      "credits": null,
      "source_kind": "own",
@@ -1956,7 +1956,7 @@
      "source_page": null
     },
     {
-     "title": "تصميمات الفنون التعبيرية - فصل ثاني",
+     "title": "تصميمات الفنون التعبيرية - فصل ثاني (دك 3265)",
      "code": "دك 3265",
      "credits": null,
      "source_kind": "own",
@@ -1967,7 +1967,7 @@
      "source_page": null
     },
     {
-     "title": "دراسة المرئيات-فصل ثاني",
+     "title": "دراسة المرئيات-فصل ثاني (دك 3266)",
      "code": "دك 3266",
      "credits": null,
      "source_kind": "own",
@@ -1978,7 +1978,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة المناظر - فصل ثاني",
+     "title": "هندسة المناظر - فصل ثاني (دك 3267)",
      "code": "دك 3267",
      "credits": null,
      "source_kind": "own",
@@ -2000,7 +2000,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل نصوص - فصل ثاني",
+     "title": "تحليل نصوص - فصل ثاني (خج 3269)",
      "code": "خج 3269",
      "credits": null,
      "source_kind": "own",
@@ -2284,7 +2284,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل اول",
+     "title": "تكوين ملون-فصل اول (تص 1002)",
      "code": "تص 1002",
      "credits": null,
      "source_kind": "own",
@@ -2295,7 +2295,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل اول",
+     "title": "الرسم-فصل اول (تص 1003)",
      "code": "تص 1003",
      "credits": null,
      "source_kind": "own",
@@ -2339,7 +2339,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التصوير-فصل اول",
+     "title": "تكنولوجيا التصوير-فصل اول (تص 1007)",
      "code": "تص 1007",
      "credits": null,
      "source_kind": "own",
@@ -2372,7 +2372,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 1010)",
      "code": "تص 1010",
      "credits": null,
      "source_kind": "own",
@@ -2416,7 +2416,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل ثاني",
+     "title": "لغة أجنبية-فصل ثاني (جم 1014)",
      "code": "جم 1014",
      "credits": null,
      "source_kind": "own",
@@ -2427,7 +2427,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني",
+     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني (تص 1015)",
      "code": "تص 1015",
      "credits": null,
      "source_kind": "own",
@@ -2438,7 +2438,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير أشخاص-فصل اول",
+     "title": "تصوير أشخاص-فصل اول (تص 2016)",
      "code": "تص 2016",
      "credits": null,
      "source_kind": "own",
@@ -2449,7 +2449,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل اول",
+     "title": "تكوين ملون-فصل اول (تص 2017)",
      "code": "تص 2017",
      "credits": null,
      "source_kind": "own",
@@ -2460,7 +2460,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل اول",
+     "title": "الرسم-فصل اول (تص 2018)",
      "code": "تص 2018",
      "credits": null,
      "source_kind": "own",
@@ -2493,7 +2493,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل اول",
+     "title": "رسم وتلوين بالكمبيوتر-فصل اول (تص 2021)",
      "code": "تص 2021",
      "credits": null,
      "source_kind": "own",
@@ -2504,7 +2504,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح-فصل اول",
+     "title": "تشريح-فصل اول (خج 2022)",
      "code": "خج 2022",
      "credits": null,
      "source_kind": "own",
@@ -2515,7 +2515,7 @@
      "source_page": null
     },
     {
-     "title": "تصويرأشخاص-فصل ثاني",
+     "title": "تصويرأشخاص-فصل ثاني (تص 2023)",
      "code": "تص 2023",
      "credits": null,
      "source_kind": "own",
@@ -2526,7 +2526,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 2024)",
      "code": "تص 2024",
      "credits": null,
      "source_kind": "own",
@@ -2537,7 +2537,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (تص 2025)",
      "code": "تص 2025",
      "credits": null,
      "source_kind": "own",
@@ -2559,7 +2559,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل ثاني",
+     "title": "لغة أجنبية-فصل ثاني (جم 2027)",
      "code": "جم 2027",
      "credits": null,
      "source_kind": "own",
@@ -2581,7 +2581,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني",
+     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني (تص 2029)",
      "code": "تص 2029",
      "credits": null,
      "source_kind": "own",
@@ -2592,7 +2592,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير أشخاص-فصل اول",
+     "title": "تصوير أشخاص-فصل اول (تص 3130)",
      "code": "تص 3130",
      "credits": null,
      "source_kind": "own",
@@ -2603,7 +2603,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل اول",
+     "title": "تكوين ملون-فصل اول (تص 3131)",
      "code": "تص 3131",
      "credits": null,
      "source_kind": "own",
@@ -2614,7 +2614,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (تص 3132)",
      "code": "تص 3132",
      "credits": null,
      "source_kind": "own",
@@ -2636,7 +2636,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (تص 3134)",
      "code": "تص 3134",
      "credits": null,
      "source_kind": "own",
@@ -2658,7 +2658,7 @@
      "source_page": null
     },
     {
-     "title": "فرسك-فصل اول",
+     "title": "فرسك-فصل اول (تص 3136)",
      "code": "تص 3136",
      "credits": null,
      "source_kind": "own",
@@ -2669,7 +2669,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير أشخاص-فصل ثاني",
+     "title": "تصوير أشخاص-فصل ثاني (تص 3137)",
      "code": "تص 3137",
      "credits": null,
      "source_kind": "own",
@@ -2680,7 +2680,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 3138)",
      "code": "تص 3138",
      "credits": null,
      "source_kind": "own",
@@ -2691,7 +2691,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (تص 3139)",
      "code": "تص 3139",
      "credits": null,
      "source_kind": "own",
@@ -2702,7 +2702,7 @@
      "source_page": null
     },
     {
-     "title": "مناظر خلوية -فصل ثاني",
+     "title": "مناظر خلوية -فصل ثاني (تص 3140)",
      "code": "تص 3140",
      "credits": null,
      "source_kind": "own",
@@ -2713,7 +2713,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات تشكيلية-فصل ثاني",
+     "title": "دراسات تشكيلية-فصل ثاني (تص 3141)",
      "code": "تص 3141",
      "credits": null,
      "source_kind": "own",
@@ -2724,7 +2724,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير جدارى-فصل اول",
+     "title": "تصوير جدارى-فصل اول (تص 3230)",
      "code": "تص 3230",
      "credits": null,
      "source_kind": "own",
@@ -2735,7 +2735,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل اول",
+     "title": "تكوين ملون-فصل اول (تص 3231)",
      "code": "تص 3231",
      "credits": null,
      "source_kind": "own",
@@ -2746,7 +2746,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (تص 3232)",
      "code": "تص 3232",
      "credits": null,
      "source_kind": "own",
@@ -2779,7 +2779,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (تص 3235)",
      "code": "تص 3235",
      "credits": null,
      "source_kind": "own",
@@ -2801,7 +2801,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التصوير الجدارى-فصل اول",
+     "title": "تكنولوجيا التصوير الجدارى-فصل اول (تص 3237)",
      "code": "تص 3237",
      "credits": null,
      "source_kind": "own",
@@ -2812,7 +2812,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير جدارى-فصل ثاني",
+     "title": "تصوير جدارى-فصل ثاني (تص 3238)",
      "code": "تص 3238",
      "credits": null,
      "source_kind": "own",
@@ -2823,7 +2823,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 3239)",
      "code": "تص 3239",
      "credits": null,
      "source_kind": "own",
@@ -2834,7 +2834,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (تص 3240)",
      "code": "تص 3240",
      "credits": null,
      "source_kind": "own",
@@ -2856,7 +2856,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ التصميم المعمارى-فصل ثاني",
+     "title": "مبادئ التصميم المعمارى-فصل ثاني (تص 3242)",
      "code": "تص 3242",
      "credits": null,
      "source_kind": "own",
@@ -2878,7 +2878,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير أشخاص-فصل اول",
+     "title": "تصوير أشخاص-فصل اول (تص 3142)",
      "code": "تص 3142",
      "credits": null,
      "source_kind": "own",
@@ -2900,7 +2900,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (تص 3144)",
      "code": "تص 3144",
      "credits": null,
      "source_kind": "own",
@@ -2911,7 +2911,7 @@
      "source_page": null
     },
     {
-     "title": "مناظر خلوية -فصل اول",
+     "title": "مناظر خلوية -فصل اول (تص 3145)",
      "code": "تص 3145",
      "credits": null,
      "source_kind": "own",
@@ -2922,7 +2922,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (تص 3146)",
      "code": "تص 3146",
      "credits": null,
      "source_kind": "own",
@@ -2933,7 +2933,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التصوير-فصل اول",
+     "title": "تكنولوجيا التصوير-فصل اول (تص 3147)",
      "code": "تص 3147",
      "credits": null,
      "source_kind": "own",
@@ -2944,7 +2944,7 @@
      "source_page": null
     },
     {
-     "title": "فرسك-فصل اول",
+     "title": "فرسك-فصل اول (تص 3148)",
      "code": "تص 3148",
      "credits": null,
      "source_kind": "own",
@@ -2955,7 +2955,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير أشخاص-فصل ثاني",
+     "title": "تصوير أشخاص-فصل ثاني (تص 3149)",
      "code": "تص 3149",
      "credits": null,
      "source_kind": "own",
@@ -2966,7 +2966,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 3150)",
      "code": "تص 3150",
      "credits": null,
      "source_kind": "own",
@@ -2977,7 +2977,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (تص 3151)",
      "code": "تص 3151",
      "credits": null,
      "source_kind": "own",
@@ -2988,7 +2988,7 @@
      "source_page": null
     },
     {
-     "title": "مناظر خلوية -فصل ثاني",
+     "title": "مناظر خلوية -فصل ثاني (تص 3152)",
      "code": "تص 3152",
      "credits": null,
      "source_kind": "own",
@@ -2999,7 +2999,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات تشكيلية-فصل ثاني",
+     "title": "دراسات تشكيلية-فصل ثاني (تص 3153)",
      "code": "تص 3153",
      "credits": null,
      "source_kind": "own",
@@ -3010,7 +3010,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني",
+     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني (تص 3154)",
      "code": "تص 3154",
      "credits": null,
      "source_kind": "own",
@@ -3021,7 +3021,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير جدارى-فصل اول",
+     "title": "تصوير جدارى-فصل اول (تص 3244)",
      "code": "تص 3244",
      "credits": null,
      "source_kind": "own",
@@ -3032,7 +3032,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل اول",
+     "title": "تكوين ملون-فصل اول (تص 3245)",
      "code": "تص 3245",
      "credits": null,
      "source_kind": "own",
@@ -3043,7 +3043,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (تص 3246)",
      "code": "تص 3246",
      "credits": null,
      "source_kind": "own",
@@ -3054,7 +3054,7 @@
      "source_page": null
     },
     {
-     "title": "مناظر خلوية -فصل اول",
+     "title": "مناظر خلوية -فصل اول (تص 3247)",
      "code": "تص 3247",
      "credits": null,
      "source_kind": "own",
@@ -3065,7 +3065,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (تص 3248)",
      "code": "تص 3248",
      "credits": null,
      "source_kind": "own",
@@ -3076,7 +3076,7 @@
      "source_page": null
     },
     {
-     "title": "فرسك-فصل اول",
+     "title": "فرسك-فصل اول (تص 3249)",
      "code": "تص 3249",
      "credits": null,
      "source_kind": "own",
@@ -3087,7 +3087,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التصوير الجدارى-فصل اول",
+     "title": "تكنولوجيا التصوير الجدارى-فصل اول (تص 3250)",
      "code": "تص 3250",
      "credits": null,
      "source_kind": "own",
@@ -3098,7 +3098,7 @@
      "source_page": null
     },
     {
-     "title": "تصوير جدارى-فصل ثاني",
+     "title": "تصوير جدارى-فصل ثاني (تص 3251)",
      "code": "تص 3251",
      "credits": null,
      "source_kind": "own",
@@ -3109,7 +3109,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 3252)",
      "code": "تص 3252",
      "credits": null,
      "source_kind": "own",
@@ -3120,7 +3120,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (تص 3253)",
      "code": "تص 3253",
      "credits": null,
      "source_kind": "own",
@@ -3131,7 +3131,7 @@
      "source_page": null
     },
     {
-     "title": "مناظر خلوية -فصل ثاني",
+     "title": "مناظر خلوية -فصل ثاني (تص 3254)",
      "code": "تص 3254",
      "credits": null,
      "source_kind": "own",
@@ -3142,7 +3142,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ التصميم المعمارى-فصل ثاني",
+     "title": "مبادئ التصميم المعمارى-فصل ثاني (تص 3255)",
      "code": "تص 3255",
      "credits": null,
      "source_kind": "own",
@@ -3153,7 +3153,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني",
+     "title": "رسم وتلوين بالكمبيوتر-فصل ثاني (تص 3265)",
      "code": "تص 3265",
      "credits": null,
      "source_kind": "own",
@@ -3164,7 +3164,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل اول",
+     "title": "رسم وتلوين بالكمبيوتر-فصل اول (تص 2023)",
      "code": "تص 2023",
      "credits": null,
      "source_kind": "own",
@@ -3175,7 +3175,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح-فصل اول",
+     "title": "تشريح-فصل اول (خج 2023)",
      "code": "خج 2023",
      "credits": null,
      "source_kind": "own",
@@ -3186,7 +3186,7 @@
      "source_page": null
     },
     {
-     "title": "رسم وتلوين بالكمبيوتر-فصل اول",
+     "title": "رسم وتلوين بالكمبيوتر-فصل اول (تص 2024)",
      "code": "تص 2024",
      "credits": null,
      "source_kind": "own",
@@ -3197,7 +3197,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح-فصل اول",
+     "title": "تشريح-فصل اول (خج 2024)",
      "code": "خج 2024",
      "credits": null,
      "source_kind": "own",
@@ -3208,7 +3208,7 @@
      "source_page": null
     },
     {
-     "title": "تصويرأشخاص-فصل ثاني",
+     "title": "تصويرأشخاص-فصل ثاني (تص 2024)",
      "code": "تص 2024",
      "credits": null,
      "source_kind": "own",
@@ -3219,7 +3219,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 2025)",
      "code": "تص 2025",
      "credits": null,
      "source_kind": "own",
@@ -3230,7 +3230,7 @@
      "source_page": null
     },
     {
-     "title": "تصويرأشخاص-فصل ثاني",
+     "title": "تصويرأشخاص-فصل ثاني (تص 2025)",
      "code": "تص 2025",
      "credits": null,
      "source_kind": "own",
@@ -3241,7 +3241,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (تص 2026)",
      "code": "تص 2026",
      "credits": null,
      "source_kind": "own",
@@ -3252,7 +3252,7 @@
      "source_page": null
     },
     {
-     "title": "تكوين ملون-فصل ثاني",
+     "title": "تكوين ملون-فصل ثاني (تص 2026)",
      "code": "تص 2026",
      "credits": null,
      "source_kind": "own",
@@ -3263,7 +3263,7 @@
      "source_page": null
     },
     {
-     "title": "تصويرأشخاص-فصل ثاني",
+     "title": "تصويرأشخاص-فصل ثاني (تص 2026)",
      "code": "تص 2026",
      "credits": null,
      "source_kind": "own",
@@ -3383,7 +3383,7 @@
      "source_page": null
     },
     {
-     "title": "رسم سريع - فصل ثاني",
+     "title": "رسم سريع - فصل ثاني (تر 1010)",
      "code": "تر 1010",
      "credits": null,
      "source_kind": "own",
@@ -3504,7 +3504,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول",
+     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول (تر 2021)",
      "code": "تر 2021",
      "credits": null,
      "source_kind": "own",
@@ -3515,7 +3515,7 @@
      "source_page": null
     },
     {
-     "title": "تكنيك الصور الجدارية - فصل اول",
+     "title": "تكنيك الصور الجدارية - فصل اول (تر 2022)",
      "code": "تر 2022",
      "credits": null,
      "source_kind": "own",
@@ -3526,7 +3526,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الأحجار - فصل ثاني",
+     "title": "علاج وصيانة الأحجار - فصل ثاني (تر 2023)",
      "code": "تر 2023",
      "credits": null,
      "source_kind": "own",
@@ -3537,7 +3537,7 @@
      "source_page": null
     },
     {
-     "title": "ترميم وصيانة المنسوجات - فصل ثاني",
+     "title": "ترميم وصيانة المنسوجات - فصل ثاني (تر 2024)",
      "code": "تر 2024",
      "credits": null,
      "source_kind": "own",
@@ -3548,7 +3548,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الفخاروالسيراميك والزجاج - فصل ثاني",
+     "title": "علاج وصيانة الفخاروالسيراميك والزجاج - فصل ثاني (تر 2025)",
      "code": "تر 2025",
      "credits": null,
      "source_kind": "own",
@@ -3581,7 +3581,7 @@
      "source_page": null
     },
     {
-     "title": "رسم سريع - فصل ثاني",
+     "title": "رسم سريع - فصل ثاني (تر 2028)",
      "code": "تر 2028",
      "credits": null,
      "source_kind": "own",
@@ -3691,7 +3691,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول",
+     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول (تر 3038)",
      "code": "تر 3038",
      "credits": null,
      "source_kind": "own",
@@ -3746,7 +3746,7 @@
      "source_page": null
     },
     {
-     "title": "رسم معمارى - فصل ثاني",
+     "title": "رسم معمارى - فصل ثاني (تر 3043)",
      "code": "تر 3043",
      "credits": null,
      "source_kind": "own",
@@ -3823,7 +3823,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول",
+     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول (تر 4050)",
      "code": "تر 4050",
      "credits": null,
      "source_kind": "own",
@@ -3900,7 +3900,7 @@
      "source_page": null
     },
     {
-     "title": "رسم معمارى - فصل ثاني",
+     "title": "رسم معمارى - فصل ثاني (تر 4057)",
      "code": "تر 4057",
      "credits": null,
      "source_kind": "own",
@@ -3922,7 +3922,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول",
+     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول (تر 2023)",
      "code": "تر 2023",
      "credits": null,
      "source_kind": "own",
@@ -3933,7 +3933,7 @@
      "source_page": null
     },
     {
-     "title": "تكنيك الصور الجدارية - فصل اول",
+     "title": "تكنيك الصور الجدارية - فصل اول (تر 2023)",
      "code": "تر 2023",
      "credits": null,
      "source_kind": "own",
@@ -3944,7 +3944,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول",
+     "title": "نصوص ومصطلحات بلغة أجنبية - فصل اول (تر 2024)",
      "code": "تر 2024",
      "credits": null,
      "source_kind": "own",
@@ -3955,7 +3955,7 @@
      "source_page": null
     },
     {
-     "title": "تكنيك الصور الجدارية - فصل اول",
+     "title": "تكنيك الصور الجدارية - فصل اول (تر 2024)",
      "code": "تر 2024",
      "credits": null,
      "source_kind": "own",
@@ -3966,7 +3966,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الأحجار - فصل ثاني",
+     "title": "علاج وصيانة الأحجار - فصل ثاني (تر 2024)",
      "code": "تر 2024",
      "credits": null,
      "source_kind": "own",
@@ -3977,7 +3977,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الأحجار - فصل ثاني",
+     "title": "علاج وصيانة الأحجار - فصل ثاني (تر 2025)",
      "code": "تر 2025",
      "credits": null,
      "source_kind": "own",
@@ -3988,7 +3988,7 @@
      "source_page": null
     },
     {
-     "title": "ترميم وصيانة المنسوجات - فصل ثاني",
+     "title": "ترميم وصيانة المنسوجات - فصل ثاني (تر 2025)",
      "code": "تر 2025",
      "credits": null,
      "source_kind": "own",
@@ -3999,7 +3999,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الأحجار - فصل ثاني",
+     "title": "علاج وصيانة الأحجار - فصل ثاني (تر 2026)",
      "code": "تر 2026",
      "credits": null,
      "source_kind": "own",
@@ -4010,7 +4010,7 @@
      "source_page": null
     },
     {
-     "title": "ترميم وصيانة المنسوجات - فصل ثاني",
+     "title": "ترميم وصيانة المنسوجات - فصل ثاني (تر 2026)",
      "code": "تر 2026",
      "credits": null,
      "source_kind": "own",
@@ -4021,7 +4021,7 @@
      "source_page": null
     },
     {
-     "title": "علاج وصيانة الفخاروالسيراميك والزجاج - فصل ثاني",
+     "title": "علاج وصيانة الفخاروالسيراميك والزجاج - فصل ثاني (تر 2026)",
      "code": "تر 2026",
      "credits": null,
      "source_kind": "own",
@@ -4064,7 +4064,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل اول",
+     "title": "تحريك كرتون - فصل اول (رس 1003)",
      "code": "رس 1003",
      "credits": null,
      "source_kind": "own",
@@ -4086,7 +4086,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح - فصل اول",
+     "title": "تشريح - فصل اول (خج 1005)",
      "code": "خج 1005",
      "credits": null,
      "source_kind": "own",
@@ -4130,7 +4130,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 1009)",
      "code": "رس 1009",
      "credits": null,
      "source_kind": "own",
@@ -4163,7 +4163,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية - فصل ثاني",
+     "title": "لغة أجنبية - فصل ثاني (جم 1012)",
      "code": "جم 1012",
      "credits": null,
      "source_kind": "own",
@@ -4196,7 +4196,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل اول",
+     "title": "تحريك مجسمات - فصل اول (رس 2015)",
      "code": "رس 2015",
      "credits": null,
      "source_kind": "own",
@@ -4218,7 +4218,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح - فصل اول",
+     "title": "تشريح - فصل اول (خج 2017)",
      "code": "خج 2017",
      "credits": null,
      "source_kind": "own",
@@ -4229,7 +4229,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل اول",
+     "title": "تحريك كرتون - فصل اول (رس 2018)",
      "code": "رس 2018",
      "credits": null,
      "source_kind": "own",
@@ -4273,7 +4273,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 2022)",
      "code": "رس 2022",
      "credits": null,
      "source_kind": "own",
@@ -4284,7 +4284,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 2023)",
      "code": "رس 2023",
      "credits": null,
      "source_kind": "own",
@@ -4295,7 +4295,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 2024)",
      "code": "رس 2024",
      "credits": null,
      "source_kind": "own",
@@ -4306,7 +4306,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية - فصل ثاني",
+     "title": "لغة أجنبية - فصل ثاني (جم 2025)",
      "code": "جم 2025",
      "credits": null,
      "source_kind": "own",
@@ -4317,7 +4317,7 @@
      "source_page": null
     },
     {
-     "title": "نقد وتحليل - فصل اول",
+     "title": "نقد وتحليل - فصل اول (رس 3026)",
      "code": "رس 3026",
      "credits": null,
      "source_kind": "own",
@@ -4328,7 +4328,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل اول",
+     "title": "تحريك كرتون - فصل اول (رس 3027)",
      "code": "رس 3027",
      "credits": null,
      "source_kind": "own",
@@ -4339,7 +4339,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل اول",
+     "title": "تحريك مجسمات - فصل اول (رس 3028)",
      "code": "رس 3028",
      "credits": null,
      "source_kind": "own",
@@ -4372,7 +4372,7 @@
      "source_page": null
     },
     {
-     "title": "إعداد مشروع - فصل اول",
+     "title": "إعداد مشروع - فصل اول (رس 3031)",
      "code": "رس 3031",
      "credits": null,
      "source_kind": "own",
@@ -4405,7 +4405,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 3034)",
      "code": "رس 3034",
      "credits": null,
      "source_kind": "own",
@@ -4416,7 +4416,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 3035)",
      "code": "رس 3035",
      "credits": null,
      "source_kind": "own",
@@ -4427,7 +4427,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 3036)",
      "code": "رس 3036",
      "credits": null,
      "source_kind": "own",
@@ -4460,7 +4460,7 @@
      "source_page": null
     },
     {
-     "title": "نقد وتحليل - فصل اول",
+     "title": "نقد وتحليل - فصل اول (رس 4039)",
      "code": "رس 4039",
      "credits": null,
      "source_kind": "own",
@@ -4471,7 +4471,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل اول",
+     "title": "تحريك كرتون - فصل اول (رس 4040)",
      "code": "رس 4040",
      "credits": null,
      "source_kind": "own",
@@ -4482,7 +4482,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل اول",
+     "title": "تحريك مجسمات - فصل اول (رس 4041)",
      "code": "رس 4041",
      "credits": null,
      "source_kind": "own",
@@ -4515,7 +4515,7 @@
      "source_page": null
     },
     {
-     "title": "إعداد مشروع - فصل اول",
+     "title": "إعداد مشروع - فصل اول (رس 4044)",
      "code": "رس 4044",
      "credits": null,
      "source_kind": "own",
@@ -4526,7 +4526,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 4045)",
      "code": "رس 4045",
      "credits": null,
      "source_kind": "own",
@@ -4537,7 +4537,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 4046)",
      "code": "رس 4046",
      "credits": null,
      "source_kind": "own",
@@ -4570,7 +4570,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 4049)",
      "code": "رس 4049",
      "credits": null,
      "source_kind": "own",
@@ -4581,7 +4581,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 2023)",
      "code": "رس 2023",
      "credits": null,
      "source_kind": "own",
@@ -4592,7 +4592,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 2024)",
      "code": "رس 2024",
      "credits": null,
      "source_kind": "own",
@@ -4603,7 +4603,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 2024)",
      "code": "رس 2024",
      "credits": null,
      "source_kind": "own",
@@ -4614,7 +4614,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 2025)",
      "code": "رس 2025",
      "credits": null,
      "source_kind": "own",
@@ -4625,7 +4625,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 2025)",
      "code": "رس 2025",
      "credits": null,
      "source_kind": "own",
@@ -4636,7 +4636,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 2025)",
      "code": "رس 2025",
      "credits": null,
      "source_kind": "own",
@@ -4647,7 +4647,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك مجسمات - فصل ثاني",
+     "title": "تحريك مجسمات - فصل ثاني (رس 2026)",
      "code": "رس 2026",
      "credits": null,
      "source_kind": "own",
@@ -4658,7 +4658,7 @@
      "source_page": null
     },
     {
-     "title": "خلفيات - فصل ثاني",
+     "title": "خلفيات - فصل ثاني (رس 2026)",
      "code": "رس 2026",
      "credits": null,
      "source_kind": "own",
@@ -4669,7 +4669,7 @@
      "source_page": null
     },
     {
-     "title": "تحريك كرتون - فصل ثاني",
+     "title": "تحريك كرتون - فصل ثاني (رس 2026)",
      "code": "رس 2026",
      "credits": null,
      "source_kind": "own",
@@ -4680,7 +4680,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية - فصل ثاني",
+     "title": "لغة أجنبية - فصل ثاني (جم 2026)",
      "code": "جم 2026",
      "credits": null,
      "source_kind": "own",
@@ -4701,7 +4701,7 @@
    },
    "courses": [
     {
-     "title": "الحفر والطباعه-فصل اول",
+     "title": "الحفر والطباعه-فصل اول (جر 1001)",
      "code": "جر 1001",
      "credits": null,
      "source_kind": "own",
@@ -4712,7 +4712,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل اول",
+     "title": "الرسم-فصل اول (جر 1002)",
      "code": "جر 1002",
      "credits": null,
      "source_kind": "own",
@@ -4723,7 +4723,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل اول",
+     "title": "خطوط-فصل اول (جر 1003)",
      "code": "جر 1003",
      "credits": null,
      "source_kind": "own",
@@ -4734,7 +4734,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم-فصل اول",
+     "title": "تشكيل وأسس تصميم-فصل اول (جر 1004)",
      "code": "جر 1004",
      "credits": null,
      "source_kind": "own",
@@ -4745,7 +4745,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا-فصل اول",
+     "title": "تكنولوجيا-فصل اول (جر 1005)",
      "code": "جر 1005",
      "credits": null,
      "source_kind": "own",
@@ -4767,7 +4767,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور-فصل اول",
+     "title": "رسم المنظور-فصل اول (جر 1007)",
      "code": "جر 1007",
      "credits": null,
      "source_kind": "own",
@@ -4778,7 +4778,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل ثاني",
+     "title": "الحفر والطباعه-فصل ثاني (جر 1008)",
      "code": "جر 1008",
      "credits": null,
      "source_kind": "own",
@@ -4789,7 +4789,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 1009)",
      "code": "جر 1009",
      "credits": null,
      "source_kind": "own",
@@ -4800,7 +4800,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم-فصل ثاني",
+     "title": "تشكيل وأسس تصميم-فصل ثاني (جر 1010)",
      "code": "جر 1010",
      "credits": null,
      "source_kind": "own",
@@ -4811,7 +4811,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل ثاني",
+     "title": "خطوط-فصل ثاني (جر 1011)",
      "code": "جر 1011",
      "credits": null,
      "source_kind": "own",
@@ -4833,7 +4833,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل ثاني",
+     "title": "لغة أجنبية-فصل ثاني (جم 1013)",
      "code": "جم 1013",
      "credits": null,
      "source_kind": "own",
@@ -4844,7 +4844,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل اول",
+     "title": "الحفر والطباعه-فصل اول (جر 2014)",
      "code": "جر 2014",
      "credits": null,
      "source_kind": "own",
@@ -4855,7 +4855,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل اول",
+     "title": "الرسم-فصل اول (جر 2015)",
      "code": "جر 2015",
      "credits": null,
      "source_kind": "own",
@@ -4866,7 +4866,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم-فصل اول",
+     "title": "تشكيل وأسس تصميم-فصل اول (جر 2016)",
      "code": "جر 2016",
      "credits": null,
      "source_kind": "own",
@@ -4877,7 +4877,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور-فصل اول",
+     "title": "رسم المنظور-فصل اول (جر 2017)",
      "code": "جر 2017",
      "credits": null,
      "source_kind": "own",
@@ -4899,7 +4899,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل اول",
+     "title": "خطوط-فصل اول (جر 2019)",
      "code": "جر 2019",
      "credits": null,
      "source_kind": "own",
@@ -4910,7 +4910,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا-فصل اول",
+     "title": "تكنولوجيا-فصل اول (جر 2020)",
      "code": "جر 2020",
      "credits": null,
      "source_kind": "own",
@@ -4921,7 +4921,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل ثاني",
+     "title": "الحفر والطباعه-فصل ثاني (جر 2021)",
      "code": "جر 2021",
      "credits": null,
      "source_kind": "own",
@@ -4932,7 +4932,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 2022)",
      "code": "جر 2022",
      "credits": null,
      "source_kind": "own",
@@ -4943,7 +4943,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل ثاني",
+     "title": "خطوط-فصل ثاني (جر 2023)",
      "code": "جر 2023",
      "credits": null,
      "source_kind": "own",
@@ -4954,7 +4954,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن عام-فصل ثاني",
+     "title": "تاريخ فن عام-فصل ثاني (جر 2024)",
      "code": "جر 2024",
      "credits": null,
      "source_kind": "own",
@@ -4965,7 +4965,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم-فصل ثاني",
+     "title": "تشكيل وأسس تصميم-فصل ثاني (جر 2025)",
      "code": "جر 2025",
      "credits": null,
      "source_kind": "own",
@@ -4976,7 +4976,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية-فصل ثاني",
+     "title": "لغة أجنبية-فصل ثاني (جم 2026)",
      "code": "جم 2026",
      "credits": null,
      "source_kind": "own",
@@ -4987,7 +4987,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل اول",
+     "title": "الحفر والطباعه-فصل اول (جر 3127)",
      "code": "جر 3127",
      "credits": null,
      "source_kind": "own",
@@ -4998,7 +4998,7 @@
      "source_page": null
     },
     {
-     "title": "التكوين-فصل اول",
+     "title": "التكوين-فصل اول (جر 3128)",
      "code": "جر 3128",
      "credits": null,
      "source_kind": "own",
@@ -5009,7 +5009,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل اول",
+     "title": "المناظر-فصل اول (جر 3129)",
      "code": "جر 3129",
      "credits": null,
      "source_kind": "own",
@@ -5020,7 +5020,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (جر 3130)",
      "code": "جر 3130",
      "credits": null,
      "source_kind": "own",
@@ -5031,7 +5031,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (جر 3131)",
      "code": "جر 3131",
      "credits": null,
      "source_kind": "own",
@@ -5042,7 +5042,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا-فصل اول",
+     "title": "تكنولوجيا-فصل اول (جر 3132)",
      "code": "جر 3132",
      "credits": null,
      "source_kind": "own",
@@ -5053,7 +5053,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل ثاني",
+     "title": "الحفر والطباعه-فصل ثاني (جر 3133)",
      "code": "جر 3133",
      "credits": null,
      "source_kind": "own",
@@ -5064,7 +5064,7 @@
      "source_page": null
     },
     {
-     "title": "التكوين-فصل ثاني",
+     "title": "التكوين-فصل ثاني (جر 3134)",
      "code": "جر 3134",
      "credits": null,
      "source_kind": "own",
@@ -5075,7 +5075,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (جر 3135)",
      "code": "جر 3135",
      "credits": null,
      "source_kind": "own",
@@ -5086,7 +5086,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل ثاني",
+     "title": "المناظر-فصل ثاني (جر 3136)",
      "code": "جر 3136",
      "credits": null,
      "source_kind": "own",
@@ -5097,7 +5097,7 @@
      "source_page": null
     },
     {
-     "title": "الرسوم التوضيحيه-فصل اول",
+     "title": "الرسوم التوضيحيه-فصل اول (جر 3227)",
      "code": "جر 3227",
      "credits": null,
      "source_kind": "own",
@@ -5119,7 +5119,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل اول",
+     "title": "المناظر-فصل اول (جر 3229)",
      "code": "جر 3229",
      "credits": null,
      "source_kind": "own",
@@ -5130,7 +5130,7 @@
      "source_page": null
     },
     {
-     "title": "فنون الكتاب-فصل اول",
+     "title": "فنون الكتاب-فصل اول (جر 3230)",
      "code": "جر 3230",
      "credits": null,
      "source_kind": "own",
@@ -5141,7 +5141,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا-فصل اول",
+     "title": "تكنولوجيا-فصل اول (جر 3231)",
      "code": "جر 3231",
      "credits": null,
      "source_kind": "own",
@@ -5152,7 +5152,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (جر 3232)",
      "code": "جر 3232",
      "credits": null,
      "source_kind": "own",
@@ -5163,7 +5163,7 @@
      "source_page": null
     },
     {
-     "title": "طرز معمارية وأزياء-فصل اول",
+     "title": "طرز معمارية وأزياء-فصل اول (جر 3233)",
      "code": "جر 3233",
      "credits": null,
      "source_kind": "own",
@@ -5174,7 +5174,7 @@
      "source_page": null
     },
     {
-     "title": "الرسوم التوضيحيه-فصل ثاني",
+     "title": "الرسوم التوضيحيه-فصل ثاني (جر 3234)",
      "code": "جر 3234",
      "credits": null,
      "source_kind": "own",
@@ -5185,7 +5185,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه -فصل ثاني",
+     "title": "الحفر والطباعه -فصل ثاني (جر 3235)",
      "code": "جر 3235",
      "credits": null,
      "source_kind": "own",
@@ -5196,7 +5196,7 @@
      "source_page": null
     },
     {
-     "title": "فنون الكتاب-فصل ثاني",
+     "title": "فنون الكتاب-فصل ثاني (جر 3236)",
      "code": "جر 3236",
      "credits": null,
      "source_kind": "own",
@@ -5207,7 +5207,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل ثاني",
+     "title": "المناظر-فصل ثاني (جر 3237)",
      "code": "جر 3237",
      "credits": null,
      "source_kind": "own",
@@ -5218,7 +5218,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل اول",
+     "title": "الحفر والطباعه-فصل اول (جر 4137)",
      "code": "جر 4137",
      "credits": null,
      "source_kind": "own",
@@ -5229,7 +5229,7 @@
      "source_page": null
     },
     {
-     "title": "التكوين-فصل اول",
+     "title": "التكوين-فصل اول (جر 4138)",
      "code": "جر 4138",
      "credits": null,
      "source_kind": "own",
@@ -5240,7 +5240,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل اول",
+     "title": "المناظر-فصل اول (جر 4139)",
      "code": "جر 4139",
      "credits": null,
      "source_kind": "own",
@@ -5251,7 +5251,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (جر 4140)",
      "code": "جر 4140",
      "credits": null,
      "source_kind": "own",
@@ -5262,7 +5262,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص-فصل اول",
+     "title": "تاريخ فن التخصص-فصل اول (جر 4141)",
      "code": "جر 4141",
      "credits": null,
      "source_kind": "own",
@@ -5273,7 +5273,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل ثاني",
+     "title": "الحفر والطباعه-فصل ثاني (جر 4142)",
      "code": "جر 4142",
      "credits": null,
      "source_kind": "own",
@@ -5284,7 +5284,7 @@
      "source_page": null
     },
     {
-     "title": "التكوين-فصل ثاني",
+     "title": "التكوين-فصل ثاني (جر 4143)",
      "code": "جر 4143",
      "credits": null,
      "source_kind": "own",
@@ -5295,7 +5295,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (جر 4144)",
      "code": "جر 4144",
      "credits": null,
      "source_kind": "own",
@@ -5306,7 +5306,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل ثاني",
+     "title": "المناظر-فصل ثاني (جر 4145)",
      "code": "جر 4145",
      "credits": null,
      "source_kind": "own",
@@ -5317,7 +5317,7 @@
      "source_page": null
     },
     {
-     "title": "الرسوم التوضيحيه-فصل اول",
+     "title": "الرسوم التوضيحيه-فصل اول (جر 4238)",
      "code": "جر 4238",
      "credits": null,
      "source_kind": "own",
@@ -5328,7 +5328,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه-فصل اول",
+     "title": "الحفر والطباعه-فصل اول (جر 4239)",
      "code": "جر 4239",
      "credits": null,
      "source_kind": "own",
@@ -5339,7 +5339,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل اول",
+     "title": "المناظر-فصل اول (جر 4240)",
      "code": "جر 4240",
      "credits": null,
      "source_kind": "own",
@@ -5350,7 +5350,7 @@
      "source_page": null
     },
     {
-     "title": "فنون الكتاب-فصل اول",
+     "title": "فنون الكتاب-فصل اول (جر 4241)",
      "code": "جر 4241",
      "credits": null,
      "source_kind": "own",
@@ -5361,7 +5361,7 @@
      "source_page": null
     },
     {
-     "title": "طرز معمارية وأزياء-فصل اول",
+     "title": "طرز معمارية وأزياء-فصل اول (جر 4242)",
      "code": "جر 4242",
      "credits": null,
      "source_kind": "own",
@@ -5383,7 +5383,7 @@
      "source_page": null
     },
     {
-     "title": "الرسوم التوضيحيه-فصل ثاني",
+     "title": "الرسوم التوضيحيه-فصل ثاني (جر 4244)",
      "code": "جر 4244",
      "credits": null,
      "source_kind": "own",
@@ -5394,7 +5394,7 @@
      "source_page": null
     },
     {
-     "title": "الحفر والطباعه -فصل ثاني",
+     "title": "الحفر والطباعه -فصل ثاني (جر 4245)",
      "code": "جر 4245",
      "credits": null,
      "source_kind": "own",
@@ -5405,7 +5405,7 @@
      "source_page": null
     },
     {
-     "title": "فنون الكتاب-فصل ثاني",
+     "title": "فنون الكتاب-فصل ثاني (جر 4246)",
      "code": "جر 4246",
      "credits": null,
      "source_kind": "own",
@@ -5427,7 +5427,7 @@
      "source_page": null
     },
     {
-     "title": "المناظر-فصل ثاني",
+     "title": "المناظر-فصل ثاني (جر 4248)",
      "code": "جر 4248",
      "credits": null,
      "source_kind": "own",
@@ -5438,7 +5438,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 2023)",
      "code": "جر 2023",
      "credits": null,
      "source_kind": "own",
@@ -5449,7 +5449,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 2024)",
      "code": "جر 2024",
      "credits": null,
      "source_kind": "own",
@@ -5460,7 +5460,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل ثاني",
+     "title": "خطوط-فصل ثاني (جر 2024)",
      "code": "جر 2024",
      "credits": null,
      "source_kind": "own",
@@ -5471,7 +5471,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 2025)",
      "code": "جر 2025",
      "credits": null,
      "source_kind": "own",
@@ -5482,7 +5482,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل ثاني",
+     "title": "خطوط-فصل ثاني (جر 2025)",
      "code": "جر 2025",
      "credits": null,
      "source_kind": "own",
@@ -5493,7 +5493,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن عام-فصل ثاني",
+     "title": "تاريخ فن عام-فصل ثاني (جر 2025)",
      "code": "جر 2025",
      "credits": null,
      "source_kind": "own",
@@ -5504,7 +5504,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم-فصل ثاني",
+     "title": "الرسم-فصل ثاني (جر 2026)",
      "code": "جر 2026",
      "credits": null,
      "source_kind": "own",
@@ -5515,7 +5515,7 @@
      "source_page": null
     },
     {
-     "title": "خطوط-فصل ثاني",
+     "title": "خطوط-فصل ثاني (جر 2026)",
      "code": "جر 2026",
      "credits": null,
      "source_kind": "own",
@@ -5526,7 +5526,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن عام-فصل ثاني",
+     "title": "تاريخ فن عام-فصل ثاني (جر 2026)",
      "code": "جر 2026",
      "credits": null,
      "source_kind": "own",
@@ -5537,7 +5537,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم-فصل ثاني",
+     "title": "تشكيل وأسس تصميم-فصل ثاني (جر 2026)",
      "code": "جر 2026",
      "credits": null,
      "source_kind": "own",
@@ -5558,7 +5558,7 @@
    },
    "courses": [
     {
-     "title": "نحت وتشكيل فراغى - فصل اول",
+     "title": "نحت وتشكيل فراغى - فصل اول (نح 1001)",
      "code": "نح 1001",
      "credits": null,
      "source_kind": "own",
@@ -5569,7 +5569,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز وميداليه - فصل اول",
+     "title": "نحت بارز وميداليه - فصل اول (نح 1002)",
      "code": "نح 1002",
      "credits": null,
      "source_kind": "own",
@@ -5580,7 +5580,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل اول",
+     "title": "تشكيل خزفى - فصل اول (نح 1003)",
      "code": "نح 1003",
      "credits": null,
      "source_kind": "own",
@@ -5591,7 +5591,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم- فصل اول",
+     "title": "الرسم- فصل اول (نح 1004)",
      "code": "نح 1004",
      "credits": null,
      "source_kind": "own",
@@ -5602,7 +5602,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم النحت - فصل اول",
+     "title": "تشكيل وأسس تصميم النحت - فصل اول (نح 1005)",
      "code": "نح 1005",
      "credits": null,
      "source_kind": "own",
@@ -5624,7 +5624,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن النحت - فصل اول",
+     "title": "تاريخ فن النحت - فصل اول (نح 1007)",
      "code": "نح 1007",
      "credits": null,
      "source_kind": "own",
@@ -5635,7 +5635,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور - فصل اول",
+     "title": "رسم المنظور - فصل اول (نح 1008)",
      "code": "نح 1008",
      "credits": null,
      "source_kind": "own",
@@ -5646,7 +5646,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى - فصل ثاني",
+     "title": "نحت وتشكيل فراغى - فصل ثاني (نح 1009)",
      "code": "نح 1009",
      "credits": null,
      "source_kind": "own",
@@ -5668,7 +5668,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل ثاني",
+     "title": "تشكيل خزفى - فصل ثاني (نح 1011)",
      "code": "نح 1011",
      "credits": null,
      "source_kind": "own",
@@ -5679,7 +5679,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم - فصل ثاني",
+     "title": "الرسم - فصل ثاني (نح 1012)",
      "code": "نح 1012",
      "credits": null,
      "source_kind": "own",
@@ -5690,7 +5690,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم النحت - فصل ثاني",
+     "title": "تشكيل وأسس تصميم النحت - فصل ثاني (نح 1013)",
      "code": "نح 1013",
      "credits": null,
      "source_kind": "own",
@@ -5723,7 +5723,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى - فصل اول",
+     "title": "نحت وتشكيل فراغى - فصل اول (نح 2016)",
      "code": "نح 2016",
      "credits": null,
      "source_kind": "own",
@@ -5734,7 +5734,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز وميداليه - فصل اول",
+     "title": "نحت بارز وميداليه - فصل اول (نح 2017)",
      "code": "نح 2017",
      "credits": null,
      "source_kind": "own",
@@ -5745,7 +5745,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل اول",
+     "title": "تشكيل خزفى - فصل اول (نح 2018)",
      "code": "نح 2018",
      "credits": null,
      "source_kind": "own",
@@ -5756,7 +5756,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم- فصل اول",
+     "title": "الرسم- فصل اول (نح 2019)",
      "code": "نح 2019",
      "credits": null,
      "source_kind": "own",
@@ -5767,7 +5767,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم النحت - فصل اول",
+     "title": "تشكيل وأسس تصميم النحت - فصل اول (نح 2020)",
      "code": "نح 2020",
      "credits": null,
      "source_kind": "own",
@@ -5789,7 +5789,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور - فصل اول",
+     "title": "رسم المنظور - فصل اول (نح 2022)",
      "code": "نح 2022",
      "credits": null,
      "source_kind": "own",
@@ -5800,7 +5800,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح - فصل اول",
+     "title": "تشريح - فصل اول (خج 2023)",
      "code": "خج 2023",
      "credits": null,
      "source_kind": "own",
@@ -5811,7 +5811,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن النحت - فصل اول",
+     "title": "تاريخ فن النحت - فصل اول (نح 2024)",
      "code": "نح 2024",
      "credits": null,
      "source_kind": "own",
@@ -5822,7 +5822,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى - فصل ثاني",
+     "title": "نحت وتشكيل فراغى - فصل ثاني (نح 2025)",
      "code": "نح 2025",
      "credits": null,
      "source_kind": "own",
@@ -5833,7 +5833,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل ثاني",
+     "title": "تشكيل خزفى - فصل ثاني (نح 2027)",
      "code": "نح 2027",
      "credits": null,
      "source_kind": "own",
@@ -5844,7 +5844,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم - فصل ثاني",
+     "title": "الرسم - فصل ثاني (نح 2028)",
      "code": "نح 2028",
      "credits": null,
      "source_kind": "own",
@@ -5855,7 +5855,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل وأسس تصميم النحت - فصل ثاني",
+     "title": "تشكيل وأسس تصميم النحت - فصل ثاني (نح 2029)",
      "code": "نح 2029",
      "credits": null,
      "source_kind": "own",
@@ -5888,7 +5888,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى-فصل اول",
+     "title": "نحت وتشكيل فراغى-فصل اول (نح 3132)",
      "code": "نح 3132",
      "credits": null,
      "source_kind": "own",
@@ -5910,7 +5910,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (نح 3134)",
      "code": "نح 3134",
      "credits": null,
      "source_kind": "own",
@@ -5921,7 +5921,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر-فصل اول",
+     "title": "نحت خامات مباشر-فصل اول (نح 3135)",
      "code": "نح 3135",
      "credits": null,
      "source_kind": "own",
@@ -5932,7 +5932,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التخصص - فصل اول",
+     "title": "تكنولوجيا التخصص - فصل اول (نح 3136)",
      "code": "نح 3136",
      "credits": null,
      "source_kind": "own",
@@ -5943,7 +5943,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل اول",
+     "title": "تاريخ فن التخصص - فصل اول (نح 3137)",
      "code": "نح 3137",
      "credits": null,
      "source_kind": "own",
@@ -5954,7 +5954,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى-فصل ثاني",
+     "title": "نحت وتشكيل فراغى-فصل ثاني (نح 3138)",
      "code": "نح 3138",
      "credits": null,
      "source_kind": "own",
@@ -5965,7 +5965,7 @@
      "source_page": null
     },
     {
-     "title": "نحت ميدانى - فصل ثاني",
+     "title": "نحت ميدانى - فصل ثاني (نح 3139)",
      "code": "نح 3139",
      "credits": null,
      "source_kind": "own",
@@ -5976,7 +5976,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (نح 3140)",
      "code": "نح 3140",
      "credits": null,
      "source_kind": "own",
@@ -5987,7 +5987,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر-فصل ثاني",
+     "title": "نحت خامات مباشر-فصل ثاني (نح 3141)",
      "code": "نح 3141",
      "credits": null,
      "source_kind": "own",
@@ -6009,7 +6009,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز - فصل ثاني",
+     "title": "نحت بارز - فصل ثاني (نح 3238)",
      "code": "نح 3238",
      "credits": null,
      "source_kind": "own",
@@ -6020,7 +6020,7 @@
      "source_page": null
     },
     {
-     "title": "ميداليه - فصل ثاني",
+     "title": "ميداليه - فصل ثاني (نح 3239)",
      "code": "نح 3239",
      "credits": null,
      "source_kind": "own",
@@ -6031,7 +6031,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل اول",
+     "title": "الرسم السريع-فصل اول (نح 3234)",
      "code": "نح 3234",
      "credits": null,
      "source_kind": "own",
@@ -6053,7 +6053,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التخصص - فصل اول",
+     "title": "تكنولوجيا التخصص - فصل اول (نح 3236)",
      "code": "نح 3236",
      "credits": null,
      "source_kind": "own",
@@ -6075,7 +6075,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز - فصل اول",
+     "title": "نحت بارز - فصل اول (نح 3232)",
      "code": "نح 3232",
      "credits": null,
      "source_kind": "own",
@@ -6086,7 +6086,7 @@
      "source_page": null
     },
     {
-     "title": "ميداليه - فصل اول",
+     "title": "ميداليه - فصل اول (نح 3233)",
      "code": "نح 3233",
      "credits": null,
      "source_kind": "own",
@@ -6097,7 +6097,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع-فصل ثاني",
+     "title": "الرسم السريع-فصل ثاني (نح 3240)",
      "code": "نح 3240",
      "credits": null,
      "source_kind": "own",
@@ -6108,7 +6108,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر-فصل ثاني",
+     "title": "نحت خامات مباشر-فصل ثاني (نح 3241)",
      "code": "نح 3241",
      "credits": null,
      "source_kind": "own",
@@ -6119,7 +6119,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل ثاني",
+     "title": "تاريخ فن التخصص - فصل ثاني (نح 3242)",
      "code": "نح 3242",
      "credits": null,
      "source_kind": "own",
@@ -6130,7 +6130,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل اول",
+     "title": "تشكيل خزفى - فصل اول (نح 3339)",
      "code": "نح 3339",
      "credits": null,
      "source_kind": "own",
@@ -6141,7 +6141,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل واسس تصميم النحت الخزفى - فصل اول",
+     "title": "تشكيل واسس تصميم النحت الخزفى - فصل اول (نح 3333)",
      "code": "نح 3333",
      "credits": null,
      "source_kind": "own",
@@ -6163,7 +6163,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التخصص - فصل اول",
+     "title": "تكنولوجيا التخصص - فصل اول (نح 3335)",
      "code": "نح 3335",
      "credits": null,
      "source_kind": "own",
@@ -6174,7 +6174,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل اول",
+     "title": "تاريخ فن التخصص - فصل اول (نح 3337)",
      "code": "نح 3337",
      "credits": null,
      "source_kind": "own",
@@ -6196,7 +6196,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل ثاني",
+     "title": "تشكيل خزفى - فصل ثاني (نح 3339)",
      "code": "نح 3339",
      "credits": null,
      "source_kind": "own",
@@ -6207,7 +6207,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل واسس تصميم النحت الخزفى - فصل ثاني",
+     "title": "تشكيل واسس تصميم النحت الخزفى - فصل ثاني (نح 3340)",
      "code": "نح 3340",
      "credits": null,
      "source_kind": "own",
@@ -6251,7 +6251,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى-فصل ثاني",
+     "title": "نحت وتشكيل فراغى-فصل ثاني (نح 4149)",
      "code": "نح 4149",
      "credits": null,
      "source_kind": "own",
@@ -6273,7 +6273,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع - فصل اول",
+     "title": "الرسم السريع - فصل اول (نح 4145)",
      "code": "نح 4145",
      "credits": null,
      "source_kind": "own",
@@ -6295,7 +6295,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط مواقع - فصل اول",
+     "title": "تخطيط مواقع - فصل اول (نح 4147)",
      "code": "نح 4147",
      "credits": null,
      "source_kind": "own",
@@ -6306,7 +6306,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التخصص - فصل اول",
+     "title": "تكنولوجيا التخصص - فصل اول (نح 4148)",
      "code": "نح 4148",
      "credits": null,
      "source_kind": "own",
@@ -6317,7 +6317,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى-فصل اول",
+     "title": "نحت وتشكيل فراغى-فصل اول (نح 4143)",
      "code": "نح 4143",
      "credits": null,
      "source_kind": "own",
@@ -6328,7 +6328,7 @@
      "source_page": null
     },
     {
-     "title": "نحت ميدانى - فصل ثاني",
+     "title": "نحت ميدانى - فصل ثاني (نح 4150)",
      "code": "نح 4150",
      "credits": null,
      "source_kind": "own",
@@ -6339,7 +6339,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع - فصل ثاني",
+     "title": "الرسم السريع - فصل ثاني (نح 4151)",
      "code": "نح 4151",
      "credits": null,
      "source_kind": "own",
@@ -6350,7 +6350,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر - فصل ثاني",
+     "title": "نحت خامات مباشر - فصل ثاني (نح 4152)",
      "code": "نح 4152",
      "credits": null,
      "source_kind": "own",
@@ -6361,7 +6361,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل ثاني",
+     "title": "تاريخ فن التخصص - فصل ثاني (نح 4153)",
      "code": "نح 4153",
      "credits": null,
      "source_kind": "own",
@@ -6372,7 +6372,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز - فصل اول",
+     "title": "نحت بارز - فصل اول (نح 4243)",
      "code": "نح 4243",
      "credits": null,
      "source_kind": "own",
@@ -6383,7 +6383,7 @@
      "source_page": null
     },
     {
-     "title": "ميداليه - فصل اول",
+     "title": "ميداليه - فصل اول (نح 4244)",
      "code": "نح 4244",
      "credits": null,
      "source_kind": "own",
@@ -6394,7 +6394,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع - فصل اول",
+     "title": "الرسم السريع - فصل اول (نح 4245)",
      "code": "نح 4245",
      "credits": null,
      "source_kind": "own",
@@ -6405,7 +6405,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر-فصل اول",
+     "title": "نحت خامات مباشر-فصل اول (نح 4246)",
      "code": "نح 4246",
      "credits": null,
      "source_kind": "own",
@@ -6416,7 +6416,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط مواقع - فصل اول",
+     "title": "تخطيط مواقع - فصل اول (نح 4247)",
      "code": "نح 4247",
      "credits": null,
      "source_kind": "own",
@@ -6427,7 +6427,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا التخصص - فصل اول",
+     "title": "تكنولوجيا التخصص - فصل اول (نح 4248)",
      "code": "نح 4248",
      "credits": null,
      "source_kind": "own",
@@ -6438,7 +6438,7 @@
      "source_page": null
     },
     {
-     "title": "نحت بارز - فصل ثاني",
+     "title": "نحت بارز - فصل ثاني (نح 4249)",
      "code": "نح 4249",
      "credits": null,
      "source_kind": "own",
@@ -6449,7 +6449,7 @@
      "source_page": null
     },
     {
-     "title": "ميداليه - فصل ثاني",
+     "title": "ميداليه - فصل ثاني (نح 4250)",
      "code": "نح 4250",
      "credits": null,
      "source_kind": "own",
@@ -6460,7 +6460,7 @@
      "source_page": null
     },
     {
-     "title": "الرسم السريع - فصل ثاني",
+     "title": "الرسم السريع - فصل ثاني (نح 4251)",
      "code": "نح 4251",
      "credits": null,
      "source_kind": "own",
@@ -6471,7 +6471,7 @@
      "source_page": null
     },
     {
-     "title": "نحت خامات مباشر - فصل ثاني",
+     "title": "نحت خامات مباشر - فصل ثاني (نح 4252)",
      "code": "نح 4252",
      "credits": null,
      "source_kind": "own",
@@ -6482,7 +6482,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل ثاني",
+     "title": "تاريخ فن التخصص - فصل ثاني (نح 4253)",
      "code": "نح 4253",
      "credits": null,
      "source_kind": "own",
@@ -6504,7 +6504,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل واسس تصميم النحت الخزفى - فصل اول",
+     "title": "تشكيل واسس تصميم النحت الخزفى - فصل اول (نح 4345)",
      "code": "نح 4345",
      "credits": null,
      "source_kind": "own",
@@ -6537,7 +6537,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ فن التخصص - فصل اول",
+     "title": "تاريخ فن التخصص - فصل اول (نح 4348)",
      "code": "نح 4348",
      "credits": null,
      "source_kind": "own",
@@ -6559,7 +6559,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل خزفى - فصل ثاني",
+     "title": "تشكيل خزفى - فصل ثاني (نح 4350)",
      "code": "نح 4350",
      "credits": null,
      "source_kind": "own",
@@ -6570,7 +6570,7 @@
      "source_page": null
     },
     {
-     "title": "تشكيل واسس تصميم النحت الخزفى - فصل ثاني",
+     "title": "تشكيل واسس تصميم النحت الخزفى - فصل ثاني (نح 4351)",
      "code": "نح 4351",
      "credits": null,
      "source_kind": "own",
@@ -6636,7 +6636,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور - فصل اول",
+     "title": "رسم المنظور - فصل اول (نح 2023)",
      "code": "نح 2023",
      "credits": null,
      "source_kind": "own",
@@ -6647,7 +6647,7 @@
      "source_page": null
     },
     {
-     "title": "رسم المنظور - فصل اول",
+     "title": "رسم المنظور - فصل اول (نح 2024)",
      "code": "نح 2024",
      "credits": null,
      "source_kind": "own",
@@ -6658,7 +6658,7 @@
      "source_page": null
     },
     {
-     "title": "تشريح - فصل اول",
+     "title": "تشريح - فصل اول (خج 2024)",
      "code": "خج 2024",
      "credits": null,
      "source_kind": "own",
@@ -6669,7 +6669,7 @@
      "source_page": null
     },
     {
-     "title": "نحت وتشكيل فراغى - فصل ثاني",
+     "title": "نحت وتشكيل فراغى - فصل ثاني (نح 2026)",
      "code": "نح 2026",
      "credits": null,
      "source_kind": "own",

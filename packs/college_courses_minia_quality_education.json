@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "quality_education",
  "college_name": "كلية التربية النوعية — جامعة المنيا",
  "note": "مقررات كلية التربية النوعية بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=18). الصفوف الخام في جدول الكلية: 2622. اتشال 116 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و176 صف «غير مفعل». اتشال 3 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 1729 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و52 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 598 مقرر في 6 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=18). الصفوف الخام في جدول الكلية: 2622. اتشال 116 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و176 صف «غير مفعل». اتشال 3 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 1729 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و52 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 598 مقرر في 6 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 140 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 1 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 6,
   "courses": 598
@@ -362,7 +362,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 111)",
      "code": "ت ك 111",
      "credits": null,
      "source_kind": "own",
@@ -373,7 +373,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 112)",
      "code": "ت ك 112",
      "credits": null,
      "source_kind": "own",
@@ -384,7 +384,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي علوم الصحافة",
+     "title": "مدخل الي علوم الصحافة (ا ع 113)",
      "code": "ا ع 113",
      "credits": null,
      "source_kind": "own",
@@ -395,7 +395,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي علوم الاذاعة",
+     "title": "مدخل الي علوم الاذاعة (ا ع 114)",
      "code": "ا ع 114",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ا ع 115)",
      "code": "ا ع 115",
      "credits": null,
      "source_kind": "own",
@@ -417,7 +417,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية (الاجتماعية و الفلسفية)",
+     "title": "اصول التربية (الاجتماعية و الفلسفية) (اصتر116)",
      "code": "اصتر116",
      "credits": null,
      "source_kind": "own",
@@ -428,7 +428,7 @@
      "source_page": null
     },
     {
-     "title": "التربية الاعلامية",
+     "title": "التربية الاعلامية (ا ع 211)",
      "code": "ا ع 211",
      "credits": null,
      "source_kind": "own",
@@ -494,7 +494,7 @@
      "source_page": null
     },
     {
-     "title": "سياسيات الاعلام التربوي(2)",
+     "title": "سياسيات الاعلام التربوي(2) (ا ع 311)",
      "code": "ا ع 311",
      "credits": null,
      "source_kind": "own",
@@ -560,7 +560,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (اصتر317)",
      "code": "اصتر317",
      "credits": null,
      "source_kind": "own",
@@ -571,7 +571,7 @@
      "source_page": null
     },
     {
-     "title": "الصحافة و الاذاعة المدرسية",
+     "title": "الصحافة و الاذاعة المدرسية (ا ع 411)",
      "code": "ا ع 411",
      "credits": null,
      "source_kind": "own",
@@ -692,7 +692,7 @@
      "source_page": null
     },
     {
-     "title": "التصوير الاعلامي",
+     "title": "التصوير الاعلامي (ا ص 311)",
      "code": "ا ص 311",
      "credits": null,
      "source_kind": "own",
@@ -758,7 +758,7 @@
      "source_page": null
     },
     {
-     "title": "التصوير الاعلامي",
+     "title": "التصوير الاعلامي (ا ذ 311)",
      "code": "ا ذ 311",
      "credits": null,
      "source_kind": "own",
@@ -879,7 +879,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة الاعلامية (الفصل الدراسي الثاني )",
+     "title": "الثقافة الاعلامية (الفصل الدراسي الثاني ) (ا ص 325)",
      "code": "ا ص 325",
      "credits": null,
      "source_kind": "own",
@@ -967,7 +967,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة الاعلامية (الفصل الدراسي الثاني )",
+     "title": "الثقافة الاعلامية (الفصل الدراسي الثاني ) (ا ذ 325)",
      "code": "ا ذ 325",
      "credits": null,
      "source_kind": "own",
@@ -1000,7 +1000,7 @@
      "source_page": null
     },
     {
-     "title": "الصحافة الالكترونية",
+     "title": "الصحافة الالكترونية (ا ص 411)",
      "code": "ا ص 411",
      "credits": null,
      "source_kind": "own",
@@ -1055,7 +1055,7 @@
      "source_page": null
     },
     {
-     "title": "صحة نفسية و علم نفس اجتماعي",
+     "title": "صحة نفسية و علم نفس اجتماعي (ا ص 416)",
      "code": "ا ص 416",
      "credits": null,
      "source_kind": "own",
@@ -1066,7 +1066,7 @@
      "source_page": null
     },
     {
-     "title": "التدريب الميداني",
+     "title": "التدريب الميداني (6)",
      "code": "6",
      "credits": null,
      "source_kind": "own",
@@ -1077,7 +1077,7 @@
      "source_page": null
     },
     {
-     "title": "الاذاعات التفاعلية",
+     "title": "الاذاعات التفاعلية (ا ذ 411)",
      "code": "ا ذ 411",
      "credits": null,
      "source_kind": "own",
@@ -1132,7 +1132,7 @@
      "source_page": null
     },
     {
-     "title": "صحة نفسية و علم نفس اجتماعي",
+     "title": "صحة نفسية و علم نفس اجتماعي (ص ن 416)",
      "code": "ص ن 416",
      "credits": null,
      "source_kind": "own",
@@ -1176,7 +1176,7 @@
      "source_page": null
     },
     {
-     "title": "اخلاقيات المهنة",
+     "title": "اخلاقيات المهنة (ا ص 424)",
      "code": "ا ص 424",
      "credits": null,
      "source_kind": "own",
@@ -1198,7 +1198,7 @@
      "source_page": null
     },
     {
-     "title": "تربية مقارنة و ادارة تعليمية",
+     "title": "تربية مقارنة و ادارة تعليمية (ترم 426)",
      "code": "ترم 426",
      "credits": null,
      "source_kind": "own",
@@ -1242,7 +1242,7 @@
      "source_page": null
     },
     {
-     "title": "اخلاقيات المهنة",
+     "title": "اخلاقيات المهنة (ا ذ 424)",
      "code": "ا ذ 424",
      "credits": null,
      "source_kind": "own",
@@ -1253,7 +1253,7 @@
      "source_page": null
     },
     {
-     "title": "تربية مقارنة و ادارة تعليمية",
+     "title": "تربية مقارنة و ادارة تعليمية (تنرم 426)",
      "code": "تنرم 426",
      "credits": null,
      "source_kind": "own",
@@ -1275,7 +1275,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 131)",
      "code": "ت ك 131",
      "credits": null,
      "source_kind": "own",
@@ -1286,7 +1286,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 132)",
      "code": "ت ك 132",
      "credits": null,
      "source_kind": "own",
@@ -1297,7 +1297,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي علوم الصحافة",
+     "title": "مدخل الي علوم الصحافة (ا ع 133)",
      "code": "ا ع 133",
      "credits": null,
      "source_kind": "own",
@@ -1308,7 +1308,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي علوم الاذاعة",
+     "title": "مدخل الي علوم الاذاعة (ا ع 134)",
      "code": "ا ع 134",
      "credits": null,
      "source_kind": "own",
@@ -1319,7 +1319,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ا ع 135)",
      "code": "ا ع 135",
      "credits": null,
      "source_kind": "own",
@@ -1330,7 +1330,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية (الاجتماعية و الفلسفية)",
+     "title": "اصول التربية (الاجتماعية و الفلسفية) (اصتر136)",
      "code": "اصتر136",
      "credits": null,
      "source_kind": "own",
@@ -1341,7 +1341,7 @@
      "source_page": null
     },
     {
-     "title": "التربية الاعلامية",
+     "title": "التربية الاعلامية (ا ع 213)",
      "code": "ا ع 213",
      "credits": null,
      "source_kind": "own",
@@ -1352,7 +1352,7 @@
      "source_page": null
     },
     {
-     "title": "سياسيات الاعلام التربوي(2)",
+     "title": "سياسيات الاعلام التربوي(2) (ا ع 313)",
      "code": "ا ع 313",
      "credits": null,
      "source_kind": "own",
@@ -1363,7 +1363,7 @@
      "source_page": null
     },
     {
-     "title": "الصحافة و الاذاعة المدرسية",
+     "title": "الصحافة و الاذاعة المدرسية (ا ع 413)",
      "code": "ا ع 413",
      "credits": null,
      "source_kind": "own",
@@ -1374,7 +1374,7 @@
      "source_page": null
     },
     {
-     "title": "التصوير الاعلامي",
+     "title": "التصوير الاعلامي (ا ص 313)",
      "code": "ا ص 313",
      "credits": null,
      "source_kind": "own",
@@ -1385,7 +1385,7 @@
      "source_page": null
     },
     {
-     "title": "التصوير الاعلامي",
+     "title": "التصوير الاعلامي (ا ذ 313)",
      "code": "ا ذ 313",
      "credits": null,
      "source_kind": "own",
@@ -1396,7 +1396,7 @@
      "source_page": null
     },
     {
-     "title": "الصحافة الالكترونية",
+     "title": "الصحافة الالكترونية (ا ص 413)",
      "code": "ا ص 413",
      "credits": null,
      "source_kind": "own",
@@ -1407,7 +1407,7 @@
      "source_page": null
     },
     {
-     "title": "الاذاعات التفاعلية",
+     "title": "الاذاعات التفاعلية (ا ذ 413)",
      "code": "ا ذ 413",
      "credits": null,
      "source_kind": "own",
@@ -1451,7 +1451,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي علوم الصحافة",
+     "title": "مدخل الي علوم الصحافة (210212)",
      "code": "210212",
      "credits": null,
      "source_kind": "own",
@@ -1462,7 +1462,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (210213)",
      "code": "210213",
      "credits": null,
      "source_kind": "own",
@@ -1539,7 +1539,7 @@
      "source_page": null
     },
     {
-     "title": "التربية الاعلامية",
+     "title": "التربية الاعلامية (210217)",
      "code": "210217",
      "credits": null,
      "source_kind": "own",
@@ -1616,7 +1616,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (210726)",
      "code": "210726",
      "credits": null,
      "source_kind": "own",
@@ -1978,7 +1978,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 111)",
      "code": "ت ك 111",
      "credits": null,
      "source_kind": "own",
@@ -1989,7 +1989,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 112)",
      "code": "ت ك 112",
      "credits": null,
      "source_kind": "own",
@@ -2000,7 +2000,7 @@
      "source_page": null
     },
     {
-     "title": "مراكز مصادر التعلم",
+     "title": "مراكز مصادر التعلم (ت ك 113)",
      "code": "ت ك 113",
      "credits": null,
      "source_kind": "own",
@@ -2011,7 +2011,7 @@
      "source_page": null
     },
     {
-     "title": "نظم تداول و استرجاع المعلومات",
+     "title": "نظم تداول و استرجاع المعلومات (ت ك 114)",
      "code": "ت ك 114",
      "credits": null,
      "source_kind": "own",
@@ -2022,7 +2022,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ت ك 115)",
      "code": "ت ك 115",
      "credits": null,
      "source_kind": "own",
@@ -2033,7 +2033,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر 116)",
      "code": "اصتر 116",
      "credits": null,
      "source_kind": "own",
@@ -2044,7 +2044,7 @@
      "source_page": null
     },
     {
-     "title": "الرسومات التعليمية",
+     "title": "الرسومات التعليمية (ت ك 211)",
      "code": "ت ك 211",
      "credits": null,
      "source_kind": "own",
@@ -2165,7 +2165,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (اصتر 316)",
      "code": "اصتر 316",
      "credits": null,
      "source_kind": "own",
@@ -2297,7 +2297,7 @@
      "source_page": null
     },
     {
-     "title": "الوسائط المتعددة",
+     "title": "الوسائط المتعددة (ت ح 311)",
      "code": "ت ح 311",
      "credits": null,
      "source_kind": "own",
@@ -2363,7 +2363,7 @@
      "source_page": null
     },
     {
-     "title": "الوسائط المتعددة",
+     "title": "الوسائط المتعددة (ت ك 311)",
      "code": "ت ك 311",
      "credits": null,
      "source_kind": "own",
@@ -2484,7 +2484,7 @@
      "source_page": null
     },
     {
-     "title": "بيئات التعلم",
+     "title": "بيئات التعلم (ت ك 411)",
      "code": "ت ك 411",
      "credits": null,
      "source_kind": "own",
@@ -2583,7 +2583,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 131)",
      "code": "ت ك 131",
      "credits": null,
      "source_kind": "own",
@@ -2594,7 +2594,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 132)",
      "code": "ت ك 132",
      "credits": null,
      "source_kind": "own",
@@ -2605,7 +2605,7 @@
      "source_page": null
     },
     {
-     "title": "مراكز مصادر التعلم",
+     "title": "مراكز مصادر التعلم (ت ك 133)",
      "code": "ت ك 133",
      "credits": null,
      "source_kind": "own",
@@ -2616,7 +2616,7 @@
      "source_page": null
     },
     {
-     "title": "نظم تداول و استرجاع المعلومات",
+     "title": "نظم تداول و استرجاع المعلومات (ت ك 134)",
      "code": "ت ك 134",
      "credits": null,
      "source_kind": "own",
@@ -2627,7 +2627,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ت ك 135)",
      "code": "ت ك 135",
      "credits": null,
      "source_kind": "own",
@@ -2638,7 +2638,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر 136)",
      "code": "اصتر 136",
      "credits": null,
      "source_kind": "own",
@@ -2649,7 +2649,7 @@
      "source_page": null
     },
     {
-     "title": "الرسومات التعليمية",
+     "title": "الرسومات التعليمية (ت ك 213)",
      "code": "ت ك 213",
      "credits": null,
      "source_kind": "own",
@@ -2671,7 +2671,7 @@
      "source_page": null
     },
     {
-     "title": "الوسائط المتعددة",
+     "title": "الوسائط المتعددة (ت ك 313)",
      "code": "ت ك 313",
      "credits": null,
      "source_kind": "own",
@@ -2682,7 +2682,7 @@
      "source_page": null
     },
     {
-     "title": "بيئات التعلم",
+     "title": "بيئات التعلم (ت ك 413)",
      "code": "ت ك 413",
      "credits": null,
      "source_kind": "own",
@@ -2693,7 +2693,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (210111)",
      "code": "210111",
      "credits": null,
      "source_kind": "own",
@@ -2869,7 +2869,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (210726)",
      "code": "210726",
      "credits": null,
      "source_kind": "own",
@@ -3187,7 +3187,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس تعليمي(الفصل الدراسي الثاني)",
+     "title": "علم نفس تعليمي(الفصل الدراسي الثاني) (نفت327)",
      "code": "نفت327",
      "credits": null,
      "source_kind": "own",
@@ -3308,7 +3308,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 111)",
      "code": "ت ك 111",
      "credits": null,
      "source_kind": "own",
@@ -3319,7 +3319,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 112)",
      "code": "ت ك 112",
      "credits": null,
      "source_kind": "own",
@@ -3330,7 +3330,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ التصميم و طباعة المنسوجات",
+     "title": "مبادئ التصميم و طباعة المنسوجات (ق م113)",
      "code": "ق م113",
      "credits": null,
      "source_kind": "own",
@@ -3341,7 +3341,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الاقتصاد المنزلي",
+     "title": "مدخل الاقتصاد المنزلي (ق م 114)",
      "code": "ق م 114",
      "credits": null,
      "source_kind": "own",
@@ -3352,7 +3352,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ق م 115)",
      "code": "ق م 115",
      "credits": null,
      "source_kind": "own",
@@ -3363,7 +3363,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر 116)",
      "code": "اصتر 116",
      "credits": null,
      "source_kind": "own",
@@ -3374,7 +3374,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الغذاء و التغذية",
+     "title": "اساسيات الغذاء و التغذية (ق م 117)",
      "code": "ق م 117",
      "credits": null,
      "source_kind": "own",
@@ -3385,7 +3385,7 @@
      "source_page": null
     },
     {
-     "title": "رعاية و تغذية الطفل",
+     "title": "رعاية و تغذية الطفل (ق م 211)",
      "code": "ق م 211",
      "credits": null,
      "source_kind": "own",
@@ -3462,7 +3462,7 @@
      "source_page": null
     },
     {
-     "title": "ادارة الموارد و ترشيد الاستهلاك",
+     "title": "ادارة الموارد و ترشيد الاستهلاك (ق م 311)",
      "code": "ق م 311",
      "credits": null,
      "source_kind": "own",
@@ -3517,7 +3517,7 @@
      "source_page": null
     },
     {
-     "title": "تغذية الفئات الخاصة",
+     "title": "تغذية الفئات الخاصة (ق م 316)",
      "code": "ق م 316",
      "credits": null,
      "source_kind": "own",
@@ -3528,7 +3528,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (اصتر317)",
      "code": "اصتر317",
      "credits": null,
      "source_kind": "own",
@@ -3649,7 +3649,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس تعليمي(الفصل الدراسي الثاني)",
+     "title": "علم نفس تعليمي(الفصل الدراسي الثاني) (نفت 226)",
      "code": "نفت 226",
      "credits": null,
      "source_kind": "own",
@@ -3935,7 +3935,7 @@
      "source_page": null
     },
     {
-     "title": "تغذية الفئات الخاصة",
+     "title": "تغذية الفئات الخاصة (ق م 417)",
      "code": "ق م 417",
      "credits": null,
      "source_kind": "own",
@@ -3968,7 +3968,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 131)",
      "code": "ت ك 131",
      "credits": null,
      "source_kind": "own",
@@ -3979,7 +3979,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 132)",
      "code": "ت ك 132",
      "credits": null,
      "source_kind": "own",
@@ -3990,7 +3990,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ التصميم و طباعة المنسوجات",
+     "title": "مبادئ التصميم و طباعة المنسوجات (ق م133)",
      "code": "ق م133",
      "credits": null,
      "source_kind": "own",
@@ -4001,7 +4001,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الاقتصاد المنزلي",
+     "title": "مدخل الاقتصاد المنزلي (ق م 134)",
      "code": "ق م 134",
      "credits": null,
      "source_kind": "own",
@@ -4012,7 +4012,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ق م 135)",
      "code": "ق م 135",
      "credits": null,
      "source_kind": "own",
@@ -4023,7 +4023,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر 136)",
      "code": "اصتر 136",
      "credits": null,
      "source_kind": "own",
@@ -4034,7 +4034,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الغذاء و التغذية",
+     "title": "اساسيات الغذاء و التغذية (ق م 137)",
      "code": "ق م 137",
      "credits": null,
      "source_kind": "own",
@@ -4045,7 +4045,7 @@
      "source_page": null
     },
     {
-     "title": "رعاية و تغذية الطفل",
+     "title": "رعاية و تغذية الطفل (ق م 213)",
      "code": "ق م 213",
      "credits": null,
      "source_kind": "own",
@@ -4056,7 +4056,7 @@
      "source_page": null
     },
     {
-     "title": "ادارة الموارد و ترشيد الاستهلاك",
+     "title": "ادارة الموارد و ترشيد الاستهلاك (ق م 313)",
      "code": "ق م 313",
      "credits": null,
      "source_kind": "own",
@@ -4144,7 +4144,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب تخصص اختياري",
+     "title": "متطلب تخصص اختياري (3)",
      "code": "3",
      "credits": null,
      "source_kind": "own",
@@ -4210,7 +4210,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الغذاء و التغذية",
+     "title": "اساسيات الغذاء و التغذية (210319)",
      "code": "210319",
      "credits": null,
      "source_kind": "own",
@@ -4265,7 +4265,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (210726)",
      "code": "210726",
      "credits": null,
      "source_kind": "own",
@@ -4342,7 +4342,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب تخصص اختياري",
+     "title": "متطلب تخصص اختياري (4)",
      "code": "4",
      "credits": null,
      "source_kind": "own",
@@ -4539,7 +4539,7 @@
      "source_page": null
     },
     {
-     "title": "الذكاء الاصطناعي",
+     "title": "الذكاء الاصطناعي (ت ح 412)",
      "code": "ت ح 412",
      "credits": null,
      "source_kind": "own",
@@ -4561,7 +4561,7 @@
      "source_page": null
     },
     {
-     "title": "شبكات الحاسب",
+     "title": "شبكات الحاسب (ت ح 414)",
      "code": "ت ح 414",
      "credits": null,
      "source_kind": "own",
@@ -4649,7 +4649,7 @@
      "source_page": null
     },
     {
-     "title": "الوسائط المتعددة",
+     "title": "الوسائط المتعددة (ت ك 311)",
      "code": "ت ك 311",
      "credits": null,
      "source_kind": "own",
@@ -4803,7 +4803,7 @@
      "source_page": null
     },
     {
-     "title": "بيئات التعلم",
+     "title": "بيئات التعلم (ت ك 411)",
      "code": "ت ك 411",
      "credits": null,
      "source_kind": "own",
@@ -4814,7 +4814,7 @@
      "source_page": null
     },
     {
-     "title": "شبكات الحاسب",
+     "title": "شبكات الحاسب (ت ح 413)",
      "code": "ت ح 413",
      "credits": null,
      "source_kind": "own",
@@ -4902,7 +4902,7 @@
      "source_page": null
     },
     {
-     "title": "الذكاء الاصطناعي",
+     "title": "الذكاء الاصطناعي (ت ح422)",
      "code": "ت ح422",
      "credits": null,
      "source_kind": "own",
@@ -4913,7 +4913,7 @@
      "source_page": null
     },
     {
-     "title": "الوسائط المتعددة",
+     "title": "الوسائط المتعددة (ت ك 313)",
      "code": "ت ك 313",
      "credits": null,
      "source_kind": "own",
@@ -4924,7 +4924,7 @@
      "source_page": null
     },
     {
-     "title": "بيئات التعلم",
+     "title": "بيئات التعلم (ت ك 413)",
      "code": "ت ك 413",
      "credits": null,
      "source_kind": "own",
@@ -5000,7 +5000,7 @@
      "source_page": null
     },
     {
-     "title": "صولفيج و غناء عربي (2)",
+     "title": "صولفيج و غناء عربي (2) (ت م 223)",
      "code": "ت م 223",
      "credits": null,
      "source_kind": "own",
@@ -5253,7 +5253,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 111)",
      "code": "ت ك 111",
      "credits": null,
      "source_kind": "own",
@@ -5264,7 +5264,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 112)",
      "code": "ت ك 112",
      "credits": null,
      "source_kind": "own",
@@ -5275,7 +5275,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الموسيقي العالمية",
+     "title": "تاريخ الموسيقي العالمية (ت م 113)",
      "code": "ت م 113",
      "credits": null,
      "source_kind": "own",
@@ -5286,7 +5286,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ت م 115)",
      "code": "ت م 115",
      "credits": null,
      "source_kind": "own",
@@ -5297,7 +5297,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر116)",
      "code": "اصتر116",
      "credits": null,
      "source_kind": "own",
@@ -5308,7 +5308,7 @@
      "source_page": null
     },
     {
-     "title": "صولفيج و غناء عربي(1)",
+     "title": "صولفيج و غناء عربي(1) (ت م 117)",
      "code": "ت م 117",
      "credits": null,
      "source_kind": "own",
@@ -5319,7 +5319,7 @@
      "source_page": null
     },
     {
-     "title": "قواعد الموسيقي النظرية",
+     "title": "قواعد الموسيقي النظرية (ت م 211)",
      "code": "ت م 211",
      "credits": null,
      "source_kind": "own",
@@ -5407,7 +5407,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ و تحليل الموسيقي العالمية",
+     "title": "تاريخ و تحليل الموسيقي العالمية (ت م 3113)",
      "code": "ت م 3113",
      "credits": null,
      "source_kind": "own",
@@ -5451,7 +5451,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (اصتر 321)",
      "code": "اصتر 321",
      "credits": null,
      "source_kind": "own",
@@ -5462,7 +5462,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب سمع(4)",
+     "title": "تدريب سمع(4) (ت م 411)",
      "code": "ت م 411",
      "credits": null,
      "source_kind": "own",
@@ -5473,7 +5473,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ و تحليل الموسيقي العالمية",
+     "title": "تاريخ و تحليل الموسيقي العالمية (ت م 414)",
      "code": "ت م 414",
      "credits": null,
      "source_kind": "own",
@@ -5517,7 +5517,7 @@
      "source_page": null
     },
     {
-     "title": "اله اساسية بيانو ( واحد لكل طالب)",
+     "title": "اله اساسية بيانو ( واحد لكل طالب) (ت م 118)",
      "code": "ت م 118",
      "credits": null,
      "source_kind": "own",
@@ -5605,7 +5605,7 @@
      "source_page": null
     },
     {
-     "title": "غناء عربي",
+     "title": "غناء عربي (ت م 313)",
      "code": "ت م 313",
      "credits": null,
      "source_kind": "own",
@@ -5638,7 +5638,7 @@
      "source_page": null
     },
     {
-     "title": "اله تربوية (اكسليفون )",
+     "title": "اله تربوية (اكسليفون ) (ت م 114)",
      "code": "ت م 114",
      "credits": null,
      "source_kind": "own",
@@ -5649,7 +5649,7 @@
      "source_page": null
     },
     {
-     "title": "اله ثانية( 1 لكل طالبين )",
+     "title": "اله ثانية( 1 لكل طالبين ) (ت م 119)",
      "code": "ت م 119",
      "credits": null,
      "source_kind": "own",
@@ -5671,7 +5671,7 @@
      "source_page": null
     },
     {
-     "title": "اله ثانية( 1 لكل طالبين )",
+     "title": "اله ثانية( 1 لكل طالبين ) (ت م 219)",
      "code": "ت م 219",
      "credits": null,
      "source_kind": "own",
@@ -5682,7 +5682,7 @@
      "source_page": null
     },
     {
-     "title": "غناء و عزف اناشيد",
+     "title": "غناء و عزف اناشيد (ت م 311)",
      "code": "ت م 311",
      "credits": null,
      "source_kind": "own",
@@ -5715,7 +5715,7 @@
      "source_page": null
     },
     {
-     "title": "اله اساسية بيانو(1 لكل طالب)",
+     "title": "اله اساسية بيانو(1 لكل طالب) (ت م 412)",
      "code": "ت م 412",
      "credits": null,
      "source_kind": "own",
@@ -5737,7 +5737,7 @@
      "source_page": null
     },
     {
-     "title": "غناء عربي",
+     "title": "غناء عربي (ت م 417)",
      "code": "ت م 417",
      "credits": null,
      "source_kind": "own",
@@ -5759,7 +5759,7 @@
      "source_page": null
     },
     {
-     "title": "اله ثانية( 1 لكل طالبين )",
+     "title": "اله ثانية( 1 لكل طالبين ) (ت م 322)",
      "code": "ت م 322",
      "credits": null,
      "source_kind": "own",
@@ -5770,7 +5770,7 @@
      "source_page": null
     },
     {
-     "title": "اله ثانية( 1 لكل طالبين )",
+     "title": "اله ثانية( 1 لكل طالبين ) (ت م 418)",
      "code": "ت م 418",
      "credits": null,
      "source_kind": "own",
@@ -5946,7 +5946,7 @@
      "source_page": null
     },
     {
-     "title": "اله اساسية بيانو(1 لكل طالب)",
+     "title": "اله اساسية بيانو(1 لكل طالب) (ت م 312)",
      "code": "ت م 312",
      "credits": null,
      "source_kind": "own",
@@ -6012,7 +6012,7 @@
      "source_page": null
     },
     {
-     "title": "غناء عربي",
+     "title": "غناء عربي (ت م 416)",
      "code": "ت م 416",
      "credits": null,
      "source_kind": "own",
@@ -6100,7 +6100,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب سمع(4)",
+     "title": "تدريب سمع(4) (ت م 413)",
      "code": "ت م 413",
      "credits": null,
      "source_kind": "own",
@@ -6111,7 +6111,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الي تكنولوجيا التعليم",
+     "title": "مدخل الي تكنولوجيا التعليم (ت ك 131)",
      "code": "ت ك 131",
      "credits": null,
      "source_kind": "own",
@@ -6122,7 +6122,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات الحاسب",
+     "title": "اساسيات الحاسب (ت ك 132)",
      "code": "ت ك 132",
      "credits": null,
      "source_kind": "own",
@@ -6133,7 +6133,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الموسيقي العالمية",
+     "title": "تاريخ الموسيقي العالمية (ت م 133)",
      "code": "ت م 133",
      "credits": null,
      "source_kind": "own",
@@ -6144,7 +6144,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة العربية في التخصص",
+     "title": "قراءات باللغة العربية في التخصص (ت م 135)",
      "code": "ت م 135",
      "credits": null,
      "source_kind": "own",
@@ -6155,7 +6155,7 @@
      "source_page": null
     },
     {
-     "title": "اصول التربية ( الاجتماعية و الفلسفية)",
+     "title": "اصول التربية ( الاجتماعية و الفلسفية) (اصتر136)",
      "code": "اصتر136",
      "credits": null,
      "source_kind": "own",
@@ -6166,7 +6166,7 @@
      "source_page": null
     },
     {
-     "title": "صولفيج و غناء عربي(1)",
+     "title": "صولفيج و غناء عربي(1) (ت م 137)",
      "code": "ت م 137",
      "credits": null,
      "source_kind": "own",
@@ -6177,7 +6177,7 @@
      "source_page": null
     },
     {
-     "title": "قواعد الموسيقي النظرية",
+     "title": "قواعد الموسيقي النظرية (ت م 213)",
      "code": "ت م 213",
      "credits": null,
      "source_kind": "own",
@@ -6188,7 +6188,7 @@
      "source_page": null
     },
     {
-     "title": "اله اساسية بيانو ( واحد لكل طالب)",
+     "title": "اله اساسية بيانو ( واحد لكل طالب) (ت م 138)",
      "code": "ت م 138",
      "credits": null,
      "source_kind": "own",
@@ -6199,7 +6199,7 @@
      "source_page": null
     },
     {
-     "title": "اله تربوية (اكسليفون )",
+     "title": "اله تربوية (اكسليفون ) (ت م 134)",
      "code": "ت م 134",
      "credits": null,
      "source_kind": "own",
@@ -6210,7 +6210,7 @@
      "source_page": null
     },
     {
-     "title": "اله ثانية( 1 لكل طالبين )",
+     "title": "اله ثانية( 1 لكل طالبين ) (ت م 139)",
      "code": "ت م 139",
      "credits": null,
      "source_kind": "own",
@@ -6221,7 +6221,7 @@
      "source_page": null
     },
     {
-     "title": "غناء و عزف اناشيد",
+     "title": "غناء و عزف اناشيد (ت م 313)",
      "code": "ت م 313",
      "credits": null,
      "source_kind": "own",
@@ -6243,7 +6243,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (مش 5)",
      "code": "مش 5",
      "credits": null,
      "source_kind": "own",
@@ -6342,7 +6342,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الموسيقي العالمية",
+     "title": "تاريخ الموسيقي العالمية (210417)",
      "code": "210417",
      "credits": null,
      "source_kind": "own",
@@ -6353,7 +6353,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب تخصص اختياري",
+     "title": "متطلب تخصص اختياري (4)",
      "code": "4",
      "credits": null,
      "source_kind": "own",
@@ -6496,7 +6496,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (52)",
      "code": "52",
      "credits": null,
      "source_kind": "own",
@@ -6518,7 +6518,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ التربية و نظام التعليم في مصر",
+     "title": "تاريخ التربية و نظام التعليم في مصر (210726)",
      "code": "210726",
      "credits": null,
      "source_kind": "own",
@@ -6562,7 +6562,7 @@
      "source_page": null
     },
     {
-     "title": "صولفيج و غناء عربي (2)",
+     "title": "صولفيج و غناء عربي (2) (210423)",
      "code": "210423",
      "credits": null,
      "source_kind": "own",
@@ -6617,7 +6617,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب تخصص اختياري",
+     "title": "متطلب تخصص اختياري (6)",
      "code": "6",
      "credits": null,
      "source_kind": "own",

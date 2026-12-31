@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "dentistry",
  "college_name": "كلية طب الأسنان — جامعة المنيا",
  "note": "مقررات كلية طب الأسنان بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=6). الصفوف الخام في جدول الكلية: 206. اتشال 5 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و12 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 17 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و2 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 172 مقرر في 4 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=6). الصفوف الخام في جدول الكلية: 206. اتشال 5 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و12 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 17 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و2 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 172 مقرر في 4 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 78 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 4,
   "courses": 172
@@ -164,7 +164,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولولجيا الاستعاضة الصناعية لطب الاسنان",
+     "title": "تكنولولجيا الاستعاضة الصناعية لطب الاسنان (2-PRTD)",
      "code": "2-PRTD",
      "credits": null,
      "source_kind": "own",
@@ -307,7 +307,7 @@
      "source_page": null
     },
     {
-     "title": "العلاج التحفظى للاسنان",
+     "title": "العلاج التحفظى للاسنان (OPRD-4)",
      "code": "OPRD-4",
      "credits": null,
      "source_kind": "own",
@@ -318,7 +318,7 @@
      "source_page": null
     },
     {
-     "title": "الاستعاضة الصناعية لطب الاسنان",
+     "title": "الاستعاضة الصناعية لطب الاسنان (PROD-4)",
      "code": "PROD-4",
      "credits": null,
      "source_kind": "own",
@@ -329,7 +329,7 @@
      "source_page": null
     },
     {
-     "title": "الاستعاضة السنية المثبتة",
+     "title": "الاستعاضة السنية المثبتة (CRWD-4)",
      "code": "CRWD-4",
      "credits": null,
      "source_kind": "own",
@@ -340,7 +340,7 @@
      "source_page": null
     },
     {
-     "title": "علاج الجذور",
+     "title": "علاج الجذور (ENDD-4)",
      "code": "ENDD-4",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "العلاج التحفظى للاسنان",
+     "title": "العلاج التحفظى للاسنان (OPRD-5)",
      "code": "OPRD-5",
      "credits": null,
      "source_kind": "own",
@@ -417,7 +417,7 @@
      "source_page": null
     },
     {
-     "title": "الاستعاضة الصناعية لطب الاسنان",
+     "title": "الاستعاضة الصناعية لطب الاسنان (PROD-5)",
      "code": "PROD-5",
      "credits": null,
      "source_kind": "own",
@@ -428,7 +428,7 @@
      "source_page": null
     },
     {
-     "title": "الاستعاضة السنية المثبتة",
+     "title": "الاستعاضة السنية المثبتة (CRWD-5)",
      "code": "CRWD-5",
      "credits": null,
      "source_kind": "own",
@@ -439,7 +439,7 @@
      "source_page": null
     },
     {
-     "title": "علاج الجذور",
+     "title": "علاج الجذور (ENDD-5)",
      "code": "ENDD-5",
      "credits": null,
      "source_kind": "own",
@@ -483,7 +483,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولولجيا الاستعاضة الصناعية لطب الاسنان",
+     "title": "تكنولولجيا الاستعاضة الصناعية لطب الاسنان (PRTD-3)",
      "code": "PRTD-3",
      "credits": null,
      "source_kind": "own",
@@ -504,7 +504,7 @@
    },
    "courses": [
     {
-     "title": "General anatomy",
+     "title": "General anatomy (GANM-11)",
      "code": "GANM-11",
      "credits": null,
      "source_kind": "own",
@@ -515,7 +515,7 @@
      "source_page": null
     },
     {
-     "title": "General histology",
+     "title": "General histology (GHSM-11)",
      "code": "GHSM-11",
      "credits": null,
      "source_kind": "own",
@@ -526,7 +526,7 @@
      "source_page": null
     },
     {
-     "title": "General physiology",
+     "title": "General physiology (GPHM-11)",
      "code": "GPHM-11",
      "credits": null,
      "source_kind": "own",
@@ -537,7 +537,7 @@
      "source_page": null
     },
     {
-     "title": "Human dentition",
+     "title": "Human dentition (HDED-11)",
      "code": "HDED-11",
      "credits": null,
      "source_kind": "own",
@@ -592,7 +592,7 @@
      "source_page": null
     },
     {
-     "title": "General anatomy",
+     "title": "General anatomy (GANM-12)",
      "code": "GANM-12",
      "credits": null,
      "source_kind": "own",
@@ -603,7 +603,7 @@
      "source_page": null
     },
     {
-     "title": "General histology",
+     "title": "General histology (GHSM-12)",
      "code": "GHSM-12",
      "credits": null,
      "source_kind": "own",
@@ -614,7 +614,7 @@
      "source_page": null
     },
     {
-     "title": "General physiology",
+     "title": "General physiology (GPHM-12)",
      "code": "GPHM-12",
      "credits": null,
      "source_kind": "own",
@@ -625,7 +625,7 @@
      "source_page": null
     },
     {
-     "title": "Human dentition",
+     "title": "Human dentition (HDED-12)",
      "code": "HDED-12",
      "credits": null,
      "source_kind": "own",
@@ -680,7 +680,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and dental biology",
+     "title": "Oral and dental biology (OBID-21)",
      "code": "OBID-21",
      "credits": null,
      "source_kind": "own",
@@ -691,7 +691,7 @@
      "source_page": null
     },
     {
-     "title": "Applied dental materials",
+     "title": "Applied dental materials (DMAD-21)",
      "code": "DMAD-21",
      "credits": null,
      "source_kind": "own",
@@ -702,7 +702,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics technology",
+     "title": "Removable prosthodontics technology (PRTD-21)",
      "code": "PRTD-21",
      "credits": null,
      "source_kind": "own",
@@ -713,7 +713,7 @@
      "source_page": null
     },
     {
-     "title": "Microbiology",
+     "title": "Microbiology (MIBM-21)",
      "code": "MIBM-21",
      "credits": null,
      "source_kind": "own",
@@ -746,7 +746,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and dental biology",
+     "title": "Oral and dental biology (OBID-22)",
      "code": "OBID-22",
      "credits": null,
      "source_kind": "own",
@@ -757,7 +757,7 @@
      "source_page": null
     },
     {
-     "title": "Applied dental materials",
+     "title": "Applied dental materials (DMAD-22)",
      "code": "DMAD-22",
      "credits": null,
      "source_kind": "own",
@@ -768,7 +768,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics technology",
+     "title": "Removable prosthodontics technology (PRTD-22)",
      "code": "PRTD-22",
      "credits": null,
      "source_kind": "own",
@@ -779,7 +779,7 @@
      "source_page": null
     },
     {
-     "title": "Microbiology",
+     "title": "Microbiology (MIBM-22)",
      "code": "MIBM-22",
      "credits": null,
      "source_kind": "own",
@@ -812,7 +812,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry technology",
+     "title": "Operative dentistry technology (OPTD-31)",
      "code": "OPTD-31",
      "credits": null,
      "source_kind": "own",
@@ -823,7 +823,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics technology",
+     "title": "Removable prosthodontics technology (PRTD-31)",
      "code": "PRTD-31",
      "credits": null,
      "source_kind": "own",
@@ -834,7 +834,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics technology",
+     "title": "Fixed prosthodontics technology (CRTD-31)",
      "code": "CRTD-31",
      "credits": null,
      "source_kind": "own",
@@ -845,7 +845,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial radiology",
+     "title": "Oral and maxillofacial radiology (ORAD-31)",
      "code": "ORAD-31",
      "credits": null,
      "source_kind": "own",
@@ -856,7 +856,7 @@
      "source_page": null
     },
     {
-     "title": "Occlusion",
+     "title": "Occlusion (OCCD-31)",
      "code": "OCCD-31",
      "credits": null,
      "source_kind": "own",
@@ -867,7 +867,7 @@
      "source_page": null
     },
     {
-     "title": "Oral pathology",
+     "title": "Oral pathology (OMPD-31)",
      "code": "OMPD-31",
      "credits": null,
      "source_kind": "own",
@@ -889,7 +889,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry technology",
+     "title": "Operative dentistry technology (OPTD-32)",
      "code": "OPTD-32",
      "credits": null,
      "source_kind": "own",
@@ -900,7 +900,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics technology",
+     "title": "Removable prosthodontics technology (PRTD-32)",
      "code": "PRTD-32",
      "credits": null,
      "source_kind": "own",
@@ -911,7 +911,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics technology",
+     "title": "Fixed prosthodontics technology (CRTD-32)",
      "code": "CRTD-32",
      "credits": null,
      "source_kind": "own",
@@ -922,7 +922,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial radiology",
+     "title": "Oral and maxillofacial radiology (ORAD-32)",
      "code": "ORAD-32",
      "credits": null,
      "source_kind": "own",
@@ -933,7 +933,7 @@
      "source_page": null
     },
     {
-     "title": "Oral pathology",
+     "title": "Oral pathology (OMPD-32)",
      "code": "OMPD-32",
      "credits": null,
      "source_kind": "own",
@@ -944,7 +944,7 @@
      "source_page": null
     },
     {
-     "title": "Occlusion",
+     "title": "Occlusion (OCCD-32)",
      "code": "OCCD-32",
      "credits": null,
      "source_kind": "own",
@@ -977,7 +977,7 @@
      "source_page": null
     },
     {
-     "title": "Oral medicine and diagnosis",
+     "title": "Oral medicine and diagnosis (OMED-41)",
      "code": "OMED-41",
      "credits": null,
      "source_kind": "own",
@@ -988,7 +988,7 @@
      "source_page": null
     },
     {
-     "title": "Orthodontics",
+     "title": "Orthodontics (ORTD-41)",
      "code": "ORTD-41",
      "credits": null,
      "source_kind": "own",
@@ -999,7 +999,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial surgery",
+     "title": "Oral and maxillofacial surgery (OMSD-41)",
      "code": "OMSD-41",
      "credits": null,
      "source_kind": "own",
@@ -1010,7 +1010,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial radiology",
+     "title": "Oral and maxillofacial radiology (ORAD-41)",
      "code": "ORAD-41",
      "credits": null,
      "source_kind": "own",
@@ -1021,7 +1021,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry",
+     "title": "Operative dentistry (OPRD-41)",
      "code": "OPRD-41",
      "credits": null,
      "source_kind": "own",
@@ -1032,7 +1032,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics",
+     "title": "Removable prosthodontics (PROD-41)",
      "code": "PROD-41",
      "credits": null,
      "source_kind": "own",
@@ -1043,7 +1043,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics",
+     "title": "Fixed prosthodontics (CRWD-41)",
      "code": "CRWD-41",
      "credits": null,
      "source_kind": "own",
@@ -1054,7 +1054,7 @@
      "source_page": null
     },
     {
-     "title": "Endodontics",
+     "title": "Endodontics (ENDD-41)",
      "code": "ENDD-41",
      "credits": null,
      "source_kind": "own",
@@ -1065,7 +1065,7 @@
      "source_page": null
     },
     {
-     "title": "Public health in dentistry",
+     "title": "Public health in dentistry (CDD-41)",
      "code": "CDD-41",
      "credits": null,
      "source_kind": "own",
@@ -1076,7 +1076,7 @@
      "source_page": null
     },
     {
-     "title": "Dental implants technology",
+     "title": "Dental implants technology (TIDD-41)",
      "code": "TIDD-41",
      "credits": null,
      "source_kind": "own",
@@ -1087,7 +1087,7 @@
      "source_page": null
     },
     {
-     "title": "Oral medicine and diagnosis",
+     "title": "Oral medicine and diagnosis (OMED-42)",
      "code": "OMED-42",
      "credits": null,
      "source_kind": "own",
@@ -1098,7 +1098,7 @@
      "source_page": null
     },
     {
-     "title": "Orthodontics",
+     "title": "Orthodontics (ORTD-42)",
      "code": "ORTD-42",
      "credits": null,
      "source_kind": "own",
@@ -1109,7 +1109,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial surgery",
+     "title": "Oral and maxillofacial surgery (OMSD-42)",
      "code": "OMSD-42",
      "credits": null,
      "source_kind": "own",
@@ -1120,7 +1120,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial radiology",
+     "title": "Oral and maxillofacial radiology (ORAD-42)",
      "code": "ORAD-42",
      "credits": null,
      "source_kind": "own",
@@ -1131,7 +1131,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry",
+     "title": "Operative dentistry (OPRD-42)",
      "code": "OPRD-42",
      "credits": null,
      "source_kind": "own",
@@ -1142,7 +1142,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics",
+     "title": "Removable prosthodontics (PROD-42)",
      "code": "PROD-42",
      "credits": null,
      "source_kind": "own",
@@ -1153,7 +1153,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics",
+     "title": "Fixed prosthodontics (CRWD-42)",
      "code": "CRWD-42",
      "credits": null,
      "source_kind": "own",
@@ -1164,7 +1164,7 @@
      "source_page": null
     },
     {
-     "title": "Endodontics",
+     "title": "Endodontics (ENDD-42)",
      "code": "ENDD-42",
      "credits": null,
      "source_kind": "own",
@@ -1175,7 +1175,7 @@
      "source_page": null
     },
     {
-     "title": "Public health in dentistry",
+     "title": "Public health in dentistry (CDD-42)",
      "code": "CDD-42",
      "credits": null,
      "source_kind": "own",
@@ -1186,7 +1186,7 @@
      "source_page": null
     },
     {
-     "title": "dental implants Technology",
+     "title": "dental implants Technology (TIDD-42)",
      "code": "TIDD-42",
      "credits": null,
      "source_kind": "own",
@@ -1197,7 +1197,7 @@
      "source_page": null
     },
     {
-     "title": "Oral medicine",
+     "title": "Oral medicine (OMED-51)",
      "code": "OMED-51",
      "credits": null,
      "source_kind": "own",
@@ -1208,7 +1208,7 @@
      "source_page": null
     },
     {
-     "title": "periodontology",
+     "title": "periodontology (PERD-51)",
      "code": "PERD-51",
      "credits": null,
      "source_kind": "own",
@@ -1219,7 +1219,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial surgery",
+     "title": "Oral and maxillofacial surgery (OMSD-51)",
      "code": "OMSD-51",
      "credits": null,
      "source_kind": "own",
@@ -1230,7 +1230,7 @@
      "source_page": null
     },
     {
-     "title": "Pedodontics",
+     "title": "Pedodontics (PEDD-51)",
      "code": "PEDD-51",
      "credits": null,
      "source_kind": "own",
@@ -1241,7 +1241,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry",
+     "title": "Operative dentistry (OPRD-51)",
      "code": "OPRD-51",
      "credits": null,
      "source_kind": "own",
@@ -1252,7 +1252,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics",
+     "title": "Removable prosthodontics (PROD-51)",
      "code": "PROD-51",
      "credits": null,
      "source_kind": "own",
@@ -1263,7 +1263,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics",
+     "title": "Fixed prosthodontics (CRWD-51)",
      "code": "CRWD-51",
      "credits": null,
      "source_kind": "own",
@@ -1274,7 +1274,7 @@
      "source_page": null
     },
     {
-     "title": "Endodontics",
+     "title": "Endodontics (ENDD-51)",
      "code": "ENDD-51",
      "credits": null,
      "source_kind": "own",
@@ -1285,7 +1285,7 @@
      "source_page": null
     },
     {
-     "title": "Biological and clinical aspects of dental implants",
+     "title": "Biological and clinical aspects of dental implants (BCID-51)",
      "code": "BCID-51",
      "credits": null,
      "source_kind": "own",
@@ -1296,7 +1296,7 @@
      "source_page": null
     },
     {
-     "title": "Prosthetic aspects of dental implants",
+     "title": "Prosthetic aspects of dental implants (PRID-51)",
      "code": "PRID-51",
      "credits": null,
      "source_kind": "own",
@@ -1307,7 +1307,7 @@
      "source_page": null
     },
     {
-     "title": "Oral medicine",
+     "title": "Oral medicine (OMED-52)",
      "code": "OMED-52",
      "credits": null,
      "source_kind": "own",
@@ -1318,7 +1318,7 @@
      "source_page": null
     },
     {
-     "title": "Periodontology",
+     "title": "Periodontology (PERD-52)",
      "code": "PERD-52",
      "credits": null,
      "source_kind": "own",
@@ -1329,7 +1329,7 @@
      "source_page": null
     },
     {
-     "title": "Oral and maxillofacial surgery",
+     "title": "Oral and maxillofacial surgery (OMSD-52)",
      "code": "OMSD-52",
      "credits": null,
      "source_kind": "own",
@@ -1340,7 +1340,7 @@
      "source_page": null
     },
     {
-     "title": "Pedodontics",
+     "title": "Pedodontics (PEDD-52)",
      "code": "PEDD-52",
      "credits": null,
      "source_kind": "own",
@@ -1351,7 +1351,7 @@
      "source_page": null
     },
     {
-     "title": "Operative dentistry",
+     "title": "Operative dentistry (OPRD-52)",
      "code": "OPRD-52",
      "credits": null,
      "source_kind": "own",
@@ -1362,7 +1362,7 @@
      "source_page": null
     },
     {
-     "title": "Removable prosthodontics",
+     "title": "Removable prosthodontics (PROD-52)",
      "code": "PROD-52",
      "credits": null,
      "source_kind": "own",
@@ -1373,7 +1373,7 @@
      "source_page": null
     },
     {
-     "title": "Fixed prosthodontics",
+     "title": "Fixed prosthodontics (CRWD-52)",
      "code": "CRWD-52",
      "credits": null,
      "source_kind": "own",
@@ -1384,7 +1384,7 @@
      "source_page": null
     },
     {
-     "title": "Endodontics",
+     "title": "Endodontics (ENDD-52)",
      "code": "ENDD-52",
      "credits": null,
      "source_kind": "own",
@@ -1395,7 +1395,7 @@
      "source_page": null
     },
     {
-     "title": "Biological and clinical aspects of dental implants",
+     "title": "Biological and clinical aspects of dental implants (BCID-52)",
      "code": "BCID-52",
      "credits": null,
      "source_kind": "own",
@@ -1406,7 +1406,7 @@
      "source_page": null
     },
     {
-     "title": "Prosthetic aspects of dental implants",
+     "title": "Prosthetic aspects of dental implants (PRID-52)",
      "code": "PRID-52",
      "credits": null,
      "source_kind": "own",

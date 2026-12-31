@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "early_childhood",
  "college_name": "كلية التربية للطفولة المبكرة — جامعة المنيا",
  "note": "مقررات كلية التربية للطفولة المبكرة بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=19). الصفوف الخام في جدول الكلية: 2214. اتشال 152 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و201 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 993 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و1 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 868 مقرر في 6 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صفين: قوس مقفول زايد في آخر العنوان (كان «…( الموهبة والابتكار))» ← «…( الموهبة والابتكار)»).",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=19). الصفوف الخام في جدول الكلية: 2214. اتشال 152 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و201 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 993 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و1 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 868 مقرر في 6 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صفين: قوس مقفول زايد في آخر العنوان (كان «…( الموهبة والابتكار))» ← «…( الموهبة والابتكار)»). | 2026-12-31: 137 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 6,
   "courses": 868
@@ -21,7 +21,7 @@
    },
    "courses": [
     {
-     "title": "مدخل الى العلوم النفسية",
+     "title": "مدخل الى العلوم النفسية (1132 ع.ن)",
      "code": "1132 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -32,7 +32,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى رياض الاطفال",
+     "title": "مدخل الى رياض الاطفال (6121 ع.ت)",
      "code": "6121 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -43,7 +43,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس النمو للاطفال",
+     "title": "علم نفس النمو للاطفال (1142 ع.ن)",
      "code": "1142 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -54,7 +54,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة الاجنبية فى تربية الطفل",
+     "title": "قراءات باللغة الاجنبية فى تربية الطفل (1103 ع.أ)",
      "code": "1103 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -87,7 +87,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الحركية للطفل",
+     "title": "المهارات الاساسية فى التربية الحركية للطفل (1163 ع.أ)",
      "code": "1163 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -98,7 +98,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الموسيقية",
+     "title": "المهارات الاساسية فى التربية الموسيقية (1153 ع.ا)",
      "code": "1153 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -230,7 +230,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللغة",
+     "title": "علم نفس اللغة (P228)",
      "code": "P228",
      "credits": null,
      "source_kind": "own",
@@ -241,7 +241,7 @@
      "source_page": null
     },
     {
-     "title": "اساليب تربية الطفل",
+     "title": "اساليب تربية الطفل (1221 ع.ت)",
      "code": "1221 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "مسرح الطفل",
+     "title": "مسرح الطفل (B3213)",
      "code": "B3213",
      "credits": null,
      "source_kind": "own",
@@ -681,7 +681,7 @@
      "source_page": null
     },
     {
-     "title": "تعليم ادب الطفل",
+     "title": "تعليم ادب الطفل (B113)",
      "code": "B113",
      "credits": null,
      "source_kind": "own",
@@ -868,7 +868,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ تربية الطفل",
+     "title": "تاريخ تربية الطفل (2221 ع.ت)",
      "code": "2221 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1011,7 +1011,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل علوم تربوية",
+     "title": "مدخل علوم تربوية (1111 ع.ت)",
      "code": "1111 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1022,7 +1022,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى تكنولوجيا التعليم",
+     "title": "مدخل الى تكنولوجيا التعليم (1181 ع.ت)",
      "code": "1181 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1033,7 +1033,7 @@
      "source_page": null
     },
     {
-     "title": "حاجات الطفل النفسية",
+     "title": "حاجات الطفل النفسية (1192 ع.ن)",
      "code": "1192 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -1055,7 +1055,7 @@
      "source_page": null
     },
     {
-     "title": "تغذية الطفل",
+     "title": "تغذية الطفل (1263 ع.أ)",
      "code": "1263 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -1066,7 +1066,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات فى تربية الطفل",
+     "title": "قراءات فى تربية الطفل (1281 ع.ت)",
      "code": "1281 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1088,7 +1088,7 @@
      "source_page": null
     },
     {
-     "title": "ادب الطفل العالمى",
+     "title": "ادب الطفل العالمى (1203 ع.أ)",
      "code": "1203 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -1099,7 +1099,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة البيئية",
+     "title": "الثقافة البيئية (1211 ج)",
      "code": "1211 ج",
      "credits": null,
      "source_kind": "own",
@@ -1132,7 +1132,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية التعلم فى الطفولة",
+     "title": "سيكولوجية التعلم فى الطفولة (2232 ع.ن)",
      "code": "2232 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -1165,7 +1165,7 @@
      "source_page": null
     },
     {
-     "title": "تنمية مهارات التفكير",
+     "title": "تنمية مهارات التفكير (2292 ع.ن)",
      "code": "2292 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -1176,7 +1176,7 @@
      "source_page": null
     },
     {
-     "title": "جغرافية مصر وتاريخها الحديث",
+     "title": "جغرافية مصر وتاريخها الحديث (22102 ع.ا)",
      "code": "22102 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -1187,7 +1187,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الطفل",
+     "title": "حقوق الطفل (2211ج)",
      "code": "2211ج",
      "credits": null,
      "source_kind": "own",
@@ -1209,7 +1209,7 @@
      "source_page": null
     },
     {
-     "title": "اسس بناء منهج الطفل",
+     "title": "اسس بناء منهج الطفل (3118 ع.ت)",
      "code": "3118 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1231,7 +1231,7 @@
      "source_page": null
     },
     {
-     "title": "الموسيقى والايقاع للاطفال",
+     "title": "الموسيقى والايقاع للاطفال (31103 ع.ا)",
      "code": "31103 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -1242,7 +1242,7 @@
      "source_page": null
     },
     {
-     "title": "تربية مقارنة لرياض الاطفال فى العصر الحديث",
+     "title": "تربية مقارنة لرياض الاطفال فى العصر الحديث (3221 ع.ت)",
      "code": "3221 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1253,7 +1253,7 @@
      "source_page": null
     },
     {
-     "title": "التعبير الفنى للاطفال",
+     "title": "التعبير الفنى للاطفال (3263 ع.ا)",
      "code": "3263 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -1275,7 +1275,7 @@
      "source_page": null
     },
     {
-     "title": "تنفيذ برامج ومناهج طفل الروضة",
+     "title": "تنفيذ برامج ومناهج طفل الروضة (3211 ع.ت)",
      "code": "3211 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1286,7 +1286,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط برامج ومناهج طفل الروضة",
+     "title": "تخطيط برامج ومناهج طفل الروضة (3111 ع.ت)",
      "code": "3111 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1297,7 +1297,7 @@
      "source_page": null
     },
     {
-     "title": "طرق تعليم الفئات الخاصة",
+     "title": "طرق تعليم الفئات الخاصة (4111 ع.ت)",
      "code": "4111 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -1352,7 +1352,7 @@
      "source_page": null
     },
     {
-     "title": "صحف ومجلات الاطفال",
+     "title": "صحف ومجلات الاطفال (41103 ع.أ)",
      "code": "41103 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -1363,7 +1363,7 @@
      "source_page": null
     },
     {
-     "title": "العولمة والهوية الثقافة",
+     "title": "العولمة والهوية الثقافة (4111 ج)",
      "code": "4111 ج",
      "credits": null,
      "source_kind": "own",
@@ -1407,7 +1407,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة التربوية لكل مرب",
+     "title": "الثقافة التربوية لكل مرب (ج 31110)",
      "code": "ج 31110",
      "credits": null,
      "source_kind": "own",
@@ -1418,7 +1418,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ علم نفس الطفل ذوى الاحتياجات الخاصة",
+     "title": "مبادئ علم نفس الطفل ذوى الاحتياجات الخاصة (psy111)",
      "code": "psy111",
      "credits": null,
      "source_kind": "own",
@@ -1429,7 +1429,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللعب للاطفال ذوى الاحتياجات الخاصة",
+     "title": "علم نفس اللعب للاطفال ذوى الاحتياجات الخاصة (psy112)",
      "code": "psy112",
      "credits": null,
      "source_kind": "own",
@@ -1440,7 +1440,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية النمو النفسى للاطفال ذوى الاحتياجات الخاصة",
+     "title": "سيكولوجية النمو النفسى للاطفال ذوى الاحتياجات الخاصة (psy113)",
      "code": "psy113",
      "credits": null,
      "source_kind": "own",
@@ -1451,7 +1451,7 @@
      "source_page": null
     },
     {
-     "title": "معلم الاطفال ذوى الاعاقات",
+     "title": "معلم الاطفال ذوى الاعاقات (EF114)",
      "code": "EF114",
      "credits": null,
      "source_kind": "own",
@@ -1462,7 +1462,7 @@
      "source_page": null
     },
     {
-     "title": "اسس بناء المناهج الاطفال ذوى الاحتياجات الخاصة",
+     "title": "اسس بناء المناهج الاطفال ذوى الاحتياجات الخاصة (EC115)",
      "code": "EC115",
      "credits": null,
      "source_kind": "own",
@@ -1473,7 +1473,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الفنية للاطفال ذوى الاحتياجات الخاصة",
+     "title": "المهارات الاساسية فى التربية الفنية للاطفال ذوى الاحتياجات الخاصة (BSC116)",
      "code": "BSC116",
      "credits": null,
      "source_kind": "own",
@@ -1484,7 +1484,7 @@
      "source_page": null
     },
     {
-     "title": "فن الكتابة للطفل ذوى الاحتياجات الخاصة",
+     "title": "فن الكتابة للطفل ذوى الاحتياجات الخاصة (BSC117)",
      "code": "BSC117",
      "credits": null,
      "source_kind": "own",
@@ -1495,7 +1495,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (تدريس مصغر1) (تهيئة ومشاهدة1)",
+     "title": "تدريب ميدانى (تدريس مصغر1) (تهيئة ومشاهدة1) (FT111)",
      "code": "FT111",
      "credits": null,
      "source_kind": "own",
@@ -1506,7 +1506,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية التعلم للاطفال",
+     "title": "سيكولوجية التعلم للاطفال (psy211)",
      "code": "psy211",
      "credits": null,
      "source_kind": "own",
@@ -1583,7 +1583,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى تدريس مصغر1",
+     "title": "تدريب ميدانى تدريس مصغر1 (FT113)",
      "code": "FT113",
      "credits": null,
      "source_kind": "own",
@@ -1671,7 +1671,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى مشاهدة1",
+     "title": "تدريب ميدانى مشاهدة1 (ع.ت 1171)",
      "code": "ع.ت 1171",
      "credits": null,
      "source_kind": "own",
@@ -1693,7 +1693,7 @@
      "source_page": null
     },
     {
-     "title": "تطبيقات الحاسب الالى",
+     "title": "تطبيقات الحاسب الالى (ج11011)",
      "code": "ج11011",
      "credits": null,
      "source_kind": "own",
@@ -1715,7 +1715,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة البيئية",
+     "title": "الثقافة البيئية (ج12110)",
      "code": "ج12110",
      "credits": null,
      "source_kind": "own",
@@ -1803,7 +1803,7 @@
      "source_page": null
     },
     {
-     "title": "جغرافية مصر وتاريخها الحديث",
+     "title": "جغرافية مصر وتاريخها الحديث (ع-أ22102)",
      "code": "ع-أ22102",
      "credits": null,
      "source_kind": "own",
@@ -1814,7 +1814,7 @@
      "source_page": null
     },
     {
-     "title": "تربية مقارنة لرياض الاطفال فى العصر الحديث",
+     "title": "تربية مقارنة لرياض الاطفال فى العصر الحديث (ع.ت3221)",
      "code": "ع.ت3221",
      "credits": null,
      "source_kind": "own",
@@ -1858,7 +1858,7 @@
      "source_page": null
     },
     {
-     "title": "التعبير الفنى للاطفال",
+     "title": "التعبير الفنى للاطفال (ع.أ3263)",
      "code": "ع.أ3263",
      "credits": null,
      "source_kind": "own",
@@ -2155,7 +2155,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللعب",
+     "title": "علم نفس اللعب (ع-ن1232)",
      "code": "ع-ن1232",
      "credits": null,
      "source_kind": "own",
@@ -2166,7 +2166,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللغة",
+     "title": "علم نفس اللغة (ع-ن1242)",
      "code": "ع-ن1242",
      "credits": null,
      "source_kind": "own",
@@ -2188,7 +2188,7 @@
      "source_page": null
     },
     {
-     "title": "تنمية مهارات التفكير",
+     "title": "تنمية مهارات التفكير (ع-ن2292)",
      "code": "ع-ن2292",
      "credits": null,
      "source_kind": "own",
@@ -2199,7 +2199,7 @@
      "source_page": null
     },
     {
-     "title": "تنفيذ برامج ومناهج طفل الروضة",
+     "title": "تنفيذ برامج ومناهج طفل الروضة (ع.ت3211)",
      "code": "ع.ت3211",
      "credits": null,
      "source_kind": "own",
@@ -2243,7 +2243,7 @@
      "source_page": null
     },
     {
-     "title": "اساليب تربية الطفل",
+     "title": "اساليب تربية الطفل (ع-ت1221)",
      "code": "ع-ت1221",
      "credits": null,
      "source_kind": "own",
@@ -2254,7 +2254,7 @@
      "source_page": null
     },
     {
-     "title": "تغذية الطفل",
+     "title": "تغذية الطفل (ع-أ1263)",
      "code": "ع-أ1263",
      "credits": null,
      "source_kind": "own",
@@ -2265,7 +2265,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات فى تربية الطفل",
+     "title": "قراءات فى تربية الطفل (ع-ت1281)",
      "code": "ع-ت1281",
      "credits": null,
      "source_kind": "own",
@@ -2276,7 +2276,7 @@
      "source_page": null
     },
     {
-     "title": "ادب الطفل العالمى",
+     "title": "ادب الطفل العالمى (ع-أ1203)",
      "code": "ع-أ1203",
      "credits": null,
      "source_kind": "own",
@@ -2287,7 +2287,7 @@
      "source_page": null
     },
     {
-     "title": "تعليم ادب الطفل",
+     "title": "تعليم ادب الطفل (ع-ت2211)",
      "code": "ع-ت2211",
      "credits": null,
      "source_kind": "own",
@@ -2298,7 +2298,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ تربية الطفل",
+     "title": "تاريخ تربية الطفل (ع-ت2221)",
      "code": "ع-ت2221",
      "credits": null,
      "source_kind": "own",
@@ -2331,7 +2331,7 @@
      "source_page": null
     },
     {
-     "title": "مسرح الطفل",
+     "title": "مسرح الطفل (ع أ 4263)",
      "code": "ع أ 4263",
      "credits": null,
      "source_kind": "own",
@@ -2342,7 +2342,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الطفل",
+     "title": "حقوق الطفل (ج22110)",
      "code": "ج22110",
      "credits": null,
      "source_kind": "own",
@@ -3057,7 +3057,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (تدريس مصغر1) (تهيئة ومشاهدة1)",
+     "title": "تدريب ميدانى (تدريس مصغر1) (تهيئة ومشاهدة1) (FT131)",
      "code": "FT131",
      "credits": null,
      "source_kind": "own",
@@ -3068,7 +3068,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى العلوم النفسية",
+     "title": "مدخل الى العلوم النفسية (1332 ع.ن)",
      "code": "1332 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -3079,7 +3079,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس النمو للاطفال",
+     "title": "علم نفس النمو للاطفال (1342 ع.ن)",
      "code": "1342 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -3090,7 +3090,7 @@
      "source_page": null
     },
     {
-     "title": "قراءات باللغة الاجنبية فى تربية الطفل",
+     "title": "قراءات باللغة الاجنبية فى تربية الطفل (1303 ع.أ)",
      "code": "1303 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -3101,7 +3101,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الحركية للطفل",
+     "title": "المهارات الاساسية فى التربية الحركية للطفل (1363 ع.أ)",
      "code": "1363 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -3112,7 +3112,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الموسيقية",
+     "title": "المهارات الاساسية فى التربية الموسيقية (1353 ع.ا)",
      "code": "1353 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -3123,7 +3123,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل علوم تربوية",
+     "title": "مدخل علوم تربوية (1313 ع.ت)",
      "code": "1313 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -3134,7 +3134,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى تكنولوجيا التعليم",
+     "title": "مدخل الى تكنولوجيا التعليم (1381 ع.ت)",
      "code": "1381 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -3145,7 +3145,7 @@
      "source_page": null
     },
     {
-     "title": "حاجات الطفل النفسية",
+     "title": "حاجات الطفل النفسية (1392 ع.ن)",
      "code": "1392 ع.ن",
      "credits": null,
      "source_kind": "own",
@@ -3189,7 +3189,7 @@
      "source_page": null
     },
     {
-     "title": "اسس بناء منهج الطفل",
+     "title": "اسس بناء منهج الطفل (3138 ع.ت)",
      "code": "3138 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -3200,7 +3200,7 @@
      "source_page": null
     },
     {
-     "title": "الموسيقى والايقاع للاطفال",
+     "title": "الموسيقى والايقاع للاطفال (31303 ع.ا)",
      "code": "31303 ع.ا",
      "credits": null,
      "source_kind": "own",
@@ -3211,7 +3211,7 @@
      "source_page": null
     },
     {
-     "title": "تخطيط برامج ومناهج طفل الروضة",
+     "title": "تخطيط برامج ومناهج طفل الروضة (3131 ع.ت)",
      "code": "3131 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -3222,7 +3222,7 @@
      "source_page": null
     },
     {
-     "title": "طرق تعليم الفئات الخاصة",
+     "title": "طرق تعليم الفئات الخاصة (4131 ع.ت)",
      "code": "4131 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -3233,7 +3233,7 @@
      "source_page": null
     },
     {
-     "title": "صحف ومجلات الاطفال",
+     "title": "صحف ومجلات الاطفال (41303 ع.أ)",
      "code": "41303 ع.أ",
      "credits": null,
      "source_kind": "own",
@@ -3244,7 +3244,7 @@
      "source_page": null
     },
     {
-     "title": "العولمة والهوية الثقافة",
+     "title": "العولمة والهوية الثقافة (4131 ج)",
      "code": "4131 ج",
      "credits": null,
      "source_kind": "own",
@@ -3255,7 +3255,7 @@
      "source_page": null
     },
     {
-     "title": "الثقافة التربوية لكل مرب",
+     "title": "الثقافة التربوية لكل مرب (ج 31310)",
      "code": "ج 31310",
      "credits": null,
      "source_kind": "own",
@@ -3266,7 +3266,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ علم نفس الطفل ذوى الاحتياجات الخاصة",
+     "title": "مبادئ علم نفس الطفل ذوى الاحتياجات الخاصة (psy131)",
      "code": "psy131",
      "credits": null,
      "source_kind": "own",
@@ -3277,7 +3277,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللعب للاطفال ذوى الاحتياجات الخاصة",
+     "title": "علم نفس اللعب للاطفال ذوى الاحتياجات الخاصة (psy132)",
      "code": "psy132",
      "credits": null,
      "source_kind": "own",
@@ -3288,7 +3288,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية النمو النفسى للاطفال ذوى الاحتياجات الخاصة",
+     "title": "سيكولوجية النمو النفسى للاطفال ذوى الاحتياجات الخاصة (psy133)",
      "code": "psy133",
      "credits": null,
      "source_kind": "own",
@@ -3299,7 +3299,7 @@
      "source_page": null
     },
     {
-     "title": "معلم الاطفال ذوى الاعاقات",
+     "title": "معلم الاطفال ذوى الاعاقات (EF134)",
      "code": "EF134",
      "credits": null,
      "source_kind": "own",
@@ -3310,7 +3310,7 @@
      "source_page": null
     },
     {
-     "title": "اسس بناء المناهج الاطفال ذوى الاحتياجات الخاصة",
+     "title": "اسس بناء المناهج الاطفال ذوى الاحتياجات الخاصة (EC135)",
      "code": "EC135",
      "credits": null,
      "source_kind": "own",
@@ -3321,7 +3321,7 @@
      "source_page": null
     },
     {
-     "title": "المهارات الاساسية فى التربية الفنية للاطفال ذوى الاحتياجات الخاصة",
+     "title": "المهارات الاساسية فى التربية الفنية للاطفال ذوى الاحتياجات الخاصة (BSC136)",
      "code": "BSC136",
      "credits": null,
      "source_kind": "own",
@@ -3332,7 +3332,7 @@
      "source_page": null
     },
     {
-     "title": "فن الكتابة للطفل ذوى الاحتياجات الخاصة",
+     "title": "فن الكتابة للطفل ذوى الاحتياجات الخاصة (BSC137)",
      "code": "BSC137",
      "credits": null,
      "source_kind": "own",
@@ -3343,7 +3343,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية التعلم للاطفال",
+     "title": "سيكولوجية التعلم للاطفال (psy213)",
      "code": "psy213",
      "credits": null,
      "source_kind": "own",
@@ -3354,7 +3354,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى تدريس مصغر1",
+     "title": "تدريب ميدانى تدريس مصغر1 (FT133)",
      "code": "FT133",
      "credits": null,
      "source_kind": "own",
@@ -3365,7 +3365,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى مشاهدة1",
+     "title": "تدريب ميدانى مشاهدة1 (ع.ت 1371)",
      "code": "ع.ت 1371",
      "credits": null,
      "source_kind": "own",
@@ -3376,7 +3376,7 @@
      "source_page": null
     },
     {
-     "title": "تطبيقات الحاسب الالى",
+     "title": "تطبيقات الحاسب الالى (ج13013)",
      "code": "ج13013",
      "credits": null,
      "source_kind": "own",
@@ -3398,7 +3398,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى رياض الاطفال",
+     "title": "مدخل الى رياض الاطفال (KE111)",
      "code": "KE111",
      "credits": null,
      "source_kind": "own",
@@ -3420,7 +3420,7 @@
      "source_page": null
     },
     {
-     "title": "مدخل الى العلوم النفسية",
+     "title": "مدخل الى العلوم النفسية (KP113)",
      "code": "KP113",
      "credits": null,
      "source_kind": "own",
@@ -3431,7 +3431,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللعب",
+     "title": "علم نفس اللعب (KP114)",
      "code": "KP114",
      "credits": null,
      "source_kind": "own",
@@ -3442,7 +3442,7 @@
      "source_page": null
     },
     {
-     "title": "حاجات الطفل النفسية",
+     "title": "حاجات الطفل النفسية (KP115)",
      "code": "KP115",
      "credits": null,
      "source_kind": "own",
@@ -3464,7 +3464,7 @@
      "source_page": null
     },
     {
-     "title": "تغذية الطفل",
+     "title": "تغذية الطفل (KB117)",
      "code": "KB117",
      "credits": null,
      "source_kind": "own",
@@ -3563,7 +3563,7 @@
      "source_page": null
     },
     {
-     "title": "الهوية الثقافية ومتغيرات العصر",
+     "title": "الهوية الثقافية ومتغيرات العصر (UN110)",
      "code": "UN110",
      "credits": null,
      "source_kind": "own",
@@ -3618,7 +3618,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس النمو للاطفال",
+     "title": "علم نفس النمو للاطفال (KP123)",
      "code": "KP123",
      "credits": null,
      "source_kind": "own",
@@ -3629,7 +3629,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس اللغة",
+     "title": "علم نفس اللغة (KP124)",
      "code": "KP124",
      "credits": null,
      "source_kind": "own",
@@ -3684,7 +3684,7 @@
      "source_page": null
     },
     {
-     "title": "الهوية الثقافية ومتغيرات العصر",
+     "title": "الهوية الثقافية ومتغيرات العصر (UN120)",
      "code": "UN120",
      "credits": null,
      "source_kind": "own",
@@ -3970,7 +3970,7 @@
      "source_page": null
     },
     {
-     "title": "الدمج للأطفال ذوى الاحتياجات الخاصة (اختيارى)",
+     "title": "الدمج للأطفال ذوى الاحتياجات الخاصة (اختيارى) (KPE1)",
      "code": "KPE1",
      "credits": null,
      "source_kind": "own",
@@ -4036,7 +4036,7 @@
      "source_page": null
     },
     {
-     "title": "الدمج للأطفال ذوى الاحتياجات الخاصة (اختيارى)",
+     "title": "الدمج للأطفال ذوى الاحتياجات الخاصة (اختيارى) (NPE2)",
      "code": "NPE2",
      "credits": null,
      "source_kind": "own",
@@ -5180,7 +5180,7 @@
      "source_page": null
     },
     {
-     "title": "سيكولوجية التعلم فى الطفولة",
+     "title": "سيكولوجية التعلم فى الطفولة (KP223)",
      "code": "KP223",
      "credits": null,
      "source_kind": "own",
@@ -6829,7 +6829,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1128 ع.ت)",
      "code": "1128 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -6884,7 +6884,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1125 ع.ت)",
      "code": "1125 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -6895,7 +6895,7 @@
      "source_page": null
     },
     {
-     "title": "برامج وطرق التعليم للاعاقة البصرية",
+     "title": "برامج وطرق التعليم للاعاقة البصرية (1129 ع.ت)",
      "code": "1129 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -6939,7 +6939,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1131 ع.ت)",
      "code": "1131 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -6950,7 +6950,7 @@
      "source_page": null
     },
     {
-     "title": "برامج وطرق التعليم للاعاقة البصرية",
+     "title": "برامج وطرق التعليم للاعاقة البصرية (1132 ع.ت)",
      "code": "1132 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -6994,7 +6994,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1133 ع.ت)",
      "code": "1133 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -7060,7 +7060,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1135 ع.ت)",
      "code": "1135 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -7126,7 +7126,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى",
+     "title": "تدريب ميدانى (1138 ع.ت)",
      "code": "1138 ع.ت",
      "credits": null,
      "source_kind": "own",
@@ -8465,7 +8465,7 @@
    },
    "courses": [
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(M))",
      "code": "FT115(M)",
      "credits": null,
      "source_kind": "own",
@@ -8476,7 +8476,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(B))",
      "code": "Psy311(B)",
      "credits": null,
      "source_kind": "own",
@@ -8509,7 +8509,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(B))",
      "code": "FT115(B)",
      "credits": null,
      "source_kind": "own",
@@ -8520,7 +8520,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(D))",
      "code": "Psy311(D)",
      "credits": null,
      "source_kind": "own",
@@ -8553,7 +8553,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(D))",
      "code": "FT115(D)",
      "credits": null,
      "source_kind": "own",
@@ -8564,7 +8564,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(L))",
      "code": "Psy311(L)",
      "credits": null,
      "source_kind": "own",
@@ -8597,7 +8597,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(L))",
      "code": "FT115(L)",
      "credits": null,
      "source_kind": "own",
@@ -8608,7 +8608,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(A))",
      "code": "Psy311(A)",
      "credits": null,
      "source_kind": "own",
@@ -8641,7 +8641,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(A))",
      "code": "FT115(A)",
      "credits": null,
      "source_kind": "own",
@@ -8652,7 +8652,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(I))",
      "code": "Psy311(I)",
      "credits": null,
      "source_kind": "own",
@@ -8685,7 +8685,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(I))",
      "code": "FT115(I)",
      "credits": null,
      "source_kind": "own",
@@ -8696,7 +8696,7 @@
      "source_page": null
     },
     {
-     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة",
+     "title": "الكشف والتخل المبكر للأطفال ذوى الاحتياجات الخاصة (Psy311(G))",
      "code": "Psy311(G)",
      "credits": null,
      "source_kind": "own",
@@ -8729,7 +8729,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT115(G))",
      "code": "FT115(G)",
      "credits": null,
      "source_kind": "own",
@@ -8751,7 +8751,7 @@
      "source_page": null
     },
     {
-     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني",
+     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني (Psy329(M))",
      "code": "Psy329(M)",
      "credits": null,
      "source_kind": "own",
@@ -8784,7 +8784,7 @@
      "source_page": null
     },
     {
-     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني",
+     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني (Psy329(D))",
      "code": "Psy329(D)",
      "credits": null,
      "source_kind": "own",
@@ -8817,7 +8817,7 @@
      "source_page": null
     },
     {
-     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني",
+     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني (Psy329(L))",
      "code": "Psy329(L)",
      "credits": null,
      "source_kind": "own",
@@ -8850,7 +8850,7 @@
      "source_page": null
     },
     {
-     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني",
+     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني (Psy329(A))",
      "code": "Psy329(A)",
      "credits": null,
      "source_kind": "own",
@@ -8883,7 +8883,7 @@
      "source_page": null
     },
     {
-     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني",
+     "title": "التوجيه والارشاد النفسي للاطفال ذوى الاحتياجات الخاصة الفصل الدراسي الثاني (Psy322(I))",
      "code": "Psy322(I)",
      "credits": null,
      "source_kind": "own",
@@ -8916,7 +8916,7 @@
      "source_page": null
     },
     {
-     "title": "ارشاد اسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين عقليا)",
+     "title": "ارشاد اسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين عقليا) (Psy411(M))",
      "code": "Psy411(M)",
      "credits": null,
      "source_kind": "own",
@@ -8938,7 +8938,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين سمعيا )",
+     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين سمعيا ) (Psy411(D))",
      "code": "Psy411(D)",
      "credits": null,
      "source_kind": "own",
@@ -8960,7 +8960,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (صعوبات تعلم)",
+     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (صعوبات تعلم) (Psy411(L))",
      "code": "Psy411(L)",
      "credits": null,
      "source_kind": "own",
@@ -8982,7 +8982,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (توحد)",
+     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (توحد) (Psy411(A))",
      "code": "Psy411(A)",
      "credits": null,
      "source_kind": "own",
@@ -9004,7 +9004,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( التخاطب واضطرابات التواصل )",
+     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( التخاطب واضطرابات التواصل ) (Psy411(I))",
      "code": "Psy411(I)",
      "credits": null,
      "source_kind": "own",
@@ -9257,7 +9257,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT135(M))",
      "code": "FT135(M)",
      "credits": null,
      "source_kind": "own",
@@ -9279,7 +9279,7 @@
      "source_page": null
     },
     {
-     "title": "تدريب ميدانى (1)",
+     "title": "تدريب ميدانى (1) (FT135(B))",
      "code": "FT135(B)",
      "credits": null,
      "source_kind": "own",
@@ -9345,7 +9345,7 @@
      "source_page": null
     },
     {
-     "title": "ارشاد اسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين عقليا)",
+     "title": "ارشاد اسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين عقليا) (Psy413(M))",
      "code": "Psy413(M)",
      "credits": null,
      "source_kind": "own",
@@ -9367,7 +9367,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين سمعيا )",
+     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( المعاقين سمعيا ) (Psy413(D))",
      "code": "Psy413(D)",
      "credits": null,
      "source_kind": "own",
@@ -9389,7 +9389,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (صعوبات تعلم)",
+     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (صعوبات تعلم) (Psy413(L))",
      "code": "Psy413(L)",
      "credits": null,
      "source_kind": "own",
@@ -9411,7 +9411,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (توحد)",
+     "title": "إرشاد أسر الأطفال ذوى الاحتياجات الخاصة (توحد) (Psy413(A))",
      "code": "Psy413(A)",
      "credits": null,
      "source_kind": "own",
@@ -9433,7 +9433,7 @@
      "source_page": null
     },
     {
-     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( التخاطب واضطرابات التواصل )",
+     "title": "إرشاء أسر الاطفال ذوى الاحتياجات الخاصة ( التخاطب واضطرابات التواصل ) (Psy413(I))",
      "code": "Psy413(I)",
      "credits": null,
      "source_kind": "own",

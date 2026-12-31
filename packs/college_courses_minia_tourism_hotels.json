@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "tourism_hotels",
  "college_name": "كلية السياحة والفنادق — جامعة المنيا",
  "note": "مقررات كلية السياحة والفنادق بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=11). الصفوف الخام في جدول الكلية: 1594. اتشال 0 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و103 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 1114 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و6 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 377 مقرر في 5 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صفين: قوس مقفول ناقص/مكرر («الإدارة الالكترونية في منشآت الضيافة (1» ← «(1)» · «رياضيات ( (2» ← «رياضيات (2)»).",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=11). الصفوف الخام في جدول الكلية: 1594. اتشال 0 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و103 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 1114 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و6 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 377 مقرر في 5 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صفين: قوس مقفول ناقص/مكرر («الإدارة الالكترونية في منشآت الضيافة (1» ← «(1)» · «رياضيات ( (2» ← «رياضيات (2)»). | 2026-12-31: 113 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 5,
   "courses": 377
@@ -263,7 +263,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع التخرج السياحى",
+     "title": "مشروع التخرج السياحى (د.س 425)",
      "code": "د.س 425",
      "credits": null,
      "source_kind": "own",
@@ -384,7 +384,7 @@
      "source_page": null
     },
     {
-     "title": "أسس صناعة السياحة والضيافة",
+     "title": "أسس صناعة السياحة والضيافة (د.س 111)",
      "code": "د.س 111",
      "credits": null,
      "source_kind": "own",
@@ -395,7 +395,7 @@
      "source_page": null
     },
     {
-     "title": "الإدارة السياحية",
+     "title": "الإدارة السياحية (ع.ا 112)",
      "code": "ع.ا 112",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "المحاسبة السياحية",
+     "title": "المحاسبة السياحية (ع.ا 113)",
      "code": "ع.ا 113",
      "credits": null,
      "source_kind": "own",
@@ -417,7 +417,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.ا 114)",
      "code": "ع.ا 114",
      "credits": null,
      "source_kind": "own",
@@ -428,7 +428,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (ع.ا 115)",
      "code": "ع.ا 115",
      "credits": null,
      "source_kind": "own",
@@ -439,7 +439,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة (1)",
+     "title": "أعمال شركات السياحة (1) (د.س 211)",
      "code": "د.س 211",
      "credits": null,
      "source_kind": "own",
@@ -494,7 +494,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة (3)",
+     "title": "أعمال شركات السياحة (3) (د.س 311)",
      "code": "د.س 311",
      "credits": null,
      "source_kind": "own",
@@ -549,7 +549,7 @@
      "source_page": null
     },
     {
-     "title": "السياحة الالكترونية",
+     "title": "السياحة الالكترونية (د.س 411)",
      "code": "د.س 411",
      "credits": null,
      "source_kind": "own",
@@ -593,7 +593,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع التخرج السياحى",
+     "title": "مشروع التخرج السياحى (د.س 415)",
      "code": "د.س 415",
      "credits": null,
      "source_kind": "own",
@@ -604,7 +604,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي (ع.م 117_I)",
      "code": "ع.م 117_I",
      "credits": null,
      "source_kind": "own",
@@ -615,7 +615,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (1) ألماني (ع.م 117_G)",
      "code": "ع.م 117_G",
      "credits": null,
      "source_kind": "own",
@@ -626,7 +626,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (1) أسباني (ع.م 117_S)",
      "code": "ع.م 117_S",
      "credits": null,
      "source_kind": "own",
@@ -670,7 +670,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (2) ألماني (ع.م 217)",
      "code": "ع.م 217",
      "credits": null,
      "source_kind": "own",
@@ -681,7 +681,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (2) أسباني (ع.م 217)",
      "code": "ع.م 217",
      "credits": null,
      "source_kind": "own",
@@ -703,7 +703,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (4) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (4) إيطالي (ع.م 317)",
      "code": "ع.م 317",
      "credits": null,
      "source_kind": "own",
@@ -736,7 +736,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (4) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (4) إيطالي (ع.م 417)",
      "code": "ع.م 417",
      "credits": null,
      "source_kind": "own",
@@ -802,7 +802,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي (ع.م 137_I)",
      "code": "ع.م 137_I",
      "credits": null,
      "source_kind": "own",
@@ -813,7 +813,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (1) ألماني (ع.م 137_G)",
      "code": "ع.م 137_G",
      "credits": null,
      "source_kind": "own",
@@ -824,7 +824,7 @@
      "source_page": null
     },
     {
-     "title": "أسس صناعة السياحة والضيافة",
+     "title": "أسس صناعة السياحة والضيافة (د.س 131)",
      "code": "د.س 131",
      "credits": null,
      "source_kind": "own",
@@ -835,7 +835,7 @@
      "source_page": null
     },
     {
-     "title": "الإدارة السياحية",
+     "title": "الإدارة السياحية (ع.ا 132)",
      "code": "ع.ا 132",
      "credits": null,
      "source_kind": "own",
@@ -846,7 +846,7 @@
      "source_page": null
     },
     {
-     "title": "المحاسبة السياحية",
+     "title": "المحاسبة السياحية (ع.ا 133)",
      "code": "ع.ا 133",
      "credits": null,
      "source_kind": "own",
@@ -857,7 +857,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.ا 134)",
      "code": "ع.ا 134",
      "credits": null,
      "source_kind": "own",
@@ -868,7 +868,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (ع.ا 135)",
      "code": "ع.ا 135",
      "credits": null,
      "source_kind": "own",
@@ -879,7 +879,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة (1)",
+     "title": "أعمال شركات السياحة (1) (د.س 213)",
      "code": "د.س 213",
      "credits": null,
      "source_kind": "own",
@@ -890,7 +890,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة (3)",
+     "title": "أعمال شركات السياحة (3) (د.س 313)",
      "code": "د.س 313",
      "credits": null,
      "source_kind": "own",
@@ -901,7 +901,7 @@
      "source_page": null
     },
     {
-     "title": "السياحة الالكترونية",
+     "title": "السياحة الالكترونية (د.س 413)",
      "code": "د.س 413",
      "credits": null,
      "source_kind": "own",
@@ -934,7 +934,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (2) ألماني (ع م 217)",
      "code": "ع م 217",
      "credits": null,
      "source_kind": "own",
@@ -945,7 +945,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (1) أسباني (ع.م 137)",
      "code": "ع.م 137",
      "credits": null,
      "source_kind": "own",
@@ -956,7 +956,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (2) أسباني (ع.م 216)",
      "code": "ع.م 216",
      "credits": null,
      "source_kind": "own",
@@ -1329,7 +1329,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ مصر القديمة (1)",
+     "title": "تاريخ مصر القديمة (1) (ر.س 112)",
      "code": "ر.س 112",
      "credits": null,
      "source_kind": "own",
@@ -1340,7 +1340,7 @@
      "source_page": null
     },
     {
-     "title": "المجتمع المصرى القديم عبر العصور",
+     "title": "المجتمع المصرى القديم عبر العصور (ع.م 113)",
      "code": "ع.م 113",
      "credits": null,
      "source_kind": "own",
@@ -1351,7 +1351,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.أ 114)",
      "code": "ع.أ 114",
      "credits": null,
      "source_kind": "own",
@@ -1362,7 +1362,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الانسان",
+     "title": "حقوق الانسان (ع.أ 115)",
      "code": "ع.أ 115",
      "credits": null,
      "source_kind": "own",
@@ -1373,7 +1373,7 @@
      "source_page": null
     },
     {
-     "title": "البيئة المصرية",
+     "title": "البيئة المصرية (ع.م 116)",
      "code": "ع.م 116",
      "credits": null,
      "source_kind": "own",
@@ -1384,7 +1384,7 @@
      "source_page": null
     },
     {
-     "title": "اسس صناعة السياحة والضيافة",
+     "title": "اسس صناعة السياحة والضيافة (ع.أ 117)",
      "code": "ع.أ 117",
      "credits": null,
      "source_kind": "own",
@@ -1571,7 +1571,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) فرنسي",
+     "title": "لغة أجنبية متخصصة (3) فرنسي (ع.أ 211)",
      "code": "ع.أ 211",
      "credits": null,
      "source_kind": "own",
@@ -1582,7 +1582,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) فرنسي",
+     "title": "لغة أجنبية متخصصة (5) فرنسي (ع.أ 311)",
      "code": "ع.أ 311",
      "credits": null,
      "source_kind": "own",
@@ -1593,7 +1593,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) فرنسي",
+     "title": "لغة أجنبية متخصصة (7) فرنسي (ع.أ 411)",
      "code": "ع.أ 411",
      "credits": null,
      "source_kind": "own",
@@ -1604,7 +1604,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) أسباني",
+     "title": "لغة أجنبية متخصصة (1) أسباني (ع.أ 111)",
      "code": "ع.أ 111",
      "credits": null,
      "source_kind": "own",
@@ -1615,7 +1615,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) ألماني",
+     "title": "لغة أجنبية متخصصة (1) ألماني (ع.أ 111)",
      "code": "ع.أ 111",
      "credits": null,
      "source_kind": "own",
@@ -1626,7 +1626,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية متخصصة (1) إيطالي (ع.أ 111)",
      "code": "ع.أ 111",
      "credits": null,
      "source_kind": "own",
@@ -1637,7 +1637,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) أسباني",
+     "title": "لغة أجنبية متخصصة (3) أسباني (ع.أ 211)",
      "code": "ع.أ 211",
      "credits": null,
      "source_kind": "own",
@@ -1648,7 +1648,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) ألماني",
+     "title": "لغة أجنبية متخصصة (3) ألماني (ع.أ 211)",
      "code": "ع.أ 211",
      "credits": null,
      "source_kind": "own",
@@ -1670,7 +1670,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) ألماني",
+     "title": "لغة أجنبية متخصصة (5) ألماني (ع.أ 311)",
      "code": "ع.أ 311",
      "credits": null,
      "source_kind": "own",
@@ -1681,7 +1681,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) أسباني",
+     "title": "لغة أجنبية متخصصة (5) أسباني (ع.أ 311)",
      "code": "ع.أ 311",
      "credits": null,
      "source_kind": "own",
@@ -1692,7 +1692,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) إيطالي",
+     "title": "لغة أجنبية متخصصة (5) إيطالي (ع.أ 311)",
      "code": "ع.أ 311",
      "credits": null,
      "source_kind": "own",
@@ -1703,7 +1703,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) ألماني",
+     "title": "لغة أجنبية متخصصة (7) ألماني (ع.أ 411)",
      "code": "ع.أ 411",
      "credits": null,
      "source_kind": "own",
@@ -1714,7 +1714,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) أسباني",
+     "title": "لغة أجنبية متخصصة (7) أسباني (ع.أ 411)",
      "code": "ع.أ 411",
      "credits": null,
      "source_kind": "own",
@@ -2143,7 +2143,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (7) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (7) إيطالي (ع.أ 411)",
      "code": "ع.أ 411",
      "credits": null,
      "source_kind": "own",
@@ -2154,7 +2154,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) فرنسي",
+     "title": "لغة أجنبية متخصصة (1) فرنسي (ع.أ 111)",
      "code": "ع.أ 111",
      "credits": null,
      "source_kind": "own",
@@ -2165,7 +2165,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) إيطالي",
+     "title": "لغة أجنبية متخصصة (3) إيطالي (ع.أ 221)",
      "code": "ع.أ 221",
      "credits": null,
      "source_kind": "own",
@@ -2187,7 +2187,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) فرنسي",
+     "title": "لغة أجنبية متخصصة (1) فرنسي (ع.أ 131)",
      "code": "ع.أ 131",
      "credits": null,
      "source_kind": "own",
@@ -2198,7 +2198,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (7) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (7) إيطالي (ع.أ 413)",
      "code": "ع.أ 413",
      "credits": null,
      "source_kind": "own",
@@ -2209,7 +2209,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ مصر القديمة (1)",
+     "title": "تاريخ مصر القديمة (1) (ر.س 132)",
      "code": "ر.س 132",
      "credits": null,
      "source_kind": "own",
@@ -2220,7 +2220,7 @@
      "source_page": null
     },
     {
-     "title": "المجتمع المصرى القديم عبر العصور",
+     "title": "المجتمع المصرى القديم عبر العصور (ع.م 133)",
      "code": "ع.م 133",
      "credits": null,
      "source_kind": "own",
@@ -2231,7 +2231,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.أ 134)",
      "code": "ع.أ 134",
      "credits": null,
      "source_kind": "own",
@@ -2242,7 +2242,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الانسان",
+     "title": "حقوق الانسان (ع.أ 135)",
      "code": "ع.أ 135",
      "credits": null,
      "source_kind": "own",
@@ -2253,7 +2253,7 @@
      "source_page": null
     },
     {
-     "title": "البيئة المصرية",
+     "title": "البيئة المصرية (ع.م 136)",
      "code": "ع.م 136",
      "credits": null,
      "source_kind": "own",
@@ -2264,7 +2264,7 @@
      "source_page": null
     },
     {
-     "title": "اسس صناعة السياحة والضيافة",
+     "title": "اسس صناعة السياحة والضيافة (ع.أ 137)",
      "code": "ع.أ 137",
      "credits": null,
      "source_kind": "own",
@@ -2275,7 +2275,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) فرنسي",
+     "title": "لغة أجنبية متخصصة (3) فرنسي (ع.أ 213)",
      "code": "ع.أ 213",
      "credits": null,
      "source_kind": "own",
@@ -2286,7 +2286,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) فرنسي",
+     "title": "لغة أجنبية متخصصة (5) فرنسي (ع.أ 313)",
      "code": "ع.أ 313",
      "credits": null,
      "source_kind": "own",
@@ -2297,7 +2297,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) فرنسي",
+     "title": "لغة أجنبية متخصصة (7) فرنسي (ع.أ 413)",
      "code": "ع.أ 413",
      "credits": null,
      "source_kind": "own",
@@ -2308,7 +2308,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) أسباني",
+     "title": "لغة أجنبية متخصصة (1) أسباني (ع.أ 131)",
      "code": "ع.أ 131",
      "credits": null,
      "source_kind": "own",
@@ -2319,7 +2319,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) ألماني",
+     "title": "لغة أجنبية متخصصة (1) ألماني (ع.أ 131)",
      "code": "ع.أ 131",
      "credits": null,
      "source_kind": "own",
@@ -2330,7 +2330,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية متخصصة (1) إيطالي (ع.أ 131)",
      "code": "ع.أ 131",
      "credits": null,
      "source_kind": "own",
@@ -2341,7 +2341,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) أسباني",
+     "title": "لغة أجنبية متخصصة (3) أسباني (ع.أ 213)",
      "code": "ع.أ 213",
      "credits": null,
      "source_kind": "own",
@@ -2352,7 +2352,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) ألماني",
+     "title": "لغة أجنبية متخصصة (3) ألماني (ع.أ 213)",
      "code": "ع.أ 213",
      "credits": null,
      "source_kind": "own",
@@ -2363,7 +2363,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) ألماني",
+     "title": "لغة أجنبية متخصصة (5) ألماني (ع.أ 313)",
      "code": "ع.أ 313",
      "credits": null,
      "source_kind": "own",
@@ -2374,7 +2374,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) أسباني",
+     "title": "لغة أجنبية متخصصة (5) أسباني (ع.أ 313)",
      "code": "ع.أ 313",
      "credits": null,
      "source_kind": "own",
@@ -2385,7 +2385,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (5) إيطالي",
+     "title": "لغة أجنبية متخصصة (5) إيطالي (ع.أ 313)",
      "code": "ع.أ 313",
      "credits": null,
      "source_kind": "own",
@@ -2396,7 +2396,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) ألماني",
+     "title": "لغة أجنبية متخصصة (7) ألماني (ع.أ 413)",
      "code": "ع.أ 413",
      "credits": null,
      "source_kind": "own",
@@ -2407,7 +2407,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (7) أسباني",
+     "title": "لغة أجنبية متخصصة (7) أسباني (ع.أ 413)",
      "code": "ع.أ 413",
      "credits": null,
      "source_kind": "own",
@@ -2418,7 +2418,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (3) إيطالي",
+     "title": "لغة أجنبية متخصصة (3) إيطالي (ع.أ 211)",
      "code": "ع.أ 211",
      "credits": null,
      "source_kind": "own",
@@ -2791,7 +2791,7 @@
      "source_page": null
     },
     {
-     "title": "أسس صناعة السياحة والضيافة",
+     "title": "أسس صناعة السياحة والضيافة (أ.ف 111)",
      "code": "أ.ف 111",
      "credits": null,
      "source_kind": "own",
@@ -2802,7 +2802,7 @@
      "source_page": null
     },
     {
-     "title": "أسس الغذاء والتغذية",
+     "title": "أسس الغذاء والتغذية (أ.ف 112)",
      "code": "أ.ف 112",
      "credits": null,
      "source_kind": "own",
@@ -2813,7 +2813,7 @@
      "source_page": null
     },
     {
-     "title": "الشئون الصحية فى الفنادق",
+     "title": "الشئون الصحية فى الفنادق (أ.ف 113)",
      "code": "أ.ف 113",
      "credits": null,
      "source_kind": "own",
@@ -2824,7 +2824,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.أ 114)",
      "code": "ع.أ 114",
      "credits": null,
      "source_kind": "own",
@@ -2835,7 +2835,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (ع.أ 115)",
      "code": "ع.أ 115",
      "credits": null,
      "source_kind": "own",
@@ -2846,7 +2846,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ الاقتصاد والإحصاء",
+     "title": "مبادئ الاقتصاد والإحصاء (ع.أ 211)",
      "code": "ع.أ 211",
      "credits": null,
      "source_kind": "own",
@@ -2901,7 +2901,7 @@
      "source_page": null
     },
     {
-     "title": "فن خدمة المطاعم",
+     "title": "فن خدمة المطاعم (أ.ف 311)",
      "code": "أ.ف 311",
      "credits": null,
      "source_kind": "own",
@@ -2956,7 +2956,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة جودة خدمات الفنادق",
+     "title": "إدارة جودة خدمات الفنادق (أ.ف 411)",
      "code": "أ.ف 411",
      "credits": null,
      "source_kind": "own",
@@ -3011,7 +3011,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية أولى متخصصة (4)-فنادق",
+     "title": "لغة أجنبية أولى متخصصة (4)-فنادق (ع.م 416)",
      "code": "ع.م 416",
      "credits": null,
      "source_kind": "own",
@@ -3055,7 +3055,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (1) أسباني (ع.م 117)",
      "code": "ع.م 117",
      "credits": null,
      "source_kind": "own",
@@ -3066,7 +3066,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (1) ألماني (ع.م 117)",
      "code": "ع.م 117",
      "credits": null,
      "source_kind": "own",
@@ -3077,7 +3077,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي (ع.م 117)",
      "code": "ع.م 117",
      "credits": null,
      "source_kind": "own",
@@ -3088,7 +3088,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (2) أسباني (ع.م 217)",
      "code": "ع.م 217",
      "credits": null,
      "source_kind": "own",
@@ -3187,7 +3187,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) ألماني",
+     "title": "لغة أجنبية ثانية متخصصة (1) ألماني (ع.م 137)",
      "code": "ع.م 137",
      "credits": null,
      "source_kind": "own",
@@ -3198,7 +3198,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي",
+     "title": "لغة أجنبية ثانية متخصصة (1) إيطالي (ع.م 137)",
      "code": "ع.م 137",
      "credits": null,
      "source_kind": "own",
@@ -3209,7 +3209,7 @@
      "source_page": null
     },
     {
-     "title": "أسس صناعة السياحة والضيافة",
+     "title": "أسس صناعة السياحة والضيافة (أ.ف 131)",
      "code": "أ.ف 131",
      "credits": null,
      "source_kind": "own",
@@ -3220,7 +3220,7 @@
      "source_page": null
     },
     {
-     "title": "أسس الغذاء والتغذية",
+     "title": "أسس الغذاء والتغذية (أ.ف 132)",
      "code": "أ.ف 132",
      "credits": null,
      "source_kind": "own",
@@ -3231,7 +3231,7 @@
      "source_page": null
     },
     {
-     "title": "الشئون الصحية فى الفنادق",
+     "title": "الشئون الصحية فى الفنادق (أ.ف 133)",
      "code": "أ.ف 133",
      "credits": null,
      "source_kind": "own",
@@ -3242,7 +3242,7 @@
      "source_page": null
     },
     {
-     "title": "أقاليم مصر السياحية",
+     "title": "أقاليم مصر السياحية (ع.أ 134)",
      "code": "ع.أ 134",
      "credits": null,
      "source_kind": "own",
@@ -3253,7 +3253,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (ع.أ 135)",
      "code": "ع.أ 135",
      "credits": null,
      "source_kind": "own",
@@ -3264,7 +3264,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ الاقتصاد والإحصاء",
+     "title": "مبادئ الاقتصاد والإحصاء (ع.أ 213)",
      "code": "ع.أ 213",
      "credits": null,
      "source_kind": "own",
@@ -3275,7 +3275,7 @@
      "source_page": null
     },
     {
-     "title": "فن خدمة المطاعم",
+     "title": "فن خدمة المطاعم (أ.ف 313)",
      "code": "أ.ف 313",
      "credits": null,
      "source_kind": "own",
@@ -3286,7 +3286,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة جودة خدمات الفنادق",
+     "title": "إدارة جودة خدمات الفنادق (أ.ف 413)",
      "code": "أ.ف 413",
      "credits": null,
      "source_kind": "own",
@@ -3341,7 +3341,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (1) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (1) أسباني (ع.م 137)",
      "code": "ع.م 137",
      "credits": null,
      "source_kind": "own",
@@ -3352,7 +3352,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية متخصصة (2) أسباني",
+     "title": "لغة أجنبية ثانية متخصصة (2) أسباني (ع.م 216)",
      "code": "ع.م 216",
      "credits": null,
      "source_kind": "own",
@@ -3440,7 +3440,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية أولى متخصصة (4)-فنادق",
+     "title": "لغة أجنبية أولى متخصصة (4)-فنادق (ع.م.416)",
      "code": "ع.م.416",
      "credits": null,
      "source_kind": "own",
@@ -3461,7 +3461,7 @@
    },
    "courses": [
     {
-     "title": "مبادئ علم الإدارة",
+     "title": "مبادئ علم الإدارة (THT 111)",
      "code": "THT 111",
      "credits": null,
      "source_kind": "own",
@@ -3472,7 +3472,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (UCC 112)",
      "code": "UCC 112",
      "credits": null,
      "source_kind": "own",
@@ -3483,7 +3483,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1)",
+     "title": "لغة أجنبية متخصصة (1) (FCC 113)",
      "code": "FCC 113",
      "credits": null,
      "source_kind": "own",
@@ -3494,7 +3494,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة",
+     "title": "أعمال شركات السياحة (THT 114)",
      "code": "THT 114",
      "credits": null,
      "source_kind": "own",
@@ -3505,7 +3505,7 @@
      "source_page": null
     },
     {
-     "title": "الإدارة الالكترونية في منشآت الضيافة (1)",
+     "title": "الإدارة الالكترونية في منشآت الضيافة (1) (THT 115)",
      "code": "THT 115",
      "credits": null,
      "source_kind": "own",
@@ -3516,7 +3516,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ علوم الحاسب",
+     "title": "مبادئ علوم الحاسب (THT 116)",
      "code": "THT 116",
      "credits": null,
      "source_kind": "own",
@@ -3615,7 +3615,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ علم الإدارة",
+     "title": "مبادئ علم الإدارة (THT 131)",
      "code": "THT 131",
      "credits": null,
      "source_kind": "own",
@@ -3626,7 +3626,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق الإنسان",
+     "title": "حقوق الإنسان (UCC 132)",
      "code": "UCC 132",
      "credits": null,
      "source_kind": "own",
@@ -3637,7 +3637,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1)",
+     "title": "لغة أجنبية متخصصة (1) (FCC 133)",
      "code": "FCC 133",
      "credits": null,
      "source_kind": "own",
@@ -3648,7 +3648,7 @@
      "source_page": null
     },
     {
-     "title": "أعمال شركات السياحة",
+     "title": "أعمال شركات السياحة (THT 134)",
      "code": "THT 134",
      "credits": null,
      "source_kind": "own",
@@ -3659,7 +3659,7 @@
      "source_page": null
     },
     {
-     "title": "الإدارة الالكترونية في منشآت الضيافة (1)",
+     "title": "الإدارة الالكترونية في منشآت الضيافة (1) (THT 135)",
      "code": "THT 135",
      "credits": null,
      "source_kind": "own",
@@ -3670,7 +3670,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ علوم الحاسب",
+     "title": "مبادئ علوم الحاسب (THT 136)",
      "code": "THT 136",
      "credits": null,
      "source_kind": "own",
@@ -4176,7 +4176,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية متخصصة (1)",
+     "title": "لغة أجنبية متخصصة (1) (FCC113)",
      "code": "FCC113",
      "credits": null,
      "source_kind": "own",
