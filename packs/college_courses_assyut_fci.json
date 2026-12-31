@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "assyut",
  "university_name": "جامعة أسيوط",
  "college": "fci",
  "college_name": "كلية الحاسبات والمعلومات",
  "note": "مراجعات مبنية على اللائحتين الرسميتين 2025 (البرنامج العام + هندسة البرمجيات) من موقع الكلية.",
- "coverage_note": "المصدر الرسمي من موقع الكلية (لوائح 2025). الجداول الإنجليزية بتستخرج سليمة فمعظم المقررات مبنية على اقتباس حرفي (كود/اسم/ساعات). اللائحة مش منشورة بتوزيع فرق/ترم ولا بتوصيف مقررات.",
+ "coverage_note": "المصدر الرسمي من موقع الكلية (لوائح 2025). الجداول الإنجليزية بتستخرج سليمة فمعظم المقررات مبنية على اقتباس حرفي (كود/اسم/ساعات). اللائحة مش منشورة بتوزيع فرق/ترم ولا بتوصيف مقررات. | تحديث ٣١ ديسمبر: اتشال من العنوان بادئة «مراجعة» ولاحقة «— CODE» اللي كانت بتخلي العنوان مش نظيف (158 صف). | 2026-12-31: 12 rows had no course name. 3 filled from the published bylaw (IS211, IS231, CS381). 9 remain nameless because they belong to the Software Engineering program and its bylaw PDF is not published: acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/Software Engineering Program 2025.pdf returns 404 (tried 3 URL variants + the programs page). Codes still nameless: IS201, SE201, SE331, SE321, SE301, SE311, SE322, MM301, SE411. Note: IS211 appears twice in the bylaw with different names (Foundations of Information Systems, 3 cr / File Organization, 4 cr); used the program course table name.",
  "counts": {
   "own_source": 128,
   "shared_source": 31,
@@ -18,7 +18,7 @@
    "program_type": "مشترك",
    "courses": [
     {
-     "title": "مراجعة English Language I — HUM111",
+     "title": "English Language I",
      "code": "HUM111",
      "credits": 2,
      "source_kind": "shared",
@@ -29,7 +29,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة English Language II — HUM112",
+     "title": "English Language II",
      "code": "HUM112",
      "credits": 2,
      "source_kind": "shared",
@@ -40,7 +40,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Social Context of Computing — HUM121",
+     "title": "Social Context of Computing",
      "code": "HUM121",
      "credits": 1,
      "source_kind": "shared",
@@ -51,7 +51,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Intellectual Property — HUM122",
+     "title": "Intellectual Property",
      "code": "HUM122",
      "credits": 1,
      "source_kind": "shared",
@@ -62,7 +62,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Organizational Behavior — HUM131",
+     "title": "Organizational Behavior",
      "code": "HUM131",
      "credits": 2,
      "source_kind": "shared",
@@ -73,7 +73,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Interpersonal Communication — HUM132",
+     "title": "Interpersonal Communication",
      "code": "HUM132",
      "credits": 2,
      "source_kind": "shared",
@@ -84,7 +84,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computing Economics — HUM133",
+     "title": "Computing Economics",
      "code": "HUM133",
      "credits": 2,
      "source_kind": "shared",
@@ -95,7 +95,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Law — HUM141",
+     "title": "Computer Law",
      "code": "HUM141",
      "credits": 2,
      "source_kind": "shared",
@@ -106,7 +106,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Privacy and Civil Liberties — HUM142",
+     "title": "Privacy and Civil Liberties",
      "code": "HUM142",
      "credits": 1,
      "source_kind": "shared",
@@ -117,7 +117,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Hand Drawing — HUM151",
+     "title": "Hand Drawing",
      "code": "HUM151",
      "credits": 2,
      "source_kind": "shared",
@@ -128,7 +128,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة History of Computing — HUM152",
+     "title": "History of Computing",
      "code": "HUM152",
      "credits": 2,
      "source_kind": "shared",
@@ -139,7 +139,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Islamic Culture — HUM153",
+     "title": "Islamic Culture",
      "code": "HUM153",
      "credits": 1,
      "source_kind": "shared",
@@ -150,7 +150,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Scientific Thinking — HUM154",
+     "title": "Scientific Thinking",
      "code": "HUM154",
      "credits": 1,
      "source_kind": "shared",
@@ -161,7 +161,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Business Administration — HUM231",
+     "title": "Business Administration",
      "code": "HUM231",
      "credits": 2,
      "source_kind": "shared",
@@ -172,7 +172,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Technical Writing — HUM232",
+     "title": "Technical Writing",
      "code": "HUM232",
      "credits": 2,
      "source_kind": "shared",
@@ -183,7 +183,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computers and Ethics — HUM241",
+     "title": "Computers and Ethics",
      "code": "HUM241",
      "credits": 1,
      "source_kind": "shared",
@@ -194,7 +194,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Discrete Structures — CS211",
+     "title": "Discrete Structures",
      "code": "CS211",
      "credits": 3,
      "source_kind": "shared",
@@ -205,7 +205,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Operation Research — CS311",
+     "title": "Operation Research",
      "code": "CS311",
      "credits": 3,
      "source_kind": "shared",
@@ -216,7 +216,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Programming Fundamentals — CS141",
+     "title": "Programming Fundamentals",
      "code": "CS141",
      "credits": 3,
      "source_kind": "shared",
@@ -227,7 +227,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Object-Oriented Programming — CS241",
+     "title": "Object-Oriented Programming",
      "code": "CS241",
      "credits": 3,
      "source_kind": "shared",
@@ -238,7 +238,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Operating Systems — CS321",
+     "title": "Operating Systems",
      "code": "CS321",
      "credits": 3,
      "source_kind": "shared",
@@ -249,7 +249,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Automata and Language Theory — CS342",
+     "title": "Automata and Language Theory",
      "code": "CS342",
      "credits": 3,
      "source_kind": "shared",
@@ -260,7 +260,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Project Management — IS221",
+     "title": "Project Management",
      "code": "IS221",
      "credits": 2,
      "source_kind": "shared",
@@ -271,18 +271,18 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 4 IT111  — IS211",
+     "title": "Foundations of Information Systems",
      "code": "IS211",
      "credits": 4,
      "source_kind": "shared",
      "term_scope": null,
-     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة.",
+     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة. | title from bylaw course table p.19 (aun.edu.eg/fci General Program 2025)",
      "source": "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
      "prerequisite": null,
      "source_page": null
     },
     {
-     "title": "مراجعة Databases — IS212",
+     "title": "Databases",
      "code": "IS212",
      "credits": 4,
      "source_kind": "shared",
@@ -293,18 +293,18 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 4 IT111  — IS231",
+     "title": "Systems Analysis and Design",
      "code": "IS231",
      "credits": 4,
      "source_kind": "shared",
      "term_scope": null,
-     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة.",
+     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة. | title from bylaw course table p.19 (aun.edu.eg/fci General Program 2025)",
      "source": "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
      "prerequisite": null,
      "source_page": null
     },
     {
-     "title": "مراجعة Data Communications — IT251",
+     "title": "Data Communications",
      "code": "IT251",
      "credits": 4,
      "source_kind": "shared",
@@ -315,7 +315,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Architecture — CE221",
+     "title": "Computer Architecture",
      "code": "CE221",
      "credits": 4,
      "source_kind": "shared",
@@ -326,7 +326,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Visual Programming — CS341",
+     "title": "Visual Programming",
      "code": "CS341",
      "credits": 4,
      "source_kind": "shared",
@@ -337,7 +337,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Artificial Intelligence — CS361",
+     "title": "Artificial Intelligence",
      "code": "CS361",
      "credits": 4,
      "source_kind": "shared",
@@ -348,12 +348,12 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 4 CS211, CS391  — CS381",
+     "title": "Software Development and Professional Practice",
      "code": "CS381",
      "credits": 4,
      "source_kind": "shared",
      "term_scope": null,
-     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة.",
+     "term_evidence": "اللائحة مش بتحدد ترم لكل مقرر في الجداول المستخرجة. | title from bylaw course table p.19 (aun.edu.eg/fci General Program 2025)",
      "source": "https://acc.aun.edu.eg/fci/sites/default/files/pdf/students_affairs/General_Program__2025.pdf",
      "prerequisite": null,
      "source_page": null
@@ -369,7 +369,7 @@
    "program_type": "برنامج",
    "courses": [
     {
-     "title": "مراجعة Mathematics I — MATH111",
+     "title": "Mathematics I",
      "code": "MATH111",
      "credits": 3,
      "source_kind": "own",
@@ -380,7 +380,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mathematics II — MATH112",
+     "title": "Mathematics II",
      "code": "MATH112",
      "credits": 3,
      "source_kind": "own",
@@ -391,7 +391,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mathematics III — MATH211",
+     "title": "Mathematics III",
      "code": "MATH211",
      "credits": 3,
      "source_kind": "own",
@@ -402,7 +402,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Probability and Statistics — MATH212",
+     "title": "Probability and Statistics",
      "code": "MATH212",
      "credits": 2,
      "source_kind": "own",
@@ -413,7 +413,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Numerical Analysis — MATH311",
+     "title": "Numerical Analysis",
      "code": "MATH311",
      "credits": 3,
      "source_kind": "own",
@@ -424,7 +424,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Simulation and Modeling — CS312",
+     "title": "Simulation and Modeling",
      "code": "CS312",
      "credits": 3,
      "source_kind": "own",
@@ -435,7 +435,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics I — PHYS111",
+     "title": "Physics I",
      "code": "PHYS111",
      "credits": 3,
      "source_kind": "own",
@@ -446,7 +446,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics II — PHYS112",
+     "title": "Physics II",
      "code": "PHYS112",
      "credits": 3,
      "source_kind": "own",
@@ -457,7 +457,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Electronics — EE111",
+     "title": "Electronics",
      "code": "EE111",
      "credits": 3,
      "source_kind": "own",
@@ -468,7 +468,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Digital Circuits — EE112",
+     "title": "Digital Circuits",
      "code": "EE112",
      "credits": 2,
      "source_kind": "own",
@@ -479,7 +479,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Digital Signal Processing — EE211",
+     "title": "Digital Signal Processing",
      "code": "EE211",
      "credits": 3,
      "source_kind": "own",
@@ -490,7 +490,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Image Processing — CS352",
+     "title": "Image Processing",
      "code": "CS352",
      "credits": 3,
      "source_kind": "own",
@@ -501,7 +501,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Parallel Computation — CS431",
+     "title": "Parallel Computation",
      "code": "CS431",
      "credits": 3,
      "source_kind": "own",
@@ -512,7 +512,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Compiler Construction — CS441",
+     "title": "Compiler Construction",
      "code": "CS441",
      "credits": 3,
      "source_kind": "own",
@@ -523,7 +523,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Introduction to Computer Security — CS471",
+     "title": "Introduction to Computer Security",
      "code": "CS471",
      "credits": 3,
      "source_kind": "own",
@@ -534,7 +534,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Advanced Computer Graphics — CS353",
+     "title": "Advanced Computer Graphics",
      "code": "CS353",
      "credits": 3,
      "source_kind": "own",
@@ -545,7 +545,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Advanced Operating Systems — CS421",
+     "title": "Advanced Operating Systems",
      "code": "CS421",
      "credits": 3,
      "source_kind": "own",
@@ -556,7 +556,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Programming Language Design — CS442",
+     "title": "Programming Language Design",
      "code": "CS442",
      "credits": 3,
      "source_kind": "own",
@@ -567,7 +567,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Animation — CS451",
+     "title": "Computer Animation",
      "code": "CS451",
      "credits": 3,
      "source_kind": "own",
@@ -578,7 +578,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Vision — CS452",
+     "title": "Computer Vision",
      "code": "CS452",
      "credits": 3,
      "source_kind": "own",
@@ -589,7 +589,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Intelligent Systems — CS461",
+     "title": "Intelligent Systems",
      "code": "CS461",
      "credits": 3,
      "source_kind": "own",
@@ -600,7 +600,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Machine Learning — CS462",
+     "title": "Machine Learning",
      "code": "CS462",
      "credits": 3,
      "source_kind": "own",
@@ -611,7 +611,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Pattern Recognition — CS463",
+     "title": "Pattern Recognition",
      "code": "CS463",
      "credits": 3,
      "source_kind": "own",
@@ -622,7 +622,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Cryptography — CS472",
+     "title": "Cryptography",
      "code": "CS472",
      "credits": 3,
      "source_kind": "own",
@@ -633,7 +633,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Software Quality Assurance and Testing — CS491",
+     "title": "Software Quality Assurance and Testing",
      "code": "CS491",
      "credits": 3,
      "source_kind": "own",
@@ -644,7 +644,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Advanced Database — IS411",
+     "title": "Advanced Database",
      "code": "IS411",
      "credits": 3,
      "source_kind": "own",
@@ -655,7 +655,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Distributed and Object Databases — IS412",
+     "title": "Distributed and Object Databases",
      "code": "IS412",
      "credits": 3,
      "source_kind": "own",
@@ -666,7 +666,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Data Mining and Business Intelligence — IS414",
+     "title": "Data Mining and Business Intelligence",
      "code": "IS414",
      "credits": 3,
      "source_kind": "own",
@@ -677,7 +677,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Wireless and Mobile Computing — IT431",
+     "title": "Wireless and Mobile Computing",
      "code": "IT431",
      "credits": 3,
      "source_kind": "own",
@@ -688,7 +688,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Network Programming — IT432",
+     "title": "Network Programming",
      "code": "IT432",
      "credits": 3,
      "source_kind": "own",
@@ -699,7 +699,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Virtual Reality — MM412",
+     "title": "Virtual Reality",
      "code": "MM412",
      "credits": 3,
      "source_kind": "own",
@@ -710,7 +710,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Advanced Computer Architecture — CE421",
+     "title": "Advanced Computer Architecture",
      "code": "CE421",
      "credits": 3,
      "source_kind": "own",
@@ -721,7 +721,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Embedded Systems — CE422",
+     "title": "Embedded Systems",
      "code": "CE422",
      "credits": 3,
      "source_kind": "own",
@@ -732,7 +732,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Geographical Information Systems — IS311",
+     "title": "Geographical Information Systems",
      "code": "IS311",
      "credits": 3,
      "source_kind": "own",
@@ -743,7 +743,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Decision Support Systems — IS341",
+     "title": "Decision Support Systems",
      "code": "IS341",
      "credits": 3,
      "source_kind": "own",
@@ -754,7 +754,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة IS Strategy, Management and Acquisition — IS342",
+     "title": "IS Strategy, Management and Acquisition",
      "code": "IS342",
      "credits": 3,
      "source_kind": "own",
@@ -765,7 +765,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Information Assurance and Security — IT411",
+     "title": "Information Assurance and Security",
      "code": "IT411",
      "credits": 3,
      "source_kind": "own",
@@ -776,7 +776,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Enterprise Architecture — IT441",
+     "title": "Enterprise Architecture",
      "code": "IT441",
      "credits": 3,
      "source_kind": "own",
@@ -787,7 +787,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Advanced Project Management — IS321",
+     "title": "Advanced Project Management",
      "code": "IS321",
      "credits": 3,
      "source_kind": "own",
@@ -798,7 +798,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Web Information Systems — IS413",
+     "title": "Web Information Systems",
      "code": "IS413",
      "credits": 3,
      "source_kind": "own",
@@ -809,7 +809,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Database Administration — IS415",
+     "title": "Database Administration",
      "code": "IS415",
      "credits": 3,
      "source_kind": "own",
@@ -820,7 +820,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Transaction Processing — IS416",
+     "title": "Transaction Processing",
      "code": "IS416",
      "credits": 3,
      "source_kind": "own",
@@ -831,7 +831,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Multimedia Databases — IS417",
+     "title": "Multimedia Databases",
      "code": "IS417",
      "credits": 3,
      "source_kind": "own",
@@ -842,7 +842,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Quality Assurance of Information Systems — IS441",
+     "title": "Quality Assurance of Information Systems",
      "code": "IS441",
      "credits": 3,
      "source_kind": "own",
@@ -853,7 +853,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة IS Application Development — IS442",
+     "title": "IS Application Development",
      "code": "IS442",
      "credits": 3,
      "source_kind": "own",
@@ -864,7 +864,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Social Information Systems — IS451",
+     "title": "Social Information Systems",
      "code": "IS451",
      "credits": 3,
      "source_kind": "own",
@@ -875,7 +875,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة E-commerce — IT471",
+     "title": "E-commerce",
      "code": "IT471",
      "credits": 3,
      "source_kind": "own",
@@ -886,7 +886,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Network Security — IT311",
+     "title": "Network Security",
      "code": "IT311",
      "credits": 3,
      "source_kind": "own",
@@ -897,7 +897,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Network Management — IT331",
+     "title": "Network Management",
      "code": "IT331",
      "credits": 3,
      "source_kind": "own",
@@ -908,7 +908,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Network Analysis and Design — IT451",
+     "title": "Network Analysis and Design",
      "code": "IT451",
      "credits": 3,
      "source_kind": "own",
@@ -919,7 +919,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Network Forensics — IT433",
+     "title": "Network Forensics",
      "code": "IT433",
      "credits": 3,
      "source_kind": "own",
@@ -930,7 +930,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Networked Embedded Systems — IT452",
+     "title": "Networked Embedded Systems",
      "code": "IT452",
      "credits": 3,
      "source_kind": "own",
@@ -941,7 +941,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Introduction to Multimedia Technology — MM311",
+     "title": "Introduction to Multimedia Technology",
      "code": "MM311",
      "credits": 3,
      "source_kind": "own",
@@ -952,7 +952,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Virtual Reality — MM411",
+     "title": "Virtual Reality — MM411",
      "code": "MM411",
      "credits": 3,
      "source_kind": "own",
@@ -963,7 +963,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Introduction to Digital Video — MM312",
+     "title": "Introduction to Digital Video",
      "code": "MM312",
      "credits": 3,
      "source_kind": "own",
@@ -974,7 +974,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 3D Modeling and Animation — MM321",
+     "title": "3D Modeling and Animation",
      "code": "MM321",
      "credits": 3,
      "source_kind": "own",
@@ -985,7 +985,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Digital Sound — MM413",
+     "title": "Digital Sound",
      "code": "MM413",
      "credits": 3,
      "source_kind": "own",
@@ -996,7 +996,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 3D Photography and Geometry Processing — MM421",
+     "title": "3D Photography and Geometry Processing",
      "code": "MM421",
      "credits": 3,
      "source_kind": "own",
@@ -1007,7 +1007,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Principles of 2D Animation — MM422",
+     "title": "Principles of 2D Animation",
      "code": "MM422",
      "credits": 3,
      "source_kind": "own",
@@ -1018,7 +1018,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Game Programming — CS453",
+     "title": "Game Programming",
      "code": "CS453",
      "credits": 3,
      "source_kind": "own",
@@ -1029,7 +1029,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Web Programming — IT371",
+     "title": "Web Programming",
      "code": "IT371",
      "credits": 3,
      "source_kind": "own",
@@ -1040,7 +1040,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Field Training — CS382",
+     "title": "Field Training",
      "code": "CS382",
      "credits": 3,
      "source_kind": "own",
@@ -1051,7 +1051,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Field Training — IS352",
+     "title": "Field Training — IS352",
      "code": "IS352",
      "credits": 3,
      "source_kind": "own",
@@ -1062,7 +1062,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Field Training — IT361",
+     "title": "Field Training — IT361",
      "code": "IT361",
      "credits": 3,
      "source_kind": "own",
@@ -1073,7 +1073,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Field Training — MM331",
+     "title": "Field Training — MM331",
      "code": "MM331",
      "credits": 3,
      "source_kind": "own",
@@ -1084,7 +1084,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — CS481",
+     "title": "Capstone Project I",
      "code": "CS481",
      "credits": 3,
      "source_kind": "own",
@@ -1095,7 +1095,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — CS482",
+     "title": "Capstone Project II",
      "code": "CS482",
      "credits": 3,
      "source_kind": "own",
@@ -1106,7 +1106,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — IS452",
+     "title": "Capstone Project II — IS452",
      "code": "IS452",
      "credits": 3,
      "source_kind": "own",
@@ -1117,7 +1117,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — IT461",
+     "title": "Capstone Project I — IT461",
      "code": "IT461",
      "credits": 3,
      "source_kind": "own",
@@ -1128,7 +1128,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — IT462",
+     "title": "Capstone Project II — IT462",
      "code": "IT462",
      "credits": 3,
      "source_kind": "own",
@@ -1139,7 +1139,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — MM431",
+     "title": "Capstone Project I — MM431",
      "code": "MM431",
      "credits": 3,
      "source_kind": "own",
@@ -1150,7 +1150,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — MM432",
+     "title": "Capstone Project II — MM432",
      "code": "MM432",
      "credits": 3,
      "source_kind": "own",
@@ -1161,7 +1161,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة IT Fundamentals — IT111",
+     "title": "IT Fundamentals",
      "code": "IT111",
      "credits": 4,
      "source_kind": "own",
@@ -1172,7 +1172,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Graphics — CS351",
+     "title": "Computer Graphics",
      "code": "CS351",
      "credits": 4,
      "source_kind": "own",
@@ -1183,7 +1183,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Software Engineering — CS391",
+     "title": "Software Engineering",
      "code": "CS391",
      "credits": 4,
      "source_kind": "own",
@@ -1194,7 +1194,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Computer Networks — IT351",
+     "title": "Computer Networks",
      "code": "IT351",
      "credits": 4,
      "source_kind": "own",
@@ -1205,7 +1205,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 4  — CS322",
+     "title": "4 ",
      "code": "CS322",
      "credits": 4,
      "source_kind": "own",
@@ -1216,7 +1216,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — IS453",
+     "title": "Capstone Project II — IS453",
      "code": "IS453",
      "credits": 4,
      "source_kind": "own",
@@ -1227,7 +1227,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة English Language I — HUM222",
+     "title": "English Language I",
      "code": "HUM222",
      "credits": 1,
      "source_kind": "own",
@@ -1238,7 +1238,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة English Language II — HUM223",
+     "title": "English Language II",
      "code": "HUM223",
      "credits": 2,
      "source_kind": "own",
@@ -1249,7 +1249,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mathematics II — MATH213",
+     "title": "Mathematics II — MATH213",
      "code": "MATH213",
      "credits": 2,
      "source_kind": "own",
@@ -1260,7 +1260,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mathematics III — MATH312",
+     "title": "Mathematics III — MATH312",
      "code": "MATH312",
      "credits": 3,
      "source_kind": "own",
@@ -1271,7 +1271,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics I — PHY212",
+     "title": "Physics I — PHY212",
      "code": "PHY212",
      "credits": 1,
      "source_kind": "own",
@@ -1282,7 +1282,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics II — PHY213",
+     "title": "Physics II — PHY213",
      "code": "PHY213",
      "credits": 2,
      "source_kind": "own",
@@ -1293,7 +1293,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — CS512",
+     "title": "Capstone Project I — CS512",
      "code": "CS512",
      "credits": 1,
      "source_kind": "own",
@@ -1304,7 +1304,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — CS513",
+     "title": "Capstone Project II — CS513",
      "code": "CS513",
      "credits": 2,
      "source_kind": "own",
@@ -1315,7 +1315,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — IS562",
+     "title": "Capstone Project I — IS562",
      "code": "IS562",
      "credits": 1,
      "source_kind": "own",
@@ -1326,7 +1326,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — IS563",
+     "title": "Capstone Project I — IS563",
      "code": "IS563",
      "credits": 2,
      "source_kind": "own",
@@ -1337,7 +1337,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — IT572",
+     "title": "Capstone Project I — IT572",
      "code": "IT572",
      "credits": 1,
      "source_kind": "own",
@@ -1348,7 +1348,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — IT573",
+     "title": "Capstone Project II — IT573",
      "code": "IT573",
      "credits": 2,
      "source_kind": "own",
@@ -1359,7 +1359,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project I — MM542",
+     "title": "Capstone Project I — MM542",
      "code": "MM542",
      "credits": 1,
      "source_kind": "own",
@@ -1370,7 +1370,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Capstone Project II — MM543",
+     "title": "Capstone Project II — MM543",
      "code": "MM543",
      "credits": 2,
      "source_kind": "own",
@@ -1391,7 +1391,7 @@
    "program_type": "برنامج",
    "courses": [
     {
-     "title": "مراجعة 1 ‫رياضيات‬ Mathematics I — MATH101",
+     "title": "1 ‫رياضيات‬ Mathematics I",
      "code": "MATH101",
      "credits": 3,
      "source_kind": "own",
@@ -1402,7 +1402,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 2‫رياضيات‬ Mathematics II — MATH102",
+     "title": "2‫رياضيات‬ Mathematics II",
      "code": "MATH102",
      "credits": 3,
      "source_kind": "own",
@@ -1413,7 +1413,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 1‫الفيزياء‬ Physics I — PHYS101",
+     "title": "1‫الفيزياء‬ Physics I",
      "code": "PHYS101",
      "credits": 3,
      "source_kind": "own",
@@ -1424,7 +1424,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 2‫الفيزياء‬ Physics II — PHYS102",
+     "title": "2‫الفيزياء‬ Physics II",
      "code": "PHYS102",
      "credits": 3,
      "source_kind": "own",
@@ -1435,7 +1435,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫الإلكترونيات‬ Electronics — EE101",
+     "title": "‫الإلكترونيات‬ Electronics",
      "code": "EE101",
      "credits": 3,
      "source_kind": "own",
@@ -1446,7 +1446,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫الدوائر الرقمية‬ Digital Circuits — EE102",
+     "title": "‫الدوائر الرقمية‬ Digital Circuits",
      "code": "EE102",
      "credits": 2,
      "source_kind": "own",
@@ -1457,7 +1457,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫االحتماالت واالحصاء‬ Probability and Statistics — MATH202",
+     "title": "‫االحتماالت واالحصاء‬ Probability and Statistics",
      "code": "MATH202",
      "credits": 2,
      "source_kind": "own",
@@ -1468,7 +1468,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫هياكل متقطعة‬ Discrete Structures — CS201",
+     "title": "‫هياكل متقطعة‬ Discrete Structures",
      "code": "CS201",
      "credits": 3,
      "source_kind": "own",
@@ -1479,7 +1479,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 3‫رياضيات‬ Mathematics III — MATH201",
+     "title": "3‫رياضيات‬ Mathematics III",
      "code": "MATH201",
      "credits": 3,
      "source_kind": "own",
@@ -1490,7 +1490,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫تحليل عددي‬ Numerical Analysis — MATH301",
+     "title": "‫تحليل عددي‬ Numerical Analysis",
      "code": "MATH301",
      "credits": 3,
      "source_kind": "own",
@@ -1501,7 +1501,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫بحوث عمليات‬ Operation Research — CS301",
+     "title": "‫بحوث عمليات‬ Operation Research",
      "code": "CS301",
      "credits": 3,
      "source_kind": "own",
@@ -1512,7 +1512,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫النمذجة واملحاكاه‬ Simulation and Modeling — CS302",
+     "title": "‫النمذجة واملحاكاه‬ Simulation and Modeling",
      "code": "CS302",
      "credits": 3,
      "source_kind": "own",
@@ -1523,7 +1523,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫معالجة االشارات الرقمية‬ Digital Signal Processing — EE201",
+     "title": "‫معالجة االشارات الرقمية‬ Digital Signal Processing",
      "code": "EE201",
      "credits": 3,
      "source_kind": "own",
@@ -1534,7 +1534,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة ‫التدريب امليدانى‬ Field Training — SE341",
+     "title": "‫التدريب امليدانى‬ Field Training",
      "code": "SE341",
      "credits": 3,
      "source_kind": "own",
@@ -1545,7 +1545,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 1‫مشروع التخرج‬ Capstone Project I — SE432",
+     "title": "1‫مشروع التخرج‬ Capstone Project I",
      "code": "SE432",
      "credits": 3,
      "source_kind": "own",
@@ -1556,7 +1556,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة 2‫مشروع التخرج‬ Capstone Project I — SE433",
+     "title": "2‫مشروع التخرج‬ Capstone Project I",
      "code": "SE433",
      "credits": 3,
      "source_kind": "own",
@@ -1567,7 +1567,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة IT Fundamentals — IT101",
+     "title": "IT Fundamentals",
      "code": "IT101",
      "credits": 3,
      "source_kind": "own",
@@ -1611,7 +1611,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Software Construction — SE332",
+     "title": "Software Construction",
      "code": "SE332",
      "credits": 3,
      "source_kind": "own",
@@ -1644,7 +1644,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Agile Methods — SE333",
+     "title": "Agile Methods",
      "code": "SE333",
      "credits": 3,
      "source_kind": "own",
@@ -1699,7 +1699,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics I — PHY101",
+     "title": "Physics I",
      "code": "PHY101",
      "credits": 1,
      "source_kind": "own",
@@ -1710,7 +1710,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Physics II — PHY102",
+     "title": "Physics II",
      "code": "PHY102",
      "credits": 2,
      "source_kind": "own",
@@ -1731,7 +1731,7 @@
    "program_type": "إضافي",
    "courses": [
     {
-     "title": "مراجعة Web Applications Engineering — IT472",
+     "title": "Web Applications Engineering",
      "code": "IT472",
      "credits": 3,
      "source_kind": "own",
@@ -1742,7 +1742,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Software Quality Assurance and Testing — SE422",
+     "title": "Software Quality Assurance and Testing",
      "code": "SE422",
      "credits": 3,
      "source_kind": "own",
@@ -1753,7 +1753,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mining Software Engneering Data — SE421",
+     "title": "Mining Software Engneering Data",
      "code": "SE421",
      "credits": 3,
      "source_kind": "own",
@@ -1764,7 +1764,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Mobile Software Design — SE431",
+     "title": "Mobile Software Design",
      "code": "SE431",
      "credits": 3,
      "source_kind": "own",
@@ -1775,7 +1775,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Embedded Systems Software Design — SE434",
+     "title": "Embedded Systems Software Design",
      "code": "SE434",
      "credits": 3,
      "source_kind": "own",
@@ -1786,7 +1786,7 @@
      "source_page": null
     },
     {
-     "title": "مراجعة Global Software Development — SE441",
+     "title": "Global Software Development",
      "code": "SE441",
      "credits": 3,
      "source_kind": "own",
