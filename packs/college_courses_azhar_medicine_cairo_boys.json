@@ -1,0 +1,648 @@
+{
+ "version": 1,
+ "updated": "2026-12-31",
+ "university": "azhar",
+ "university_name": "جامعة الأزهر",
+ "college": "medicine_cairo_boys",
+ "college_name": "كلية الطب (بنين، القاهرة) — بكالوريوس الطب والجراحة MBBCh",
+ "note": "مقررات برنامج MBBCh من مواصفات البرنامج الرسمية (2020-2021) المنشورة على موقع كلية طب الأزهر.",
+ "coverage_note": "المصدر: PROGRAM SPECIFICATION FOR MBBCH (2020-2021) — كلية الطب، جامعة الأزهر (القاهرة)، 35 صفحة، بطبقة نص. قائمة المقررات في ص 3-4 بعمودين: Academic Courses (14 مقرر) وClinical Courses (24 مقرر) = 38 صف. المواصفات مش بتطبع ساعات معتمدة لكل مقرر ولا توزيع على فصول/سنوات، فـcredits = null وterm_scope = null، والسبب مسجّل في كل صف. البرنامج 6 سنوات و5200 ساعة إجمالًا (Program Levels). المقررات اللي ليها أكتر من كود (Anatomy 102/202 · Islamic Science ب8 أكواد) مسجلة صف واحد بأكوادها كلها في codes_printed — مفيش دمج ومفيش اختراع.",
+ "counts": {
+  "own_source": 38,
+  "shared_source": 0,
+  "total": 38
+ },
+ "programs": [
+  {
+   "name": "برنامج بكالوريوس الطب والجراحة (MBBCh)",
+   "courses": [
+    {
+     "title": "ANATOMY and EMBRYOLOGY",
+     "code": "102-Ana",
+     "codes_printed": [
+      "102-Ana",
+      "202-Ana"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (102-Ana · 202-Ana) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "MEDICAL PHYSIOLOGY",
+     "code": "103-Phys",
+     "codes_printed": [
+      "103-Phys",
+      "203-Phys"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (103-Phys · 203-Phys) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "MEDICAL BIOCHEMISTRY",
+     "code": "101-Bio",
+     "codes_printed": [
+      "101-Bio",
+      "201-Bio"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (101-Bio · 201-Bio) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "HISTOLOGY",
+     "code": "104-His",
+     "codes_printed": [
+      "104-His",
+      "204-His"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (104-His · 204-His) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "PATHOLOGY",
+     "code": "301-Path",
+     "codes_printed": [
+      "301-Path"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "MEDICAL PHARMACOLOGY",
+     "code": "302-Phar",
+     "codes_printed": [
+      "302-Phar"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "MEDICAL PARASITOLOGY",
+     "code": "303-Para",
+     "codes_printed": [
+      "303-Para"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "MEDICAL MICROBIOLOGY",
+     "code": "304-Micro",
+     "codes_printed": [
+      "304-Micro"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "COMMUNITY ENVIRONMENTAL and OCCUPATIONAL MEDICINE",
+     "code": "402-Com",
+     "codes_printed": [
+      "402-Com"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "FORENSIC MEDICINE and TOXICOLOGY",
+     "code": "401-For",
+     "codes_printed": [
+      "401-For"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "Islamic Science",
+     "code": "105-Eslam",
+     "codes_printed": [
+      "105-Eslam",
+      "106-Eslam",
+      "107-Eslam",
+      "205-Eslam",
+      "206-Eslam",
+      "306-Eslam",
+      "407-Eslam",
+      "408-Eslam"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (105-Eslam · 106-Eslam · 107-Eslam · 205-Eslam · 206-Eslam · 306-Eslam · 407-Eslam · 408-Eslam) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "English Language (Language and translation Faculty)",
+     "code": "108-English",
+     "codes_printed": [
+      "108-English",
+      "208-English"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3,
+     "name_note": "المقرر مطبوع بأكتر من كود (108-English · 208-English) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+    },
+    {
+     "title": "Computer science",
+     "code": "109-Comp",
+     "codes_printed": [
+      "109-Comp"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "Behavioral science",
+     "code": "207-Behav",
+     "codes_printed": [
+      "207-Behav"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Academic Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "academic",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 3
+    },
+    {
+     "title": "OPHTHALMOLOGY",
+     "code": "403-Ophth",
+     "codes_printed": [
+      "403-Ophth"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "EAR NOSE and THROAT",
+     "code": "404-ENT",
+     "codes_printed": [
+      "404-ENT"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "INTERNAL MEDICINE",
+     "code": "501-Med",
+     "codes_printed": [
+      "501-Med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Neurology",
+     "code": "501-Neur-med",
+     "codes_printed": [
+      "501-Neur-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Psychiatry",
+     "code": "501-Psy-med",
+     "codes_printed": [
+      "501-Psy-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Cardio-Vascular Medicine",
+     "code": "501-Car-med",
+     "codes_printed": [
+      "501-Car-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Chest Diseases",
+     "code": "501-Ches-med",
+     "codes_printed": [
+      "501-Ches-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Tropical Medicine",
+     "code": "501-Trop-med",
+     "codes_printed": [
+      "501-Trop-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Dermatology, Venereology and Andrology",
+     "code": "501-Derm-med",
+     "codes_printed": [
+      "501-Derm-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Physical Medicine, Rheumatology and Rehabilitation",
+     "code": "501-Rheu-med",
+     "codes_printed": [
+      "501-Rheu-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Clinical Pathology",
+     "code": "501-Clin-path-med",
+     "codes_printed": [
+      "501-Clin-path-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Pediatrics",
+     "code": "502-Ped",
+     "codes_printed": [
+      "502-Ped"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "General Surgery",
+     "code": "601-Surg-med",
+     "codes_printed": [
+      "601-Surg-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Urology",
+     "code": "601-Uro-surg",
+     "codes_printed": [
+      "601-Uro-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Orthopedics Surgery",
+     "code": "601-ortho-surg",
+     "codes_printed": [
+      "601-ortho-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Neurosurgery",
+     "code": "601-Neur-surg",
+     "codes_printed": [
+      "601-Neur-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Anesthesiology, Intensive Care and Pain Management",
+     "code": "601-Anaesth-surg",
+     "codes_printed": [
+      "601-Anaesth-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Diagnostic Radiology",
+     "code": "601-Rad-surg",
+     "codes_printed": [
+      "601-Rad-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Obstetrics and Gynecology",
+     "code": "602-Ob-Gyn",
+     "codes_printed": [
+      "602-Ob-Gyn"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Vascular surgery",
+     "code": "601-vasc-surg",
+     "codes_printed": [
+      "601-vasc-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Pediatric surgery",
+     "code": "601-pedi-surg",
+     "codes_printed": [
+      "601-pedi-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Surgical Oncology",
+     "code": "601-onco-surg",
+     "codes_printed": [
+      "601-onco-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Geriatric medicine",
+     "code": "501-geri-med",
+     "codes_printed": [
+      "501-geri-med"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    },
+    {
+     "title": "Plastic surgery",
+     "code": "601-plast-surg",
+     "codes_printed": [
+      "601-plast-surg"
+     ],
+     "credits": null,
+     "credit_note": "مواصفات البرنامج مش بتطبع ساعات أو نقاط لكل مقرر — البرنامج كله 5200 ساعة (Program Levels)",
+     "source_kind": "own",
+     "term_scope": null,
+     "term_evidence": "المواصفات بتقسم المقررات لأكاديمية وإكلينيكية (Clinical Courses) بس، مفيش توزيع على فصول أو سنوات",
+     "course_group": "clinical",
+     "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
+     "prerequisite": null,
+     "source_page": 4
+    }
+   ]
+  }
+ ]
+}
