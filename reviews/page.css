@@ -43,3 +43,6 @@ footer.site a{color:var(--mut)}
 .others li a,ul.others li a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-size:16px}
 @media (max-width:560px){h1{font-size:25px}body{font-size:18px}h2{font-size:20px}.wrap{padding:0 14px}}
 @media print{header.site,footer.site,.cta,details.toc{display:none}body{font-size:12pt;background:#fff}section.s{page-break-inside:avoid}}
+
+/* long URLs (source link, filenames) must wrap instead of forcing horizontal scroll */
+.lede,.foot-src,.foot-src a{overflow-wrap:anywhere;word-break:break-word}
