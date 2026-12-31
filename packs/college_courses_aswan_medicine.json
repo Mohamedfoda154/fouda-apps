@@ -4,19 +4,17 @@
  "university": "aswan",
  "university_name": "جامعة أسوان",
  "college": "medicine",
- "college_name": "كلية الطب",
- "note": "مقررات برنامج بكالوريوس الطب والجراحة — كلية الطب، جامعة أسوان، من خريطة المنهج الرسمية داخل اللائحة الداخلية (2023).",
- "coverage_note": "المصدر: اللائحة الداخلية لبرنامج بكالوريوس الطب والجراحة — كلية الطب جامعة أسوان (نسخة 2023، 35 صفحة)، جداول خريطة المنهج في الصفحات 31-35. الملف بيغطي كل وحدات المقررات اللي ليها كود واسم: 45 وحدة على 5 سنوات (كل جدول اتقرأ من صفحته في الـPDF صف صف). اللي بره الملف: 6 مقررات اختيارية (E101* حتى E106*) لأن اللائحة مش بتحدد لها اسم مقرر، ومفيش اختراع. التعديل عن النسخة السابقة (كانت 39 وحدة): اتضافت 6 وحدات كانت ناقصة (MED304 وMED407–MED411)، واتصلّحت ساعات معتمدة غلط في 9 صفوف (MED108 1→3.5، MED308 1→4.5، MED401 1→10.5، MED402 1→10.5، MED501 1→9، MED502 1→12، MED503 2→6، MED504 3→9، MED506 4→9)، واتصلّح الفصل الدراسي لـ10 صفوف (MED205–MED209 وMED305–MED309 كانوا t1 والصح t2)، واتكملت عناوين مقطوعة (Pediatrics 1، Medicine 1، Family medicine 1، Introduction to Patient Care 1/2). السنوات الأربع الأولى بتحدد الفصل صريح (t1/t2)؛ السنة الخامسة اللائحة بتقسّمها جدولين (24 أسبوع و22 أسبوع) من غير تسمية فصل، فالفصل فيها null. | 2026-12-31: 2 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
+ "college_name": "كلية الطب — بكالوريوس الطب والجراحة",
+ "note": "مقررات برنامج بكالوريوس الطب والجراحة من اللائحة الداخلية الرسمية (نسخة 2023) — كلية الطب جامعة أسوان.",
+ "coverage_note": "المصدر: اللائحة الداخلية لبرنامج بكالوريوس الطب والجراحة — كلية الطب جامعة أسوان، 2023 (35 صفحة، بطبقة نص، والجداول ص31-35 اتقرأت بصريًا). credits = Credit Points المطبوعة حرفيًا (نظام نقاط). كل ترم اتقفل على مجموعه المطبوع: 29.5 · 29.5 · 29 · 30 · 28 · 28 · 35 · 33 · 36 · 34 = 312 نقطة. الأكواد المطبوعة فيها مسافات داخلية (MED 101) اتشالت المسافات فقط زي قاعدة التطبيق.",
  "counts": {
-  "own_source": 45,
+  "own_source": 51,
   "shared_source": 0,
-  "total": 45
+  "total": 51
  },
  "programs": [
   {
-   "id": "medicine",
    "name": "برنامج بكالوريوس الطب والجراحة",
-   "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
    "courses": [
     {
      "title": "Principles of studying medicine",
@@ -24,10 +22,10 @@
      "credits": 1.5,
      "source_kind": "own",
      "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/First semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/First semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Principles of microscopic and macroscopic structures",
@@ -35,10 +33,10 @@
      "credits": 12,
      "source_kind": "own",
      "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/First semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/First semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Cell biology and function",
@@ -46,10 +44,10 @@
      "credits": 12,
      "source_kind": "own",
      "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/First semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/First semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Ethics, Law & Professionalism",
@@ -57,10 +55,10 @@
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/First semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/First semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Behavioral Medicine",
@@ -68,10 +66,10 @@
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/First semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/First semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Infection and immunity",
@@ -79,10 +77,10 @@
      "credits": 12,
      "source_kind": "own",
      "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/Second semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/Second semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Mechanisms and principles of therapy of diseases",
@@ -90,10 +88,10 @@
      "credits": 12,
      "source_kind": "own",
      "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/Second semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/Second semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
     },
     {
      "title": "Introduction to Patient Care 1",
@@ -101,417 +99,483 @@
      "credits": 3.5,
      "source_kind": "own",
      "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 31 من اللائحة): جدول «First year/Second semester» — العمود Credit Points.",
+     "term_evidence": "لائحة أسوان 2023: First year/Second semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "31"
+     "source_page": null
+    },
+    {
+     "title": "Elective 1",
+     "code": "E101",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t2",
+     "term_evidence": "لائحة أسوان 2023: First year/Second semester",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "title": "Cardiovascular system",
      "code": "MED201",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Third semester» — العمود Credit Points.",
+     "term_scope": "t3",
+     "term_evidence": "لائحة أسوان 2023: Second year/Third semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Skin & Musculoskeletal",
      "code": "MED202",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Third semester» — العمود Credit Points.",
+     "term_scope": "t3",
+     "term_evidence": "لائحة أسوان 2023: Second year/Third semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Gastrointestinal tract",
      "code": "MED203",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Third semester» — العمود Credit Points.",
+     "term_scope": "t3",
+     "term_evidence": "لائحة أسوان 2023: Second year/Third semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
-     "title": "Introduction to Patient Care 2 (MED204)",
+     "title": "Introduction to Patient Care 2",
      "code": "MED204",
      "credits": 2,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Third semester» — العمود Credit Points.",
+     "term_scope": "t3",
+     "term_evidence": "لائحة أسوان 2023: Second year/Third semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Health & illness in the community",
      "code": "MED205",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Fourth semester» — العمود Credit Points.",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Respiratory system",
      "code": "MED206",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Fourth semester» — العمود Credit Points.",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Urinary system",
      "code": "MED207",
      "credits": 4.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Fourth semester» — العمود Credit Points.",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Blood and lymphatic system",
      "code": "MED208",
      "credits": 4.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Fourth semester» — العمود Credit Points.",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
     },
     {
      "title": "Introduction to Patient Care 2 (MED209)",
      "code": "MED209",
      "credits": 2,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 32 من اللائحة): جدول «Second year/Fourth semester» — العمود Credit Points.",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "32"
+     "source_page": null
+    },
+    {
+     "title": "Elective 2",
+     "code": "E102",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t4",
+     "term_evidence": "لائحة أسوان 2023: Second year/Fourth semester",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "title": "Endocrinology, Reproduction & Developmental Biology",
      "code": "MED301",
      "credits": 12,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Fifth Semester» — العمود Credit Points.",
+     "term_scope": "t5",
+     "term_evidence": "لائحة أسوان 2023: Third year/Fifth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Neurosciences",
      "code": "MED302",
      "credits": 12,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Fifth Semester» — العمود Credit Points.",
+     "term_scope": "t5",
+     "term_evidence": "لائحة أسوان 2023: Third year/Fifth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Epidemiology and data management",
      "code": "MED303",
      "credits": 1,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Fifth Semester» — العمود Credit Points.",
+     "term_scope": "t5",
+     "term_evidence": "لائحة أسوان 2023: Third year/Fifth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Evidence-Based Medicine – Fundamentals",
      "code": "MED304",
      "credits": 1,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Fifth Semester» — العمود Credit Points.",
+     "term_scope": "t5",
+     "term_evidence": "لائحة أسوان 2023: Third year/Fifth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
+    },
+    {
+     "title": "Elective 3",
+     "code": "E103",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t5",
+     "term_evidence": "لائحة أسوان 2023: Third year/Fifth Semester",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "title": "Ophthalmology",
      "code": "MED305",
      "credits": 7.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Sixth Semester» — العمود Credit Points.",
+     "term_scope": "t6",
+     "term_evidence": "لائحة أسوان 2023: Third year/Sixth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Ear, Nose & Throat",
      "code": "MED306",
      "credits": 7.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Sixth Semester» — العمود Credit Points.",
+     "term_scope": "t6",
+     "term_evidence": "لائحة أسوان 2023: Third year/Sixth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Forensic Medicine and toxicology",
      "code": "MED307",
      "credits": 7.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Sixth Semester» — العمود Credit Points.",
+     "term_scope": "t6",
+     "term_evidence": "لائحة أسوان 2023: Third year/Sixth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Family medicine 1",
      "code": "MED308",
      "credits": 4.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Sixth Semester» — العمود Credit Points.",
+     "term_scope": "t6",
+     "term_evidence": "لائحة أسوان 2023: Third year/Sixth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Epidemiology and data management Advanced",
      "code": "MED309",
      "credits": 1,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 33 من اللائحة): جدول «Third year/Sixth Semester» — العمود Credit Points.",
+     "term_scope": "t6",
+     "term_evidence": "لائحة أسوان 2023: Third year/Sixth Semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "33"
+     "source_page": null
     },
     {
      "title": "Pediatrics 1",
      "code": "MED401",
      "credits": 10.5,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Medicine 1",
      "code": "MED402",
      "credits": 10.5,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Cardiology",
      "code": "MED403",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Chest",
      "code": "MED404",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Clinical investigations",
      "code": "MED405",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Radiology",
      "code": "MED406",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t1",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / seven semester» — العمود Credit Points.",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
+    },
+    {
+     "title": "Elective 4",
+     "code": "E104",
+     "credits": 2,
+     "source_kind": "own",
+     "term_scope": "t7",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / seven semester",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "title": "Pediatrics 2",
      "code": "MED407",
      "credits": 10.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / eighth semester» — العمود Credit Points.",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Medicine 2",
      "code": "MED408",
      "credits": 10.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / eighth semester» — العمود Credit Points.",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Dermatology",
      "code": "MED409",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / eighth semester» — العمود Credit Points.",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Neurology and Psychiatry",
      "code": "MED410",
      "credits": 4.5,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / eighth semester» — العمود Credit Points.",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
     },
     {
      "title": "Family medicine II",
      "code": "MED411",
      "credits": 3,
      "source_kind": "own",
-     "term_scope": "t2",
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 34 من اللائحة): جدول «Fourth year / eighth semester» — العمود Credit Points.",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "34"
+     "source_page": null
+    },
+    {
+     "title": "Elective 5",
+     "code": "E105",
+     "credits": 1.5,
+     "source_kind": "own",
+     "term_scope": "t8",
+     "term_evidence": "لائحة أسوان 2023: Fourth year / eighth semester",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     },
     {
      "title": "Gynecology 1",
      "code": "MED501",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 24 weeks/ 36 points» — العمود Credit Points.",
+     "term_scope": "t9",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (24 weeks / 36 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Surgery 1",
      "code": "MED502",
      "credits": 12,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 24 weeks/ 36 points» — العمود Credit Points.",
+     "term_scope": "t9",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (24 weeks / 36 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Surgery 2 (Acute emergency)",
      "code": "MED503",
      "credits": 6,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 24 weeks/ 36 points» — العمود Credit Points.",
+     "term_scope": "t9",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (24 weeks / 36 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Surgery 3",
      "code": "MED504",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 24 weeks/ 36 points» — العمود Credit Points.",
+     "term_scope": "t9",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (24 weeks / 36 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Obstetrics",
      "code": "MED505",
      "credits": 12,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 22 weeks/ 34 points» — العمود Credit Points.",
+     "term_scope": "t10",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (22 weeks / 34 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Surgery 4",
      "code": "MED506",
      "credits": 9,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 22 weeks/ 34 points» — العمود Credit Points.",
+     "term_scope": "t10",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (22 weeks / 34 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Orthopedic",
      "code": "MED507",
      "credits": 6,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 22 weeks/ 34 points» — العمود Credit Points.",
+     "term_scope": "t10",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (22 weeks / 34 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
     },
     {
      "title": "Urology",
      "code": "MED508",
      "credits": 6,
      "source_kind": "own",
-     "term_scope": null,
-     "term_evidence": "خريطة المنهج الرسمية (صفحة 35 من اللائحة): جدول «Fifth year: 22 weeks/ 34 points» — العمود Credit Points.",
+     "term_scope": "t10",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (22 weeks / 34 points)",
      "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
      "prerequisite": null,
-     "source_page": "35"
+     "source_page": null
+    },
+    {
+     "title": "Elective 6",
+     "code": "E106",
+     "credits": 1,
+     "source_kind": "own",
+     "term_scope": "t10",
+     "term_evidence": "لائحة أسوان 2023: Fifth year (22 weeks / 34 points)",
+     "source": "https://med.aswu.edu.eg/wp-content/uploads/PDF/Variables/Aswan-University-Faculty-of-Medicine-Regulations-New-2023.pdf",
+     "prerequisite": null,
+     "source_page": null
     }
    ]
   }
