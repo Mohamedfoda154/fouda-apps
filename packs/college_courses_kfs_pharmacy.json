@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "kfs",
  "university_name": "جامعة كفر الشيخ",
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة كفر الشيخ",
  "note": "مقررات كلية الصيدلة (البرنامجان): الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "المصدر: ملفا لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 105 مقررًا موحّدًا بدون تكرار (٧٠ + ٦٩، بينهم ٣٤ مشتركين)، مجموع 256 ساعة. حدود: (١) الفصل غير مربوط بكل صف. (٢) البرنامجان موحّدان في قائمة واحدة لأن حدود البرنامجين مش موثوقة بعد الاستخراج. (٣) الجداول اتقرأت بـpdfplumber. | تحديث: 69 مقرر من 105 اتضاف لهم المستوى والفصل (level/semester) من مواصفات البرنامج 2025؛ الباقي من غير مستوى وفصل لأنهم مش في ملف المواصفات. | تصحيح: term_scope كان قيمة نصية غير قياسية في 69 صف → null.",
+ "coverage_note": "المصدر: ملفا لائحة/خطة كلية الصيدلة — جامعة كفر الشيخ. 105 مقررًا موحّدًا بدون تكرار (٧٠ + ٦٩، بينهم ٣٤ مشتركين)، مجموع 256 ساعة. حدود: (١) الفصل غير مربوط بكل صف. (٢) البرنامجان موحّدان في قائمة واحدة لأن حدود البرنامجين مش موثوقة بعد الاستخراج. (٣) الجداول اتقرأت بـpdfplumber. | تحديث: 69 مقرر من 105 اتضاف لهم المستوى والفصل (level/semester) من مواصفات البرنامج 2025؛ الباقي من غير مستوى وفصل لأنهم مش في ملف المواصفات. | تصحيح: term_scope كان قيمة نصية غير قياسية في 69 صف → null. | 2026-12-31: 20 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "own_source": 105,
   "shared_source": 0,
@@ -232,7 +232,7 @@
      "source_page": null
     },
     {
-     "title": "Quality Control of Pharmaceuticals",
+     "title": "Quality Control of Pharmaceuticals (PA005)",
      "code": "PA005",
      "credits": 3,
      "source_kind": "own",
@@ -287,7 +287,7 @@
      "source_page": null
     },
     {
-     "title": "Quality Control of Pharmaceuticals",
+     "title": "Quality Control of Pharmaceuticals (PA704)",
      "code": "PA704",
      "credits": 3,
      "source_kind": "own",
@@ -309,7 +309,7 @@
      "source_page": null
     },
     {
-     "title": "Biochemistry I",
+     "title": "Biochemistry I (PB302)",
      "code": "PB302",
      "credits": 3,
      "source_kind": "own",
@@ -320,7 +320,7 @@
      "source_page": null
     },
     {
-     "title": "Biochemistry I",
+     "title": "Biochemistry I (PB402)",
      "code": "PB402",
      "credits": 3,
      "source_kind": "own",
@@ -331,7 +331,7 @@
      "source_page": null
     },
     {
-     "title": "Biochemistry II",
+     "title": "Biochemistry II (PB403)",
      "code": "PB403",
      "credits": 3,
      "source_kind": "own",
@@ -342,7 +342,7 @@
      "source_page": null
     },
     {
-     "title": "Biochemistry II",
+     "title": "Biochemistry II (PB503)",
      "code": "PB503",
      "credits": 3,
      "source_kind": "own",
@@ -353,7 +353,7 @@
      "source_page": null
     },
     {
-     "title": "Clinical Biochemistry",
+     "title": "Clinical Biochemistry (PB704)",
      "code": "PB704",
      "credits": 3,
      "source_kind": "own",
@@ -364,7 +364,7 @@
      "source_page": null
     },
     {
-     "title": "Clinical Biochemistry",
+     "title": "Clinical Biochemistry (PB804)",
      "code": "PB804",
      "credits": 3,
      "source_kind": "own",
@@ -397,7 +397,7 @@
      "source_page": null
     },
     {
-     "title": "Pharmaceutical Organic Chemistry II",
+     "title": "Pharmaceutical Organic Chemistry II (PC202)",
      "code": "PC202",
      "credits": 3,
      "source_kind": "own",
@@ -408,7 +408,7 @@
      "source_page": null
     },
     {
-     "title": "Pharmaceutical Organic Chemistry II",
+     "title": "Pharmaceutical Organic Chemistry II (PC303)",
      "code": "PC303",
      "credits": 3,
      "source_kind": "own",
@@ -760,7 +760,7 @@
      "source_page": null
     },
     {
-     "title": "Drug Information",
+     "title": "Drug Information (PO705)",
      "code": "PO705",
      "credits": 2,
      "source_kind": "own",
@@ -771,7 +771,7 @@
      "source_page": null
     },
     {
-     "title": "Drug Information",
+     "title": "Drug Information (PO805)",
      "code": "PO805",
      "credits": 2,
      "source_kind": "own",
@@ -782,7 +782,7 @@
      "source_page": null
     },
     {
-     "title": "Basic & Clinical Toxicology",
+     "title": "Basic & Clinical Toxicology (PO806)",
      "code": "PO806",
      "credits": 3,
      "source_kind": "own",
@@ -793,7 +793,7 @@
      "source_page": null
     },
     {
-     "title": "Basic & clinical Toxicology",
+     "title": "Basic & clinical Toxicology (PO906)",
      "code": "PO906",
      "credits": 3,
      "source_kind": "own",
@@ -914,7 +914,7 @@
      "source_page": null
     },
     {
-     "title": "Community Pharmacy Practice",
+     "title": "Community Pharmacy Practice (PP501)",
      "code": "PP501",
      "credits": 3,
      "source_kind": "own",
@@ -925,7 +925,7 @@
      "source_page": null
     },
     {
-     "title": "Hospital Pharmacy",
+     "title": "Hospital Pharmacy (PP602)",
      "code": "PP602",
      "credits": 3,
      "source_kind": "own",
@@ -958,7 +958,7 @@
      "source_page": null
     },
     {
-     "title": "Hospital Pharmacy",
+     "title": "Hospital Pharmacy (PP802)",
      "code": "PP802",
      "credits": 2,
      "source_kind": "own",
@@ -969,7 +969,7 @@
      "source_page": null
     },
     {
-     "title": "Community Pharmacy Practice",
+     "title": "Community Pharmacy Practice (PP803)",
      "code": "PP803",
      "credits": 3,
      "source_kind": "own",
@@ -1035,7 +1035,7 @@
      "source_page": null
     },
     {
-     "title": "Advanced Drug Delivery Systems",
+     "title": "Advanced Drug Delivery Systems (PT011)",
      "code": "PT011",
      "credits": 2,
      "source_kind": "own",
@@ -1123,7 +1123,7 @@
      "source_page": null
     },
     {
-     "title": "Advanced Drug Delivery Systems",
+     "title": "Advanced Drug Delivery Systems (PT707)",
      "code": "PT707",
      "credits": 2,
      "source_kind": "own",

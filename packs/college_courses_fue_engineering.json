@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "fue",
  "university_name": "جامعة المستقبل",
  "college": "engineering",
  "college_name": "كلية الهندسة والتكنولوجيا — Faculty of Engineering & Technology",
  "note": "مقررات كلية الهندسة والتكنولوجيا (كل البرامج): الكود والاسم الإنجليزي والساعات المعتمدة.",
- "coverage_note": "مقررات كلية الهندسة والتكنولوجيا (كل البرامج): الكود والاسم الإنجليزي والساعات المعتمدة. 201 مقررًا، مجموع 589 ساعة معتمدة. حدود: (١) الصفحة تجمع كل الكليات؛ القسم اتحدد من تسلسل جداول الكلية في الصفحة. (٢) الفصل غير مربوط بكل صف. (٣) الخطة مقروءة من جداول HTML. | **مراجعة 2026-12-29:** رُبط الترم من عناوين الفصول المطبوعة في صفحة الخطط الدراسية (Level N - 1st/2nd semester): اتحدد الترم لـ188 صف من 201، والباقي null لأن الكود مش موجود في جداول الخطة المنشورة أو لأنه ظاهر بأكثر من فصل/برنامج مختلف فمينفعش يُحسم. الترم مسجّل كـt1..t10 حسب (المستوى × 2 + الفصل) وده ترتيب الفصول في الصفحة نفسها.",
+ "coverage_note": "مقررات كلية الهندسة والتكنولوجيا (كل البرامج): الكود والاسم الإنجليزي والساعات المعتمدة. 201 مقررًا، مجموع 589 ساعة معتمدة. حدود: (١) الصفحة تجمع كل الكليات؛ القسم اتحدد من تسلسل جداول الكلية في الصفحة. (٢) الفصل غير مربوط بكل صف. (٣) الخطة مقروءة من جداول HTML. | **مراجعة 2026-12-29:** رُبط الترم من عناوين الفصول المطبوعة في صفحة الخطط الدراسية (Level N - 1st/2nd semester): اتحدد الترم لـ188 صف من 201، والباقي null لأن الكود مش موجود في جداول الخطة المنشورة أو لأنه ظاهر بأكثر من فصل/برنامج مختلف فمينفعش يُحسم. الترم مسجّل كـt1..t10 حسب (المستوى × 2 + الفصل) وده ترتيب الفصول في الصفحة نفسها. | 2026-12-31: 10 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "total": 201,
   "unique_codes": 201,
@@ -518,7 +518,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 1",
+     "title": "Graduation Project 1 (BME498)",
      "code": "BME498",
      "credits": 2,
      "source_kind": "own",
@@ -529,7 +529,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 2",
+     "title": "Graduation Project 2 (BME499)",
      "code": "BME499",
      "credits": 3,
      "source_kind": "own",
@@ -573,7 +573,7 @@
      "source_page": null
     },
     {
-     "title": "Electronics",
+     "title": "Electronics (EED213)",
      "code": "EED213",
      "credits": 3,
      "source_kind": "own",
@@ -606,7 +606,7 @@
      "source_page": null
     },
     {
-     "title": "Electronics",
+     "title": "Electronics (EED219)",
      "code": "EED219",
      "credits": 3,
      "source_kind": "own",
@@ -1090,7 +1090,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 1",
+     "title": "Graduation Project 1 (EED498)",
      "code": "EED498",
      "credits": 2,
      "source_kind": "own",
@@ -1101,7 +1101,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 2",
+     "title": "Graduation Project 2 (EED499)",
      "code": "EED499",
      "credits": 3,
      "source_kind": "own",
@@ -1684,7 +1684,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 1",
+     "title": "Graduation Project 1 (MEC498)",
      "code": "MEC498",
      "credits": 2,
      "source_kind": "own",
@@ -1695,7 +1695,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 2",
+     "title": "Graduation Project 2 (MEC499)",
      "code": "MEC499",
      "credits": 3,
      "source_kind": "own",
@@ -1904,7 +1904,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 1",
+     "title": "Graduation Project 1 (PET498)",
      "code": "PET498",
      "credits": 2,
      "source_kind": "own",
@@ -1915,7 +1915,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project 2",
+     "title": "Graduation Project 2 (PET499)",
      "code": "PET499",
      "credits": 3,
      "source_kind": "own",
