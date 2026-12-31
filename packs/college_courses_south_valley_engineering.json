@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "south_valley",
  "university_name": "جامعة جنوب الوادي",
  "college": "engineering",
  "college_name": "كلية الهندسة بقنا — جامعة جنوب الوادي",
  "note": "مقررات كلية الهندسة بقنا (جامعة جنوب الوادي) من اللائحة الداخلية 2013: الكود والاسم العربي والساعات الأسبوعية.",
- "coverage_note": "المصدر: اللائحة الداخلية لكلية الهندسة بقنا — جامعة جنوب الوادي (2013). 368 كود مقرر، منهم 356 باسم مقروء. اللائحة بتعرض عدد ساعات أسبوعية (محاضرة/تمارين/عملي) وساعات امتحان وتوزيع درجات، مش ساعات معتمدة — فحقل credits مضبوط null. الأسماء عربي والطبقة النصية كانت بحروف عرض (presentation forms) واتوحّدت بـNFKC. الساعات الأسبوعية (محاضرة/تمارين/عملي) موجودة في اللائحة كأعمدة، بس ترتيب الأعمدة في الطبقة النصية RTL ومش مضمون لكل صف، فسبتها null بدل ما أحط أرقام غلط. | تصحيح أسماء: 17 صف اتاخد اسمه من جداول اللائحة نفسها كصور صفحات (12،13،14،18،24،26،29،30،31،32،33،35،56) لأن طبقة النص في اللائحة بتقطع أسماء المقررات. سايب فاضي: MMEM425 — المصدر نفسه بيكتب مكان الاسم «مقرر اختياري (4)» مش اسم مقرر. | تصحيح D1: 224 صف كان اسمه بينتهي بقوس فاضية « )» (اللائحة بتطبع الرقم في قوس زي «الكترونيات (3)» والطبقة النصية بتقلب الأقواس). رجعت لصفحات اللائحة كصور (12–36، 46–47، 54–56، 62–63، 103–104) وقرأت الرقم من صف المقرر نفسه: 92 صف اتضافله الرقم اللي اللائحة طبعتة، و132 صف اللائحة مش بتطبع له رقم فاتشال القوس الغلط بس (الاسم زي ما هو). الأسماء متلمستش: نفس نص المصدر. صفين في اللائحة نفسها مطبوعة بنفس الرقم: MAEA311 وMAEA321 الاتنين «تصميم مركبات (1)» — مش اتغيّر.",
+ "coverage_note": "المصدر: اللائحة الداخلية لكلية الهندسة بقنا — جامعة جنوب الوادي (2013). 368 كود مقرر، منهم 356 باسم مقروء. اللائحة بتعرض عدد ساعات أسبوعية (محاضرة/تمارين/عملي) وساعات امتحان وتوزيع درجات، مش ساعات معتمدة — فحقل credits مضبوط null. الأسماء عربي والطبقة النصية كانت بحروف عرض (presentation forms) واتوحّدت بـNFKC. الساعات الأسبوعية (محاضرة/تمارين/عملي) موجودة في اللائحة كأعمدة، بس ترتيب الأعمدة في الطبقة النصية RTL ومش مضمون لكل صف، فسبتها null بدل ما أحط أرقام غلط. | تصحيح أسماء: 17 صف اتاخد اسمه من جداول اللائحة نفسها كصور صفحات (12،13،14،18،24،26،29،30،31،32،33،35،56) لأن طبقة النص في اللائحة بتقطع أسماء المقررات. سايب فاضي: MMEM425 — المصدر نفسه بيكتب مكان الاسم «مقرر اختياري (4)» مش اسم مقرر. | تصحيح D1: 224 صف كان اسمه بينتهي بقوس فاضية « )» (اللائحة بتطبع الرقم في قوس زي «الكترونيات (3)» والطبقة النصية بتقلب الأقواس). رجعت لصفحات اللائحة كصور (12–36، 46–47، 54–56، 62–63، 103–104) وقرأت الرقم من صف المقرر نفسه: 92 صف اتضافله الرقم اللي اللائحة طبعتة، و132 صف اللائحة مش بتطبع له رقم فاتشال القوس الغلط بس (الاسم زي ما هو). الأسماء متلمستش: نفس نص المصدر. صفين في اللائحة نفسها مطبوعة بنفس الرقم: MAEA311 وMAEA321 الاتنين «تصميم مركبات (1)» — مش اتغيّر. | 2026-12-31: 148 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (real masked electives), 0 rows where the same code repeats (left as they are, no merging).",
  "counts": {
   "own_source": 368,
   "shared_source": 0,
@@ -35,7 +35,7 @@
      "source_page": null
     },
     {
-     "title": "مناقشة",
+     "title": "مناقشة (CGPG425)",
      "code": "CGPG425",
      "credits": null,
      "source_kind": "own",
@@ -46,7 +46,7 @@
      "source_page": null
     },
     {
-     "title": "مناقشة",
+     "title": "مناقشة (CGPS425)",
      "code": "CGPS425",
      "credits": null,
      "source_kind": "own",
@@ -57,7 +57,7 @@
      "source_page": null
     },
     {
-     "title": "مناقشة",
+     "title": "مناقشة (CGPW425)",
      "code": "CGPW425",
      "credits": null,
      "source_kind": "own",
@@ -211,7 +211,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع",
+     "title": "مشروع (COEC416)",
      "code": "COEC416",
      "credits": null,
      "source_kind": "own",
@@ -222,7 +222,7 @@
      "source_page": null
     },
     {
-     "title": "اختبارات كھربیة (4)",
+     "title": "اختبارات كھربیة (4) (COEC421)",
      "code": "COEC421",
      "credits": null,
      "source_kind": "own",
@@ -266,7 +266,7 @@
      "source_page": null
     },
     {
-     "title": "مناقشة",
+     "title": "مناقشة (COEC426)",
      "code": "COEC426",
      "credits": null,
      "source_kind": "own",
@@ -442,7 +442,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ المعالجة المیكروئیة",
+     "title": "مبادئ المعالجة المیكروئیة (COEP3151)",
      "code": "COEP3151",
      "credits": null,
      "source_kind": "own",
@@ -464,7 +464,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (3)",
+     "title": "مقرر اختیاري (3) (CPW424)",
      "code": "CPW424",
      "credits": null,
      "source_kind": "own",
@@ -486,7 +486,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة مدنیة",
+     "title": "ھندسة مدنیة (CPWG122)",
      "code": "CPWG122",
      "credits": null,
      "source_kind": "own",
@@ -508,7 +508,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة النقل والمرور",
+     "title": "ھندسة النقل والمرور (CPWG315)",
      "code": "CPWG315",
      "credits": null,
      "source_kind": "own",
@@ -530,7 +530,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة الطرق والمطارات",
+     "title": "ھندسة الطرق والمطارات (CPWG324)",
      "code": "CPWG324",
      "credits": null,
      "source_kind": "own",
@@ -541,7 +541,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة السكك الحدیدیة",
+     "title": "ھندسة السكك الحدیدیة (CPWG412)",
      "code": "CPWG412",
      "credits": null,
      "source_kind": "own",
@@ -552,7 +552,7 @@
      "source_page": null
     },
     {
-     "title": "التركیبات الصحیة في المباني",
+     "title": "التركیبات الصحیة في المباني (CPWG414)",
      "code": "CPWG414",
      "credits": null,
      "source_kind": "own",
@@ -574,7 +574,7 @@
      "source_page": null
     },
     {
-     "title": "إصلاح وصیانة الطرق",
+     "title": "إصلاح وصیانة الطرق (CPWG4241)",
      "code": "CPWG4241",
      "credits": null,
      "source_kind": "own",
@@ -585,7 +585,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة المطارات",
+     "title": "ھندسة المطارات (CPWG4242)",
      "code": "CPWG4242",
      "credits": null,
      "source_kind": "own",
@@ -596,7 +596,7 @@
      "source_page": null
     },
     {
-     "title": "نظم المعلومات الجغرافیة",
+     "title": "نظم المعلومات الجغرافیة (CPWG4243)",
      "code": "CPWG4243",
      "credits": null,
      "source_kind": "own",
@@ -607,7 +607,7 @@
      "source_page": null
     },
     {
-     "title": "تطبیقات المساحة التصویریة",
+     "title": "تطبیقات المساحة التصویریة (CPWG4244)",
      "code": "CPWG4244",
      "credits": null,
      "source_kind": "own",
@@ -618,7 +618,7 @@
      "source_page": null
     },
     {
-     "title": "الخرائط الرقمیة",
+     "title": "الخرائط الرقمیة (CPWG4245)",
      "code": "CPWG4245",
      "credits": null,
      "source_kind": "own",
@@ -640,7 +640,7 @@
      "source_page": null
     },
     {
-     "title": "التركیبات الصحیة في المباني",
+     "title": "التركیبات الصحیة في المباني (CPWS414)",
      "code": "CPWS414",
      "credits": null,
      "source_kind": "own",
@@ -651,7 +651,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (CPWS416)",
      "code": "CPWS416",
      "credits": null,
      "source_kind": "own",
@@ -662,7 +662,7 @@
      "source_page": null
     },
     {
-     "title": "إصلاح وصیانة الطرق",
+     "title": "إصلاح وصیانة الطرق (CPWS4161)",
      "code": "CPWS4161",
      "credits": null,
      "source_kind": "own",
@@ -673,7 +673,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة المطارات",
+     "title": "ھندسة المطارات (CPWS4162)",
      "code": "CPWS4162",
      "credits": null,
      "source_kind": "own",
@@ -684,7 +684,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة السكك الحدیدیة",
+     "title": "ھندسة السكك الحدیدیة (CPWS4163)",
      "code": "CPWS4163",
      "credits": null,
      "source_kind": "own",
@@ -695,7 +695,7 @@
      "source_page": null
     },
     {
-     "title": "نظم المعلومات الجغرافیة",
+     "title": "نظم المعلومات الجغرافیة (CPWS4164)",
      "code": "CPWS4164",
      "credits": null,
      "source_kind": "own",
@@ -706,7 +706,7 @@
      "source_page": null
     },
     {
-     "title": "تطبیقات المساحة التصویریة",
+     "title": "تطبیقات المساحة التصویریة (CPWS4165)",
      "code": "CPWS4165",
      "credits": null,
      "source_kind": "own",
@@ -717,7 +717,7 @@
      "source_page": null
     },
     {
-     "title": "الخرائط الرقمیة",
+     "title": "الخرائط الرقمیة (CPWS4166)",
      "code": "CPWS4166",
      "credits": null,
      "source_kind": "own",
@@ -739,7 +739,7 @@
      "source_page": null
     },
     {
-     "title": "أسس المساحة الجیودیسیة و",
+     "title": "أسس المساحة الجیودیسیة و (CPWS4177)",
      "code": "CPWS4177",
      "credits": null,
      "source_kind": "own",
@@ -750,7 +750,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (CPWW326)",
      "code": "CPWW326",
      "credits": null,
      "source_kind": "own",
@@ -761,7 +761,7 @@
      "source_page": null
     },
     {
-     "title": "تطبیقات المساحة التصویریة",
+     "title": "تطبیقات المساحة التصویریة (CPWW3261)",
      "code": "CPWW3261",
      "credits": null,
      "source_kind": "own",
@@ -783,7 +783,7 @@
      "source_page": null
     },
     {
-     "title": "الخرائط الرقمیة",
+     "title": "الخرائط الرقمیة (CPWW3263)",
      "code": "CPWW3263",
      "credits": null,
      "source_kind": "own",
@@ -794,7 +794,7 @@
      "source_page": null
     },
     {
-     "title": "أسس المساحة الجیودیسیة و",
+     "title": "أسس المساحة الجیودیسیة و (CPWW3264)",
      "code": "CPWW3264",
      "credits": null,
      "source_kind": "own",
@@ -816,7 +816,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (3)",
+     "title": "مقرر اختیاري (3) (CPWW424)",
      "code": "CPWW424",
      "credits": null,
      "source_kind": "own",
@@ -827,7 +827,7 @@
      "source_page": null
     },
     {
-     "title": "إصلاح وصیانة الطرق",
+     "title": "إصلاح وصیانة الطرق (CPWW4241)",
      "code": "CPWW4241",
      "credits": null,
      "source_kind": "own",
@@ -838,7 +838,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة الطرق والمطارات",
+     "title": "ھندسة الطرق والمطارات (CPWW4242)",
      "code": "CPWW4242",
      "credits": null,
      "source_kind": "own",
@@ -849,7 +849,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة السكك الحدیدیة",
+     "title": "ھندسة السكك الحدیدیة (CPWW4243)",
      "code": "CPWW4243",
      "credits": null,
      "source_kind": "own",
@@ -860,7 +860,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة النقل والمرور",
+     "title": "ھندسة النقل والمرور (CPWW4244)",
      "code": "CPWW4244",
      "credits": null,
      "source_kind": "own",
@@ -904,7 +904,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة",
+     "title": "تحلیلات ھندسیة (CSEG116)",
      "code": "CSEG116",
      "credits": null,
      "source_kind": "own",
@@ -1025,7 +1025,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیل إنشاءات (3)",
+     "title": "تحلیل إنشاءات (3) (CSEG311)",
      "code": "CSEG311",
      "credits": null,
      "source_kind": "own",
@@ -1036,7 +1036,7 @@
      "source_page": null
     },
     {
-     "title": "خرسانة مسلحة (3)",
+     "title": "خرسانة مسلحة (3) (CSEG312)",
      "code": "CSEG312",
      "credits": null,
      "source_kind": "own",
@@ -1047,7 +1047,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة (1)",
+     "title": "منشآت معدنیة (1) (CSEG313)",
      "code": "CSEG313",
      "credits": null,
      "source_kind": "own",
@@ -1058,7 +1058,7 @@
      "source_page": null
     },
     {
-     "title": "عقود ومواصفات",
+     "title": "عقود ومواصفات (CSEG314)",
      "code": "CSEG314",
      "credits": null,
      "source_kind": "own",
@@ -1069,7 +1069,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة (2)",
+     "title": "منشآت معدنیة (2) (CSEG321)",
      "code": "CSEG321",
      "credits": null,
      "source_kind": "own",
@@ -1080,7 +1080,7 @@
      "source_page": null
     },
     {
-     "title": "خرسانة مسلحة (4)",
+     "title": "خرسانة مسلحة (4) (CSEG322)",
      "code": "CSEG322",
      "credits": null,
      "source_kind": "own",
@@ -1102,7 +1102,7 @@
      "source_page": null
     },
     {
-     "title": "كباري معدنیة",
+     "title": "كباري معدنیة (CSEG413)",
      "code": "CSEG413",
      "credits": null,
      "source_kind": "own",
@@ -1113,7 +1113,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة التشیید",
+     "title": "ھندسة التشیید (CSEG415)",
      "code": "CSEG415",
      "credits": null,
      "source_kind": "own",
@@ -1124,7 +1124,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (CSEG416)",
      "code": "CSEG416",
      "credits": null,
      "source_kind": "own",
@@ -1135,7 +1135,7 @@
      "source_page": null
     },
     {
-     "title": "فحص وصیانة المنشآت",
+     "title": "فحص وصیانة المنشآت (CSEG4161)",
      "code": "CSEG4161",
      "credits": null,
      "source_kind": "own",
@@ -1157,7 +1157,7 @@
      "source_page": null
     },
     {
-     "title": "التكنولوجیا المتقدمة لمواد التشیید",
+     "title": "التكنولوجیا المتقدمة لمواد التشیید (CSEG4163)",
      "code": "CSEG4163",
      "credits": null,
      "source_kind": "own",
@@ -1179,7 +1179,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیل الإنشاءات المتقدمة",
+     "title": "تحلیل الإنشاءات المتقدمة (CSEG4165)",
      "code": "CSEG4165",
      "credits": null,
      "source_kind": "own",
@@ -1190,7 +1190,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة المشروعات المتقدمة",
+     "title": "إدارة المشروعات المتقدمة (CSEG4166)",
      "code": "CSEG4166",
      "credits": null,
      "source_kind": "own",
@@ -1201,7 +1201,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة الأساسات المتقدمة",
+     "title": "ھندسة الأساسات المتقدمة (CSEG4167)",
      "code": "CSEG4167",
      "credits": null,
      "source_kind": "own",
@@ -1212,7 +1212,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة متقدمة",
+     "title": "منشآت معدنیة متقدمة (CSEG4168)",
      "code": "CSEG4168",
      "credits": null,
      "source_kind": "own",
@@ -1223,7 +1223,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة مشروعات وحساب كمیات",
+     "title": "إدارة مشروعات وحساب كمیات (CSEG423)",
      "code": "CSEG423",
      "credits": null,
      "source_kind": "own",
@@ -1234,7 +1234,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیل إنشاءات (3)",
+     "title": "تحلیل إنشاءات (3) (CSES311)",
      "code": "CSES311",
      "credits": null,
      "source_kind": "own",
@@ -1245,7 +1245,7 @@
      "source_page": null
     },
     {
-     "title": "خرسانة مسلحة (3)",
+     "title": "خرسانة مسلحة (3) (CSES312)",
      "code": "CSES312",
      "credits": null,
      "source_kind": "own",
@@ -1256,7 +1256,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة (1)",
+     "title": "منشآت معدنیة (1) (CSES313)",
      "code": "CSES313",
      "credits": null,
      "source_kind": "own",
@@ -1267,7 +1267,7 @@
      "source_page": null
     },
     {
-     "title": "عقود ومواصفات",
+     "title": "عقود ومواصفات (CSES314)",
      "code": "CSES314",
      "credits": null,
      "source_kind": "own",
@@ -1278,7 +1278,7 @@
      "source_page": null
     },
     {
-     "title": "فحص وصیانة المنشآت",
+     "title": "فحص وصیانة المنشآت (CSES315)",
      "code": "CSES315",
      "credits": null,
      "source_kind": "own",
@@ -1289,7 +1289,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة (2)",
+     "title": "منشآت معدنیة (2) (CSES321)",
      "code": "CSES321",
      "credits": null,
      "source_kind": "own",
@@ -1300,7 +1300,7 @@
      "source_page": null
     },
     {
-     "title": "خرسانة مسلحة (4)",
+     "title": "خرسانة مسلحة (4) (CSES322)",
      "code": "CSES322",
      "credits": null,
      "source_kind": "own",
@@ -1322,7 +1322,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (CSES326)",
      "code": "CSES326",
      "credits": null,
      "source_kind": "own",
@@ -1333,7 +1333,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیل الإنشاءات المتقدمة",
+     "title": "تحلیل الإنشاءات المتقدمة (CSES3261)",
      "code": "CSES3261",
      "credits": null,
      "source_kind": "own",
@@ -1344,7 +1344,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة المشروعات المتقدمة",
+     "title": "إدارة المشروعات المتقدمة (CSES3262)",
      "code": "CSES3262",
      "credits": null,
      "source_kind": "own",
@@ -1355,7 +1355,7 @@
      "source_page": null
     },
     {
-     "title": "الآلي في الھندسة",
+     "title": "الآلي في الھندسة (CSES411)",
      "code": "CSES411",
      "credits": null,
      "source_kind": "own",
@@ -1377,7 +1377,7 @@
      "source_page": null
     },
     {
-     "title": "كباري معدنیة",
+     "title": "كباري معدنیة (CSES413)",
      "code": "CSES413",
      "credits": null,
      "source_kind": "own",
@@ -1388,7 +1388,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة التشیید",
+     "title": "ھندسة التشیید (CSES415)",
      "code": "CSES415",
      "credits": null,
      "source_kind": "own",
@@ -1410,7 +1410,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة مشروعات وحساب كمیات",
+     "title": "إدارة مشروعات وحساب كمیات (CSES423)",
      "code": "CSES423",
      "credits": null,
      "source_kind": "own",
@@ -1421,7 +1421,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (3)",
+     "title": "مقرر اختیاري (3) (CSES424)",
      "code": "CSES424",
      "credits": null,
      "source_kind": "own",
@@ -1432,7 +1432,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة الأساسات المتقدمة",
+     "title": "ھندسة الأساسات المتقدمة (CSES4241)",
      "code": "CSES4241",
      "credits": null,
      "source_kind": "own",
@@ -1443,7 +1443,7 @@
      "source_page": null
     },
     {
-     "title": "منشآت معدنیة متقدمة",
+     "title": "منشآت معدنیة متقدمة (CSES4242)",
      "code": "CSES4242",
      "credits": null,
      "source_kind": "own",
@@ -1465,7 +1465,7 @@
      "source_page": null
     },
     {
-     "title": "عقود ومواصفات",
+     "title": "عقود ومواصفات (CSEW314)",
      "code": "CSEW314",
      "credits": null,
      "source_kind": "own",
@@ -1476,7 +1476,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (CSEW416)",
      "code": "CSEW416",
      "credits": null,
      "source_kind": "own",
@@ -1487,7 +1487,7 @@
      "source_page": null
     },
     {
-     "title": "فحص وصیانة المنشآت",
+     "title": "فحص وصیانة المنشآت (CSEW4161)",
      "code": "CSEW4161",
      "credits": null,
      "source_kind": "own",
@@ -1509,7 +1509,7 @@
      "source_page": null
     },
     {
-     "title": "التكنولوجیا المتقدمة لمواد التشیید",
+     "title": "التكنولوجیا المتقدمة لمواد التشیید (CSEW4163)",
      "code": "CSEW4163",
      "credits": null,
      "source_kind": "own",
@@ -1520,7 +1520,7 @@
      "source_page": null
     },
     {
-     "title": "كباري معدنیة",
+     "title": "كباري معدنیة (CSEW4164)",
      "code": "CSEW4164",
      "credits": null,
      "source_kind": "own",
@@ -1531,7 +1531,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة التشیید",
+     "title": "ھندسة التشیید (CSEW4165)",
      "code": "CSEW4165",
      "credits": null,
      "source_kind": "own",
@@ -1553,7 +1553,7 @@
      "source_page": null
     },
     {
-     "title": "ھندسة مدنیة",
+     "title": "ھندسة مدنیة (CSRG115)",
      "code": "CSRG115",
      "credits": null,
      "source_kind": "own",
@@ -1608,7 +1608,7 @@
      "source_page": null
     },
     {
-     "title": "تصمیم أعمال الري (1)",
+     "title": "تصمیم أعمال الري (1) (CWEG316)",
      "code": "CWEG316",
      "credits": null,
      "source_kind": "own",
@@ -1619,7 +1619,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (CWEG326)",
      "code": "CWEG326",
      "credits": null,
      "source_kind": "own",
@@ -1630,7 +1630,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة الموارد والمنشآت المائیة",
+     "title": "إدارة الموارد والمنشآت المائیة (CWEG3261)",
      "code": "CWEG3261",
      "credits": null,
      "source_kind": "own",
@@ -1652,7 +1652,7 @@
      "source_page": null
     },
     {
-     "title": "ھیدرولیجیا المیاه السطحیة",
+     "title": "ھیدرولیجیا المیاه السطحیة (CWEG3263)",
      "code": "CWEG3263",
      "credits": null,
      "source_kind": "own",
@@ -1707,7 +1707,7 @@
      "source_page": null
     },
     {
-     "title": "تصمیم أعمال الري (1)",
+     "title": "تصمیم أعمال الري (1) (CWES316)",
      "code": "CWES316",
      "credits": null,
      "source_kind": "own",
@@ -1740,7 +1740,7 @@
      "source_page": null
     },
     {
-     "title": "إدارة الموارد والمنشآت المائیة",
+     "title": "إدارة الموارد والمنشآت المائیة (CWEW311)",
      "code": "CWEW311",
      "credits": null,
      "source_kind": "own",
@@ -1762,7 +1762,7 @@
      "source_page": null
     },
     {
-     "title": "ھیدرولیجیا المیاه السطحیة",
+     "title": "ھیدرولیجیا المیاه السطحیة (CWEW315)",
      "code": "CWEW315",
      "credits": null,
      "source_kind": "own",
@@ -1773,7 +1773,7 @@
      "source_page": null
     },
     {
-     "title": "تصمیم أعمال الري (1)",
+     "title": "تصمیم أعمال الري (1) (CWEW316)",
      "code": "CWEW316",
      "credits": null,
      "source_kind": "own",
@@ -1828,7 +1828,7 @@
      "source_page": null
     },
     {
-     "title": "الآلي في الھندسة",
+     "title": "الآلي في الھندسة (CWEW411)",
      "code": "CWEW411",
      "credits": null,
      "source_kind": "own",
@@ -1850,7 +1850,7 @@
      "source_page": null
     },
     {
-     "title": "التركیبات الصحیة في المباني",
+     "title": "التركیبات الصحیة في المباني (CWEW414)",
      "code": "CWEW414",
      "credits": null,
      "source_kind": "own",
@@ -2158,7 +2158,7 @@
      "source_page": null
     },
     {
-     "title": "للبرمجة",
+     "title": "للبرمجة (EPEP322)",
      "code": "EPEP322",
      "credits": null,
      "source_kind": "own",
@@ -2191,7 +2191,7 @@
      "source_page": null
     },
     {
-     "title": "مبادئ المعالجة المیكروئیة",
+     "title": "مبادئ المعالجة المیكروئیة (EPEP3251)",
      "code": "EPEP3251",
      "credits": null,
      "source_kind": "own",
@@ -2257,7 +2257,7 @@
      "source_page": null
     },
     {
-     "title": "الطاقة الجدیدة والمتجددة",
+     "title": "الطاقة الجدیدة والمتجددة (EPEP4151)",
      "code": "EPEP4151",
      "credits": null,
      "source_kind": "own",
@@ -2290,7 +2290,7 @@
      "source_page": null
     },
     {
-     "title": "مشروع",
+     "title": "مشروع (EPEP421)",
      "code": "EPEP421",
      "credits": null,
      "source_kind": "own",
@@ -2301,7 +2301,7 @@
      "source_page": null
     },
     {
-     "title": "اختبارات كھربیة (4)",
+     "title": "اختبارات كھربیة (4) (EPEP422)",
      "code": "EPEP422",
      "credits": null,
      "source_kind": "own",
@@ -2367,7 +2367,7 @@
      "source_page": null
     },
     {
-     "title": "تصمیم مركبات (1)",
+     "title": "تصمیم مركبات (1) (MAEA311)",
      "code": "MAEA311",
      "credits": null,
      "source_kind": "own",
@@ -2378,7 +2378,7 @@
      "source_page": null
     },
     {
-     "title": "محركات المركبات",
+     "title": "محركات المركبات (MAEA312)",
      "code": "MAEA312",
      "credits": null,
      "source_kind": "own",
@@ -2400,7 +2400,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (MAEA314)",
      "code": "MAEA314",
      "credits": null,
      "source_kind": "own",
@@ -2433,7 +2433,7 @@
      "source_page": null
     },
     {
-     "title": "تصمیم مركبات (1)",
+     "title": "تصمیم مركبات (1) (MAEA321)",
      "code": "MAEA321",
      "credits": null,
      "source_kind": "own",
@@ -2444,7 +2444,7 @@
      "source_page": null
     },
     {
-     "title": "محركات المركبات",
+     "title": "محركات المركبات (MAEA322)",
      "code": "MAEA322",
      "credits": null,
      "source_kind": "own",
@@ -2488,7 +2488,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (MAEA327)",
      "code": "MAEA327",
      "credits": null,
      "source_kind": "own",
@@ -2499,7 +2499,7 @@
      "source_page": null
     },
     {
-     "title": "مستمر",
+     "title": "مستمر (MAEA411)",
      "code": "MAEA411",
      "credits": null,
      "source_kind": "own",
@@ -2521,7 +2521,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (3)",
+     "title": "مقرر اختیاري (3) (MAEA413)",
      "code": "MAEA413",
      "credits": null,
      "source_kind": "own",
@@ -2554,7 +2554,7 @@
      "source_page": null
     },
     {
-     "title": "المشروع",
+     "title": "المشروع (MAEA416)",
      "code": "MAEA416",
      "credits": null,
      "source_kind": "own",
@@ -2576,7 +2576,7 @@
      "source_page": null
     },
     {
-     "title": "المشروع",
+     "title": "المشروع (MAEA422)",
      "code": "MAEA422",
      "credits": null,
      "source_kind": "own",
@@ -2620,7 +2620,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (4)",
+     "title": "مقرر اختیاري (4) (MAEA426)",
      "code": "MAEA426",
      "credits": null,
      "source_kind": "own",
@@ -2642,7 +2642,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة (1)",
+     "title": "تحلیلات ھندسیة (1) (MASG112)",
      "code": "MASG112",
      "credits": null,
      "source_kind": "own",
@@ -2653,7 +2653,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة (2)",
+     "title": "تحلیلات ھندسیة (2) (MASG215)",
      "code": "MASG215",
      "credits": null,
      "source_kind": "own",
@@ -2697,7 +2697,7 @@
      "source_page": null
     },
     {
-     "title": "نظریة ماكینات",
+     "title": "نظریة ماكینات (MDP214)",
      "code": "MDP214",
      "credits": null,
      "source_kind": "own",
@@ -2708,7 +2708,7 @@
      "source_page": null
     },
     {
-     "title": "الاھتزازات المیكانیكیة",
+     "title": "الاھتزازات المیكانیكیة (MDPD311)",
      "code": "MDPD311",
      "credits": null,
      "source_kind": "own",
@@ -2807,7 +2807,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (MDPD326)",
      "code": "MDPD326",
      "credits": null,
      "source_kind": "own",
@@ -2862,7 +2862,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیار (3)",
+     "title": "مقرر اختیار (3) (MDPD415)",
      "code": "MDPD415",
      "credits": null,
      "source_kind": "own",
@@ -2873,7 +2873,7 @@
      "source_page": null
     },
     {
-     "title": "المشـــــروع",
+     "title": "المشـــــروع (MDPD416)",
      "code": "MDPD416",
      "credits": null,
      "source_kind": "own",
@@ -2917,7 +2917,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (4)",
+     "title": "مقرر اختیاري (4) (MDPD424)",
      "code": "MDPD424",
      "credits": null,
      "source_kind": "own",
@@ -2939,7 +2939,7 @@
      "source_page": null
     },
     {
-     "title": "المشـــــروع",
+     "title": "المشـــــروع (MDPD426)",
      "code": "MDPD426",
      "credits": null,
      "source_kind": "own",
@@ -2950,7 +2950,7 @@
      "source_page": null
     },
     {
-     "title": "الاھتزازات المیكانیكیة",
+     "title": "الاھتزازات المیكانیكیة (MDPE315)",
      "code": "MDPE315",
      "credits": null,
      "source_kind": "own",
@@ -2961,7 +2961,7 @@
      "source_page": null
     },
     {
-     "title": "مستمرة",
+     "title": "مستمرة (MDPG111)",
      "code": "MDPG111",
      "credits": null,
      "source_kind": "own",
@@ -3038,7 +3038,7 @@
      "source_page": null
     },
     {
-     "title": "مستمرة",
+     "title": "مستمرة (MDPG211)",
      "code": "MDPG211",
      "credits": null,
      "source_kind": "own",
@@ -3049,7 +3049,7 @@
      "source_page": null
     },
     {
-     "title": "نظریة ماكینات",
+     "title": "نظریة ماكینات (MDPG214)",
      "code": "MDPG214",
      "credits": null,
      "source_kind": "own",
@@ -3093,7 +3093,7 @@
      "source_page": null
     },
     {
-     "title": "رسم هندسي",
+     "title": "رسم هندسي (MDPP014)",
      "code": "MDPP014",
      "credits": null,
      "source_kind": "own",
@@ -3104,7 +3104,7 @@
      "source_page": null
     },
     {
-     "title": "رسم هندسي",
+     "title": "رسم هندسي (MDPP021)",
      "code": "MDPP021",
      "credits": null,
      "source_kind": "own",
@@ -3126,7 +3126,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (MDPP316)",
      "code": "MDPP316",
      "credits": null,
      "source_kind": "own",
@@ -3225,7 +3225,7 @@
      "source_page": null
     },
     {
-     "title": "قیاسات واجھزة قیاس",
+     "title": "قیاسات واجھزة قیاس (MMEM326)",
      "code": "MMEM326",
      "credits": null,
      "source_kind": "own",
@@ -3269,7 +3269,7 @@
      "source_page": null
     },
     {
-     "title": "للبرمجة",
+     "title": "للبرمجة (MMEM415)",
      "code": "MMEM415",
      "credits": null,
      "source_kind": "own",
@@ -3280,7 +3280,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیار (3)",
+     "title": "مقرر اختیار (3) (MMEM416)",
      "code": "MMEM416",
      "credits": null,
      "source_kind": "own",
@@ -3291,7 +3291,7 @@
      "source_page": null
     },
     {
-     "title": "المشـــــروع",
+     "title": "المشـــــروع (MMEM417)",
      "code": "MMEM417",
      "credits": null,
      "source_kind": "own",
@@ -3324,7 +3324,7 @@
      "source_page": null
     },
     {
-     "title": "المشـــــروع",
+     "title": "المشـــــروع (MMEM426)",
      "code": "MMEM426",
      "credits": null,
      "source_kind": "own",
@@ -3357,7 +3357,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة (1)",
+     "title": "تحلیلات ھندسیة (1) (MPEG114)",
      "code": "MPEG114",
      "credits": null,
      "source_kind": "own",
@@ -3379,7 +3379,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة (2)",
+     "title": "تحلیلات ھندسیة (2) (MPEG213)",
      "code": "MPEG213",
      "credits": null,
      "source_kind": "own",
@@ -3401,7 +3401,7 @@
      "source_page": null
     },
     {
-     "title": "تحلیلات ھندسیة",
+     "title": "تحلیلات ھندسیة (MPEG216)",
      "code": "MPEG216",
      "credits": null,
      "source_kind": "own",
@@ -3445,7 +3445,7 @@
      "source_page": null
     },
     {
-     "title": "قیاسات واجھزة قیاس",
+     "title": "قیاسات واجھزة قیاس (MPEG225)",
      "code": "MPEG225",
      "credits": null,
      "source_kind": "own",
@@ -3467,7 +3467,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (MPEM316)",
      "code": "MPEM316",
      "credits": null,
      "source_kind": "own",
@@ -3566,7 +3566,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (1)",
+     "title": "مقرر اختیاري (1) (MPEP316)",
      "code": "MPEP316",
      "credits": null,
      "source_kind": "own",
@@ -3621,7 +3621,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (2)",
+     "title": "مقرر اختیاري (2) (MPEP326)",
      "code": "MPEP326",
      "credits": null,
      "source_kind": "own",
@@ -3643,7 +3643,7 @@
      "source_page": null
     },
     {
-     "title": "محطات تولید الطاقة",
+     "title": "محطات تولید الطاقة (MPEP412)",
      "code": "MPEP412",
      "credits": null,
      "source_kind": "own",
@@ -3676,7 +3676,7 @@
      "source_page": null
     },
     {
-     "title": "الطاقة الجدیدة والمتجددة",
+     "title": "الطاقة الجدیدة والمتجددة (MPEP415)",
      "code": "MPEP415",
      "credits": null,
      "source_kind": "own",
@@ -3687,7 +3687,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (3)",
+     "title": "مقرر اختیاري (3) (MPEP416)",
      "code": "MPEP416",
      "credits": null,
      "source_kind": "own",
@@ -3698,7 +3698,7 @@
      "source_page": null
     },
     {
-     "title": "مستمر",
+     "title": "مستمر (MPEP417)",
      "code": "MPEP417",
      "credits": null,
      "source_kind": "own",
@@ -3753,7 +3753,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختیاري (4)",
+     "title": "مقرر اختیاري (4) (MPEP425)",
      "code": "MPEP425",
      "credits": null,
      "source_kind": "own",
@@ -3764,7 +3764,7 @@
      "source_page": null
     },
     {
-     "title": "الطاقة الجدیدة والمتجددة",
+     "title": "الطاقة الجدیدة والمتجددة (MPEP4251)",
      "code": "MPEP4251",
      "credits": null,
      "source_kind": "own",
@@ -3775,7 +3775,7 @@
      "source_page": null
     },
     {
-     "title": "مناقشة",
+     "title": "مناقشة (MPEP426)",
      "code": "MPEP426",
      "credits": null,
      "source_kind": "own",
@@ -3808,7 +3808,7 @@
      "source_page": null
     },
     {
-     "title": "محطات تولید الطاقة",
+     "title": "محطات تولید الطاقة (PMEP412)",
      "code": "PMEP412",
      "credits": null,
      "source_kind": "own",
@@ -3819,7 +3819,7 @@
      "source_page": null
     },
     {
-     "title": "محطات تولید الطاقة",
+     "title": "محطات تولید الطاقة (PMEP422)",
      "code": "PMEP422",
      "credits": null,
      "source_kind": "own",
@@ -3885,7 +3885,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCA325)",
      "code": "UNCA325",
      "credits": null,
      "source_kind": "own",
@@ -3896,7 +3896,7 @@
      "source_page": null
     },
     {
-     "title": "ورعایة",
+     "title": "ورعایة (UNCD323)",
      "code": "UNCD323",
      "credits": null,
      "source_kind": "own",
@@ -3973,7 +3973,7 @@
      "source_page": null
     },
     {
-     "title": "ورعایة",
+     "title": "ورعایة (UNCG325)",
      "code": "UNCG325",
      "credits": null,
      "source_kind": "own",
@@ -3984,7 +3984,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCM325)",
      "code": "UNCM325",
      "credits": null,
      "source_kind": "own",
@@ -4017,7 +4017,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCP323)",
      "code": "UNCP323",
      "credits": null,
      "source_kind": "own",
@@ -4039,7 +4039,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCP326)",
      "code": "UNCP326",
      "credits": null,
      "source_kind": "own",
@@ -4050,7 +4050,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCS325)",
      "code": "UNCS325",
      "credits": null,
      "source_kind": "own",
@@ -4061,7 +4061,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس ورعایة عمالیة",
+     "title": "علم نفس ورعایة عمالیة (UNCW325)",
      "code": "UNCW325",
      "credits": null,
      "source_kind": "own",

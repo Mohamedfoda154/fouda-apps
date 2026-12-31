@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "alsun",
  "college_name": "كلية الألسن — جامعة المنيا",
  "note": "مقررات كلية الألسن بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=13). الصفوف الخام في جدول الكلية: 2839. اتشال 64 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و54 صف «غير مفعل». اتشال 31 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2054 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و7 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 636 مقرر في 8 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صف واحد: «مطالعات ومقال (1» ← «مطالعات ومقال (1)» — قوس مقفول ناقص في بوابة المقررات.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=13). الصفوف الخام في جدول الكلية: 2839. اتشال 64 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و54 صف «غير مفعل». اتشال 31 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2054 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و7 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 636 مقرر في 8 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. تصحيح صف واحد: «مطالعات ومقال (1» ← «مطالعات ومقال (1)» — قوس مقفول ناقص في بوابة المقررات. | 2026-12-31: 366 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 2 rows with no code (real masked electives), 0 rows where the same code repeats (left as they are, no merging).",
  "counts": {
   "programs": 8,
   "courses": 636
@@ -76,7 +76,7 @@
      "source_page": null
     },
     {
-     "title": "دراما- فصل دراسى ثانى",
+     "title": "دراما- فصل دراسى ثانى (ﺠــ 323)",
      "code": "ﺠــ 323",
      "credits": null,
      "source_kind": "own",
@@ -87,7 +87,7 @@
      "source_page": null
     },
     {
-     "title": "شعر ونقد- فصل دراسى ثانى",
+     "title": "شعر ونقد- فصل دراسى ثانى (ﺠــ 324)",
      "code": "ﺠــ 324",
      "credits": null,
      "source_kind": "own",
@@ -109,7 +109,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ﺠــ 326)",
      "code": "ﺠــ 326",
      "credits": null,
      "source_kind": "own",
@@ -120,7 +120,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ﺠــ 417)",
      "code": "ﺠــ 417",
      "credits": null,
      "source_kind": "own",
@@ -142,7 +142,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (ﺠــ 421)",
      "code": "ﺠــ 421",
      "credits": null,
      "source_kind": "own",
@@ -153,7 +153,7 @@
      "source_page": null
     },
     {
-     "title": "قصة ونثر- فصل دراسى ثانى",
+     "title": "قصة ونثر- فصل دراسى ثانى (ﺠــ 422)",
      "code": "ﺠــ 422",
      "credits": null,
      "source_kind": "own",
@@ -164,7 +164,7 @@
      "source_page": null
     },
     {
-     "title": "مقال- فصل دراسى ثانى",
+     "title": "مقال- فصل دراسى ثانى (ﺠــ 423)",
      "code": "ﺠــ 423",
      "credits": null,
      "source_kind": "own",
@@ -186,7 +186,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ﺠــ 425)",
      "code": "ﺠــ 425",
      "credits": null,
      "source_kind": "own",
@@ -197,7 +197,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (ﺠــ 111)",
      "code": "ﺠــ 111",
      "credits": null,
      "source_kind": "own",
@@ -208,7 +208,7 @@
      "source_page": null
     },
     {
-     "title": "مقال- فصل دراسى ثانى",
+     "title": "مقال- فصل دراسى ثانى (ﺠــ 122)",
      "code": "ﺠــ 122",
      "credits": null,
      "source_kind": "own",
@@ -219,7 +219,7 @@
      "source_page": null
     },
     {
-     "title": "دراما- فصل دراسى ثانى",
+     "title": "دراما- فصل دراسى ثانى (ﺠــ 123)",
      "code": "ﺠــ 123",
      "credits": null,
      "source_kind": "own",
@@ -230,7 +230,7 @@
      "source_page": null
     },
     {
-     "title": "شعر ونقد- فصل دراسى ثانى",
+     "title": "شعر ونقد- فصل دراسى ثانى (ﺠــ 124)",
      "code": "ﺠــ 124",
      "credits": null,
      "source_kind": "own",
@@ -252,7 +252,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ﺠــ 126)",
      "code": "ﺠــ 126",
      "credits": null,
      "source_kind": "own",
@@ -263,7 +263,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ﺠــ 116)",
      "code": "ﺠــ 116",
      "credits": null,
      "source_kind": "own",
@@ -274,7 +274,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (ﺠــ 221)",
      "code": "ﺠــ 221",
      "credits": null,
      "source_kind": "own",
@@ -285,7 +285,7 @@
      "source_page": null
     },
     {
-     "title": "مقال- فصل دراسى ثانى",
+     "title": "مقال- فصل دراسى ثانى (ﺠــ 222)",
      "code": "ﺠــ 222",
      "credits": null,
      "source_kind": "own",
@@ -296,7 +296,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ﺠــ 217)",
      "code": "ﺠــ 217",
      "credits": null,
      "source_kind": "own",
@@ -307,7 +307,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (EN1101)",
      "code": "EN1101",
      "credits": null,
      "source_kind": "own",
@@ -318,7 +318,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (EN11202)",
      "code": "EN11202",
      "credits": null,
      "source_kind": "own",
@@ -329,7 +329,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (EN1103)",
      "code": "EN1103",
      "credits": null,
      "source_kind": "own",
@@ -340,7 +340,7 @@
      "source_page": null
     },
     {
-     "title": "نثر وقصه- ترم اول",
+     "title": "نثر وقصه- ترم اول (EN1107)",
      "code": "EN1107",
      "credits": null,
      "source_kind": "own",
@@ -351,7 +351,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (EN1106)",
      "code": "EN1106",
      "credits": null,
      "source_kind": "own",
@@ -362,7 +362,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (EN1108)",
      "code": "EN1108",
      "credits": null,
      "source_kind": "own",
@@ -373,7 +373,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- ترم اول",
+     "title": "دراسات لغوية- ترم اول (EN11205)",
      "code": "EN11205",
      "credits": null,
      "source_kind": "own",
@@ -384,7 +384,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (EN2104)",
      "code": "EN2104",
      "credits": null,
      "source_kind": "own",
@@ -395,7 +395,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (EN2103)",
      "code": "EN2103",
      "credits": null,
      "source_kind": "own",
@@ -406,7 +406,7 @@
      "source_page": null
     },
     {
-     "title": "دراما- ترم اول",
+     "title": "دراما- ترم اول (EN2105)",
      "code": "EN2105",
      "credits": null,
      "source_kind": "own",
@@ -417,7 +417,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (EN2107)",
      "code": "EN2107",
      "credits": null,
      "source_kind": "own",
@@ -439,7 +439,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (EN3103)",
      "code": "EN3103",
      "credits": null,
      "source_kind": "own",
@@ -450,7 +450,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (EN3106)",
      "code": "EN3106",
      "credits": null,
      "source_kind": "own",
@@ -461,7 +461,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (EN2101)",
      "code": "EN2101",
      "credits": null,
      "source_kind": "own",
@@ -472,7 +472,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (EN3104)",
      "code": "EN3104",
      "credits": null,
      "source_kind": "own",
@@ -483,7 +483,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (EN31202)",
      "code": "EN31202",
      "credits": null,
      "source_kind": "own",
@@ -505,7 +505,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (EN3107)",
      "code": "EN3107",
      "credits": null,
      "source_kind": "own",
@@ -516,7 +516,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (EN3101)",
      "code": "EN3101",
      "credits": null,
      "source_kind": "own",
@@ -527,7 +527,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (EN4101)",
      "code": "EN4101",
      "credits": null,
      "source_kind": "own",
@@ -538,7 +538,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (EN4108)",
      "code": "EN4108",
      "credits": null,
      "source_kind": "own",
@@ -549,7 +549,7 @@
      "source_page": null
     },
     {
-     "title": "دراما- ترم اول",
+     "title": "دراما- ترم اول (EN4105)",
      "code": "EN4105",
      "credits": null,
      "source_kind": "own",
@@ -560,7 +560,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (EN4107)",
      "code": "EN4107",
      "credits": null,
      "source_kind": "own",
@@ -582,7 +582,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (EN41202)",
      "code": "EN41202",
      "credits": null,
      "source_kind": "own",
@@ -604,7 +604,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (EN4104)",
      "code": "EN4104",
      "credits": null,
      "source_kind": "own",
@@ -615,7 +615,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (0)",
      "code": "0",
      "credits": null,
      "source_kind": "own",
@@ -659,7 +659,7 @@
      "source_page": null
     },
     {
-     "title": "قصة ونثر- فصل دراسى ثانى",
+     "title": "قصة ونثر- فصل دراسى ثانى (EN2205)",
      "code": "EN2205",
      "credits": null,
      "source_kind": "own",
@@ -670,7 +670,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (EN1301)",
      "code": "EN1301",
      "credits": null,
      "source_kind": "own",
@@ -681,7 +681,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (EN13202)",
      "code": "EN13202",
      "credits": null,
      "source_kind": "own",
@@ -692,7 +692,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (EN1303)",
      "code": "EN1303",
      "credits": null,
      "source_kind": "own",
@@ -703,7 +703,7 @@
      "source_page": null
     },
     {
-     "title": "نثر وقصه- ترم اول",
+     "title": "نثر وقصه- ترم اول (EN1307)",
      "code": "EN1307",
      "credits": null,
      "source_kind": "own",
@@ -714,7 +714,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (EN1306)",
      "code": "EN1306",
      "credits": null,
      "source_kind": "own",
@@ -725,7 +725,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (EN1308)",
      "code": "EN1308",
      "credits": null,
      "source_kind": "own",
@@ -736,7 +736,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- ترم اول",
+     "title": "دراسات لغوية- ترم اول (EN13205)",
      "code": "EN13205",
      "credits": null,
      "source_kind": "own",
@@ -1043,7 +1043,7 @@
    },
    "courses": [
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (أ 111)",
      "code": "أ 111",
      "credits": null,
      "source_kind": "own",
@@ -1054,7 +1054,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (أ 122)",
      "code": "أ 122",
      "credits": null,
      "source_kind": "own",
@@ -1098,7 +1098,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (أ 126)",
      "code": "أ 126",
      "credits": null,
      "source_kind": "own",
@@ -1109,7 +1109,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (أ 221)",
      "code": "أ 221",
      "credits": null,
      "source_kind": "own",
@@ -1175,7 +1175,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (أ 227)",
      "code": "أ 227",
      "credits": null,
      "source_kind": "own",
@@ -1186,7 +1186,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (أ 228)",
      "code": "أ 228",
      "credits": null,
      "source_kind": "own",
@@ -1197,7 +1197,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (أ 115)",
      "code": "أ 115",
      "credits": null,
      "source_kind": "own",
@@ -1208,7 +1208,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (أ 421)",
      "code": "أ 421",
      "credits": null,
      "source_kind": "own",
@@ -1219,7 +1219,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات- فصل دراسى ثانى",
+     "title": "استماع ومحادثات- فصل دراسى ثانى (أ 422)",
      "code": "أ 422",
      "credits": null,
      "source_kind": "own",
@@ -1230,7 +1230,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر ومسرح)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر ومسرح)- فصل دراسى ثانى (أ 423)",
      "code": "أ 423",
      "credits": null,
      "source_kind": "own",
@@ -1241,7 +1241,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الأدب والحضارة ق 19-20- فصل دراسى ثانى",
+     "title": "تاريخ الأدب والحضارة ق 19-20- فصل دراسى ثانى (أ 424)",
      "code": "أ 424",
      "credits": null,
      "source_kind": "own",
@@ -1252,7 +1252,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى (أ 425)",
      "code": "أ 425",
      "credits": null,
      "source_kind": "own",
@@ -1263,7 +1263,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى (أ 426)",
      "code": "أ 426",
      "credits": null,
      "source_kind": "own",
@@ -1274,7 +1274,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (أ 427)",
      "code": "أ 427",
      "credits": null,
      "source_kind": "own",
@@ -1285,7 +1285,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (أ 418)",
      "code": "أ 418",
      "credits": null,
      "source_kind": "own",
@@ -1307,7 +1307,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (أ 321)",
      "code": "أ 321",
      "credits": null,
      "source_kind": "own",
@@ -1318,7 +1318,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (أ 322)",
      "code": "أ 322",
      "credits": null,
      "source_kind": "own",
@@ -1373,7 +1373,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (أ 327)",
      "code": "أ 327",
      "credits": null,
      "source_kind": "own",
@@ -1384,7 +1384,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (أ 318)",
      "code": "أ 318",
      "credits": null,
      "source_kind": "own",
@@ -1395,7 +1395,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (GR1101)",
      "code": "GR1101",
      "credits": null,
      "source_kind": "own",
@@ -1406,7 +1406,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (GR11202)",
      "code": "GR11202",
      "credits": null,
      "source_kind": "own",
@@ -1417,7 +1417,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية",
+     "title": "دراسات لغوية (GR11205)",
      "code": "GR11205",
      "credits": null,
      "source_kind": "own",
@@ -1428,7 +1428,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى",
+     "title": "حاسب الى (GR1103)",
      "code": "GR1103",
      "credits": null,
      "source_kind": "own",
@@ -1439,7 +1439,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات",
+     "title": "استماع ومحادثات (GR1106)",
      "code": "GR1106",
      "credits": null,
      "source_kind": "own",
@@ -1450,7 +1450,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (GR1107)",
      "code": "GR1107",
      "credits": null,
      "source_kind": "own",
@@ -1461,7 +1461,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (GR2101)",
      "code": "GR2101",
      "credits": null,
      "source_kind": "own",
@@ -1472,7 +1472,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (GR11205)",
      "code": "GR11205",
      "credits": null,
      "source_kind": "own",
@@ -1483,7 +1483,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (GR2108)",
      "code": "GR2108",
      "credits": null,
      "source_kind": "own",
@@ -1494,7 +1494,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (GR2104)",
      "code": "GR2104",
      "credits": null,
      "source_kind": "own",
@@ -1516,7 +1516,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (GR21202)",
      "code": "GR21202",
      "credits": null,
      "source_kind": "own",
@@ -1549,7 +1549,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (GR3108)",
      "code": "GR3108",
      "credits": null,
      "source_kind": "own",
@@ -1560,7 +1560,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (GR31202)",
      "code": "GR31202",
      "credits": null,
      "source_kind": "own",
@@ -1582,7 +1582,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (GR3104)",
      "code": "GR3104",
      "credits": null,
      "source_kind": "own",
@@ -1593,7 +1593,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية",
+     "title": "دراسات لغوية (GR3103)",
      "code": "GR3103",
      "credits": null,
      "source_kind": "own",
@@ -1604,7 +1604,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (GR3101)",
      "code": "GR3101",
      "credits": null,
      "source_kind": "own",
@@ -1659,7 +1659,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (GR4109)",
      "code": "GR4109",
      "credits": null,
      "source_kind": "own",
@@ -1681,7 +1681,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR4104)",
      "code": "FR4104",
      "credits": null,
      "source_kind": "own",
@@ -1725,7 +1725,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (GR41202)",
      "code": "GR41202",
      "credits": null,
      "source_kind": "own",
@@ -1747,7 +1747,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (GR11202)",
      "code": "GR11202",
      "credits": null,
      "source_kind": "own",
@@ -1758,7 +1758,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (GR11205)",
      "code": "GR11205",
      "credits": null,
      "source_kind": "own",
@@ -1769,7 +1769,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات- فصل دراسى ثانى",
+     "title": "استماع ومحادثات- فصل دراسى ثانى (GR4205)",
      "code": "GR4205",
      "credits": null,
      "source_kind": "own",
@@ -1780,7 +1780,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر ومسرح)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر ومسرح)- فصل دراسى ثانى (GR4206)",
      "code": "GR4206",
      "credits": null,
      "source_kind": "own",
@@ -1791,7 +1791,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ الأدب والحضارة ق 19-20- فصل دراسى ثانى",
+     "title": "تاريخ الأدب والحضارة ق 19-20- فصل دراسى ثانى (GR4207)",
      "code": "GR4207",
      "credits": null,
      "source_kind": "own",
@@ -1802,7 +1802,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى (GR4208)",
      "code": "GR4208",
      "credits": null,
      "source_kind": "own",
@@ -1813,7 +1813,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى (GR4209)",
      "code": "GR4209",
      "credits": null,
      "source_kind": "own",
@@ -1824,7 +1824,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (GR4201)",
      "code": "GR4201",
      "credits": null,
      "source_kind": "own",
@@ -1835,7 +1835,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (GR41202)",
      "code": "GR41202",
      "credits": null,
      "source_kind": "own",
@@ -1846,7 +1846,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (GR1301)",
      "code": "GR1301",
      "credits": null,
      "source_kind": "own",
@@ -1857,7 +1857,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (GR13202)",
      "code": "GR13202",
      "credits": null,
      "source_kind": "own",
@@ -1868,7 +1868,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية",
+     "title": "دراسات لغوية (GR13205)",
      "code": "GR13205",
      "credits": null,
      "source_kind": "own",
@@ -1879,7 +1879,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى",
+     "title": "حاسب الى (GR1303)",
      "code": "GR1303",
      "credits": null,
      "source_kind": "own",
@@ -1890,7 +1890,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات",
+     "title": "استماع ومحادثات (GR1306)",
      "code": "GR1306",
      "credits": null,
      "source_kind": "own",
@@ -1901,7 +1901,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (GR1307)",
      "code": "GR1307",
      "credits": null,
      "source_kind": "own",
@@ -1912,7 +1912,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (GR13205)",
      "code": "GR13205",
      "credits": null,
      "source_kind": "own",
@@ -1923,7 +1923,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (GR21202)",
      "code": "GR21202",
      "credits": null,
      "source_kind": "own",
@@ -1934,7 +1934,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (GR31202)",
      "code": "GR31202",
      "credits": null,
      "source_kind": "own",
@@ -2230,7 +2230,7 @@
    },
    "courses": [
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (صــ421)",
      "code": "صــ421",
      "credits": null,
      "source_kind": "own",
@@ -2252,7 +2252,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (دراما)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (دراما)- فصل دراسى ثانى (صــ423)",
      "code": "صــ423",
      "credits": null,
      "source_kind": "own",
@@ -2296,7 +2296,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (صــ427)",
      "code": "صــ427",
      "credits": null,
      "source_kind": "own",
@@ -2307,7 +2307,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (صــ418)",
      "code": "صــ418",
      "credits": null,
      "source_kind": "own",
@@ -2329,7 +2329,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (صــ321)",
      "code": "صــ321",
      "credits": null,
      "source_kind": "own",
@@ -2340,7 +2340,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (صــ322)",
      "code": "صــ322",
      "credits": null,
      "source_kind": "own",
@@ -2351,7 +2351,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (دراما)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (دراما)- فصل دراسى ثانى (صــ323)",
      "code": "صــ323",
      "credits": null,
      "source_kind": "own",
@@ -2395,7 +2395,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (صــ327)",
      "code": "صــ327",
      "credits": null,
      "source_kind": "own",
@@ -2406,7 +2406,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (صــ318)",
      "code": "صــ318",
      "credits": null,
      "source_kind": "own",
@@ -2417,7 +2417,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (صــ221)",
      "code": "صــ221",
      "credits": null,
      "source_kind": "own",
@@ -2428,7 +2428,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (صــ222)",
      "code": "صــ222",
      "credits": null,
      "source_kind": "own",
@@ -2483,7 +2483,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (صــ227)",
      "code": "صــ227",
      "credits": null,
      "source_kind": "own",
@@ -2494,7 +2494,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (صــ218)",
      "code": "صــ218",
      "credits": null,
      "source_kind": "own",
@@ -2505,7 +2505,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (صــ111)",
      "code": "صــ111",
      "credits": null,
      "source_kind": "own",
@@ -2516,7 +2516,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (صــ122)",
      "code": "صــ122",
      "credits": null,
      "source_kind": "own",
@@ -2560,7 +2560,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (صــ126)",
      "code": "صــ126",
      "credits": null,
      "source_kind": "own",
@@ -2571,7 +2571,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (صــ115)",
      "code": "صــ115",
      "credits": null,
      "source_kind": "own",
@@ -2582,7 +2582,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (CH1103)",
      "code": "CH1103",
      "credits": null,
      "source_kind": "own",
@@ -2593,7 +2593,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (CH11202)",
      "code": "CH11202",
      "credits": null,
      "source_kind": "own",
@@ -2604,7 +2604,7 @@
      "source_page": null
     },
     {
-     "title": "اللغه العربية",
+     "title": "اللغه العربية (CH1101)",
      "code": "CH1101",
      "credits": null,
      "source_kind": "own",
@@ -2615,7 +2615,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (CH1106)",
      "code": "CH1106",
      "credits": null,
      "source_kind": "own",
@@ -2626,7 +2626,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (CH11205)",
      "code": "CH11205",
      "credits": null,
      "source_kind": "own",
@@ -2637,7 +2637,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (CH1107)",
      "code": "CH1107",
      "credits": null,
      "source_kind": "own",
@@ -2648,7 +2648,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (CH2207)",
      "code": "CH2207",
      "credits": null,
      "source_kind": "own",
@@ -2659,7 +2659,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (CH2203)",
      "code": "CH2203",
      "credits": null,
      "source_kind": "own",
@@ -2670,7 +2670,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (CH2201)",
      "code": "CH2201",
      "credits": null,
      "source_kind": "own",
@@ -2681,7 +2681,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (CH2104)",
      "code": "CH2104",
      "credits": null,
      "source_kind": "own",
@@ -2703,7 +2703,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (CH21202)",
      "code": "CH21202",
      "credits": null,
      "source_kind": "own",
@@ -2714,7 +2714,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (CH2108)",
      "code": "CH2108",
      "credits": null,
      "source_kind": "own",
@@ -2736,7 +2736,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (CH3107)",
      "code": "CH3107",
      "credits": null,
      "source_kind": "own",
@@ -2747,7 +2747,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (CH31202)",
      "code": "CH31202",
      "credits": null,
      "source_kind": "own",
@@ -2758,7 +2758,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (CH3106)",
      "code": "CH3106",
      "credits": null,
      "source_kind": "own",
@@ -2769,7 +2769,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (CH3103)",
      "code": "CH3103",
      "credits": null,
      "source_kind": "own",
@@ -2780,7 +2780,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (CH310)",
      "code": "CH310",
      "credits": null,
      "source_kind": "own",
@@ -2791,7 +2791,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (CH3101)",
      "code": "CH3101",
      "credits": null,
      "source_kind": "own",
@@ -2813,7 +2813,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (CH3104)",
      "code": "CH3104",
      "credits": null,
      "source_kind": "own",
@@ -2824,7 +2824,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (9 CH41)",
      "code": "9 CH41",
      "credits": null,
      "source_kind": "own",
@@ -2846,7 +2846,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (4 CH41)",
      "code": "4 CH41",
      "credits": null,
      "source_kind": "own",
@@ -2868,7 +2868,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (1 CH41)",
      "code": "1 CH41",
      "credits": null,
      "source_kind": "own",
@@ -2890,7 +2890,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (2 CH412)",
      "code": "2 CH412",
      "credits": null,
      "source_kind": "own",
@@ -2901,7 +2901,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (7 CH41)",
      "code": "7 CH41",
      "credits": null,
      "source_kind": "own",
@@ -2912,7 +2912,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (8 CH41)",
      "code": "8 CH41",
      "credits": null,
      "source_kind": "own",
@@ -2934,7 +2934,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (CH1303)",
      "code": "CH1303",
      "credits": null,
      "source_kind": "own",
@@ -2945,7 +2945,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (CH13202)",
      "code": "CH13202",
      "credits": null,
      "source_kind": "own",
@@ -2956,7 +2956,7 @@
      "source_page": null
     },
     {
-     "title": "اللغه العربية",
+     "title": "اللغه العربية (CH1301)",
      "code": "CH1301",
      "credits": null,
      "source_kind": "own",
@@ -2967,7 +2967,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (CH1306)",
      "code": "CH1306",
      "credits": null,
      "source_kind": "own",
@@ -2978,7 +2978,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (CH13205)",
      "code": "CH13205",
      "credits": null,
      "source_kind": "own",
@@ -2989,7 +2989,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (CH1307)",
      "code": "CH1307",
      "credits": null,
      "source_kind": "own",
@@ -3285,7 +3285,7 @@
    },
    "courses": [
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ســ 418)",
      "code": "ســ 418",
      "credits": null,
      "source_kind": "own",
@@ -3296,7 +3296,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ســ 427)",
      "code": "ســ 427",
      "credits": null,
      "source_kind": "own",
@@ -3307,7 +3307,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى (ســ 426)",
      "code": "ســ 426",
      "credits": null,
      "source_kind": "own",
@@ -3318,7 +3318,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى (ســ 425)",
      "code": "ســ 425",
      "credits": null,
      "source_kind": "own",
@@ -3329,7 +3329,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة (النصف الثاني من ق 18)- فصل دراسى ثانى",
+     "title": "تاريخ أدب وحضارة (النصف الثاني من ق 18)- فصل دراسى ثانى (ســ 424)",
      "code": "ســ 424",
      "credits": null,
      "source_kind": "own",
@@ -3340,7 +3340,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى (ســ 423)",
      "code": "ســ 423",
      "credits": null,
      "source_kind": "own",
@@ -3351,7 +3351,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات - فصل دراسى ثانى",
+     "title": "استماع ومحادثات - فصل دراسى ثانى (ســ 422)",
      "code": "ســ 422",
      "credits": null,
      "source_kind": "own",
@@ -3362,7 +3362,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (ســ 421)",
      "code": "ســ 421",
      "credits": null,
      "source_kind": "own",
@@ -3373,7 +3373,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (ســ 321)",
      "code": "ســ 321",
      "credits": null,
      "source_kind": "own",
@@ -3384,7 +3384,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال - فصل دراسى ثانى",
+     "title": "مطالعات ومقال - فصل دراسى ثانى (ســ 322)",
      "code": "ســ 322",
      "credits": null,
      "source_kind": "own",
@@ -3395,7 +3395,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر-نثر-دراما) - فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر-نثر-دراما) - فصل دراسى ثانى (ســ 323)",
      "code": "ســ 323",
      "credits": null,
      "source_kind": "own",
@@ -3406,7 +3406,7 @@
      "source_page": null
     },
     {
-     "title": "أدب أمريكا اللاتينية - فصل دراسى ثانى",
+     "title": "أدب أمريكا اللاتينية - فصل دراسى ثانى (ســ 324)",
      "code": "ســ 324",
      "credits": null,
      "source_kind": "own",
@@ -3417,7 +3417,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (علمية-قانونية) - فصل دراسى ثانى",
+     "title": "ترجمة من العربية (علمية-قانونية) - فصل دراسى ثانى (ســ 325)",
      "code": "ســ 325",
      "credits": null,
      "source_kind": "own",
@@ -3428,7 +3428,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (علمية-قانونية) - فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (علمية-قانونية) - فصل دراسى ثانى (ســ 326)",
      "code": "ســ 326",
      "credits": null,
      "source_kind": "own",
@@ -3439,7 +3439,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى (ســ 327)",
      "code": "ســ 327",
      "credits": null,
      "source_kind": "own",
@@ -3450,7 +3450,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية - فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية - فصل دراسى ثانى (ســ 318)",
      "code": "ســ 318",
      "credits": null,
      "source_kind": "own",
@@ -3461,7 +3461,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (ســ 221)",
      "code": "ســ 221",
      "credits": null,
      "source_kind": "own",
@@ -3472,7 +3472,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (ســ 222)",
      "code": "ســ 222",
      "credits": null,
      "source_kind": "own",
@@ -3483,7 +3483,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص (شعر ونثر) - فصل دراسى ثانى",
+     "title": "نصوص (شعر ونثر) - فصل دراسى ثانى (ســ 223)",
      "code": "ســ 223",
      "credits": null,
      "source_kind": "own",
@@ -3505,7 +3505,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (سياسية) - فصل دراسى ثانى",
+     "title": "ترجمة من العربية (سياسية) - فصل دراسى ثانى (ســ 225)",
      "code": "ســ 225",
      "credits": null,
      "source_kind": "own",
@@ -3516,7 +3516,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (سياسية) - فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (سياسية) - فصل دراسى ثانى (ســ 226)",
      "code": "ســ 226",
      "credits": null,
      "source_kind": "own",
@@ -3527,7 +3527,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى (ســ 227)",
      "code": "ســ 227",
      "credits": null,
      "source_kind": "own",
@@ -3538,7 +3538,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية - فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية - فصل دراسى ثانى (ســ 218)",
      "code": "ســ 218",
      "credits": null,
      "source_kind": "own",
@@ -3549,7 +3549,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (ســ 111)",
      "code": "ســ 111",
      "credits": null,
      "source_kind": "own",
@@ -3560,7 +3560,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال - فصل دراسى ثانى",
+     "title": "مطالعات ومقال - فصل دراسى ثانى (ســ 122)",
      "code": "ســ 122",
      "credits": null,
      "source_kind": "own",
@@ -3571,7 +3571,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص (نثر)- فصل دراسى ثانى",
+     "title": "نصوص (نثر)- فصل دراسى ثانى (ســ 123)",
      "code": "ســ 123",
      "credits": null,
      "source_kind": "own",
@@ -3582,7 +3582,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- فصل دراسى ثانى",
+     "title": "ترجمة من العربية- فصل دراسى ثانى (ســ 124)",
      "code": "ســ 124",
      "credits": null,
      "source_kind": "own",
@@ -3593,7 +3593,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية- فصل دراسى ثانى (ســ 125)",
      "code": "ســ 125",
      "credits": null,
      "source_kind": "own",
@@ -3604,7 +3604,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ســ 126)",
      "code": "ســ 126",
      "credits": null,
      "source_kind": "own",
@@ -3615,7 +3615,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ســ 115)",
      "code": "ســ 115",
      "credits": null,
      "source_kind": "own",
@@ -3626,7 +3626,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (SP1101)",
      "code": "SP1101",
      "credits": null,
      "source_kind": "own",
@@ -3637,7 +3637,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (SP11202)",
      "code": "SP11202",
      "credits": null,
      "source_kind": "own",
@@ -3648,7 +3648,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (SP1103)",
      "code": "SP1103",
      "credits": null,
      "source_kind": "own",
@@ -3659,7 +3659,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (SP1106)",
      "code": "SP1106",
      "credits": null,
      "source_kind": "own",
@@ -3670,7 +3670,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (SP11205)",
      "code": "SP11205",
      "credits": null,
      "source_kind": "own",
@@ -3681,7 +3681,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (SP1107)",
      "code": "SP1107",
      "credits": null,
      "source_kind": "own",
@@ -3703,7 +3703,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (SP1207)",
      "code": "SP1207",
      "credits": null,
      "source_kind": "own",
@@ -3714,7 +3714,7 @@
      "source_page": null
     },
     {
-     "title": "ادب امريكا الاتينية- ترم اول",
+     "title": "ادب امريكا الاتينية- ترم اول (SP2106)",
      "code": "SP2106",
      "credits": null,
      "source_kind": "own",
@@ -3725,7 +3725,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (SP2104)",
      "code": "SP2104",
      "credits": null,
      "source_kind": "own",
@@ -3736,7 +3736,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (SP21202)",
      "code": "SP21202",
      "credits": null,
      "source_kind": "own",
@@ -3758,7 +3758,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية",
+     "title": "ترجمة من العربية (SP2107)",
      "code": "SP2107",
      "credits": null,
      "source_kind": "own",
@@ -3780,7 +3780,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (SP31202)",
      "code": "SP31202",
      "credits": null,
      "source_kind": "own",
@@ -3813,7 +3813,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (SP3108)",
      "code": "SP3108",
      "credits": null,
      "source_kind": "own",
@@ -3824,7 +3824,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (SP3104)",
      "code": "SP3104",
      "credits": null,
      "source_kind": "own",
@@ -3835,7 +3835,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (SP3101)",
      "code": "SP3101",
      "credits": null,
      "source_kind": "own",
@@ -3857,7 +3857,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (SP4101)",
      "code": "SP4101",
      "credits": null,
      "source_kind": "own",
@@ -3879,7 +3879,7 @@
      "source_page": null
     },
     {
-     "title": "ادب امريكا الاتينية- ترم اول",
+     "title": "ادب امريكا الاتينية- ترم اول (SP4107)",
      "code": "SP4107",
      "credits": null,
      "source_kind": "own",
@@ -3890,7 +3890,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (SP4109)",
      "code": "SP4109",
      "credits": null,
      "source_kind": "own",
@@ -3901,7 +3901,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (SP4104)",
      "code": "SP4104",
      "credits": null,
      "source_kind": "own",
@@ -3912,7 +3912,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية",
+     "title": "ترجمة من العربية (SP4108)",
      "code": "SP4108",
      "credits": null,
      "source_kind": "own",
@@ -3967,7 +3967,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (SP41202)",
      "code": "SP41202",
      "credits": null,
      "source_kind": "own",
@@ -3978,7 +3978,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (SP4201)",
      "code": "SP4201",
      "credits": null,
      "source_kind": "own",
@@ -3989,7 +3989,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (اقتصادية-أدبية)- فصل دراسى ثانى (SP4209)",
      "code": "SP4209",
      "credits": null,
      "source_kind": "own",
@@ -4000,7 +4000,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (اقتصادية-أدبية)- فصل دراسى ثانى (SP4208)",
      "code": "SP4208",
      "credits": null,
      "source_kind": "own",
@@ -4011,7 +4011,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة (النصف الثاني من ق 18)- فصل دراسى ثانى",
+     "title": "تاريخ أدب وحضارة (النصف الثاني من ق 18)- فصل دراسى ثانى (SP4207)",
      "code": "SP4207",
      "credits": null,
      "source_kind": "own",
@@ -4022,7 +4022,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى (SP4206)",
      "code": "SP4206",
      "credits": null,
      "source_kind": "own",
@@ -4033,7 +4033,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات - فصل دراسى ثانى",
+     "title": "استماع ومحادثات - فصل دراسى ثانى (SP4205)",
      "code": "SP4205",
      "credits": null,
      "source_kind": "own",
@@ -4044,7 +4044,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (SP4204)",
      "code": "SP4204",
      "credits": null,
      "source_kind": "own",
@@ -4055,7 +4055,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (SP3203)",
      "code": "SP3203",
      "credits": null,
      "source_kind": "own",
@@ -4066,7 +4066,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال - فصل دراسى ثانى",
+     "title": "مطالعات ومقال - فصل دراسى ثانى (SP3204)",
      "code": "SP3204",
      "credits": null,
      "source_kind": "own",
@@ -4077,7 +4077,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر-نثر-دراما) - فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر-نثر-دراما) - فصل دراسى ثانى (SP3205)",
      "code": "SP3205",
      "credits": null,
      "source_kind": "own",
@@ -4088,7 +4088,7 @@
      "source_page": null
     },
     {
-     "title": "أدب أمريكا اللاتينية - فصل دراسى ثانى",
+     "title": "أدب أمريكا اللاتينية - فصل دراسى ثانى (SP3206)",
      "code": "SP3206",
      "credits": null,
      "source_kind": "own",
@@ -4099,7 +4099,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (علمية-قانونية) - فصل دراسى ثانى",
+     "title": "ترجمة من العربية (علمية-قانونية) - فصل دراسى ثانى (SP3207)",
      "code": "SP3207",
      "credits": null,
      "source_kind": "own",
@@ -4110,7 +4110,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (علمية-قانونية) - فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (علمية-قانونية) - فصل دراسى ثانى (SP3208)",
      "code": "SP3208",
      "credits": null,
      "source_kind": "own",
@@ -4121,7 +4121,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى (SP3201)",
      "code": "SP3201",
      "credits": null,
      "source_kind": "own",
@@ -4132,7 +4132,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية - فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية - فصل دراسى ثانى (SP31202)",
      "code": "SP31202",
      "credits": null,
      "source_kind": "own",
@@ -4143,7 +4143,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (SP2203)",
      "code": "SP2203",
      "credits": null,
      "source_kind": "own",
@@ -4154,7 +4154,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (SP2204)",
      "code": "SP2204",
      "credits": null,
      "source_kind": "own",
@@ -4165,7 +4165,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص (شعر ونثر) - فصل دراسى ثانى",
+     "title": "نصوص (شعر ونثر) - فصل دراسى ثانى (SP2205)",
      "code": "SP2205",
      "credits": null,
      "source_kind": "own",
@@ -4176,7 +4176,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (سياسية) - فصل دراسى ثانى",
+     "title": "ترجمة من العربية (سياسية) - فصل دراسى ثانى (SP2207)",
      "code": "SP2207",
      "credits": null,
      "source_kind": "own",
@@ -4187,7 +4187,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (سياسية) - فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (سياسية) - فصل دراسى ثانى (SP2208)",
      "code": "SP2208",
      "credits": null,
      "source_kind": "own",
@@ -4198,7 +4198,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) - فصل دراسى ثانى (SP2201)",
      "code": "SP2201",
      "credits": null,
      "source_kind": "own",
@@ -4209,7 +4209,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية - فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية - فصل دراسى ثانى (SP21202)",
      "code": "SP21202",
      "credits": null,
      "source_kind": "own",
@@ -4220,7 +4220,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية - فصل دراسى ثانى",
+     "title": "دراسات لغوية - فصل دراسى ثانى (SP11205)",
      "code": "SP11205",
      "credits": null,
      "source_kind": "own",
@@ -4231,7 +4231,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال - فصل دراسى ثانى",
+     "title": "مطالعات ومقال - فصل دراسى ثانى (SP1203)",
      "code": "SP1203",
      "credits": null,
      "source_kind": "own",
@@ -4242,7 +4242,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص (نثر)- فصل دراسى ثانى",
+     "title": "نصوص (نثر)- فصل دراسى ثانى (SP1204)",
      "code": "SP1204",
      "credits": null,
      "source_kind": "own",
@@ -4253,7 +4253,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- فصل دراسى ثانى",
+     "title": "ترجمة من العربية- فصل دراسى ثانى (SP1206)",
      "code": "SP1206",
      "credits": null,
      "source_kind": "own",
@@ -4264,7 +4264,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية- فصل دراسى ثانى (SP1207)",
      "code": "SP1207",
      "credits": null,
      "source_kind": "own",
@@ -4275,7 +4275,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (SP1201)",
      "code": "SP1201",
      "credits": null,
      "source_kind": "own",
@@ -4286,7 +4286,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (SP11202)",
      "code": "SP11202",
      "credits": null,
      "source_kind": "own",
@@ -4319,7 +4319,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (SP1301)",
      "code": "SP1301",
      "credits": null,
      "source_kind": "own",
@@ -4330,7 +4330,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية",
+     "title": "لغة أجنبية ثانية (SP13202)",
      "code": "SP13202",
      "credits": null,
      "source_kind": "own",
@@ -4341,7 +4341,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (SP1303)",
      "code": "SP1303",
      "credits": null,
      "source_kind": "own",
@@ -4352,7 +4352,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (SP1306)",
      "code": "SP1306",
      "credits": null,
      "source_kind": "own",
@@ -4363,7 +4363,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (SP13205)",
      "code": "SP13205",
      "credits": null,
      "source_kind": "own",
@@ -4374,7 +4374,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (SP1307)",
      "code": "SP1307",
      "credits": null,
      "source_kind": "own",
@@ -4736,7 +4736,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (طـ 427)",
      "code": "طـ 427",
      "credits": null,
      "source_kind": "own",
@@ -4747,7 +4747,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (طـ 418)",
      "code": "طـ 418",
      "credits": null,
      "source_kind": "own",
@@ -4769,7 +4769,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-فصل دراسي ثاني",
+     "title": "دراسات لغوية-فصل دراسي ثاني (طـ 321)",
      "code": "طـ 321",
      "credits": null,
      "source_kind": "own",
@@ -4780,7 +4780,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال-فصل دراسي ثاني",
+     "title": "مطالعات ومقال-فصل دراسي ثاني (طـ 322)",
      "code": "طـ 322",
      "credits": null,
      "source_kind": "own",
@@ -4835,7 +4835,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (طـ 327)",
      "code": "طـ 327",
      "credits": null,
      "source_kind": "own",
@@ -4846,7 +4846,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (طـ 318)",
      "code": "طـ 318",
      "credits": null,
      "source_kind": "own",
@@ -4857,7 +4857,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-فصل دراسي ثاني",
+     "title": "دراسات لغوية-فصل دراسي ثاني (طـ 221)",
      "code": "طـ 221",
      "credits": null,
      "source_kind": "own",
@@ -4868,7 +4868,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال-فصل دراسي ثاني",
+     "title": "مطالعات ومقال-فصل دراسي ثاني (طـ 222)",
      "code": "طـ 222",
      "credits": null,
      "source_kind": "own",
@@ -4923,7 +4923,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (طـ 227)",
      "code": "طـ 227",
      "credits": null,
      "source_kind": "own",
@@ -4934,7 +4934,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (طـ 218)",
      "code": "طـ 218",
      "credits": null,
      "source_kind": "own",
@@ -4945,7 +4945,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-فصل دراسي ثاني",
+     "title": "دراسات لغوية-فصل دراسي ثاني (طـ 111)",
      "code": "طـ 111",
      "credits": null,
      "source_kind": "own",
@@ -4956,7 +4956,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال-فصل دراسي ثاني",
+     "title": "مطالعات ومقال-فصل دراسي ثاني (طـ 122)",
      "code": "طـ 122",
      "credits": null,
      "source_kind": "own",
@@ -5000,7 +5000,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (طـ 126)",
      "code": "طـ 126",
      "credits": null,
      "source_kind": "own",
@@ -5011,7 +5011,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (طـ 115)",
      "code": "طـ 115",
      "credits": null,
      "source_kind": "own",
@@ -5022,7 +5022,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (IT1101)",
      "code": "IT1101",
      "credits": null,
      "source_kind": "own",
@@ -5033,7 +5033,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (IT11202)",
      "code": "IT11202",
      "credits": null,
      "source_kind": "own",
@@ -5044,7 +5044,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (IT1103)",
      "code": "IT1103",
      "credits": null,
      "source_kind": "own",
@@ -5055,7 +5055,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (IT1106)",
      "code": "IT1106",
      "credits": null,
      "source_kind": "own",
@@ -5066,7 +5066,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- الفرقة الاولى-ترم اول",
+     "title": "دراسات لغوية- الفرقة الاولى-ترم اول (IT11205)",
      "code": "IT11205",
      "credits": null,
      "source_kind": "own",
@@ -5077,7 +5077,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (IT1107)",
      "code": "IT1107",
      "credits": null,
      "source_kind": "own",
@@ -5088,7 +5088,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (IT2101)",
      "code": "IT2101",
      "credits": null,
      "source_kind": "own",
@@ -5099,7 +5099,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (IT2104)",
      "code": "IT2104",
      "credits": null,
      "source_kind": "own",
@@ -5121,7 +5121,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (IT2108)",
      "code": "IT2108",
      "credits": null,
      "source_kind": "own",
@@ -5132,7 +5132,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (IT2107)",
      "code": "IT2107",
      "credits": null,
      "source_kind": "own",
@@ -5143,7 +5143,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (IT2103)",
      "code": "IT2103",
      "credits": null,
      "source_kind": "own",
@@ -5154,7 +5154,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (IT21202)",
      "code": "IT21202",
      "credits": null,
      "source_kind": "own",
@@ -5176,7 +5176,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد -ترم اول",
+     "title": "نصوص ونقد -ترم اول (IT3105)",
      "code": "IT3105",
      "credits": null,
      "source_kind": "own",
@@ -5187,7 +5187,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (IT31202)",
      "code": "IT31202",
      "credits": null,
      "source_kind": "own",
@@ -5198,7 +5198,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (IT3106)",
      "code": "IT3106",
      "credits": null,
      "source_kind": "own",
@@ -5209,7 +5209,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (IT3108)",
      "code": "IT3108",
      "credits": null,
      "source_kind": "own",
@@ -5220,7 +5220,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (IT3104)",
      "code": "IT3104",
      "credits": null,
      "source_kind": "own",
@@ -5231,7 +5231,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (4 CH41)",
      "code": "4 CH41",
      "credits": null,
      "source_kind": "own",
@@ -5242,7 +5242,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (IT3101)",
      "code": "IT3101",
      "credits": null,
      "source_kind": "own",
@@ -5253,7 +5253,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (IT3107)",
      "code": "IT3107",
      "credits": null,
      "source_kind": "own",
@@ -5275,7 +5275,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (IT4107)",
      "code": "IT4107",
      "credits": null,
      "source_kind": "own",
@@ -5286,7 +5286,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (IT4104)",
      "code": "IT4104",
      "credits": null,
      "source_kind": "own",
@@ -5308,7 +5308,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد -ترم اول",
+     "title": "نصوص ونقد -ترم اول (IT4106)",
      "code": "IT4106",
      "credits": null,
      "source_kind": "own",
@@ -5319,7 +5319,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (IT4109)",
      "code": "IT4109",
      "credits": null,
      "source_kind": "own",
@@ -5341,7 +5341,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (IT4108)",
      "code": "IT4108",
      "credits": null,
      "source_kind": "own",
@@ -5352,7 +5352,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (IT41202)",
      "code": "IT41202",
      "credits": null,
      "source_kind": "own",
@@ -5374,7 +5374,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (IT1301)",
      "code": "IT1301",
      "credits": null,
      "source_kind": "own",
@@ -5385,7 +5385,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (IT13202)",
      "code": "IT13202",
      "credits": null,
      "source_kind": "own",
@@ -5396,7 +5396,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (IT1303)",
      "code": "IT1303",
      "credits": null,
      "source_kind": "own",
@@ -5407,7 +5407,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (IT1306)",
      "code": "IT1306",
      "credits": null,
      "source_kind": "own",
@@ -5418,7 +5418,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- الفرقة الاولى-ترم اول",
+     "title": "دراسات لغوية- الفرقة الاولى-ترم اول (IT13205)",
      "code": "IT13205",
      "credits": null,
      "source_kind": "own",
@@ -5429,7 +5429,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص عامة -ترم اول",
+     "title": "نصوص عامة -ترم اول (IT1307)",
      "code": "IT1307",
      "credits": null,
      "source_kind": "own",
@@ -5714,7 +5714,7 @@
    },
    "courses": [
     {
-     "title": "دراسات لغوية-فصل دراسي ثاني",
+     "title": "دراسات لغوية-فصل دراسي ثاني (ﻔــ 421)",
      "code": "ﻔــ 421",
      "credits": null,
      "source_kind": "own",
@@ -5736,7 +5736,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال-فصل دراسي ثاني",
+     "title": "مطالعات ومقال-فصل دراسي ثاني (ﻔــ 423)",
      "code": "ﻔــ 423",
      "credits": null,
      "source_kind": "own",
@@ -5769,7 +5769,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (ﻔــ 426)",
      "code": "ﻔــ 426",
      "credits": null,
      "source_kind": "own",
@@ -5780,7 +5780,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (ﻔــ 417)",
      "code": "ﻔــ 417",
      "credits": null,
      "source_kind": "own",
@@ -5802,7 +5802,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-فصل دراسي ثاني",
+     "title": "دراسات لغوية-فصل دراسي ثاني (ﻔــ 321)",
      "code": "ﻔــ 321",
      "credits": null,
      "source_kind": "own",
@@ -5824,7 +5824,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال-فصل دراسي ثاني",
+     "title": "مطالعات ومقال-فصل دراسي ثاني (ﻔــ 323)",
      "code": "ﻔــ 323",
      "credits": null,
      "source_kind": "own",
@@ -5857,7 +5857,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-فصل دراسي ثاني (ﻔــ 326)",
      "code": "ﻔــ 326",
      "credits": null,
      "source_kind": "own",
@@ -5868,7 +5868,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-فصل دراسي ثاني",
+     "title": "لغة أجنبية ثانية-فصل دراسي ثاني (ﻔــ 318)",
      "code": "ﻔــ 318",
      "credits": null,
      "source_kind": "own",
@@ -5879,7 +5879,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (ﻔــ 221)",
      "code": "ﻔــ 221",
      "credits": null,
      "source_kind": "own",
@@ -5890,7 +5890,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى (ﻔــ 222)",
      "code": "ﻔــ 222",
      "credits": null,
      "source_kind": "own",
@@ -5901,7 +5901,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (ﻔــ 223)",
      "code": "ﻔــ 223",
      "credits": null,
      "source_kind": "own",
@@ -5912,7 +5912,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (سياسية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (سياسية)- فصل دراسى ثانى (ﻔــ 224)",
      "code": "ﻔــ 224",
      "credits": null,
      "source_kind": "own",
@@ -5923,7 +5923,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (سياسية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (سياسية)- فصل دراسى ثانى (ﻔــ 225)",
      "code": "ﻔــ 225",
      "credits": null,
      "source_kind": "own",
@@ -5934,7 +5934,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ﻔــ 226)",
      "code": "ﻔــ 226",
      "credits": null,
      "source_kind": "own",
@@ -5945,7 +5945,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ﻔــ 218)",
      "code": "ﻔــ 218",
      "credits": null,
      "source_kind": "own",
@@ -5956,7 +5956,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (ﻔــ 111)",
      "code": "ﻔــ 111",
      "credits": null,
      "source_kind": "own",
@@ -5967,7 +5967,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (نثر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (نثر)- فصل دراسى ثانى (ﻔــ 122)",
      "code": "ﻔــ 122",
      "credits": null,
      "source_kind": "own",
@@ -5978,7 +5978,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (ﻔــ 123)",
      "code": "ﻔــ 123",
      "credits": null,
      "source_kind": "own",
@@ -5989,7 +5989,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- فصل دراسى ثانى",
+     "title": "ترجمة من العربية- فصل دراسى ثانى (ﻔــ 124)",
      "code": "ﻔــ 124",
      "credits": null,
      "source_kind": "own",
@@ -6000,7 +6000,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية- فصل دراسى ثانى (ﻔــ 125)",
      "code": "ﻔــ 125",
      "credits": null,
      "source_kind": "own",
@@ -6011,7 +6011,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (ﻔــ 126)",
      "code": "ﻔــ 126",
      "credits": null,
      "source_kind": "own",
@@ -6022,7 +6022,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (ﻔــ 118)",
      "code": "ﻔــ 118",
      "credits": null,
      "source_kind": "own",
@@ -6033,7 +6033,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (FR1101)",
      "code": "FR1101",
      "credits": null,
      "source_kind": "own",
@@ -6044,7 +6044,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (FR11202)",
      "code": "FR11202",
      "credits": null,
      "source_kind": "own",
@@ -6055,7 +6055,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى",
+     "title": "حاسب الى (FR1103)",
      "code": "FR1103",
      "credits": null,
      "source_kind": "own",
@@ -6066,7 +6066,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (FR1108)",
      "code": "FR1108",
      "credits": null,
      "source_kind": "own",
@@ -6077,7 +6077,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (FR1106)",
      "code": "FR1106",
      "credits": null,
      "source_kind": "own",
@@ -6088,7 +6088,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (FR1110)",
      "code": "FR1110",
      "credits": null,
      "source_kind": "own",
@@ -6099,7 +6099,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (FR1109)",
      "code": "FR1109",
      "credits": null,
      "source_kind": "own",
@@ -6110,7 +6110,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (FR1107)",
      "code": "FR1107",
      "credits": null,
      "source_kind": "own",
@@ -6121,7 +6121,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)-ترم اول",
+     "title": "نصوص ونقد (شعر)-ترم اول (FR1107)",
      "code": "FR1107",
      "credits": null,
      "source_kind": "own",
@@ -6132,7 +6132,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR11205)",
      "code": "FR11205",
      "credits": null,
      "source_kind": "own",
@@ -6154,7 +6154,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد -ترم اول",
+     "title": "نصوص ونقد -ترم اول (FR2105)",
      "code": "FR2105",
      "credits": null,
      "source_kind": "own",
@@ -6165,7 +6165,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (FR2108)",
      "code": "FR2108",
      "credits": null,
      "source_kind": "own",
@@ -6176,7 +6176,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR2103)",
      "code": "FR2103",
      "credits": null,
      "source_kind": "own",
@@ -6187,7 +6187,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (FR2104)",
      "code": "FR2104",
      "credits": null,
      "source_kind": "own",
@@ -6198,7 +6198,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (FR21202)",
      "code": "FR21202",
      "credits": null,
      "source_kind": "own",
@@ -6209,7 +6209,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (FR2106)",
      "code": "FR2106",
      "credits": null,
      "source_kind": "own",
@@ -6220,7 +6220,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (FR2107)",
      "code": "FR2107",
      "credits": null,
      "source_kind": "own",
@@ -6231,7 +6231,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (FR3107)",
      "code": "FR3107",
      "credits": null,
      "source_kind": "own",
@@ -6242,7 +6242,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (FR31202)",
      "code": "FR31202",
      "credits": null,
      "source_kind": "own",
@@ -6253,7 +6253,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR3103)",
      "code": "FR3103",
      "credits": null,
      "source_kind": "own",
@@ -6264,7 +6264,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد -ترم اول",
+     "title": "نصوص ونقد -ترم اول (FR3105)",
      "code": "FR3105",
      "credits": null,
      "source_kind": "own",
@@ -6275,7 +6275,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (FR3104)",
      "code": "FR3104",
      "credits": null,
      "source_kind": "own",
@@ -6286,7 +6286,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (FR3101)",
      "code": "FR3101",
      "credits": null,
      "source_kind": "own",
@@ -6297,7 +6297,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (FR3108)",
      "code": "FR3108",
      "credits": null,
      "source_kind": "own",
@@ -6308,7 +6308,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (FR3106)",
      "code": "FR3106",
      "credits": null,
      "source_kind": "own",
@@ -6319,7 +6319,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)-ترم اول (FR4101)",
      "code": "FR4101",
      "credits": null,
      "source_kind": "own",
@@ -6330,7 +6330,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (FR4107)",
      "code": "FR4107",
      "credits": null,
      "source_kind": "own",
@@ -6341,7 +6341,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR4104)",
      "code": "FR4104",
      "credits": null,
      "source_kind": "own",
@@ -6352,7 +6352,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (FR4108)",
      "code": "FR4108",
      "credits": null,
      "source_kind": "own",
@@ -6363,7 +6363,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد -ترم اول",
+     "title": "نصوص ونقد -ترم اول (FR4106)",
      "code": "FR4106",
      "credits": null,
      "source_kind": "own",
@@ -6374,7 +6374,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (FR4105)",
      "code": "FR4105",
      "credits": null,
      "source_kind": "own",
@@ -6396,7 +6396,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (FR41202)",
      "code": "FR41202",
      "credits": null,
      "source_kind": "own",
@@ -6418,7 +6418,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)",
+     "title": "لغة عربية (مقال ومراجع ومطالعات) (FR1301)",
      "code": "FR1301",
      "credits": null,
      "source_kind": "own",
@@ -6429,7 +6429,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية-ترم اول",
+     "title": "لغة أجنبية ثانية-ترم اول (FR13202)",
      "code": "FR13202",
      "credits": null,
      "source_kind": "own",
@@ -6440,7 +6440,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى",
+     "title": "حاسب الى (FR1303)",
      "code": "FR1303",
      "credits": null,
      "source_kind": "own",
@@ -6451,7 +6451,7 @@
      "source_page": null
     },
     {
-     "title": "استماع ومحادثات-ترم اول",
+     "title": "استماع ومحادثات-ترم اول (FR1308)",
      "code": "FR1308",
      "credits": null,
      "source_kind": "own",
@@ -6462,7 +6462,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ أدب وحضارة -ترم اول",
+     "title": "تاريخ أدب وحضارة -ترم اول (FR1306)",
      "code": "FR1306",
      "credits": null,
      "source_kind": "own",
@@ -6473,7 +6473,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة الى العربية- ترم اول",
+     "title": "ترجمة الى العربية- ترم اول (FR1310)",
      "code": "FR1310",
      "credits": null,
      "source_kind": "own",
@@ -6484,7 +6484,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- ترم اول",
+     "title": "ترجمة من العربية- ترم اول (FR1309)",
      "code": "FR1309",
      "credits": null,
      "source_kind": "own",
@@ -6495,7 +6495,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)-ترم اول",
+     "title": "نصوص ونقد (شعر)-ترم اول (FR1307)",
      "code": "FR1307",
      "credits": null,
      "source_kind": "own",
@@ -6506,7 +6506,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية-ترم اول",
+     "title": "دراسات لغوية-ترم اول (FR13205)",
      "code": "FR13205",
      "credits": null,
      "source_kind": "own",
@@ -6517,7 +6517,7 @@
      "source_page": null
     },
     {
-     "title": "حاسب الى-ترم اول",
+     "title": "حاسب الى-ترم اول (FR1307)",
      "code": "FR1307",
      "credits": null,
      "source_kind": "own",
@@ -6528,7 +6528,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (FR2203)",
      "code": "FR2203",
      "credits": null,
      "source_kind": "own",
@@ -6539,7 +6539,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (شعر)- فصل دراسى ثانى (FR2204)",
      "code": "FR2204",
      "credits": null,
      "source_kind": "own",
@@ -6550,7 +6550,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (FR2205)",
      "code": "FR2205",
      "credits": null,
      "source_kind": "own",
@@ -6561,7 +6561,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية (سياسية)- فصل دراسى ثانى",
+     "title": "ترجمة من العربية (سياسية)- فصل دراسى ثانى (FR2206)",
      "code": "FR2206",
      "credits": null,
      "source_kind": "own",
@@ -6572,7 +6572,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية (سياسية)- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية (سياسية)- فصل دراسى ثانى (FR2207)",
      "code": "FR2207",
      "credits": null,
      "source_kind": "own",
@@ -6583,7 +6583,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (FR2201)",
      "code": "FR2201",
      "credits": null,
      "source_kind": "own",
@@ -6594,7 +6594,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (FR21202)",
      "code": "FR21202",
      "credits": null,
      "source_kind": "own",
@@ -6605,7 +6605,7 @@
      "source_page": null
     },
     {
-     "title": "دراسات لغوية- فصل دراسى ثانى",
+     "title": "دراسات لغوية- فصل دراسى ثانى (FR11205)",
      "code": "FR11205",
      "credits": null,
      "source_kind": "own",
@@ -6616,7 +6616,7 @@
      "source_page": null
     },
     {
-     "title": "نصوص ونقد (نثر)- فصل دراسى ثانى",
+     "title": "نصوص ونقد (نثر)- فصل دراسى ثانى (FR1203)",
      "code": "FR1203",
      "credits": null,
      "source_kind": "own",
@@ -6627,7 +6627,7 @@
      "source_page": null
     },
     {
-     "title": "مطالعات ومقال- فصل دراسى ثانى",
+     "title": "مطالعات ومقال- فصل دراسى ثانى (FR1204)",
      "code": "FR1204",
      "credits": null,
      "source_kind": "own",
@@ -6638,7 +6638,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة من العربية- فصل دراسى ثانى",
+     "title": "ترجمة من العربية- فصل دراسى ثانى (FR1206)",
      "code": "FR1206",
      "credits": null,
      "source_kind": "own",
@@ -6649,7 +6649,7 @@
      "source_page": null
     },
     {
-     "title": "ترجمة إلى العربية- فصل دراسى ثانى",
+     "title": "ترجمة إلى العربية- فصل دراسى ثانى (FR1207)",
      "code": "FR1207",
      "credits": null,
      "source_kind": "own",
@@ -6660,7 +6660,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى",
+     "title": "لغة عربية (مقال ومراجع ومطالعات)- فصل دراسى ثانى (FR1201)",
      "code": "FR1201",
      "credits": null,
      "source_kind": "own",
@@ -6671,7 +6671,7 @@
      "source_page": null
     },
     {
-     "title": "لغة أجنبية ثانية- فصل دراسى ثانى",
+     "title": "لغة أجنبية ثانية- فصل دراسى ثانى (FR11202)",
      "code": "FR11202",
      "credits": null,
      "source_kind": "own",
@@ -6847,7 +6847,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (3) تحليل الخطاب ومهارات الكتابة للأغراض المتخصصة",
+     "title": "لغة عربية (3) تحليل الخطاب ومهارات الكتابة للأغراض المتخصصة (FAC301)",
      "code": "FAC301",
      "credits": null,
      "source_kind": "own",
@@ -6891,7 +6891,7 @@
      "source_page": null
     },
     {
-     "title": "لغة عربية (3) تحليل الخطاب ومهارات الكتابة للأغراض المتخصصة",
+     "title": "لغة عربية (3) تحليل الخطاب ومهارات الكتابة للأغراض المتخصصة (ENG313)",
      "code": "ENG313",
      "credits": null,
      "source_kind": "own",
