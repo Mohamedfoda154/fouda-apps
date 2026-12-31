@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "tanta",
  "university_name": "جامعة طنطا",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات — جامعة طنطا",
  "note": "مقررات كلية الحاسبات والمعلومات بجامعة طنطا من اللائحة الداخلية (بكالوريوس بنظام الساعات المعتمدة): الكود والاسم الإنجليزي.",
- "coverage_note": "المصدر: لائحة كلية الحاسبات والمعلومات جامعة طنطا (ci.tanta.edu.eg/files/tu-bylaw.pdf) + الكتالوج الأكاديمي (IDs 752–755). 6 برامج و475 مقررًا. الساعات المعتمدة غير مسجّلة للبرنامج القديم (أعمدة أرقام اللائحة مختلطة) وغير معروضة أصلًا في الكتالوج، فكلها null. الناقص: توزيع المقررات على الفصول، وأي برامج تانية للكلية مش منشورة. | تصحيح: term_scope كان \"unspecified\" في 185 صف → بقى null (القيمة الصحيحة لما المصدر مش بيحدد الفصل).",
+ "coverage_note": "المصدر: لائحة كلية الحاسبات والمعلومات جامعة طنطا (ci.tanta.edu.eg/files/tu-bylaw.pdf) + الكتالوج الأكاديمي (IDs 752–755). 6 برامج و475 مقررًا. الساعات المعتمدة غير مسجّلة للبرنامج القديم (أعمدة أرقام اللائحة مختلطة) وغير معروضة أصلًا في الكتالوج، فكلها null. الناقص: توزيع المقررات على الفصول، وأي برامج تانية للكلية مش منشورة. | تصحيح: term_scope كان \"unspecified\" في 185 صف → بقى null (القيمة الصحيحة لما المصدر مش بيحدد الفصل). | 2026-12-31: 31 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 6,
   "courses": 475
@@ -55,7 +55,7 @@
      "source_page": 15
     },
     {
-     "title": "Fundamentals of",
+     "title": "Fundamentals of (HU115)",
      "code": "HU115",
      "credits": null,
      "source_kind": "own",
@@ -209,7 +209,7 @@
      "source_page": 17
     },
     {
-     "title": "Fundamentals of",
+     "title": "Fundamentals of (IT113)",
      "code": "IT113",
      "credits": null,
      "source_kind": "own",
@@ -539,7 +539,7 @@
      "source_page": 21
     },
     {
-     "title": "Engineering",
+     "title": "Engineering (CS457)",
      "code": "CS457",
      "credits": null,
      "source_kind": "own",
@@ -627,7 +627,7 @@
      "source_page": 21
     },
     {
-     "title": "Languages",
+     "title": "Languages (CS495)",
      "code": "CS495",
      "credits": null,
      "source_kind": "own",
@@ -638,7 +638,7 @@
      "source_page": 21
     },
     {
-     "title": "Languages",
+     "title": "Languages (CS496)",
      "code": "CS496",
      "credits": null,
      "source_kind": "own",
@@ -649,7 +649,7 @@
      "source_page": 21
     },
     {
-     "title": "Graduation Project (1)",
+     "title": "Graduation Project (1) (CS497)",
      "code": "CS497",
      "credits": null,
      "source_kind": "own",
@@ -660,7 +660,7 @@
      "source_page": 22
     },
     {
-     "title": "Graduation Project (2)",
+     "title": "Graduation Project (2) (CS498)",
      "code": "CS498",
      "credits": null,
      "source_kind": "own",
@@ -726,7 +726,7 @@
      "source_page": 23
     },
     {
-     "title": "Technology",
+     "title": "Technology (IS333)",
      "code": "IS333",
      "credits": null,
      "source_kind": "own",
@@ -814,7 +814,7 @@
      "source_page": 24
     },
     {
-     "title": "Management",
+     "title": "Management (IS417)",
      "code": "IS417",
      "credits": null,
      "source_kind": "own",
@@ -836,7 +836,7 @@
      "source_page": 24
     },
     {
-     "title": "Management",
+     "title": "Management (IS424)",
      "code": "IS424",
      "credits": null,
      "source_kind": "own",
@@ -858,7 +858,7 @@
      "source_page": 24
     },
     {
-     "title": "Technology",
+     "title": "Technology (IS336)",
      "code": "IS336",
      "credits": null,
      "source_kind": "own",
@@ -869,7 +869,7 @@
      "source_page": 25
     },
     {
-     "title": "Design of Information Systems",
+     "title": "Design of Information Systems (IS437)",
      "code": "IS437",
      "credits": null,
      "source_kind": "own",
@@ -891,7 +891,7 @@
      "source_page": 25
     },
     {
-     "title": "Design of",
+     "title": "Design of (IS439)",
      "code": "IS439",
      "credits": null,
      "source_kind": "own",
@@ -913,7 +913,7 @@
      "source_page": 25
     },
     {
-     "title": "Design of Information Systems",
+     "title": "Design of Information Systems (IS443)",
      "code": "IS443",
      "credits": null,
      "source_kind": "own",
@@ -979,7 +979,7 @@
      "source_page": 25
     },
     {
-     "title": "Information",
+     "title": "Information (IS449)",
      "code": "IS449",
      "credits": null,
      "source_kind": "own",
@@ -990,7 +990,7 @@
      "source_page": 25
     },
     {
-     "title": "Design of",
+     "title": "Design of (IS495)",
      "code": "IS495",
      "credits": null,
      "source_kind": "own",
@@ -1001,7 +1001,7 @@
      "source_page": 26
     },
     {
-     "title": "Design of",
+     "title": "Design of (IS496)",
      "code": "IS496",
      "credits": null,
      "source_kind": "own",
@@ -1012,7 +1012,7 @@
      "source_page": 26
     },
     {
-     "title": "Graduation Project (1)",
+     "title": "Graduation Project (1) (IS497)",
      "code": "IS497",
      "credits": null,
      "source_kind": "own",
@@ -1023,7 +1023,7 @@
      "source_page": 26
     },
     {
-     "title": "Graduation Project (2)",
+     "title": "Graduation Project (2) (IS498)",
      "code": "IS498",
      "credits": null,
      "source_kind": "own",
@@ -1111,7 +1111,7 @@
      "source_page": 27
     },
     {
-     "title": "Information",
+     "title": "Information (IT423)",
      "code": "IT423",
      "credits": null,
      "source_kind": "own",
@@ -1397,7 +1397,7 @@
      "source_page": 29
     },
     {
-     "title": "Selected Topics in",
+     "title": "Selected Topics in (IT495)",
      "code": "IT495",
      "credits": null,
      "source_kind": "own",
@@ -1408,7 +1408,7 @@
      "source_page": 29
     },
     {
-     "title": "Selected Topics in",
+     "title": "Selected Topics in (IT496)",
      "code": "IT496",
      "credits": null,
      "source_kind": "own",
@@ -1419,7 +1419,7 @@
      "source_page": 29
     },
     {
-     "title": "Graduation Project (1)",
+     "title": "Graduation Project (1) (IT497)",
      "code": "IT497",
      "credits": null,
      "source_kind": "own",
@@ -1430,7 +1430,7 @@
      "source_page": 30
     },
     {
-     "title": "Graduation Project (2)",
+     "title": "Graduation Project (2) (IT498)",
      "code": "IT498",
      "credits": null,
      "source_kind": "own",
@@ -1540,7 +1540,7 @@
      "source_page": 32
     },
     {
-     "title": "Engineering",
+     "title": "Engineering (SE458)",
      "code": "SE458",
      "credits": null,
      "source_kind": "own",
@@ -1551,7 +1551,7 @@
      "source_page": 33
     },
     {
-     "title": "Graduation Project (1)",
+     "title": "Graduation Project (1) (SE497)",
      "code": "SE497",
      "credits": null,
      "source_kind": "own",
@@ -1562,7 +1562,7 @@
      "source_page": 33
     },
     {
-     "title": "Graduation Project (2)",
+     "title": "Graduation Project (2) (SE498)",
      "code": "SE498",
      "credits": null,
      "source_kind": "own",
@@ -4832,7 +4832,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم وعمارة البرمجيات",
+     "title": "تصميم وعمارة البرمجيات (CS456)",
      "code": "CS456",
      "credits": null,
      "source_kind": "own",
@@ -4843,7 +4843,7 @@
      "source_page": null
     },
     {
-     "title": "موضوعات مختارة في هندسة البرمجيات",
+     "title": "موضوعات مختارة في هندسة البرمجيات (CS457)",
      "code": "CS457",
      "credits": null,
      "source_kind": "own",
@@ -4975,7 +4975,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم وعمارة البرمجيات",
+     "title": "تصميم وعمارة البرمجيات (SE313)",
      "code": "SE313",
      "credits": null,
      "source_kind": "own",
@@ -5085,7 +5085,7 @@
      "source_page": null
     },
     {
-     "title": "موضوعات مختارة في هندسة البرمجيات",
+     "title": "موضوعات مختارة في هندسة البرمجيات (SE444)",
      "code": "SE444",
      "credits": null,
      "source_kind": "own",

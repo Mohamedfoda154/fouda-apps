@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة المنيا",
  "note": "مقررات كلية الصيدلة بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=3). الصفوف الخام في جدول الكلية: 1523. اتشال 20 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و158 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 761 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و2 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 584 مقرر في 15 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. دُمج مع ملف الكلية الموجود في الفهرس (68 مقرر من اللائحة بساعات معتمدة لـ67 منها)، واتشال من البوابة أي كود موجود في اللائحة (516 مقرر اتضاف من البوابة).",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=3). الصفوف الخام في جدول الكلية: 1523. اتشال 20 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و158 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 761 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و2 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 584 مقرر في 15 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. دُمج مع ملف الكلية الموجود في الفهرس (68 مقرر من اللائحة بساعات معتمدة لـ67 منها)، واتشال من البوابة أي كود موجود في اللائحة (516 مقرر اتضاف من البوابة). | 2026-12-31: 44 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 15,
   "courses": 584
@@ -999,7 +999,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء فراغية",
+     "title": "كيمياء فراغية (PC224)",
      "code": "PC224",
      "credits": null,
      "source_kind": "own",
@@ -1021,7 +1021,7 @@
      "source_page": null
     },
     {
-     "title": "عقاقير -4",
+     "title": "عقاقير -4 (PG224)",
      "code": "PG224",
      "credits": null,
      "source_kind": "own",
@@ -1032,7 +1032,7 @@
      "source_page": null
     },
     {
-     "title": "ممارسة صيدلية",
+     "title": "ممارسة صيدلية (PP222)",
      "code": "PP222",
      "credits": null,
      "source_kind": "own",
@@ -1318,7 +1318,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل صيدلى تطبيقى",
+     "title": "تحليل صيدلى تطبيقى (PA427)",
      "code": "PA427",
      "credits": null,
      "source_kind": "own",
@@ -1373,7 +1373,7 @@
      "source_page": null
     },
     {
-     "title": "الطفيليات",
+     "title": "الطفيليات (PM427)",
      "code": "PM427",
      "credits": null,
      "source_kind": "own",
@@ -1384,7 +1384,7 @@
      "source_page": null
     },
     {
-     "title": "صيدلة حيوية",
+     "title": "صيدلة حيوية (PT427)",
      "code": "PT427",
      "credits": null,
      "source_kind": "own",
@@ -1527,7 +1527,7 @@
      "source_page": null
     },
     {
-     "title": "التداوى بالاعشاب",
+     "title": "التداوى بالاعشاب (PG529)",
      "code": "PG529",
      "credits": null,
      "source_kind": "own",
@@ -1538,7 +1538,7 @@
      "source_page": null
     },
     {
-     "title": "علاجيات",
+     "title": "علاجيات (PO527)",
      "code": "PO527",
      "credits": null,
      "source_kind": "own",
@@ -1571,7 +1571,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا الصيدلة",
+     "title": "تكنولوجيا الصيدلة (PT529)",
      "code": "PT529",
      "credits": null,
      "source_kind": "own",
@@ -1791,7 +1791,7 @@
      "source_page": null
     },
     {
-     "title": "الباثولوجي- علم الامراض",
+     "title": "الباثولوجي- علم الامراض (mp1001)",
      "code": "mp1001",
      "credits": null,
      "source_kind": "own",
@@ -1813,7 +1813,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء فراغية",
+     "title": "كيمياء فراغية (PC 224)",
      "code": "PC 224",
      "credits": null,
      "source_kind": "own",
@@ -1824,7 +1824,7 @@
      "source_page": null
     },
     {
-     "title": "عقاقير -4",
+     "title": "عقاقير -4 (PG 224)",
      "code": "PG 224",
      "credits": null,
      "source_kind": "own",
@@ -1846,7 +1846,7 @@
      "source_page": null
     },
     {
-     "title": "ممارسة صيدلية",
+     "title": "ممارسة صيدلية (PP 222)",
      "code": "PP 222",
      "credits": null,
      "source_kind": "own",
@@ -1978,7 +1978,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل صيدلى تطبيقى",
+     "title": "تحليل صيدلى تطبيقى (PA 427)",
      "code": "PA 427",
      "credits": null,
      "source_kind": "own",
@@ -2011,7 +2011,7 @@
      "source_page": null
     },
     {
-     "title": "صيدلة حيوية",
+     "title": "صيدلة حيوية (PT 427)",
      "code": "PT 427",
      "credits": null,
      "source_kind": "own",
@@ -2022,7 +2022,7 @@
      "source_page": null
     },
     {
-     "title": "الطفيليات",
+     "title": "الطفيليات (PM 427)",
      "code": "PM 427",
      "credits": null,
      "source_kind": "own",
@@ -2044,7 +2044,7 @@
      "source_page": null
     },
     {
-     "title": "علاجيات",
+     "title": "علاجيات (PO 527)",
      "code": "PO 527",
      "credits": null,
      "source_kind": "own",
@@ -2055,7 +2055,7 @@
      "source_page": null
     },
     {
-     "title": "التداوى بالاعشاب",
+     "title": "التداوى بالاعشاب (PG 529)",
      "code": "PG 529",
      "credits": null,
      "source_kind": "own",
@@ -2088,7 +2088,7 @@
      "source_page": null
     },
     {
-     "title": "تكنولوجيا الصيدلة",
+     "title": "تكنولوجيا الصيدلة (PT 529)",
      "code": "PT 529",
      "credits": null,
      "source_kind": "own",
@@ -2165,7 +2165,7 @@
      "source_page": null
     },
     {
-     "title": "الباثولوجي- علم الامراض",
+     "title": "الباثولوجي- علم الامراض (MT311)",
      "code": "MT311",
      "credits": null,
      "source_kind": "own",
@@ -2451,7 +2451,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختيارى (كيمياء طبية)",
+     "title": "مقرر اختيارى (كيمياء طبية) (PC5110)",
      "code": "PC5110",
      "credits": null,
      "source_kind": "own",
@@ -2462,7 +2462,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختيارى (كيمياء طبية)",
+     "title": "مقرر اختيارى (كيمياء طبية) (PC5130)",
      "code": "PC5130",
      "credits": null,
      "source_kind": "own",
@@ -2538,7 +2538,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس",
+     "title": "علم نفس (phd17)",
      "code": "phd17",
      "credits": null,
      "source_kind": "own",
@@ -2747,7 +2747,7 @@
      "source_page": null
     },
     {
-     "title": "علم نفس",
+     "title": "علم نفس (UR 203)",
      "code": "UR 203",
      "credits": null,
      "source_kind": "own",
@@ -3527,7 +3527,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء طبية",
+     "title": "كيمياء طبية (pho31)",
      "code": "pho31",
      "credits": null,
      "source_kind": "own",
@@ -3549,7 +3549,7 @@
      "source_page": null
     },
     {
-     "title": "مستحضرات صيدلية وصيدلة حيوية",
+     "title": "مستحضرات صيدلية وصيدلة حيوية (pho33)",
      "code": "pho33",
      "credits": null,
      "source_kind": "own",
@@ -3615,7 +3615,7 @@
      "source_page": null
     },
     {
-     "title": "مستحضرات صيدلية وصيدلة المستشفيات",
+     "title": "مستحضرات صيدلية وصيدلة المستشفيات (pho44)",
      "code": "pho44",
      "credits": null,
      "source_kind": "own",
@@ -3626,7 +3626,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء طبية",
+     "title": "كيمياء طبية (pho45)",
      "code": "pho45",
      "credits": null,
      "source_kind": "own",
@@ -3637,7 +3637,7 @@
      "source_page": null
     },
     {
-     "title": "صحة عامة",
+     "title": "صحة عامة (pho46)",
      "code": "pho46",
      "credits": null,
      "source_kind": "own",
@@ -3714,7 +3714,7 @@
      "source_page": null
     },
     {
-     "title": "مستحضرات صيدلية وصيدلة حيوية",
+     "title": "مستحضرات صيدلية وصيدلة حيوية (PT1000)",
      "code": "PT1000",
      "credits": null,
      "source_kind": "own",
@@ -3736,7 +3736,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر كيمياء طبية",
+     "title": "مقرر كيمياء طبية (PC1004)",
      "code": "PC1004",
      "credits": null,
      "source_kind": "own",
@@ -3747,7 +3747,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر كيمياء طبية",
+     "title": "مقرر كيمياء طبية (PC1005)",
      "code": "PC1005",
      "credits": null,
      "source_kind": "own",
@@ -3791,7 +3791,7 @@
      "source_page": null
     },
     {
-     "title": "مستحضرات صيدلية وصيدلة المستشفيات",
+     "title": "مستحضرات صيدلية وصيدلة المستشفيات (PT1002)",
      "code": "PT1002",
      "credits": null,
      "source_kind": "own",
@@ -3813,7 +3813,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء طبية",
+     "title": "كيمياء طبية (PC1005)",
      "code": "PC1005",
      "credits": null,
      "source_kind": "own",
@@ -3879,7 +3879,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء طبية",
+     "title": "كيمياء طبية (PC1004)",
      "code": "PC1004",
      "credits": null,
      "source_kind": "own",
@@ -3923,7 +3923,7 @@
      "source_page": null
     },
     {
-     "title": "صحة عامة",
+     "title": "صحة عامة (PM1000)",
      "code": "PM1000",
      "credits": null,
      "source_kind": "own",
@@ -4252,7 +4252,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق إنسان",
+     "title": "حقوق إنسان (HU211)",
      "code": "HU211",
      "credits": null,
      "source_kind": "own",
@@ -4560,7 +4560,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق إنسان",
+     "title": "حقوق إنسان (HU213)",
      "code": "HU213",
      "credits": null,
      "source_kind": "own",
@@ -4878,7 +4878,7 @@
      "source_page": null
     },
     {
-     "title": "معلومات دوائية",
+     "title": "معلومات دوائية (phc107)",
      "code": "phc107",
      "credits": null,
      "source_kind": "own",
@@ -5318,7 +5318,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختياري (تصميم ادوية )",
+     "title": "مقرر اختياري (تصميم ادوية ) (PC E11)",
      "code": "PC E11",
      "credits": null,
      "source_kind": "own",
@@ -5395,7 +5395,7 @@
      "source_page": null
     },
     {
-     "title": "معلومات دوائية",
+     "title": "معلومات دوائية (PP 015)",
      "code": "PP 015",
      "credits": null,
      "source_kind": "own",
@@ -5417,7 +5417,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختياري (تصميم ادوية )",
+     "title": "مقرر اختياري (تصميم ادوية ) (PC E13)",
      "code": "PC E13",
      "credits": null,
      "source_kind": "own",
@@ -6378,7 +6378,7 @@
      "source_page": null
     },
     {
-     "title": "صيدلة مستشفيات",
+     "title": "صيدلة مستشفيات (PP516)",
      "code": "PP516",
      "credits": null,
      "source_kind": "own",
@@ -6389,7 +6389,7 @@
      "source_page": null
     },
     {
-     "title": "صيدلة مستشفيات",
+     "title": "صيدلة مستشفيات (PP703)",
      "code": "PP703",
      "credits": null,
      "source_kind": "own",

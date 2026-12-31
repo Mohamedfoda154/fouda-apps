@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "nursing",
  "college_name": "كلية التمريض — جامعة المنيا",
  "note": "مقررات كلية التمريض بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=7). الصفوف الخام في جدول الكلية: 845. اتشال 356 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و42 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 320 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 127 مقرر في 2 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=7). الصفوف الخام في جدول الكلية: 845. اتشال 356 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و42 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 320 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 127 مقرر في 2 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 25 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 2,
   "courses": 127
@@ -131,7 +131,7 @@
      "source_page": null
     },
     {
-     "title": "المعلوماتية في التمريض - فصل دراسي اول",
+     "title": "المعلوماتية في التمريض - فصل دراسي اول (ت 110)",
      "code": "ت 110",
      "credits": null,
      "source_kind": "own",
@@ -175,7 +175,7 @@
      "source_page": null
     },
     {
-     "title": "لغة إنجليزية - فصل دراسي اول",
+     "title": "لغة إنجليزية - فصل دراسي اول (ع311)",
      "code": "ع311",
      "credits": null,
      "source_kind": "own",
@@ -417,7 +417,7 @@
      "source_page": null
     },
     {
-     "title": "وبائيات - فصل دراسي اول",
+     "title": "وبائيات - فصل دراسي اول (ط211)",
      "code": "ط211",
      "credits": null,
      "source_kind": "own",
@@ -527,7 +527,7 @@
      "source_page": null
     },
     {
-     "title": "المعلوماتية في التمريض - فصل دراسي اول",
+     "title": "المعلوماتية في التمريض - فصل دراسي اول (ت 130)",
      "code": "ت 130",
      "credits": null,
      "source_kind": "own",
@@ -538,7 +538,7 @@
      "source_page": null
     },
     {
-     "title": "لغة إنجليزية - فصل دراسي اول",
+     "title": "لغة إنجليزية - فصل دراسي اول (ع313)",
      "code": "ع313",
      "credits": null,
      "source_kind": "own",
@@ -549,7 +549,7 @@
      "source_page": null
     },
     {
-     "title": "وبائيات - فصل دراسي اول",
+     "title": "وبائيات - فصل دراسي اول (ط213)",
      "code": "ط213",
      "credits": null,
      "source_kind": "own",
@@ -571,7 +571,7 @@
      "source_page": null
     },
     {
-     "title": "علم وظائف الأعضاء",
+     "title": "علم وظائف الأعضاء (MED1202)",
      "code": "MED1202",
      "credits": null,
      "source_kind": "own",
@@ -582,7 +582,7 @@
      "source_page": null
     },
     {
-     "title": "علم التشريح (نظري )",
+     "title": "علم التشريح (نظري ) (MED1203)",
      "code": "MED1203",
      "credits": null,
      "source_kind": "own",
@@ -593,7 +593,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء حيوية وتغذيه",
+     "title": "كيمياء حيوية وتغذيه (MED1204)",
      "code": "MED1204",
      "credits": null,
      "source_kind": "own",
@@ -604,7 +604,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجى ومكافحة العدوي",
+     "title": "ميكروبيولوجى ومكافحة العدوي (MED1206)",
      "code": "MED1206",
      "credits": null,
      "source_kind": "own",
@@ -626,7 +626,7 @@
      "source_page": null
     },
     {
-     "title": "مقدمة في الحاسب الآلي",
+     "title": "مقدمة في الحاسب الآلي (SUP1309)",
      "code": "SUP1309",
      "credits": null,
      "source_kind": "own",
@@ -703,7 +703,7 @@
      "source_page": null
     },
     {
-     "title": "التثقيف الصحي",
+     "title": "التثقيف الصحي (NED176)",
      "code": "NED176",
      "credits": null,
      "source_kind": "own",
@@ -758,7 +758,7 @@
      "source_page": null
     },
     {
-     "title": "مهارات التواصل في التمريض",
+     "title": "مهارات التواصل في التمريض (NUR214)",
      "code": "NUR214",
      "credits": null,
      "source_kind": "own",
@@ -802,7 +802,7 @@
      "source_page": null
     },
     {
-     "title": "علم التشريح (نظري )",
+     "title": "علم التشريح (نظري ) (MED123)",
      "code": "MED123",
      "credits": null,
      "source_kind": "own",
@@ -813,7 +813,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء حيوية وتغذيه",
+     "title": "كيمياء حيوية وتغذيه (MED124)",
      "code": "MED124",
      "credits": null,
      "source_kind": "own",
@@ -824,7 +824,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجى ومكافحة العدوي",
+     "title": "ميكروبيولوجى ومكافحة العدوي (MED125)",
      "code": "MED125",
      "credits": null,
      "source_kind": "own",
@@ -846,7 +846,7 @@
      "source_page": null
     },
     {
-     "title": "مقدمة في الحاسب الآلي",
+     "title": "مقدمة في الحاسب الآلي (SUP138)",
      "code": "SUP138",
      "credits": null,
      "source_kind": "own",
@@ -934,7 +934,7 @@
      "source_page": null
     },
     {
-     "title": "علم وظائف الأعضاء",
+     "title": "علم وظائف الأعضاء (MED101)",
      "code": "MED101",
      "credits": null,
      "source_kind": "own",
@@ -1044,7 +1044,7 @@
      "source_page": null
     },
     {
-     "title": "مهارات التواصل في التمريض",
+     "title": "مهارات التواصل في التمريض (NUR204)",
      "code": "NUR204",
      "credits": null,
      "source_kind": "own",
@@ -1055,7 +1055,7 @@
      "source_page": null
     },
     {
-     "title": "التثقيف الصحي",
+     "title": "التثقيف الصحي (NUR205)",
      "code": "NUR205",
      "credits": null,
      "source_kind": "own",
@@ -1099,7 +1099,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب جامعة",
+     "title": "متطلب جامعة (GEN201)",
      "code": "GEN201",
      "credits": null,
      "source_kind": "own",
@@ -1110,7 +1110,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختيارى",
+     "title": "مقرر اختيارى (ELEC201)",
      "code": "ELEC201",
      "credits": null,
      "source_kind": "own",
@@ -1198,7 +1198,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختيارى",
+     "title": "مقرر اختيارى (ELEC301)",
      "code": "ELEC301",
      "credits": null,
      "source_kind": "own",
@@ -1275,7 +1275,7 @@
      "source_page": null
     },
     {
-     "title": "مقرر اختيارى",
+     "title": "مقرر اختيارى (ELEC401)",
      "code": "ELEC401",
      "credits": null,
      "source_kind": "own",
@@ -1341,7 +1341,7 @@
      "source_page": null
     },
     {
-     "title": "متطلب جامعة",
+     "title": "متطلب جامعة (GEN501)",
      "code": "GEN501",
      "credits": null,
      "source_kind": "own",

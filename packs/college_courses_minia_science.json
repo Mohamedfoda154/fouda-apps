@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "science",
  "college_name": "كلية العلوم — جامعة المنيا",
  "note": "مقررات كلية العلوم بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=1). الصفوف الخام في جدول الكلية: 3552. اتشال 86 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و111 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2292 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و1 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 1063 مقرر في 11 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=1). الصفوف الخام في جدول الكلية: 3552. اتشال 86 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و111 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 2292 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و1 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 1063 مقرر في 11 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 66 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 11,
   "courses": 1063
@@ -526,7 +526,7 @@
      "source_page": null
     },
     {
-     "title": "تفاضل وتكامل متقدم",
+     "title": "تفاضل وتكامل متقدم (M203 - MA201)",
      "code": "M203 - MA201",
      "credits": null,
      "source_kind": "own",
@@ -570,7 +570,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة تفاضلية",
+     "title": "هندسة تفاضلية (M306 - MA304)",
      "code": "M306 - MA304",
      "credits": null,
      "source_kind": "own",
@@ -746,7 +746,7 @@
      "source_page": null
     },
     {
-     "title": "طرق رياضية",
+     "title": "طرق رياضية (Ma306-M323)",
      "code": "Ma306-M323",
      "credits": null,
      "source_kind": "own",
@@ -757,7 +757,7 @@
      "source_page": null
     },
     {
-     "title": "نظرية الحلقات والحقول",
+     "title": "نظرية الحلقات والحقول (MA327-M324)",
      "code": "MA327-M324",
      "credits": null,
      "source_kind": "own",
@@ -768,7 +768,7 @@
      "source_page": null
     },
     {
-     "title": "دوال خاصة",
+     "title": "دوال خاصة (Ma303-M327)",
      "code": "Ma303-M327",
      "credits": null,
      "source_kind": "own",
@@ -801,7 +801,7 @@
      "source_page": null
     },
     {
-     "title": "نمذجة رياضية",
+     "title": "نمذجة رياضية (M428-MA431)",
      "code": "M428-MA431",
      "credits": null,
      "source_kind": "own",
@@ -878,7 +878,7 @@
      "source_page": null
     },
     {
-     "title": "بحوث عمليات",
+     "title": "بحوث عمليات (MA326& M321)",
      "code": "MA326& M321",
      "credits": null,
      "source_kind": "own",
@@ -1186,7 +1186,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة تفاضلية",
+     "title": "هندسة تفاضلية (M306)",
      "code": "M306",
      "credits": null,
      "source_kind": "own",
@@ -1208,7 +1208,7 @@
      "source_page": null
     },
     {
-     "title": "نظرية الحلقات والحقول",
+     "title": "نظرية الحلقات والحقول (M324)",
      "code": "M324",
      "credits": null,
      "source_kind": "own",
@@ -1241,7 +1241,7 @@
      "source_page": null
     },
     {
-     "title": "نمذجة رياضية",
+     "title": "نمذجة رياضية (M428)",
      "code": "M428",
      "credits": null,
      "source_kind": "own",
@@ -1329,7 +1329,7 @@
      "source_page": null
     },
     {
-     "title": "طرق رياضية",
+     "title": "طرق رياضية (M323)",
      "code": "M323",
      "credits": null,
      "source_kind": "own",
@@ -1747,7 +1747,7 @@
      "source_page": null
     },
     {
-     "title": "بحوث عمليات",
+     "title": "بحوث عمليات (M321)",
      "code": "M321",
      "credits": null,
      "source_kind": "own",
@@ -1758,7 +1758,7 @@
      "source_page": null
     },
     {
-     "title": "تفاضل وتكامل متقدم",
+     "title": "تفاضل وتكامل متقدم (M203)",
      "code": "M203",
      "credits": null,
      "source_kind": "own",
@@ -1769,7 +1769,7 @@
      "source_page": null
     },
     {
-     "title": "دوال خاصة",
+     "title": "دوال خاصة (M327)",
      "code": "M327",
      "credits": null,
      "source_kind": "own",
@@ -2274,7 +2274,7 @@
      "source_page": null
     },
     {
-     "title": "فيزياء البلازما (فصل دراسي اول)",
+     "title": "فيزياء البلازما (فصل دراسي اول) (PH428)",
      "code": "PH428",
      "credits": null,
      "source_kind": "own",
@@ -2978,7 +2978,7 @@
      "source_page": null
     },
     {
-     "title": "فيزياء البلازما (فصل دراسي اول)",
+     "title": "فيزياء البلازما (فصل دراسي اول) (P425)",
      "code": "P425",
      "credits": null,
      "source_kind": "own",
@@ -3131,7 +3131,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة البرمجيات",
+     "title": "هندسة البرمجيات (Comp304-CS304)",
      "code": "Comp304-CS304",
      "credits": null,
      "source_kind": "own",
@@ -3208,7 +3208,7 @@
      "source_page": null
     },
     {
-     "title": "النمذجة والمحاكاة",
+     "title": "النمذجة والمحاكاة (Comp402)",
      "code": "Comp402",
      "credits": null,
      "source_kind": "own",
@@ -3252,7 +3252,7 @@
      "source_page": null
     },
     {
-     "title": "الرؤية بالحاسب",
+     "title": "الرؤية بالحاسب (CS458& Comp431)",
      "code": "CS458& Comp431",
      "credits": null,
      "source_kind": "own",
@@ -3263,7 +3263,7 @@
      "source_page": null
     },
     {
-     "title": "النمذجة والمحاكاة",
+     "title": "النمذجة والمحاكاة (CS405& Comp402)",
      "code": "CS405& Comp402",
      "credits": null,
      "source_kind": "own",
@@ -3560,7 +3560,7 @@
      "source_page": null
     },
     {
-     "title": "خوارزميات جينية (فصل دراسي أول)",
+     "title": "خوارزميات جينية (فصل دراسي أول) (Comp431)",
      "code": "Comp431",
      "credits": null,
      "source_kind": "own",
@@ -3626,7 +3626,7 @@
      "source_page": null
     },
     {
-     "title": "هندسة البرمجيات",
+     "title": "هندسة البرمجيات (COMP304)",
      "code": "COMP304",
      "credits": null,
      "source_kind": "own",
@@ -3681,7 +3681,7 @@
      "source_page": null
     },
     {
-     "title": "الرؤية بالحاسب",
+     "title": "الرؤية بالحاسب (COMP431)",
      "code": "COMP431",
      "credits": null,
      "source_kind": "own",
@@ -3934,7 +3934,7 @@
      "source_page": null
     },
     {
-     "title": "خوارزميات جينية (فصل دراسي أول)",
+     "title": "خوارزميات جينية (فصل دراسي أول) (Comp429)",
      "code": "Comp429",
      "credits": null,
      "source_kind": "own",
@@ -4340,7 +4340,7 @@
      "source_page": null
     },
     {
-     "title": "صخور رسوبية",
+     "title": "صخور رسوبية (Gl301)",
      "code": "Gl301",
      "credits": null,
      "source_kind": "own",
@@ -4406,7 +4406,7 @@
      "source_page": null
     },
     {
-     "title": "صخور قاعده",
+     "title": "صخور قاعده (GL402_O)",
      "code": "GL402_O",
      "credits": null,
      "source_kind": "own",
@@ -4549,7 +4549,7 @@
      "source_page": null
     },
     {
-     "title": "صخور رسوبية",
+     "title": "صخور رسوبية (G301)",
      "code": "G301",
      "credits": null,
      "source_kind": "own",
@@ -4648,7 +4648,7 @@
      "source_page": null
     },
     {
-     "title": "خواص بتروفيزيائية للخزانات (فصل دراسي اول)",
+     "title": "خواص بتروفيزيائية للخزانات (فصل دراسي اول) (G311)",
      "code": "G311",
      "credits": null,
      "source_kind": "own",
@@ -4846,7 +4846,7 @@
      "source_page": null
     },
     {
-     "title": "صخور قاعده",
+     "title": "صخور قاعده (G307)",
      "code": "G307",
      "credits": null,
      "source_kind": "own",
@@ -5583,7 +5583,7 @@
      "source_page": null
     },
     {
-     "title": "خواص بتروفيزيائية للخزانات (فصل دراسي اول)",
+     "title": "خواص بتروفيزيائية للخزانات (فصل دراسي اول) (G313)",
      "code": "G313",
      "credits": null,
      "source_kind": "own",
@@ -5890,7 +5890,7 @@
      "source_page": null
     },
     {
-     "title": "حركية التفاعلات الكيميائية + نظرية الحركة للغازات",
+     "title": "حركية التفاعلات الكيميائية + نظرية الحركة للغازات (C303-CH303)",
      "code": "C303-CH303",
      "credits": null,
      "source_kind": "own",
@@ -5923,7 +5923,7 @@
      "source_page": null
     },
     {
-     "title": "تفاعلات الجوامد",
+     "title": "تفاعلات الجوامد (C317)",
      "code": "C317",
      "credits": null,
      "source_kind": "own",
@@ -6099,7 +6099,7 @@
      "source_page": null
     },
     {
-     "title": "الكيمياء الكهربيه",
+     "title": "الكيمياء الكهربيه (C305 &CH305)",
      "code": "C305 &CH305",
      "credits": null,
      "source_kind": "own",
@@ -6110,7 +6110,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء عضوية بيئية",
+     "title": "كيمياء عضوية بيئية (C368 - CH368)",
      "code": "C368 - CH368",
      "credits": null,
      "source_kind": "own",
@@ -6462,7 +6462,7 @@
      "source_page": null
     },
     {
-     "title": "ايض الاحماض النووية والنيوكلوتيدات (فصل دراسي اول)",
+     "title": "ايض الاحماض النووية والنيوكلوتيدات (فصل دراسي اول) (BIOC362)",
      "code": "BIOC362",
      "credits": null,
      "source_kind": "own",
@@ -6605,7 +6605,7 @@
      "source_page": null
     },
     {
-     "title": "تفاعلات الجوامد",
+     "title": "تفاعلات الجوامد (C317 فصل دراسي أول 2024)",
      "code": "C317 فصل دراسي أول 2024",
      "credits": null,
      "source_kind": "own",
@@ -6671,7 +6671,7 @@
      "source_page": null
     },
     {
-     "title": "الكيمياء الكهربيه",
+     "title": "الكيمياء الكهربيه (C305)",
      "code": "C305",
      "credits": null,
      "source_kind": "own",
@@ -6704,7 +6704,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء عضوية بيئية",
+     "title": "كيمياء عضوية بيئية (C368)",
      "code": "C368",
      "credits": null,
      "source_kind": "own",
@@ -7320,7 +7320,7 @@
      "source_page": null
     },
     {
-     "title": "ايض الاحماض النووية والنيوكلوتيدات (فصل دراسي اول)",
+     "title": "ايض الاحماض النووية والنيوكلوتيدات (فصل دراسي اول) (BIOC462)",
      "code": "BIOC462",
      "credits": null,
      "source_kind": "own",
@@ -7452,7 +7452,7 @@
      "source_page": null
     },
     {
-     "title": "حركية التفاعلات الكيميائية + نظرية الحركة للغازات",
+     "title": "حركية التفاعلات الكيميائية + نظرية الحركة للغازات (C303)",
      "code": "C303",
      "credits": null,
      "source_kind": "own",
@@ -7715,7 +7715,7 @@
      "source_page": null
     },
     {
-     "title": "تصنيف نبات (1)",
+     "title": "تصنيف نبات (1) (B204-BT204)",
      "code": "B204-BT204",
      "credits": null,
      "source_kind": "own",
@@ -7759,7 +7759,7 @@
      "source_page": null
     },
     {
-     "title": "علم البكتريا",
+     "title": "علم البكتريا (B209 &BT211)",
      "code": "B209 &BT211",
      "credits": null,
      "source_kind": "own",
@@ -7847,7 +7847,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجيا صناعية",
+     "title": "ميكروبيولوجيا صناعية (B315 & BT406)",
      "code": "B315 & BT406",
      "credits": null,
      "source_kind": "own",
@@ -7902,7 +7902,7 @@
      "source_page": null
     },
     {
-     "title": "تحولات حيوية",
+     "title": "تحولات حيوية (B334 & BT424)",
      "code": "B334 & BT424",
      "credits": null,
      "source_kind": "own",
@@ -8023,7 +8023,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجيا الغذاء",
+     "title": "ميكروبيولوجيا الغذاء (B338 & BT336)",
      "code": "B338 & BT336",
      "credits": null,
      "source_kind": "own",
@@ -8342,7 +8342,7 @@
      "source_page": null
     },
     {
-     "title": "علم البكتريا",
+     "title": "علم البكتريا (B209)",
      "code": "B209",
      "credits": null,
      "source_kind": "own",
@@ -8364,7 +8364,7 @@
      "source_page": null
     },
     {
-     "title": "تصنيف نبات (1)",
+     "title": "تصنيف نبات (1) (B204)",
      "code": "B204",
      "credits": null,
      "source_kind": "own",
@@ -8386,7 +8386,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجيا صناعية",
+     "title": "ميكروبيولوجيا صناعية (B315)",
      "code": "B315",
      "credits": null,
      "source_kind": "own",
@@ -8397,7 +8397,7 @@
      "source_page": null
     },
     {
-     "title": "تحولات حيوية",
+     "title": "تحولات حيوية (B334)",
      "code": "B334",
      "credits": null,
      "source_kind": "own",
@@ -8408,7 +8408,7 @@
      "source_page": null
     },
     {
-     "title": "ميكروبيولوجيا الغذاء",
+     "title": "ميكروبيولوجيا الغذاء (B338)",
      "code": "B338",
      "credits": null,
      "source_kind": "own",
@@ -9485,7 +9485,7 @@
      "source_page": null
     },
     {
-     "title": "وراثة خلوية",
+     "title": "وراثة خلوية (Z326 & Zl364)",
      "code": "Z326 & Zl364",
      "credits": null,
      "source_kind": "own",
@@ -9595,7 +9595,7 @@
      "source_page": null
     },
     {
-     "title": "تحاليل بيولوجية",
+     "title": "تحاليل بيولوجية (Z407 & ZL421)",
      "code": "Z407 & ZL421",
      "credits": null,
      "source_kind": "own",
@@ -9991,7 +9991,7 @@
      "source_page": null
     },
     {
-     "title": "وراثة خلوية",
+     "title": "وراثة خلوية (Z326)",
      "code": "Z326",
      "credits": null,
      "source_kind": "own",
@@ -10013,7 +10013,7 @@
      "source_page": null
     },
     {
-     "title": "تحاليل بيولوجية",
+     "title": "تحاليل بيولوجية (Z407)",
      "code": "Z407",
      "credits": null,
      "source_kind": "own",
@@ -11341,7 +11341,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق انسان",
+     "title": "حقوق انسان (PTU02)",
      "code": "PTU02",
      "credits": null,
      "source_kind": "own",
@@ -11352,7 +11352,7 @@
      "source_page": null
     },
     {
-     "title": "رياضيات",
+     "title": "رياضيات (PTM101)",
      "code": "PTM101",
      "credits": null,
      "source_kind": "own",
@@ -11363,7 +11363,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ وفلسفة العلوم",
+     "title": "تاريخ وفلسفة العلوم (PTU03)",
      "code": "PTU03",
      "credits": null,
      "source_kind": "own",
@@ -11374,7 +11374,7 @@
      "source_page": null
     },
     {
-     "title": "جولوجيا 1",
+     "title": "جولوجيا 1 (PTG101)",
      "code": "PTG101",
      "credits": null,
      "source_kind": "own",
@@ -11385,7 +11385,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء عامة 1",
+     "title": "كيمياء عامة 1 (PTC101)",
      "code": "PTC101",
      "credits": null,
      "source_kind": "own",
@@ -11396,7 +11396,7 @@
      "source_page": null
     },
     {
-     "title": "فيزياء عامة 1",
+     "title": "فيزياء عامة 1 (PTP101)",
      "code": "PTP101",
      "credits": null,
      "source_kind": "own",
@@ -11484,7 +11484,7 @@
      "source_page": null
     },
     {
-     "title": "حقوق انسان",
+     "title": "حقوق انسان (BTU02)",
      "code": "BTU02",
      "credits": null,
      "source_kind": "own",
@@ -11495,7 +11495,7 @@
      "source_page": null
     },
     {
-     "title": "رياضيات",
+     "title": "رياضيات (BTM101)",
      "code": "BTM101",
      "credits": null,
      "source_kind": "own",
@@ -11506,7 +11506,7 @@
      "source_page": null
     },
     {
-     "title": "تاريخ وفلسفة العلوم",
+     "title": "تاريخ وفلسفة العلوم (BTU03)",
      "code": "BTU03",
      "credits": null,
      "source_kind": "own",
@@ -11517,7 +11517,7 @@
      "source_page": null
     },
     {
-     "title": "جولوجيا 1",
+     "title": "جولوجيا 1 (BTG101)",
      "code": "BTG101",
      "credits": null,
      "source_kind": "own",
@@ -11528,7 +11528,7 @@
      "source_page": null
     },
     {
-     "title": "كيمياء عامة 1",
+     "title": "كيمياء عامة 1 (BTC101)",
      "code": "BTC101",
      "credits": null,
      "source_kind": "own",
@@ -11539,7 +11539,7 @@
      "source_page": null
     },
     {
-     "title": "فيزياء عامة 1",
+     "title": "فيزياء عامة 1 (BTP101)",
      "code": "BTP101",
      "credits": null,
      "source_kind": "own",
