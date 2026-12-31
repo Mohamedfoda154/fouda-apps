@@ -9,7 +9,7 @@
  "source_kind": "official_study_plan_pdfs",
  "source_note": "6 خطط PDF رسمية على aou.edu.eg (قسم برامج البكالوريوس → عرض التفاصيل → الخطط الدراسية)، معتمدة من الجامعة المفتوحة OU",
  "term_scope_note": "الخطط لا توزّع المقررات على فصول دراسية؛ التقسيم على فئات متطلبات (متطلبات جامعة/كلية/تخصص، إجبارية واختيارية). لذلك term_scope = null لكل صف.",
- "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdftotext -layout) وليست OCR. تحقّق لكل برنامج: مجموع ساعات الفئات الإجبارية المطبوعة يساوي مجموعها المحسوب من الصفوف بالحرف — المحاسبة والتمويل والإدارة والتسويق: 18+3+12+4+96 = 133، ونظم المعلومات: 15+6+12+4+96 = 133. إدارة الموارد البشرية: الفئات تجمع 133 بينما ترويسة صفحة البرنامج تقول 132 — تناقض مطبوع في المصدر، لم أعدّل أي رقم. الفئات الاختيارية مجموع صفوفها أكبر من الساعات المطلوبة لأنها قوائم بدائل (الطالب يختار)؛ سُجّلت بـ source_kind = bylaw_elective_alternative وcategory_credits_printed يحمل المطلوب فعليًا. أكواد MIS200-IS وMIS201-IS مقسومة على سطرين في المصدر وجُمعت. لا توزيع على فصول دراسية في هذه الخطط، فـ term_scope = null لكل الصفوف. | تصحيح أسماء: 13 صف كان اسمه فاضي (GB102 · BUC112 · TM291) واتاخد الاسم من نفس ملف المصدر (Step 2 Study Plan AOU) — صفر تخمين.",
+ "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdftotext -layout) وليست OCR. تحقّق لكل برنامج: مجموع ساعات الفئات الإجبارية المطبوعة يساوي مجموعها المحسوب من الصفوف بالحرف — المحاسبة والتمويل والإدارة والتسويق: 18+3+12+4+96 = 133، ونظم المعلومات: 15+6+12+4+96 = 133. إدارة الموارد البشرية: الفئات تجمع 133 بينما ترويسة صفحة البرنامج تقول 132 — تناقض مطبوع في المصدر، لم أعدّل أي رقم. الفئات الاختيارية مجموع صفوفها أكبر من الساعات المطلوبة لأنها قوائم بدائل (الطالب يختار)؛ سُجّلت بـ source_kind = bylaw_elective_alternative وcategory_credits_printed يحمل المطلوب فعليًا. أكواد MIS200-IS وMIS201-IS مقسومة على سطرين في المصدر وجُمعت. لا توزيع على فصول دراسية في هذه الخطط، فـ term_scope = null لكل الصفوف. | تصحيح أسماء: 13 صف كان اسمه فاضي (GB102 · BUC112 · TM291) واتاخد الاسم من نفس ملف المصدر (Step 2 Study Plan AOU) — صفر تخمين. | 2026-12-31: 2 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "total": 258,
   "unique_codes": 86,
@@ -2751,7 +2751,7 @@
      "category_credits_printed": 96
     },
     {
-     "title": "Exploring innovation and entrepreneurship",
+     "title": "Exploring innovation and entrepreneurship (B205A)",
      "code": "B205A",
      "credits": 8,
      "source_kind": "bylaw",
@@ -2764,7 +2764,7 @@
      "category_credits_printed": 96
     },
     {
-     "title": "Exploring innovation and entrepreneurship",
+     "title": "Exploring innovation and entrepreneurship (B205B)",
      "code": "B205B",
      "credits": 8,
      "source_kind": "bylaw",
@@ -3425,5 +3425,5 @@
    ]
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-31"
 }

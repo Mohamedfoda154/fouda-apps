@@ -1,12 +1,12 @@
 {
  "version": 2,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "minia",
  "university_name": "جامعة المنيا",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات — جامعة المنيا",
  "note": "مقررات كلية الحاسبات والمعلومات بجامعة المنيا من بوابة المقررات الرسمية (courses.minia.edu.eg). الكود والاسم زي ما هما مطبوعين، بعد شيل سنة التسجيل من آخر العنوان ودمج صفوف نفس المقرر. الساعات المعتمدة مش منشورة في البوابة فكلها null.",
- "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=9). الصفوف الخام في جدول الكلية: 1406. اتشال 95 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و244 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 616 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 451 مقرر في 8 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل.",
+ "coverage_note": "المصدر: بوابة المقررات الدراسية بجامعة المنيا — https://courses.minia.edu.eg/Interface/Courses (FacultyId=9). الصفوف الخام في جدول الكلية: 1406. اتشال 95 صف دراسات عليا (ماجستير/دكتوراه/دبلوم) و244 صف «غير مفعل». اتشال 0 صف مش مقرر (شفوي/أعمال سنة/إدخالات بأسماء مواضيع أو أكواد مؤقتة). واتشال 616 صف مكرر (نفس الكود + نفس العنوان بعد شيل السنة) — اتسابت النسخة اللي فيها فصل دراسي محدد، وإلا الأحدث سنة. و0 صف كان الكود بتاعه كلمة مش كود (حديث/ع/م/ت/قديم/جديد/Minxia…) — الكود اتحول null من غير أي اختراع، والصف اتساب لو عنوانه اسم مقرر حقيقي. العدد النهائي: 451 مقرر في 8 قسم/برنامج. الساعات المعتمدة مش منشورة في البوابة (credits = null)، والمتطلب السابق مش موجود (prerequisite = null). term_scope اتحدد من عمود «النوع» لما كان مكتوب فيه فصل أول/ثاني، والباقي null. الناقص: الساعات والمتطلبات وتوزيع الفصول الكامل. | 2026-12-31: 66 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "programs": 8,
   "courses": 451
@@ -21,7 +21,7 @@
    },
    "courses": [
     {
-     "title": "Digital logic and design",
+     "title": "Digital logic and design (cs102)",
      "code": "cs102",
      "credits": null,
      "source_kind": "own",
@@ -32,7 +32,7 @@
      "source_page": null
     },
     {
-     "title": "Programming Fundamentals",
+     "title": "Programming Fundamentals (CS141)",
      "code": "CS141",
      "credits": null,
      "source_kind": "own",
@@ -54,7 +54,7 @@
      "source_page": null
     },
     {
-     "title": "Mathematics I",
+     "title": "Mathematics I (MA101)",
      "code": "MA101",
      "credits": null,
      "source_kind": "own",
@@ -76,7 +76,7 @@
      "source_page": null
     },
     {
-     "title": "Physics I",
+     "title": "Physics I (PH101)",
      "code": "PH101",
      "credits": null,
      "source_kind": "own",
@@ -98,7 +98,7 @@
      "source_page": null
     },
     {
-     "title": "English Language I",
+     "title": "English Language I (HU111)",
      "code": "HU111",
      "credits": null,
      "source_kind": "own",
@@ -296,7 +296,7 @@
      "source_page": null
     },
     {
-     "title": "Mathematics III",
+     "title": "Mathematics III (MA201)",
      "code": "MA201",
      "credits": null,
      "source_kind": "own",
@@ -307,7 +307,7 @@
      "source_page": null
     },
     {
-     "title": "Probability and Statistics",
+     "title": "Probability and Statistics (MA203)",
      "code": "MA203",
      "credits": null,
      "source_kind": "own",
@@ -494,7 +494,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل وتصميم النظم",
+     "title": "تحليل وتصميم النظم (FCI306)",
      "code": "FCI306",
      "credits": null,
      "source_kind": "own",
@@ -692,7 +692,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل وتصميم النظم",
+     "title": "تحليل وتصميم النظم (IS231)",
      "code": "IS231",
      "credits": null,
      "source_kind": "own",
@@ -857,7 +857,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل وتصميم النظم الفصل الدراسي الثاني",
+     "title": "تحليل وتصميم النظم الفصل الدراسي الثاني (IS231)",
      "code": "IS231",
      "credits": null,
      "source_kind": "own",
@@ -967,7 +967,7 @@
      "source_page": null
     },
     {
-     "title": "تحليل وتصميم النظم الفصل الدراسي الثاني",
+     "title": "تحليل وتصميم النظم الفصل الدراسي الثاني (FCI306)",
      "code": "FCI306",
      "credits": null,
      "source_kind": "own",
@@ -1011,7 +1011,7 @@
      "source_page": null
     },
     {
-     "title": "English Language I",
+     "title": "English Language I (HU131)",
      "code": "HU131",
      "credits": null,
      "source_kind": "own",
@@ -1022,7 +1022,7 @@
      "source_page": null
     },
     {
-     "title": "Digital logic and design",
+     "title": "Digital logic and design (IT102)",
      "code": "IT102",
      "credits": null,
      "source_kind": "own",
@@ -1110,7 +1110,7 @@
      "source_page": null
     },
     {
-     "title": "Physics I",
+     "title": "Physics I (BS112)",
      "code": "BS112",
      "credits": null,
      "source_kind": "own",
@@ -1121,7 +1121,7 @@
      "source_page": null
     },
     {
-     "title": "Probability and Statistics",
+     "title": "Probability and Statistics (BS203)",
      "code": "BS203",
      "credits": null,
      "source_kind": "own",
@@ -1132,7 +1132,7 @@
      "source_page": null
     },
     {
-     "title": "Programming fundamentals",
+     "title": "Programming fundamentals (CS101)",
      "code": "CS101",
      "credits": null,
      "source_kind": "own",
@@ -1143,7 +1143,7 @@
      "source_page": null
     },
     {
-     "title": "Mathematics I",
+     "title": "Mathematics I (BS101)",
      "code": "BS101",
      "credits": null,
      "source_kind": "own",
@@ -1154,7 +1154,7 @@
      "source_page": null
     },
     {
-     "title": "Mathematics III",
+     "title": "Mathematics III (BS201)",
      "code": "BS201",
      "credits": null,
      "source_kind": "own",
@@ -1175,7 +1175,7 @@
    },
    "courses": [
     {
-     "title": "Algorithms Design and Analysis",
+     "title": "Algorithms Design and Analysis (CS311)",
      "code": "CS311",
      "credits": null,
      "source_kind": "own",
@@ -1351,7 +1351,7 @@
      "source_page": null
     },
     {
-     "title": "Compiler Construction",
+     "title": "Compiler Construction (CS441)",
      "code": "CS441",
      "credits": null,
      "source_kind": "own",
@@ -1384,7 +1384,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project I",
+     "title": "Graduation Project I (CS481)",
      "code": "CS481",
      "credits": null,
      "source_kind": "own",
@@ -1450,7 +1450,7 @@
      "source_page": null
     },
     {
-     "title": "Machine Learning",
+     "title": "Machine Learning (CS462)",
      "code": "CS462",
      "credits": null,
      "source_kind": "own",
@@ -1494,7 +1494,7 @@
      "source_page": null
     },
     {
-     "title": "Selected topics in CS (1)",
+     "title": "Selected topics in CS (1) (CS492)",
      "code": "CS492",
      "credits": null,
      "source_kind": "own",
@@ -1593,7 +1593,7 @@
      "source_page": null
     },
     {
-     "title": "النمذجة والمحاكاة",
+     "title": "النمذجة والمحاكاة (SCC 430)",
      "code": "SCC 430",
      "credits": null,
      "source_kind": "own",
@@ -1626,7 +1626,7 @@
      "source_page": null
     },
     {
-     "title": "شبكات الحاسب",
+     "title": "شبكات الحاسب (CHW465)",
      "code": "CHW465",
      "credits": null,
      "source_kind": "own",
@@ -1670,7 +1670,7 @@
      "source_page": null
     },
     {
-     "title": "شبكات الحاسب",
+     "title": "شبكات الحاسب (IT352)",
      "code": "IT352",
      "credits": null,
      "source_kind": "own",
@@ -1780,7 +1780,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT352)",
      "code": "IT352",
      "credits": null,
      "source_kind": "own",
@@ -1967,7 +1967,7 @@
      "source_page": null
     },
     {
-     "title": "Algorithms Design and Analysis",
+     "title": "Algorithms Design and Analysis (CS313)",
      "code": "CS313",
      "credits": null,
      "source_kind": "own",
@@ -2044,7 +2044,7 @@
      "source_page": null
     },
     {
-     "title": "النمذجة والمحاكاة",
+     "title": "النمذجة والمحاكاة (CS302)",
      "code": "CS302",
      "credits": null,
      "source_kind": "own",
@@ -2066,7 +2066,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project I",
+     "title": "Graduation Project I (CS491)",
      "code": "CS491",
      "credits": null,
      "source_kind": "own",
@@ -2077,7 +2077,7 @@
      "source_page": null
     },
     {
-     "title": "Machine Learning",
+     "title": "Machine Learning (CS461)",
      "code": "CS461",
      "credits": null,
      "source_kind": "own",
@@ -2088,7 +2088,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT332)",
      "code": "IT332",
      "credits": null,
      "source_kind": "own",
@@ -2099,7 +2099,7 @@
      "source_page": null
     },
     {
-     "title": "Selected topics in CS (1)",
+     "title": "Selected topics in CS (1) (CS491)",
      "code": "CS491",
      "credits": null,
      "source_kind": "own",
@@ -2110,7 +2110,7 @@
      "source_page": null
     },
     {
-     "title": "Compiler Construction",
+     "title": "Compiler Construction (CS432)",
      "code": "CS432",
      "credits": null,
      "source_kind": "own",
@@ -2164,7 +2164,7 @@
      "source_page": null
     },
     {
-     "title": "IS Strategy, Management and Acquisition",
+     "title": "IS Strategy, Management and Acquisition (IS342)",
      "code": "IS342",
      "credits": null,
      "source_kind": "own",
@@ -2230,7 +2230,7 @@
      "source_page": null
     },
     {
-     "title": "Data Mining",
+     "title": "Data Mining (IS314)",
      "code": "IS314",
      "credits": null,
      "source_kind": "own",
@@ -2406,7 +2406,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project I",
+     "title": "Graduation Project I (IS453)",
      "code": "IS453",
      "credits": null,
      "source_kind": "own",
@@ -2527,7 +2527,7 @@
      "source_page": null
     },
     {
-     "title": "E-commerce technology",
+     "title": "E-commerce technology (IS431)",
      "code": "IS431",
      "credits": null,
      "source_kind": "own",
@@ -2791,7 +2791,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم قواعد البيانات المتقدمة",
+     "title": "تصميم قواعد البيانات المتقدمة (is419)",
      "code": "is419",
      "credits": null,
      "source_kind": "own",
@@ -2824,7 +2824,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT352)",
      "code": "IT352",
      "credits": null,
      "source_kind": "own",
@@ -3033,7 +3033,7 @@
      "source_page": null
     },
     {
-     "title": "Data Mining",
+     "title": "Data Mining (IS344)",
      "code": "IS344",
      "credits": null,
      "source_kind": "own",
@@ -3066,7 +3066,7 @@
      "source_page": null
     },
     {
-     "title": "تصميم قواعد البيانات المتقدمة",
+     "title": "تصميم قواعد البيانات المتقدمة (IS319)",
      "code": "IS319",
      "credits": null,
      "source_kind": "own",
@@ -3077,7 +3077,7 @@
      "source_page": null
     },
     {
-     "title": "Graduation Project I",
+     "title": "Graduation Project I (IS471)",
      "code": "IS471",
      "credits": null,
      "source_kind": "own",
@@ -3088,7 +3088,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT332)",
      "code": "IT332",
      "credits": null,
      "source_kind": "own",
@@ -3099,7 +3099,7 @@
      "source_page": null
     },
     {
-     "title": "IS Strategy, Management and Acquisition",
+     "title": "IS Strategy, Management and Acquisition (IS332)",
      "code": "IS332",
      "credits": null,
      "source_kind": "own",
@@ -3110,7 +3110,7 @@
      "source_page": null
     },
     {
-     "title": "E-commerce technology",
+     "title": "E-commerce technology (IS439)",
      "code": "IS439",
      "credits": null,
      "source_kind": "own",
@@ -3186,7 +3186,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT352)",
      "code": "IT352",
      "credits": null,
      "source_kind": "own",
@@ -3219,7 +3219,7 @@
      "source_page": null
     },
     {
-     "title": "Software Engineering",
+     "title": "Software Engineering (CS391)",
      "code": "CS391",
      "credits": null,
      "source_kind": "own",
@@ -3241,7 +3241,7 @@
      "source_page": null
     },
     {
-     "title": "Image Processing",
+     "title": "Image Processing (CS352)",
      "code": "CS352",
      "credits": null,
      "source_kind": "own",
@@ -3593,7 +3593,7 @@
      "source_page": null
     },
     {
-     "title": "Computer Networks",
+     "title": "Computer Networks (IT332)",
      "code": "IT332",
      "credits": null,
      "source_kind": "own",
@@ -3604,7 +3604,7 @@
      "source_page": null
     },
     {
-     "title": "Software Engineering",
+     "title": "Software Engineering (CS371)",
      "code": "CS371",
      "credits": null,
      "source_kind": "own",
@@ -3637,7 +3637,7 @@
      "source_page": null
     },
     {
-     "title": "Image Processing",
+     "title": "Image Processing (IT313)",
      "code": "IT313",
      "credits": null,
      "source_kind": "own",
@@ -3724,7 +3724,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات علوم الحاسب",
+     "title": "اساسيات علوم الحاسب (BCS111)",
      "code": "BCS111",
      "credits": null,
      "source_kind": "own",
@@ -3735,7 +3735,7 @@
      "source_page": null
     },
     {
-     "title": "كتابة التقارير",
+     "title": "كتابة التقارير (BHU111)",
      "code": "BHU111",
      "credits": null,
      "source_kind": "own",
@@ -3757,7 +3757,7 @@
      "source_page": null
     },
     {
-     "title": "دوائر كهربية",
+     "title": "دوائر كهربية (BIT111)",
      "code": "BIT111",
      "credits": null,
      "source_kind": "own",
@@ -3834,7 +3834,7 @@
      "source_page": null
     },
     {
-     "title": "رياضة -٢- فصل دراسى ثانى",
+     "title": "رياضة -٢- فصل دراسى ثانى (BMA113)",
      "code": "BMA113",
      "credits": null,
      "source_kind": "own",
@@ -3845,7 +3845,7 @@
      "source_page": null
     },
     {
-     "title": "تراكيب محددة",
+     "title": "تراكيب محددة (BMA112)",
      "code": "BMA112",
      "credits": null,
      "source_kind": "own",
@@ -3977,7 +3977,7 @@
      "source_page": null
     },
     {
-     "title": "نظم قواعد البيانات",
+     "title": "نظم قواعد البيانات (BIS211)",
      "code": "BIS211",
      "credits": null,
      "source_kind": "own",
@@ -4197,7 +4197,7 @@
      "source_page": null
     },
     {
-     "title": "اختيارى علوم حاسب 1",
+     "title": "اختيارى علوم حاسب 1 (4xx)",
      "code": "4xx",
      "credits": null,
      "source_kind": "own",
@@ -4439,7 +4439,7 @@
      "source_page": null
     },
     {
-     "title": "اختيارى علوم حاسب 1",
+     "title": "اختيارى علوم حاسب 1 (BCS495)",
      "code": "BCS495",
      "credits": null,
      "source_kind": "own",
@@ -4714,7 +4714,7 @@
      "source_page": null
     },
     {
-     "title": "اساسيات علوم الحاسب",
+     "title": "اساسيات علوم الحاسب (BCS131)",
      "code": "BCS131",
      "credits": null,
      "source_kind": "own",
@@ -4725,7 +4725,7 @@
      "source_page": null
     },
     {
-     "title": "كتابة التقارير",
+     "title": "كتابة التقارير (BHU131)",
      "code": "BHU131",
      "credits": null,
      "source_kind": "own",
@@ -4736,7 +4736,7 @@
      "source_page": null
     },
     {
-     "title": "دوائر كهربية",
+     "title": "دوائر كهربية (BIT131)",
      "code": "BIT131",
      "credits": null,
      "source_kind": "own",
@@ -4747,7 +4747,7 @@
      "source_page": null
     },
     {
-     "title": "رياضة -٢- فصل دراسى ثانى",
+     "title": "رياضة -٢- فصل دراسى ثانى (BMA133)",
      "code": "BMA133",
      "credits": null,
      "source_kind": "own",
@@ -4758,7 +4758,7 @@
      "source_page": null
     },
     {
-     "title": "تراكيب محددة",
+     "title": "تراكيب محددة (BMA132)",
      "code": "BMA132",
      "credits": null,
      "source_kind": "own",
@@ -4769,7 +4769,7 @@
      "source_page": null
     },
     {
-     "title": "نظم قواعد البيانات",
+     "title": "نظم قواعد البيانات (BIS213)",
      "code": "BIS213",
      "credits": null,
      "source_kind": "own",

@@ -9,7 +9,7 @@
  "source_kind": "official_study_plan_pdfs",
  "source_note": "3 خطط PDF رسمية على aou.edu.eg (BA HONS، معتمدة من الجامعة المفتوحة OU)، ثنائية اللغة: العناوين العربية والرموز إنجليزية",
  "term_scope_note": "الخطط مقسّمة على أقسام متطلبات (جامعة/كلية/تخصص، إجباري/اختياري، وتخصص فرعي Minor) لا على فصول دراسية، لذلك term_scope = null لكل صف.",
- "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdfplumber) بخرائط أعمدة من ترويسة كل جدول. تحقّق: مجموع كل قسم إجباري مطابق للمطبوع في البرامج الثلاثة — متطلبات الجامعة الإجبارية 18، متطلبات الكلية الإجبارية 18، متطلبات التخصص الإجباري (Major) 45، والتخصص الفرعي (Minor) 18 لكل مسار. أقسام الاختياري (2 و4 و6) مجموع صفوفها أكبر لأنها قوائم بدائل وسُجّلت بـ bylaw_elective_alternative. عناوين المقررات عربية معكوسة في طبقة النص فأُعيد ترتيبها (reverse + NFKC) — النتيجة عربية سليمة مع بقاء أثر بسيط في لام-ألف المدغمة في بعض العناوين. الرموز مثل «101 MC» المعكوسة RTL أُعيدت إلى MC101. تصحيح ٣ صفوف (CH102 في ٣ برامج): «اللغة الصينية للمبتدئين )2)» ← «اللغة الصينية للمبتدئين (2)» — الأقواس معكوسة بالـbidi في المصدر، الحروف زي ما هي.",
+ "coverage_note": "نُقلت الجداول من طبقة نص الـPDF (pdfplumber) بخرائط أعمدة من ترويسة كل جدول. تحقّق: مجموع كل قسم إجباري مطابق للمطبوع في البرامج الثلاثة — متطلبات الجامعة الإجبارية 18، متطلبات الكلية الإجبارية 18، متطلبات التخصص الإجباري (Major) 45، والتخصص الفرعي (Minor) 18 لكل مسار. أقسام الاختياري (2 و4 و6) مجموع صفوفها أكبر لأنها قوائم بدائل وسُجّلت بـ bylaw_elective_alternative. عناوين المقررات عربية معكوسة في طبقة النص فأُعيد ترتيبها (reverse + NFKC) — النتيجة عربية سليمة مع بقاء أثر بسيط في لام-ألف المدغمة في بعض العناوين. الرموز مثل «101 MC» المعكوسة RTL أُعيدت إلى MC101. تصحيح ٣ صفوف (CH102 في ٣ برامج): «اللغة الصينية للمبتدئين )2)» ← «اللغة الصينية للمبتدئين (2)» — الأقواس معكوسة بالـbidi في المصدر، الحروف زي ما هي. | 2026-12-31: 14 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "total": 219,
   "unique_codes": 141,
@@ -92,7 +92,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL111)",
      "code": "EL111",
      "credits": 3,
      "source_kind": "bylaw",
@@ -106,7 +106,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL112)",
      "code": "EL112",
      "credits": 3,
      "source_kind": "bylaw",
@@ -960,7 +960,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (IMC412)",
      "code": "IMC412",
      "credits": 3,
      "source_kind": "bylaw",
@@ -1044,7 +1044,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (IMC415)",
      "code": "IMC415",
      "credits": 3,
      "source_kind": "bylaw",
@@ -1135,7 +1135,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL111)",
      "code": "EL111",
      "credits": 3,
      "source_kind": "bylaw",
@@ -1149,7 +1149,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL112)",
      "code": "EL112",
      "credits": 3,
      "source_kind": "bylaw",
@@ -2003,7 +2003,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (NJOUR412)",
      "code": "NJOUR412",
      "credits": 3,
      "source_kind": "bylaw",
@@ -2087,7 +2087,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (NJOUR415)",
      "code": "NJOUR415",
      "credits": 3,
      "source_kind": "bylaw",
@@ -2178,7 +2178,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL111)",
      "code": "EL111",
      "credits": 3,
      "source_kind": "bylaw",
@@ -2192,7 +2192,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الاتصال في اللغة الإنجليزية",
+     "title": "مهارات الاتصال في اللغة الإنجليزية (EL112)",
      "code": "EL112",
      "credits": 3,
      "source_kind": "bylaw",
@@ -3004,7 +3004,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الإلقاء والتقديم متقدم",
+     "title": "مهارات الإلقاء والتقديم متقدم (MRT408)",
      "code": "MRT408",
      "credits": 3,
      "source_kind": "bylaw",
@@ -3046,7 +3046,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (MRT410)",
      "code": "MRT410",
      "credits": 3,
      "source_kind": "bylaw",
@@ -3088,7 +3088,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مهارات الإلقاء والتقديم متقدم",
+     "title": "مهارات الإلقاء والتقديم متقدم (MRT411)",
      "code": "MRT411",
      "credits": 3,
      "source_kind": "bylaw",
@@ -3130,7 +3130,7 @@
      "category_credits_printed": "18"
     },
     {
-     "title": "مشروع التخرج",
+     "title": "مشروع التخرج (MRT413)",
      "code": "MRT413",
      "credits": 3,
      "source_kind": "bylaw",
@@ -3145,5 +3145,6 @@
     }
    ]
   }
- ]
+ ],
+ "updated": "2026-12-31"
 }

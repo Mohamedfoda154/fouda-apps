@@ -1,12 +1,12 @@
 {
  "version": 3,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "university": "ain_shams",
  "university_name": "جامعة عين شمس",
  "college": "computers_information",
  "college_name": "كلية الحاسبات والمعلومات — جامعة عين شمس",
  "note": "مقررات ٣ برامج بكلية الحاسبات والمعلومات: الحوسبة العلمية، علوم الحاسب، نظم المعلومات — كود واسم إنجليزي وساعات معتمدة.",
- "coverage_note": "المصدر: ملفات البرامج الثلاثة على cis.asu.edu.eg. 162 صف مقرر في ٣ برامج. حدود: (١) الساعات الأسبوعية مش مربوطة بكل صف في الطبقة النصية. (٢) الجلب بيقطع عند ٥٠ ألف حرف، وجداول المقررات في الملفات الثلاثة كلها قبل نقطة القطع (اتأكدت إن آخر سطر جدول قبل القطع). (٣) باقي برامج الكلية (مثل المعلوماتية الحيوية) ملفاتها إما جداول محاضرات أو مش متاحة. | تحديث: اتملأ term_scope لـ37 صف في برنامج نظم المعلومات من جداول «Year of Program / 1st-2nd Semester» في خطة البرنامج (الترم مكتوب فوق كل جدول)، والمطابقة بالكود + العنوان مع بعض لأن نفس الكود بيدل على مقرر مختلف في برامج تانية. 35 صف في نفس البرنامج مالقاش مطابقة بعنوان مطابق فسيبته null. إجمالي 197 صف، منهم 124 بترم.",
+ "coverage_note": "المصدر: ملفات البرامج الثلاثة على cis.asu.edu.eg. 162 صف مقرر في ٣ برامج. حدود: (١) الساعات الأسبوعية مش مربوطة بكل صف في الطبقة النصية. (٢) الجلب بيقطع عند ٥٠ ألف حرف، وجداول المقررات في الملفات الثلاثة كلها قبل نقطة القطع (اتأكدت إن آخر سطر جدول قبل القطع). (٣) باقي برامج الكلية (مثل المعلوماتية الحيوية) ملفاتها إما جداول محاضرات أو مش متاحة. | تحديث: اتملأ term_scope لـ37 صف في برنامج نظم المعلومات من جداول «Year of Program / 1st-2nd Semester» في خطة البرنامج (الترم مكتوب فوق كل جدول)، والمطابقة بالكود + العنوان مع بعض لأن نفس الكود بيدل على مقرر مختلف في برامج تانية. 35 صف في نفس البرنامج مالقاش مطابقة بعنوان مطابق فسيبته null. إجمالي 197 صف، منهم 124 بترم. | 2026-12-31: 6 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
  "counts": {
   "own_source": 197,
   "shared_source": 0,
@@ -59,7 +59,7 @@
      "source_page": null
     },
     {
-     "title": "Electronics",
+     "title": "Electronics (BSC124)",
      "code": "BSC124",
      "credits": 4,
      "source_kind": "own",
@@ -114,7 +114,7 @@
      "source_page": null
     },
     {
-     "title": "Introduction to Computer Sciences",
+     "title": "Introduction to Computer Sciences (CHW160)",
      "code": "CHW160",
      "credits": 3,
      "source_kind": "own",
@@ -125,7 +125,7 @@
      "source_page": null
     },
     {
-     "title": "Electronics",
+     "title": "Electronics (CIS124)",
      "code": "CIS124",
      "credits": 4,
      "source_kind": "own",
@@ -147,7 +147,7 @@
      "source_page": null
     },
     {
-     "title": "Introduction to Computer Sciences",
+     "title": "Introduction to Computer Sciences (CIS160)",
      "code": "CIS160",
      "credits": 3,
      "source_kind": "own",
@@ -907,7 +907,7 @@
      "source_page": null
     },
     {
-     "title": "Introduction to Computer Sciences",
+     "title": "Introduction to Computer Sciences (CHW160)",
      "code": "CHW160",
      "credits": 3,
      "source_kind": "own",
@@ -940,7 +940,7 @@
      "source_page": null
     },
     {
-     "title": "Introduction to Computer Sciences",
+     "title": "Introduction to Computer Sciences (CIS160)",
      "code": "CIS160",
      "credits": 3,
      "source_kind": "own",
