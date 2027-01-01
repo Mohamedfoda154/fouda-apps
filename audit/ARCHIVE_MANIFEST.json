@@ -1,0 +1,541 @@
+{
+ "generated": "2027-01-01",
+ "kind": "archive",
+ "note": "أرشيف تدقيق، مش مانيفست تطبيق باكات: مفيش أي ملف باك جوّه، ومفيش حاجة بتتحط في packs/. المسار المقترح في الريبو: audit/ (main يقرر).",
+ "suggested_repo_root": "audit/",
+ "counts": {
+  "files": 88,
+  "unverifiable_now": 76,
+  "resolved_later": 4
+ },
+ "files": [
+  {
+   "path": "NOTES.md",
+   "repo_path": "audit/NOTES.md",
+   "bytes": 99200,
+   "sha256": "790ba0c982f741976f817f0c84361565c6122f10026a9358b2808184e5bb5a3d"
+  },
+  {
+   "path": "README.md",
+   "repo_path": "audit/README.md",
+   "bytes": 5833,
+   "sha256": "a7ac072bfd905c18347ec95a4e9b2c33970e273d330496d01bbaf3d2b6f3a951"
+  },
+  {
+   "path": "emb/aiu_ai_engineering__bdd3cd59__0.txt",
+   "repo_path": "audit/emb/aiu_ai_engineering__bdd3cd59__0.txt",
+   "bytes": 10855,
+   "sha256": "7a0fb365a2d118468d418fa29c97dc0c8f644150c3feea8ae25335abce871648"
+  },
+  {
+   "path": "emb/aiu_ai_science__e526b148__0.txt",
+   "repo_path": "audit/emb/aiu_ai_science__e526b148__0.txt",
+   "bytes": 11843,
+   "sha256": "08ab2842fd4ad21acbf43ae1cb23d7474104b8a399eb725b8a5f8f22386e6d04"
+  },
+  {
+   "path": "emb/aiu_arts_advertising_design__c6543c64__0.txt",
+   "repo_path": "audit/emb/aiu_arts_advertising_design__c6543c64__0.txt",
+   "bytes": 10467,
+   "sha256": "1203fdbec5d96f1df613efa82c8e8746e9586aebb77046da6c2c195fd6ca8484"
+  },
+  {
+   "path": "emb/aiu_arts_animation_movies__e06274db__0.txt",
+   "repo_path": "audit/emb/aiu_arts_animation_movies__e06274db__0.txt",
+   "bytes": 9728,
+   "sha256": "a534f0c1fda28d4ddbf185a6159b59f379f254f17059d67d3055902d89fd7bc5"
+  },
+  {
+   "path": "emb/aiu_arts_apparel_design__5c44c57c__0.txt",
+   "repo_path": "audit/emb/aiu_arts_apparel_design__5c44c57c__0.txt",
+   "bytes": 10703,
+   "sha256": "6196843863ccd36d91cf8122c6d6f32749f770eb492a3e0fa0b42fbcba906c56"
+  },
+  {
+   "path": "emb/aiu_arts_furniture_design__18899f7d__0.txt",
+   "repo_path": "audit/emb/aiu_arts_furniture_design__18899f7d__0.txt",
+   "bytes": 9693,
+   "sha256": "c3dff2ef296aba0064e2981dc3f69d2713783bded96da2ee23896037a9c5550b"
+  },
+  {
+   "path": "emb/aiu_arts_game_design__1bbb1f1d__0.txt",
+   "repo_path": "audit/emb/aiu_arts_game_design__1bbb1f1d__0.txt",
+   "bytes": 11262,
+   "sha256": "19118495fbf938c7d59d244519e271cc34fa55852e27beaf4437b080f6a6da31"
+  },
+  {
+   "path": "emb/aiu_arts_graphic_design__c81963cf__0.txt",
+   "repo_path": "audit/emb/aiu_arts_graphic_design__c81963cf__0.txt",
+   "bytes": 11408,
+   "sha256": "2de070667161260f19ffe2dc0de73b031c674cb7fff3c26a162a523d4283635f"
+  },
+  {
+   "path": "emb/aiu_arts_interior_design__2d1ef4bb__0.txt",
+   "repo_path": "audit/emb/aiu_arts_interior_design__2d1ef4bb__0.txt",
+   "bytes": 11775,
+   "sha256": "4b63d03b46d3b56b6b9b885b439501bb40b27e90d85e9127e3cd08d1eeba59b4"
+  },
+  {
+   "path": "emb/aiu_arts_visual_art__110eeea1__0.txt",
+   "repo_path": "audit/emb/aiu_arts_visual_art__110eeea1__0.txt",
+   "bytes": 12533,
+   "sha256": "c9c4dc0b6f006305d96f21aaac757534f9cc31469d797f8b536225e04da7e918"
+  },
+  {
+   "path": "emb/aiu_biomedical_informatics__b8009e9c__0.txt",
+   "repo_path": "audit/emb/aiu_biomedical_informatics__b8009e9c__0.txt",
+   "bytes": 12465,
+   "sha256": "fdf060f2f106654012f323cfce7efe56012cb176583f5f67dfbc7874ee1f89c2"
+  },
+  {
+   "path": "emb/aiu_business_accounting_information_systems__23db1147__0.txt",
+   "repo_path": "audit/emb/aiu_business_accounting_information_systems__23db1147__0.txt",
+   "bytes": 11829,
+   "sha256": "7a361add305d082385dfb8a0d11cfd72a597fbd88ad95c3356d28eacf61adc9b"
+  },
+  {
+   "path": "emb/aiu_business_logistics_supply_chain__b6578801__0.txt",
+   "repo_path": "audit/emb/aiu_business_logistics_supply_chain__b6578801__0.txt",
+   "bytes": 11500,
+   "sha256": "fbb7307e766e4c0c1bfec2a32d84a75f08521d2139d79375b57688b477f90b20"
+  },
+  {
+   "path": "emb/aiu_business_marketing__aca50f06__0.txt",
+   "repo_path": "audit/emb/aiu_business_marketing__aca50f06__0.txt",
+   "bytes": 11148,
+   "sha256": "6f9191bd6fe3e70d99a45edbf3a32a14bbbbccbe2118cb76d8164844f848566c"
+  },
+  {
+   "path": "emb/aiu_computer_engineering_148__1b3497a7__0.txt",
+   "repo_path": "audit/emb/aiu_computer_engineering_148__1b3497a7__0.txt",
+   "bytes": 29766,
+   "sha256": "edb6441ca0c5e2f6a6049eb56393b0c863dbee1a23e87a0502064a535e37b2bc"
+  },
+  {
+   "path": "emb/aiu_computer_engineering__2b186e62__0.txt",
+   "repo_path": "audit/emb/aiu_computer_engineering__2b186e62__0.txt",
+   "bytes": 58769,
+   "sha256": "478d53695ce09b1e1957c3c2703eccfe5fceb05b5c52ada17deb6a598a18b0b5"
+  },
+  {
+   "path": "emb/aiu_computer_science__665d90b8__0.txt",
+   "repo_path": "audit/emb/aiu_computer_science__665d90b8__0.txt",
+   "bytes": 35859,
+   "sha256": "07d7680335e29c4256ab7d10ca890a5d4e98974446fe48a164a6fd14ff7c0e69"
+  },
+  {
+   "path": "emb/aiu_engineering_architectural_design_144__cd2e83ac__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_architectural_design_144__cd2e83ac__0.txt",
+   "bytes": 13158,
+   "sha256": "7b751d382aa54d501a2537f3ab245ad622e5504d52bf85a4c0d60d3fd35f35df"
+  },
+  {
+   "path": "emb/aiu_engineering_architectural_design__2895e285__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_architectural_design__2895e285__0.txt",
+   "bytes": 13501,
+   "sha256": "6a1063ae439ac6d1c2a35167c0a1e3b350afd2d8ed7041166223671c38947561"
+  },
+  {
+   "path": "emb/aiu_engineering_biomedical__089b4246__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_biomedical__089b4246__0.txt",
+   "bytes": 12488,
+   "sha256": "9c52d36d994459a792531bfa20bbe35385c58f20ed6b59fe120c9f929f37d4e9"
+  },
+  {
+   "path": "emb/aiu_engineering_construction_management__1532af0f__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_construction_management__1532af0f__0.txt",
+   "bytes": 12906,
+   "sha256": "1abe31d2303432710e3953936a0a51f18b22ab9fa614a6bee3040c9c6465d3d3"
+  },
+  {
+   "path": "emb/aiu_engineering_electronics_communications__2c0df31c__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_electronics_communications__2c0df31c__0.txt",
+   "bytes": 13266,
+   "sha256": "550d9c1b1b3f1b62916f106b3ee9ab392ad6c18cd875bf80ae8e6bd466167847"
+  },
+  {
+   "path": "emb/aiu_engineering_environmental_architecture__6f6318cb__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_environmental_architecture__6f6318cb__0.txt",
+   "bytes": 12816,
+   "sha256": "176510fd201d104e3292398a2b1d50de9a3c1fb5485e9b52a0295c97003fa1fb"
+  },
+  {
+   "path": "emb/aiu_engineering_mechatronics__49e710f8__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_mechatronics__49e710f8__0.txt",
+   "bytes": 13166,
+   "sha256": "3acdbde5b03a8adfb91958b1506fad21243cf1fdb97d75260844a8189be11db2"
+  },
+  {
+   "path": "emb/aiu_engineering_petroleum_gas__c94b89a2__0.txt",
+   "repo_path": "audit/emb/aiu_engineering_petroleum_gas__c94b89a2__0.txt",
+   "bytes": 12970,
+   "sha256": "041f2f473f76e27fbe9c6ed391d1fee7daa631a6e37cff28340b85a8b370d5fc"
+  },
+  {
+   "path": "emb/aiu_industrial_chemistry__89955f95__0.txt",
+   "repo_path": "audit/emb/aiu_industrial_chemistry__89955f95__0.txt",
+   "bytes": 12342,
+   "sha256": "8ec3fb38c692969f1d97b09387bd66ced04789e31d933a82413e28d301243759"
+  },
+  {
+   "path": "emb/aiu_legal_studies__450bc223__0.txt",
+   "repo_path": "audit/emb/aiu_legal_studies__450bc223__0.txt",
+   "bytes": 12782,
+   "sha256": "48d12360e53270c0d9c76c31b48105bfbc019f98d4b43bb6363ea73fe3674b0c"
+  },
+  {
+   "path": "emb/aiu_pharmacy_pharmd__9a556151__0.txt",
+   "repo_path": "audit/emb/aiu_pharmacy_pharmd__9a556151__0.txt",
+   "bytes": 20724,
+   "sha256": "c77d1c0a841287d215ffdc8fc95ff77b51db962ef3e297688938dd9cefa33532"
+  },
+  {
+   "path": "emb/aiu_physical_therapy__36008b0e__0.txt",
+   "repo_path": "audit/emb/aiu_physical_therapy__36008b0e__0.txt",
+   "bytes": 15939,
+   "sha256": "72467948ceabcaf4f2947935c14e3a3c83cb1b677b89c1cfdcd500bf175bc538"
+  },
+  {
+   "path": "emb/galala_administrative_sciences__12a6a443__0.txt",
+   "repo_path": "audit/emb/galala_administrative_sciences__12a6a443__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_administrative_sciences__3d45bcb1__0.txt",
+   "repo_path": "audit/emb/galala_administrative_sciences__3d45bcb1__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_administrative_sciences__64817b01__0.txt",
+   "repo_path": "audit/emb/galala_administrative_sciences__64817b01__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_administrative_sciences__64af23c7__0.txt",
+   "repo_path": "audit/emb/galala_administrative_sciences__64af23c7__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_administrative_sciences__c19d24fc__0.txt",
+   "repo_path": "audit/emb/galala_administrative_sciences__c19d24fc__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_art_design__66e8b1ad__0.txt",
+   "repo_path": "audit/emb/galala_art_design__66e8b1ad__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_art_design__7dd9027e__0.txt",
+   "repo_path": "audit/emb/galala_art_design__7dd9027e__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_basic_sciences__2f366877__0.txt",
+   "repo_path": "audit/emb/galala_basic_sciences__2f366877__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_basic_sciences__79630845__0.txt",
+   "repo_path": "audit/emb/galala_basic_sciences__79630845__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_basic_sciences__a9cf60be__0.txt",
+   "repo_path": "audit/emb/galala_basic_sciences__a9cf60be__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_computer_science__159a6ced__0.txt",
+   "repo_path": "audit/emb/galala_computer_science__159a6ced__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_computer_science__7f95942c__0.txt",
+   "repo_path": "audit/emb/galala_computer_science__7f95942c__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_computer_science__b48146ed__0.txt",
+   "repo_path": "audit/emb/galala_computer_science__b48146ed__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_computer_science__f0f7317f__0.txt",
+   "repo_path": "audit/emb/galala_computer_science__f0f7317f__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_engineering__630ae750__0.txt",
+   "repo_path": "audit/emb/galala_engineering__630ae750__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_engineering__f52adae0__0.txt",
+   "repo_path": "audit/emb/galala_engineering__f52adae0__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/galala_medicine__05f37c20__0.txt",
+   "repo_path": "audit/emb/galala_medicine__05f37c20__0.txt",
+   "bytes": 31235,
+   "sha256": "f575cab540eb7cb577e57b2dd9669eaed2249c1d58a14ec18455a851ef6a8c16"
+  },
+  {
+   "path": "emb/miu_eng_live__1586eb89__0.txt",
+   "repo_path": "audit/emb/miu_eng_live__1586eb89__0.txt",
+   "bytes": 64668,
+   "sha256": "6e50c4dad70ffd5d41decea56ddd4d14a1bf4ebb385f5abe112b1c8542a030cc"
+  },
+  {
+   "path": "emb/miu_eng_live__1586eb89__1.txt",
+   "repo_path": "audit/emb/miu_eng_live__1586eb89__1.txt",
+   "bytes": 32610,
+   "sha256": "09c1251bbe030b2ad30751bc7c55b95074ae7f8148ab0ebef62aba467089bb30"
+  },
+  {
+   "path": "emb/msa_architecture_ase__4d738830__0.txt",
+   "repo_path": "audit/emb/msa_architecture_ase__4d738830__0.txt",
+   "bytes": 7229,
+   "sha256": "a8c0c39f1b5bbaf36ad12da55b513b0369ce2ce8368e82d1de1721cfa4bf1a05"
+  },
+  {
+   "path": "emb/msa_computer_science__0f2758ea__0.txt",
+   "repo_path": "audit/emb/msa_computer_science__0f2758ea__0.txt",
+   "bytes": 3,
+   "sha256": "9478ac3ef61ae9df286d951edbfce4c24049f65e860f053ed9eb2c3fbd78d051"
+  },
+  {
+   "path": "emb/msa_dentistry__9c4c872d__0.txt",
+   "repo_path": "audit/emb/msa_dentistry__9c4c872d__0.txt",
+   "bytes": 13471,
+   "sha256": "e6de909de14b50657cc40d55fee0da4d7d22e06ddcf0688853bfb5a279dcc478"
+  },
+  {
+   "path": "emb/msa_engineering_ces__e9a2f0fd__0.txt",
+   "repo_path": "audit/emb/msa_engineering_ces__e9a2f0fd__0.txt",
+   "bytes": 12920,
+   "sha256": "f020d5c5bf7ad80914537163b53fc73facd02c6a43cec1889eb16f7a3cc0b040"
+  },
+  {
+   "path": "emb/msa_engineering_cse__4edbedec__0.txt",
+   "repo_path": "audit/emb/msa_engineering_cse__4edbedec__0.txt",
+   "bytes": 8005,
+   "sha256": "df46d83143f1e6622e6e66f1868d1c57c118d42683e8c34e4a8f2d9f8d6f5571"
+  },
+  {
+   "path": "emb/msa_engineering_cse__4edbedec__1.txt",
+   "repo_path": "audit/emb/msa_engineering_cse__4edbedec__1.txt",
+   "bytes": 6412,
+   "sha256": "e45a9547beee969236dfe085e2e8a3a8e8882d1f2457cab70352aca4187b6462"
+  },
+  {
+   "path": "emb/msa_engineering_ece__607e4f8d__0.txt",
+   "repo_path": "audit/emb/msa_engineering_ece__607e4f8d__0.txt",
+   "bytes": 8262,
+   "sha256": "2eb5b3dfa518b9e10f74f27502b5271064b6ab4246897c95086b64be5f8677ed"
+  },
+  {
+   "path": "emb/msa_engineering_ece__607e4f8d__1.txt",
+   "repo_path": "audit/emb/msa_engineering_ece__607e4f8d__1.txt",
+   "bytes": 8286,
+   "sha256": "92bf27c3b95daa07408e09e4b8344d2fb0ad1494b3835a9ecef1286184be08a5"
+  },
+  {
+   "path": "emb/msa_interior_design__17c44e46__0.txt",
+   "repo_path": "audit/emb/msa_interior_design__17c44e46__0.txt",
+   "bytes": 10318,
+   "sha256": "ee9a37cd0e4992174e9ccd021269ae6301b46e79de7896951a2ec9d7dad85443"
+  },
+  {
+   "path": "emb/msa_management_accounting__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_accounting__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_management_economics__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_economics__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_management_finance__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_finance__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_management_hrm__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_hrm__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_management_marketing__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_marketing__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_management_mis__c2653f7a__0.txt",
+   "repo_path": "audit/emb/msa_management_mis__c2653f7a__0.txt",
+   "bytes": 269649,
+   "sha256": "fd8f786251bc22570bebc9422c500cf3363c7dd4cbdd21a8cb1e3df1fa33f594"
+  },
+  {
+   "path": "emb/msa_pharmacy__102f8b7f__0.txt",
+   "repo_path": "audit/emb/msa_pharmacy__102f8b7f__0.txt",
+   "bytes": 26115,
+   "sha256": "eeb9903990c2f57a7775d3ce4e9c5d1efdf76c5bdb0e8ec6c0832373887a6d0f"
+  },
+  {
+   "path": "emb/msa_pharmacy__102f8b7f__1.txt",
+   "repo_path": "audit/emb/msa_pharmacy__102f8b7f__1.txt",
+   "bytes": 41238,
+   "sha256": "b2d3d321e6dd28cd7d6ffbe15e9aa5caaa06db402e8cee5fd347c2f8d97df4c0"
+  },
+  {
+   "path": "emb/msa_pharmacy_pharmd__102f8b7f__0.txt",
+   "repo_path": "audit/emb/msa_pharmacy_pharmd__102f8b7f__0.txt",
+   "bytes": 26115,
+   "sha256": "eeb9903990c2f57a7775d3ce4e9c5d1efdf76c5bdb0e8ec6c0832373887a6d0f"
+  },
+  {
+   "path": "emb/msa_pharmacy_pharmd__102f8b7f__1.txt",
+   "repo_path": "audit/emb/msa_pharmacy_pharmd__102f8b7f__1.txt",
+   "bytes": 41238,
+   "sha256": "b2d3d321e6dd28cd7d6ffbe15e9aa5caaa06db402e8cee5fd347c2f8d97df4c0"
+  },
+  {
+   "path": "emb/msa_software_engineering__ea583291__0.txt",
+   "repo_path": "audit/emb/msa_software_engineering__ea583291__0.txt",
+   "bytes": 3,
+   "sha256": "9478ac3ef61ae9df286d951edbfce4c24049f65e860f053ed9eb2c3fbd78d051"
+  },
+  {
+   "path": "emb/ngu_dentistry__e6f74135__0.txt",
+   "repo_path": "audit/emb/ngu_dentistry__e6f74135__0.txt",
+   "bytes": 62260,
+   "sha256": "2d0a1d5c9e196ede13ab58e89c06af507ff2e184f72f635daf95debb2bd6f4a1"
+  },
+  {
+   "path": "emb/ngu_dentistry__e6f74135__1.txt",
+   "repo_path": "audit/emb/ngu_dentistry__e6f74135__1.txt",
+   "bytes": 8718,
+   "sha256": "33c57daa7e79cd6104c4636e7540a13b31668a18bf98b4e8655ca74dec118e64"
+  },
+  {
+   "path": "emb/ngu_dentistry__e6f74135__2.txt",
+   "repo_path": "audit/emb/ngu_dentistry__e6f74135__2.txt",
+   "bytes": 1137,
+   "sha256": "c568e2288b7bc091972b12c2ba2175327983b43748491e2ab9f76da4a3c9a86a"
+  },
+  {
+   "path": "emb/ngu_dentistry__e6f74135__3.txt",
+   "repo_path": "audit/emb/ngu_dentistry__e6f74135__3.txt",
+   "bytes": 4636,
+   "sha256": "d8b23dea61eb5e2ef898ae85b90a1f1dd31c3ad55f8c44ef89f486acb5ff727e"
+  },
+  {
+   "path": "emb/nv_ph__688526f5__0.txt",
+   "repo_path": "audit/emb/nv_ph__688526f5__0.txt",
+   "bytes": 28790,
+   "sha256": "8b7c9a91e64549d63e229e8a74c70e61d1e43e4d22fff8a0ae3d9cfa8ff7edd7"
+  },
+  {
+   "path": "manifests/MANIFEST_buc_horus_codes_fix.json",
+   "repo_path": "audit/manifests/MANIFEST_buc_horus_codes_fix.json",
+   "bytes": 5161,
+   "sha256": "bf9dfa64f83b1bc016ce70d8ed1394f32b9cb5b734bc95c5bd785cb6b7ed299f"
+  },
+  {
+   "path": "manifests/MANIFEST_final_codes_fix.json",
+   "repo_path": "audit/manifests/MANIFEST_final_codes_fix.json",
+   "bytes": 765,
+   "sha256": "771514f5558d9d9f07033d4ec2027c2ba9a59bd53adfe4ff76cd4061de4f1a81"
+  },
+  {
+   "path": "manifests/MANIFEST_html_packs_fix.json",
+   "repo_path": "audit/manifests/MANIFEST_html_packs_fix.json",
+   "bytes": 790,
+   "sha256": "f48a924a1b82dd26545a7e2580471853960b9c8968b5d4eb7ff7948043728d66"
+  },
+  {
+   "path": "rankings/html_audit.json",
+   "repo_path": "audit/rankings/html_audit.json",
+   "bytes": 8001,
+   "sha256": "d09e7840ad1f16adc0ec56352b0a5df88bc658eba80d30d47ef0ba8b13aa4839"
+  },
+  {
+   "path": "rankings/ranking2.json",
+   "repo_path": "audit/rankings/ranking2.json",
+   "bytes": 29327,
+   "sha256": "6aa68e8ceb734a1a4fd1e9b7e52720a239c2a690c534dc39a96390f187ef066c"
+  },
+  {
+   "path": "rankings/ranking_html.json",
+   "repo_path": "audit/rankings/ranking_html.json",
+   "bytes": 10421,
+   "sha256": "a05b25611faf224281b19060f64fbb7b76b94364ae2dc45e2c79624df0d48503"
+  },
+  {
+   "path": "rankings/ranking_pdf.json",
+   "repo_path": "audit/rankings/ranking_pdf.json",
+   "bytes": 12233,
+   "sha256": "a170a2f623965809b1271f237ac5318ac1eb0e7751782c432fb964cabf148b19"
+  },
+  {
+   "path": "rankings/ranking_rescan_2027-01-01.json",
+   "repo_path": "audit/rankings/ranking_rescan_2027-01-01.json",
+   "bytes": 45048,
+   "sha256": "409273f80cdbaaf9233da232655550259c63bd45445704d68359b4ef035c02f1"
+  },
+  {
+   "path": "scripts/README.md",
+   "repo_path": "audit/scripts/README.md",
+   "bytes": 4079,
+   "sha256": "b81839e8f3800eb690db6165f0db96efbcd6b214099af7ec5821cfabe40a8b53"
+  },
+  {
+   "path": "scripts/audit_scan.py",
+   "repo_path": "audit/scripts/audit_scan.py",
+   "bytes": 12618,
+   "sha256": "99383995197856391b15ff778e0354c23c1a1564d6c0da95ec077f92a4562930"
+  },
+  {
+   "path": "unverifiable/unverifiable_html_round.txt",
+   "repo_path": "audit/unverifiable/unverifiable_html_round.txt",
+   "bytes": 262,
+   "sha256": "657178c9e1c0d11a70aa644d6ff4460037e47c645c299553f816395d2d9e5c7a"
+  },
+  {
+   "path": "unverifiable/unverifiable_reconciled.tsv",
+   "repo_path": "audit/unverifiable/unverifiable_reconciled.tsv",
+   "bytes": 9745,
+   "sha256": "f0008e3b25f7399c663411b0adc38da801b1eb00806a54c35bfa5f30537b1996"
+  },
+  {
+   "path": "unverifiable/unverifiable_scan1.txt",
+   "repo_path": "audit/unverifiable/unverifiable_scan1.txt",
+   "bytes": 1862,
+   "sha256": "2fdf96501dae84fb0fe873806d01d045ed131c94fd5334d554615783f402a6bd"
+  }
+ ]
+}
