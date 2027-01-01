@@ -6,7 +6,7 @@
  "college": "medicine_cairo_boys",
  "college_name": "كلية الطب (بنين، القاهرة) — بكالوريوس الطب والجراحة MBBCh",
  "note": "مقررات برنامج MBBCh من مواصفات البرنامج الرسمية (2020-2021) المنشورة على موقع كلية طب الأزهر.",
- "coverage_note": "المصدر: PROGRAM SPECIFICATION FOR MBBCH (2020-2021) — كلية الطب، جامعة الأزهر (القاهرة)، 35 صفحة، بطبقة نص. قائمة المقررات في ص 3-4 بعمودين: Academic Courses (14 مقرر) وClinical Courses (24 مقرر) = 38 صف. المواصفات مش بتطبع ساعات معتمدة لكل مقرر ولا توزيع على فصول/سنوات، فـcredits = null وterm_scope = null، والسبب مسجّل في كل صف. البرنامج 6 سنوات و5200 ساعة إجمالًا (Program Levels). المقررات اللي ليها أكتر من كود (Anatomy 102/202 · Islamic Science ب8 أكواد) مسجلة صف واحد بأكوادها كلها في codes_printed — مفيش دمج ومفيش اختراع.",
+ "coverage_note": "المصدر: PROGRAM SPECIFICATION FOR MBBCH (2020-2021) — كلية الطب، جامعة الأزهر (القاهرة)، 35 صفحة، بطبقة نص. قائمة المقررات في ص 3-4 بعمودين: Academic Courses (14 مقرر) وClinical Courses (24 مقرر) = 38 صف. المواصفات مش بتطبع ساعات معتمدة لكل مقرر ولا توزيع على فصول/سنوات، فـcredits = null وterm_scope = null، والسبب مسجّل في كل صف. البرنامج 6 سنوات و5200 ساعة إجمالًا (Program Levels). المقررات اللي ليها أكتر من كود (Anatomy 102/202 · Islamic Science ب8 أكواد) مسجلة صف واحد بأكوادها كلها في codes_printed — مفيش دمج ومفيش اختراع. تدقيق 2027-01-01: 3 أكواد اتصححت من المصدر (304-Micro→312-Micro · 105-Eslam→107-Eslam · 109-Comp→109-Computer)، و20 كود اتسجل لهم printed_code (البادئة المطبوعة) + code_note.",
  "counts": {
   "own_source": 38,
   "shared_source": 0,
@@ -138,7 +138,7 @@
     },
     {
      "title": "MEDICAL MICROBIOLOGY",
-     "code": "304-Micro",
+     "code": "312-Micro",
      "codes_printed": [
       "304-Micro"
      ],
@@ -150,7 +150,8 @@
      "course_group": "academic",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 3
+     "source_page": 3,
+     "code_note": "الكود اتصحح من اللائحة نفسها (كان 304-Micro)"
     },
     {
      "title": "COMMUNITY ENVIRONMENTAL and OCCUPATIONAL MEDICINE",
@@ -186,7 +187,7 @@
     },
     {
      "title": "Islamic Science",
-     "code": "105-Eslam",
+     "code": "107-Eslam",
      "codes_printed": [
       "105-Eslam",
       "106-Eslam",
@@ -206,7 +207,8 @@
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
      "source_page": 3,
-     "name_note": "المقرر مطبوع بأكتر من كود (105-Eslam · 106-Eslam · 107-Eslam · 205-Eslam · 206-Eslam · 306-Eslam · 407-Eslam · 408-Eslam) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع"
+     "name_note": "المقرر مطبوع بأكتر من كود (105-Eslam · 106-Eslam · 107-Eslam · 205-Eslam · 206-Eslam · 306-Eslam · 407-Eslam · 408-Eslam) — كلهم في codes_printed، والـcode هو الأول زي ما مطبوع",
+     "code_note": "الكود اتصحح من اللائحة نفسها (كان 105-Eslam)"
     },
     {
      "title": "English Language (Language and translation Faculty)",
@@ -228,7 +230,7 @@
     },
     {
      "title": "Computer science",
-     "code": "109-Comp",
+     "code": "109-Computer",
      "codes_printed": [
       "109-Comp"
      ],
@@ -240,7 +242,8 @@
      "course_group": "academic",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 3
+     "source_page": 3,
+     "code_note": "الكود اتصحح من اللائحة نفسها (كان 109-Comp)"
     },
     {
      "title": "Behavioral science",
@@ -320,7 +323,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Psychiatry",
@@ -336,7 +341,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "501-Psy-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (501-Psy-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Cardio-Vascular Medicine",
@@ -352,7 +359,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "501-Car-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (501-Car-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Chest Diseases",
@@ -368,7 +377,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Tropical Medicine",
@@ -384,7 +395,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Dermatology, Venereology and Andrology",
@@ -400,7 +413,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Physical Medicine, Rheumatology and Rehabilitation",
@@ -416,7 +431,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Clinical Pathology",
@@ -432,7 +449,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "501-Clin",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (501-Clin) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Pediatrics",
@@ -464,7 +483,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "601-Surg",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (601-Surg) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Urology",
@@ -480,7 +501,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "601-Uro-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (601-Uro-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Orthopedics Surgery",
@@ -496,7 +519,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Neurosurgery",
@@ -512,7 +537,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Anesthesiology, Intensive Care and Pain Management",
@@ -528,7 +555,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Diagnostic Radiology",
@@ -544,7 +573,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "601-Rad-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (601-Rad-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Obstetrics and Gynecology",
@@ -560,7 +591,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "602-Ob",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (602-Ob) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Vascular surgery",
@@ -576,7 +609,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "601-vasc-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (601-vasc-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Pediatric surgery",
@@ -592,7 +627,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "601-pedi-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (601-pedi-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Surgical Oncology",
@@ -608,7 +645,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     },
     {
      "title": "Geriatric medicine",
@@ -624,7 +663,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": "501-geri-",
+     "code_note": "الكود المطبوع في اللائحة هو البادئة (501-geri-) — المقطع الأخير مضاف للتمييز بين المقررات اللي بتشترك في نفس البادئة"
     },
     {
      "title": "Plastic surgery",
@@ -640,7 +681,9 @@
      "course_group": "clinical",
      "source": "https://www.medicineazhar.edu.eg/_files/ugd/f92590_90dd112d30a4465fb946157df94d9fd8.pdf",
      "prerequisite": null,
-     "source_page": 4
+     "source_page": 4,
+     "printed_code": null,
+     "code_note": "الكود مش مطبوع كامل في اللائحة (الجدول بيطبع البادئة فقط والاسم في عمود تاني) — الكود ده للتمييز، والمصدر مطبوع في printed_code=null"
     }
    ]
   }
