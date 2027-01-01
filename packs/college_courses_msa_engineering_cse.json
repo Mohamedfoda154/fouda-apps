@@ -6,7 +6,7 @@
  "college": "engineering_cse",
  "college_name": "كلية الهندسة — هندسة الحاسبات والنظم (CSE) — جامعة أكتوبر للعلوم الحديثة والآداب",
  "note": "خطتان منشورتان لقسم CSE على صفحة القسم: 2023 (الحالية) و2018.",
- "coverage_note": "المصدر: صفحة CSE Five Year Plans على msa.edu.eg — ملفان PDF كل واحد صفحة واحدة. خطة 2023 اتأكدت منها **بصريًا** كمان بعد النص. خطة 2018: تطبع 56 مقرر و168 ساعة → المنقول 56 و168 بالضبط (18×8 + 12×2) ✓. خطة 2023: تطبع 56 مقرر و165 ساعة → عدد المقررات مطابق 56/56، لكن مجموع الصفوف = **159 ساعة** (فرق 6 ساعات في المصدر نفسه؛ تأكدت من كل سطر على صورة الصفحة وكل الساعات منقولة كما هي). أكواد مكررة في المصدر: CSE38x (Elective I وII) · CSE48x (III وIV) · CSE48xc (V وVI) في خطة 2023 — موضّحة بـ printed_code + code_note.",
+ "coverage_note": "المصدر: صفحة CSE Five Year Plans على msa.edu.eg — ملفان PDF كل واحد صفحة واحدة. خطة 2023 اتأكدت منها **بصريًا** كمان بعد النص. خطة 2018: تطبع 56 مقرر و168 ساعة → المنقول 56 و168 بالضبط (18×8 + 12×2) ✓. خطة 2023: تطبع 56 مقرر و165 ساعة → عدد المقررات مطابق 56/56، لكن مجموع الصفوف = **159 ساعة** (فرق 6 ساعات في المصدر نفسه؛ تأكدت من كل سطر على صورة الصفحة وكل الساعات منقولة كما هي). أكواد مكررة في المصدر: CSE38x (Elective I وII) · CSE48x (III وIV) · CSE48xc (V وVI) في خطة 2023 — موضّحة بـ printed_code + code_note. تدقيق 2027-01-01: 1 كود مش مطبوع في الخطة → code: null.",
  "counts": {
   "own_source": 112,
   "shared_source": 0,
@@ -1439,7 +1439,7 @@
     },
     {
      "title": "VLSI",
-     "code": "ESE561",
+     "code": null,
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t10",
@@ -1448,7 +1448,9 @@
      "prerequisite": "ECE264+ECE363",
      "source_page": null,
      "credit_note": "Credit Hours (Cr.) المطبوعة",
-     "program_source_pdf": "https://drive.google.com/file/d/1gCfwNYUmgzL7ihhvM4WKKUlnkphIEvRO/view"
+     "program_source_pdf": "https://drive.google.com/file/d/1gCfwNYUmgzL7ihhvM4WKKUlnkphIEvRO/view",
+     "derived_code_removed": "ESE561",
+     "code_note": "الكود مش مطبوع في لائحة البرنامج (اتأكدت من PDF الخطة نفسه) — code: null والصف فضل بعنوانه"
     },
     {
      "title": "Ethics, Safety and Health",

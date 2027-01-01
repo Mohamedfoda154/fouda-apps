@@ -6,7 +6,7 @@
  "college": "pharmacy",
  "college_name": "كلية الصيدلة — جامعة أكتوبر للعلوم الحديثة والآداب",
  "note": "مقررات برنامجي الصيدلة (PharmD وPHG 2) من خطة الخمس سنين المنشورة على موقع كلية الصيدلة — MSA.",
- "coverage_note": "المصدر: صفحة five-year-plan بكلية الصيدلة، اللي بتضمّن خطتين PDF على Google Drive — اتقرأوا **بصريًا صفحة صفحة** (13 + 12 صفحة). البرنامج الأول PharmD: 10 فصول، وكل فصل اتقفل على مجموعه المطبوع 18·17·19·16·19·17·19·19·18·18 = **180 ساعة** ✓، + 20 مقرر اختياري (Optional Modules، 2 ساعة لكل واحد). البرنامج التاني PHG 2: 10 فصول، 9 فصول منهم مقفولة على المطبوع، والفصل الخامس (t5) مجموع صفوفه 18 واللائحة تطبع 19 — **الفرق في المصدر نفسه** ومسجّل في term_evidence، والسياق: إجمالي البرنامج المطبوع 180 ساعة. + 21 مقرر اختياري (Elective courses، 3 ساعات لكل واحد). مفيش صف مخترع ومفيش كود متخمّن — كل حاجة منقولة من الجداول المطبوعة.",
+ "coverage_note": "المصدر: صفحة five-year-plan بكلية الصيدلة، اللي بتضمّن خطتين PDF على Google Drive — اتقرأوا **بصريًا صفحة صفحة** (13 + 12 صفحة). البرنامج الأول PharmD: 10 فصول، وكل فصل اتقفل على مجموعه المطبوع 18·17·19·16·19·17·19·19·18·18 = **180 ساعة** ✓، + 20 مقرر اختياري (Optional Modules، 2 ساعة لكل واحد). البرنامج التاني PHG 2: 10 فصول، 9 فصول منهم مقفولة على المطبوع، والفصل الخامس (t5) مجموع صفوفه 18 واللائحة تطبع 19 — **الفرق في المصدر نفسه** ومسجّل في term_evidence، والسياق: إجمالي البرنامج المطبوع 180 ساعة. + 21 مقرر اختياري (Elective courses، 3 ساعات لكل واحد). مفيش صف مخترع ومفيش كود متخمّن — كل حاجة منقولة من الجداول المطبوعة. تدقيق 2027-01-01: 2 كود مش مطبوع في الخطة → code: null.",
  "counts": {
   "own_source": 177,
   "shared_source": 0,
@@ -122,7 +122,7 @@
     },
     {
      "title": "English Language for Study Skills",
-     "code": "ENG102n",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t2",
@@ -131,7 +131,9 @@
      "prerequisite": "ENG 101 n",
      "source_page": null,
      "credit_note": "Credit Hours المطبوعة (Credit = نظري+عملي/تمرين)",
-     "program_source_pdf": "https://drive.google.com/file/d/1o-at5WZ2GYgpG9ZU8kpKBVSVhJOc3cOO/view"
+     "program_source_pdf": "https://drive.google.com/file/d/1o-at5WZ2GYgpG9ZU8kpKBVSVhJOc3cOO/view",
+     "derived_code_removed": "ENG102n",
+     "code_note": "الكود مش مطبوع في لائحة البرنامج (اتأكدت من PDF الخطة نفسه) — code: null والصف فضل بعنوانه"
     },
     {
      "title": "Physical Pharmacy",
@@ -213,7 +215,7 @@
     },
     {
      "title": "English for Scientific Writing",
-     "code": "ENG201n",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -222,7 +224,9 @@
      "prerequisite": "English 102 n",
      "source_page": null,
      "credit_note": "Credit Hours المطبوعة (Credit = نظري+عملي/تمرين)",
-     "program_source_pdf": "https://drive.google.com/file/d/1o-at5WZ2GYgpG9ZU8kpKBVSVhJOc3cOO/view"
+     "program_source_pdf": "https://drive.google.com/file/d/1o-at5WZ2GYgpG9ZU8kpKBVSVhJOc3cOO/view",
+     "derived_code_removed": "ENG201n",
+     "code_note": "الكود مش مطبوع في لائحة البرنامج (اتأكدت من PDF الخطة نفسه) — code: null والصف فضل بعنوانه"
     },
     {
      "title": "Pharmaceutical Analytical Chemistry (3)",
