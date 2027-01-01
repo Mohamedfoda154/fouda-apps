@@ -6,7 +6,7 @@
  "college": "respiratory_care",
  "college_name": "كلية تكنولوجيا العلوم الصحية التطبيقية — تكنولوجيا الرعاية التنفسية (Respiratory Care Technology)",
  "note": "مقررات برنامج تكنولوجيا الرعاية التنفسية من دليل الطالب 2025 الرسمي: المستوى الأول (مقررات الكلية) + المستويات 2-4 الخاصة بالبرنامج.",
- "coverage_note": "المصدر: دليل الطالب 2025 — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس (مسح ضوئي، قُرئ بصريًا). ٤ مستويات / ٨ فصول. credits = CH المطبوعة. المستوى الأول بدون ساعات معتمدة مطبوعة ⇒ null. الاختياري الخامس مطبوع FEC-42#. الأكواد الممزوجة بـ# ⇒ code=null والكود في العنوان.",
+ "coverage_note": "المصدر: دليل الطالب 2025 — كلية تكنولوجيا العلوم الصحية التطبيقية، جامعة حورس (مسح ضوئي، قُرئ بصريًا). ٤ مستويات / ٨ فصول. credits = CH المطبوعة. المستوى الأول بدون ساعات معتمدة مطبوعة ⇒ null. الاختياري الخامس مطبوع FEC-42#. الأكواد الممزوجة بـ# ⇒ code=null والكود في العنوان. تدقيق 2027-01-01: 20 كود متطلب جامعة (UNI/FAC/UnR) اتحول code: null.",
  "counts": {
   "own_source": 61,
   "shared_source": 0,
@@ -18,7 +18,7 @@
    "courses": [
     {
      "title": "General Chemistry",
-     "code": "FAC-101",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -27,11 +27,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-101",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-101"
     },
     {
      "title": "Medical Terminology",
-     "code": "FAC-102",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -40,11 +43,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-102",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-102"
     },
     {
      "title": "Statistical Mathematics",
-     "code": "FAC-103",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -53,11 +59,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-103",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-103"
     },
     {
      "title": "Biophysics",
-     "code": "FAC-104",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -66,11 +75,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-104",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-104"
     },
     {
      "title": "Professionalism and code of Ethics in Healthcare Fields",
-     "code": "FAC-105",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -79,11 +91,13 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-105",
+     "code_note": "الكود ده متطلب جامعة عام (UNI/FAC/UnR) مش كود مقرر تخصص مطبوع — اتحول code: null والصف فضل بكل بياناته"
     },
     {
      "title": "Healthcare facility safety",
-     "code": "FAC-106",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -92,11 +106,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-106",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-106"
     },
     {
      "title": "English (1)",
-     "code": "UNI-101",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -105,11 +122,13 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "UNI-101",
+     "code_note": "الكود ده متطلب جامعة عام (UNI/FAC/UnR) مش كود مقرر تخصص مطبوع — اتحول code: null والصف فضل بكل بياناته"
     },
     {
      "title": "Information Technology",
-     "code": "UNI-102",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t1",
@@ -118,7 +137,10 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "UNI-102",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "UNI-102"
     }
    ]
   },
@@ -127,7 +149,7 @@
    "courses": [
     {
      "title": "Epidemiology",
-     "code": "FAC-107",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -136,11 +158,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-107",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-107"
     },
     {
      "title": "Human Physiology",
-     "code": "FAC-108",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -149,11 +174,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-108",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-108"
     },
     {
      "title": "Human Anatomy for technologists",
-     "code": "FAC-109",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -162,11 +190,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-109",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-109"
     },
     {
      "title": "Innovation and critical thinking",
-     "code": "FAC-110",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -175,11 +206,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-110",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-110"
     },
     {
      "title": "Total Quality Management in Healthcare",
-     "code": "FAC-111",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -188,11 +222,14 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "FAC-111",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-111"
     },
     {
      "title": "English (2)",
-     "code": "UNI-103",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -201,11 +238,13 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "UNI-103",
+     "code_note": "الكود ده متطلب جامعة عام (UNI/FAC/UnR) مش كود مقرر تخصص مطبوع — اتحول code: null والصف فضل بكل بياناته"
     },
     {
      "title": "Social Issues",
-     "code": "UNI-104",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -214,11 +253,13 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "UNI-104",
+     "code_note": "الكود ده متطلب جامعة عام (UNI/FAC/UnR) مش كود مقرر تخصص مطبوع — اتحول code: null والصف فضل بكل بياناته"
     },
     {
      "title": "Communication and Presentation Skills",
-     "code": "UNI-105",
+     "code": null,
      "credits": null,
      "source_kind": "own",
      "term_scope": "t2",
@@ -227,7 +268,9 @@
      "prerequisite": null,
      "source_page": null,
      "level": "Level 1",
-     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)"
+     "credit_note": "الساعات المعتمدة مش مطبوعة للمستوى الأول — الجدول بيعرض عدد المقررات بس (8 و9)",
+     "derived_code_removed": "UNI-105",
+     "code_note": "الكود ده متطلب جامعة عام (UNI/FAC/UnR) مش كود مقرر تخصص مطبوع — اتحول code: null والصف فضل بكل بياناته"
     },
     {
      "title": "University Elective (UNI-11#)",
@@ -309,7 +352,7 @@
     },
     {
      "title": "Healthcare information technology and artificial intelligence",
-     "code": "FAC-206",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t3",
@@ -317,7 +360,10 @@
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
      "prerequisite": "UNI-102",
      "source_page": null,
-     "level": "Level 2"
+     "level": "Level 2",
+     "derived_code_removed": "FAC-206",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-206"
     },
     {
      "title": "Elective Course (1) (FEC-22#)",
@@ -499,7 +545,7 @@
     },
     {
      "title": "Research Methodology and Biostatistics",
-     "code": "FAC-306",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t5",
@@ -507,7 +553,10 @@
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
      "prerequisite": "FAC-107, FAC-110",
      "source_page": null,
-     "level": "Level 3"
+     "level": "Level 3",
+     "derived_code_removed": "FAC-306",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-306"
     },
     {
      "title": "Elective Course (3) (FEC-32#)",
@@ -701,7 +750,7 @@
     },
     {
      "title": "Research Ethics",
-     "code": "FAC-407",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t7",
@@ -709,7 +758,10 @@
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
      "prerequisite": "FAC-306",
      "source_page": null,
-     "level": "Level 4"
+     "level": "Level 4",
+     "derived_code_removed": "FAC-407",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-407"
     }
    ]
   },
@@ -778,7 +830,7 @@
     },
     {
      "title": "First Aid",
-     "code": "FAC-413",
+     "code": null,
      "credits": 2,
      "source_kind": "own",
      "term_scope": "t8",
@@ -786,7 +838,10 @@
      "source": "https://ahst.horus.edu.eg/wp-content/uploads/2026/01/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B7%D8%A7%D9%84%D8%A8-2025-1.pdf",
      "prerequisite": null,
      "source_page": null,
-     "level": "Level 4"
+     "level": "Level 4",
+     "derived_code_removed": "FAC-413",
+     "code_note": "الكود مطبوع في اللائحة لكنه متطلب جامعة عام (UNI/FAC/UnR) مش كود تخصص — سيبناه في printed_code وcode: null",
+     "printed_code": "FAC-413"
     },
     {
      "title": "Elective Course (5) (FEC-42#)",
