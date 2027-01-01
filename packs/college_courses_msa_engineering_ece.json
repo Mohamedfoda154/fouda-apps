@@ -6,7 +6,7 @@
  "college": "engineering_ece",
  "college_name": "كلية الهندسة — قسم هندسة الإلكترونيات والاتصالات (ECE) — جامعة أكتوبر للعلوم الحديثة والآداب",
  "note": "خطتان منشورتان لقسم ECE على صفحة الكلية: خطة 2023 (الحالية) وخطة 2018.",
- "coverage_note": "المصدر: صفحة ECE Five Year Plans على msa.edu.eg — ملفان PDF كل واحد صفحة واحدة بطبقة نص سليمة. خطة 2023: اللائحة تطبع 58 مقرر و165 ساعة → المنقول 58 مقرر ومجموع الساعات 165 بالضبط (17·17·15·17·15·16·18·18·15·17). خطة 2018: اللائحة تطبع 56 مقرر و168 ساعة → المنقول 56 مقرر ومجموع الساعات 168 بالضبط (18×8 + 12×2). اللائحة مش بتطبع مجموع لكل فصل، فكل term_evidence فيه مجموع الصفوف ومقارنته بالإجمالي المطبوع. أكواد متكررة في المصدر زي ما هي: خطة 2023 بتدي GSE034 مرتين (Workshop Technology + Technical English Writing) وESE48x/ESE48xe لمقررين اختياريين لكل كود — منقولة زي ما هي ومسجّلة، مش مصحّحة من عندي. الأكواد المتكررة موضّحة في حقل printed_code + code_note.",
+ "coverage_note": "المصدر: صفحة ECE Five Year Plans على msa.edu.eg — ملفان PDF كل واحد صفحة واحدة بطبقة نص سليمة. خطة 2023: اللائحة تطبع 58 مقرر و165 ساعة → المنقول 58 مقرر ومجموع الساعات 165 بالضبط (17·17·15·17·15·16·18·18·15·17). خطة 2018: اللائحة تطبع 56 مقرر و168 ساعة → المنقول 56 مقرر ومجموع الساعات 168 بالضبط (18×8 + 12×2). اللائحة مش بتطبع مجموع لكل فصل، فكل term_evidence فيه مجموع الصفوف ومقارنته بالإجمالي المطبوع. أكواد متكررة في المصدر زي ما هي: خطة 2023 بتدي GSE034 مرتين (Workshop Technology + Technical English Writing) وESE48x/ESE48xe لمقررين اختياريين لكل كود — منقولة زي ما هي ومسجّلة، مش مصحّحة من عندي. الأكواد المتكررة موضّحة في حقل printed_code + code_note. تدقيق 2027-01-01: ECE453x→ECE453 · ECE553x→ECE553 (اللائحة تطبعهم بدون x).",
  "counts": {
   "own_source": 114,
   "shared_source": 0,
@@ -1283,7 +1283,7 @@
     },
     {
      "title": "ECE Elective I",
-     "code": "ECE453x",
+     "code": "ECE453",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t7",
@@ -1292,7 +1292,10 @@
      "prerequisite": "As per elective",
      "source_page": null,
      "credit_note": "Credit Hours (Cr.) المطبوعة",
-     "program_source_pdf": "https://drive.google.com/file/d/1ZPPyZoq8sNJizbMjrJtGrSi8wI9w8uF6/view"
+     "program_source_pdf": "https://drive.google.com/file/d/1ZPPyZoq8sNJizbMjrJtGrSi8wI9w8uF6/view",
+     "printed_code": "ECE453",
+     "derived_code_removed": "ECE453x",
+     "code_note": "اللائحة تطبع الكود من غير اللاحقة x (ECE453 · ECE553) — اللاحقة كانت للتمييز"
     },
     {
      "title": "Microwave Engineering",
@@ -1439,7 +1442,7 @@
     },
     {
      "title": "ECE Elective III",
-     "code": "ECE553x",
+     "code": "ECE553",
      "credits": 3,
      "source_kind": "own",
      "term_scope": "t9",
@@ -1448,7 +1451,10 @@
      "prerequisite": "As per elective",
      "source_page": null,
      "credit_note": "Credit Hours (Cr.) المطبوعة",
-     "program_source_pdf": "https://drive.google.com/file/d/1ZPPyZoq8sNJizbMjrJtGrSi8wI9w8uF6/view"
+     "program_source_pdf": "https://drive.google.com/file/d/1ZPPyZoq8sNJizbMjrJtGrSi8wI9w8uF6/view",
+     "printed_code": "ECE553",
+     "derived_code_removed": "ECE553x",
+     "code_note": "اللائحة تطبع الكود من غير اللاحقة x (ECE453 · ECE553) — اللاحقة كانت للتمييز"
     },
     {
      "title": "Graduation Project (Part I)",
