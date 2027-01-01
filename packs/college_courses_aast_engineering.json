@@ -6,7 +6,7 @@
  "college": "engineering",
  "college_name": "كلية الهندسة",
  "note": "برامج كلية الهندسة — الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري: إلكترونيات واتصالات، ميكاترونكس، هندسة الطاقة.",
- "coverage_note": "196 مقرر في 3 برامج: إلكترونيات واتصالات، ميكاترونكس، هندسة الطاقة (+ مشتركة). الكودات والأسماء والساعات والمتطلبات منقولة من منهج البرنامج الرسمي (Curriculum and Brief Description). ناقص: بعض المقررات ساعاتها null (مش مذكورة في جدول الخطة)، والترم مش مضبوط لكل مقرر. أُضيفت هندسة العمارة والتصميم البيئي (44 مقرر). | تصحيح: term_scope كان \"unspecified\" في 240 صف → بقى null (القيمة الصحيحة لما المصدر مش بيحدد الفصل). | 2026-12-31: 22 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging).",
+ "coverage_note": "196 مقرر في 3 برامج: إلكترونيات واتصالات، ميكاترونكس، هندسة الطاقة (+ مشتركة). الكودات والأسماء والساعات والمتطلبات منقولة من منهج البرنامج الرسمي (Curriculum and Brief Description). ناقص: بعض المقررات ساعاتها null (مش مذكورة في جدول الخطة)، والترم مش مضبوط لكل مقرر. أُضيفت هندسة العمارة والتصميم البيئي (44 مقرر). | تصحيح: term_scope كان \"unspecified\" في 240 صف → بقى null (القيمة الصحيحة لما المصدر مش بيحدد الفصل). | 2026-12-31: 22 rows disambiguated as \"Name (CODE)\" — same title, different codes, within the same program. Untouched: 0 rows with no code (masked electives), 0 rows where the same code repeats (no merging). تدقيق 2027-01-01: مطابقة صف بصف بعنوان المقرر مع المصدر — 0 كود اتصحح · 25 مطابق أصلاً · 215 مش مؤكد (مسجّل code_note).",
  "counts": {
   "own_source": 240,
   "shared_source": 0,
@@ -35,14 +35,17 @@
     },
     {
      "title": "Physics (2)",
-     "code": "BA114",
+     "code": "BA113",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA113",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA113",
+     "derived_code_removed": "BA114",
+     "code_note": "الكود اتصحح من المصدر (كان BA114) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Chemistry",
@@ -53,29 +56,36 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mathematics (1)",
-     "code": "BA123",
+     "code": "BA223",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA223",
+     "derived_code_removed": "BA123",
+     "code_note": "الكود اتصحح من المصدر (كان BA123) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Mathematics (2)",
-     "code": "BA124",
+     "code": "BA223",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA123",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA223",
+     "derived_code_removed": "BA124",
+     "code_note": "الكود اتصحح من المصدر (كان BA124) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Engineering Mechanics (1)",
@@ -90,14 +100,17 @@
     },
     {
      "title": "Engineering Mechanics (2)",
-     "code": "BA142",
+     "code": "BA141",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA141",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA141",
+     "derived_code_removed": "BA142",
+     "code_note": "الكود اتصحح من المصدر (كان BA142) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Mathematics (3)",
@@ -112,36 +125,45 @@
     },
     {
      "title": "Mathematics (4)",
-     "code": "BA224",
+     "code": "BA223",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA223",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA223",
+     "derived_code_removed": "BA224",
+     "code_note": "الكود اتصحح من المصدر (كان BA224) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Mathematics (5)",
-     "code": "BA323",
+     "code": "BA223",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 224",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA223",
+     "derived_code_removed": "BA323",
+     "code_note": "الكود اتصحح من المصدر (كان BA323) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Mathematics (6)",
-     "code": "BA326",
+     "code": "BA223",
      "credits": null,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA224 Mathematics (4)",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "BA223",
+     "derived_code_removed": "BA326",
+     "code_note": "الكود اتصحح من المصدر (كان BA326) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Introduction to Computers",
@@ -152,7 +174,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Structured Programming",
@@ -163,7 +186,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 111",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Programming Applications",
@@ -174,7 +198,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 112",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Digital Logic Design",
@@ -185,7 +210,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 111",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Organization",
@@ -196,7 +222,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 216",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Introduction to Microprocessors",
@@ -207,7 +234,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 312 or CC216",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Numerical Analysis",
@@ -229,7 +257,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 112 – BA 323",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Aided Design",
@@ -240,7 +269,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 333",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Fundamentals of Electricity and Electronics (Computer Science Program)",
@@ -251,7 +281,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 113",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Solid State Electronic",
@@ -262,7 +293,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Measurements & Instrumentations",
@@ -273,7 +305,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Measurements & Instrumentations (Computer Engineering Program)",
@@ -284,7 +317,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronic Devices (1)",
@@ -306,7 +340,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronics (1) (Computer Eng. Program + Mechatronics Eng. Program)",
@@ -317,7 +352,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronic Materials",
@@ -328,7 +364,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 210",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Signals and Systems",
@@ -339,7 +376,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 224 – EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Introduction to Communication Systems",
@@ -354,14 +392,17 @@
     },
     {
      "title": "Electronic Devices (2)",
-     "code": "EC332",
+     "code": "EC233",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE232 – EC 233",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "EC233",
+     "derived_code_removed": "EC332",
+     "code_note": "الكود اتصحح من المصدر (كان EC332) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Electronic Amplifiers",
@@ -383,7 +424,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE232",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronics (2) (Computer Eng. Program + Mechatronics Eng. Program)",
@@ -394,7 +436,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 238",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electromagnetics",
@@ -405,7 +448,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114 – BA 224",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electromagnetic Wave Propagation (EC342)",
@@ -416,7 +460,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 341",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronic Measurements",
@@ -427,7 +472,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Statistical Communication Theory",
@@ -460,7 +506,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 333",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Analog Signal Processing",
@@ -482,7 +529,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC341 Electromagnetics",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electromagnetic Transmitting Media",
@@ -504,7 +552,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 443",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Projects (1)",
@@ -519,14 +568,17 @@
     },
     {
      "title": "Project (2)",
-     "code": "EC503",
+     "code": "EC501",
      "credits": 6,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 501",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "EC501",
+     "derived_code_removed": "EC503",
+     "code_note": "الكود اتصحح من المصدر (كان EC503) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Material Engineering",
@@ -537,7 +589,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC217 & EC332",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced Sensors and Interface",
@@ -548,7 +601,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC410, EC434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Materials, Sensors, and Measurements",
@@ -559,7 +613,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC410, EC434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Biomedical Instrumentations and Equipments",
@@ -570,7 +625,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC341 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Satellite Communications*",
@@ -581,7 +637,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Communication Networks*",
@@ -592,7 +649,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Acoustics*",
@@ -603,7 +661,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC341",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced Communication Systems",
@@ -614,7 +673,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Optical Communications *",
@@ -625,7 +685,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Information Theory and Coding *",
@@ -636,7 +697,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Wireless and Mobile Communications *",
@@ -647,7 +709,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Applied Telecommunications *",
@@ -658,7 +721,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 322",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced Communication Networks *",
@@ -669,7 +733,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC521",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced Wireless Networks *",
@@ -680,7 +745,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC526",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Micro – Electromechanical Systems MEMS *",
@@ -691,7 +757,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Embedded Systems*",
@@ -702,7 +769,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC411",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power Electronics*",
@@ -713,7 +781,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Digital Signal Processing",
@@ -724,7 +793,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Analog and Digital Signal Processing (Mechtronics Engineering Program)",
@@ -735,7 +805,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 331",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Digital VLSI Design *",
@@ -746,7 +817,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 432 – CC 216",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "VLSI Fabrication and Testing of Integrated Circuits *",
@@ -757,7 +829,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Biomedical Engineering *",
@@ -768,7 +841,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Electronics*",
@@ -779,7 +853,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Photonic Devices *",
@@ -790,7 +865,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 233",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Antennas Engineering (EC544)",
@@ -801,7 +877,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC443 Electromagnetic Transmitting Media",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced Antennas Systems *",
@@ -812,7 +889,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 443",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Microwave Technology",
@@ -834,7 +912,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC443",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Communications *",
@@ -845,7 +924,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Telecommunication Systems Engineering*",
@@ -856,7 +936,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Vision and Image Analysis *",
@@ -867,7 +948,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA223, CC413 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Media and Entertainment Engineering *",
@@ -878,7 +960,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC 422 – EC 434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Wireless Optical Communications*",
@@ -889,7 +972,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Software Defined Radio and Networking*",
@@ -900,7 +984,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Communication Security*",
@@ -911,7 +996,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC422",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Principles of Medical Sensor Networks and Devices*",
@@ -922,7 +1008,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC521 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Deep Learning for Signal Processing *",
@@ -933,7 +1020,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA223, CC413 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Hardware for Baseband Communications*",
@@ -944,7 +1032,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Biomedical Systems Modelling and Simulation*",
@@ -955,7 +1044,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE419 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mixed-Signal Circuit Design*",
@@ -966,7 +1056,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Photovoltaic System *",
@@ -977,7 +1068,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC233",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Biomedical Signal Processing*",
@@ -988,7 +1080,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC321 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Biomedical Engineering*",
@@ -999,7 +1092,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA223, CC413 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "High Speed Integrated Circuit Design*",
@@ -1010,7 +1104,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC535",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Image Signal Processing*",
@@ -1021,7 +1116,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC321 – Cr. Hrs. 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Signal Processing and Systems*",
@@ -1032,7 +1128,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC432",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Nanoelectronics*",
@@ -1043,7 +1140,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC332",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Radio-Frequency Integrated Circuit Design*",
@@ -1054,7 +1152,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC434",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Circuits (1)",
@@ -1069,14 +1168,17 @@
     },
     {
      "title": "Electrical Circuits (2)",
-     "code": "EE232",
+     "code": "EE231",
      "credits": 3,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "EE231",
+     "derived_code_removed": "EE232",
+     "code_note": "الكود اتصحح من المصدر (كان EE232) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Electrical Power and Machines",
@@ -1087,7 +1189,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 232",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Automatic Control Systems",
@@ -1098,7 +1201,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE328",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Modern control Engineering",
@@ -1109,7 +1213,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 418",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Automated Industrial Systems (1)",
@@ -1120,7 +1225,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE418",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Industrial Relations",
@@ -1131,7 +1237,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Manufacturing Technology",
@@ -1142,7 +1249,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Practical Training",
@@ -1153,7 +1261,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Operations Research",
@@ -1164,7 +1273,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "90 Credit Hours.",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "International Operations Management",
@@ -1175,7 +1285,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "126 Credit Hours.",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "ESP I",
@@ -1186,7 +1297,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "ESP II",
@@ -1197,7 +1309,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "LH 131",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "ESP III",
@@ -1208,7 +1321,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "LH 131, LH 132",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Engineering Drawings & Projection",
@@ -1219,7 +1333,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Scientific Thinking",
@@ -1230,7 +1345,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "LH231 ESP (3)",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Engineering Economy",
@@ -1241,7 +1357,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "54 Credit Hours",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Creative awareness",
@@ -1252,7 +1369,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر في الملف.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEC+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "None.",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     }
    ]
   },
@@ -1274,7 +1392,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 112",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Instrumentation Measurements",
@@ -1285,7 +1404,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 238",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Engineering Fundamentals",
@@ -1296,7 +1416,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 124",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Machines",
@@ -1307,7 +1428,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 238",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Microcontroller Applications",
@@ -1318,7 +1440,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 442",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Automatic Control Engineering",
@@ -1329,7 +1452,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 218 OR EE328",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Manufacturing Processes",
@@ -1340,7 +1464,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "IM 112",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Senior Project I",
@@ -1351,7 +1476,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "Senior Standing – Completion of 138 Credit Hours and a GPA o",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Senior Project II",
@@ -1362,7 +1488,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "IM 501",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Steam Plant Engineering",
@@ -1373,7 +1500,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 431",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power Plant Technology",
@@ -1384,7 +1512,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 333 or ME 234",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Thermal Plant Engineering",
@@ -1395,7 +1524,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 423",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Renewable Energy Resources",
@@ -1406,7 +1536,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "126 Credit Hours",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Thermodynamics (1)",
@@ -1417,7 +1548,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Thermodynamics II",
@@ -1428,7 +1560,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 232",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Heat Transfer",
@@ -1439,7 +1572,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 231or ME 333",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Refrigeration & Air conditioning",
@@ -1450,7 +1584,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 431/ CR: 3",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Experimental Methods",
@@ -1461,7 +1596,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Maintenance Planning",
@@ -1472,7 +1608,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "126 Credit Hours",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mechanical Engineering Drawing",
@@ -1483,7 +1620,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 151",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Aided Drafting (Construction)",
@@ -1494,7 +1632,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CB 221",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Theory of Machines",
@@ -1505,7 +1644,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 142",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Machine Design (1)",
@@ -1516,7 +1656,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 276 and ME 252",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Machine design II",
@@ -1527,7 +1668,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 356",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Aided Design",
@@ -1538,7 +1680,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 356 or 454",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Optimum Design",
@@ -1549,7 +1692,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "138 Credit Hours",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mechanical Vibrations",
@@ -1560,7 +1704,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 355",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Fluid Mechanics I",
@@ -1571,7 +1716,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Fluid Mechanics I I",
@@ -1582,7 +1728,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 362",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Hydraulic and pneumatic systems",
@@ -1593,7 +1740,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 362",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computational fluid dynamics (CFD)",
@@ -1604,7 +1752,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 461 and ME 431",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Turbo machinery",
@@ -1615,7 +1764,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 461",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Materials Science",
@@ -1626,7 +1776,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114 and BA 142",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Stress Analysis",
@@ -1637,7 +1788,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 274",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Internal Combustion Engines",
@@ -1648,7 +1800,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 232",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Automotive Technology",
@@ -1659,7 +1812,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 385",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Alternative Fuels and Power Systems",
@@ -1670,7 +1824,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 382",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mechatronics",
@@ -1681,7 +1836,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 442",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Mechatronics Systems",
@@ -1692,7 +1848,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 591",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electromechanical Systems",
@@ -1703,7 +1860,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 591",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Robotics Applications",
@@ -1714,7 +1872,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 355",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Automation of Mechanical Systems",
@@ -1725,7 +1884,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 593",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Environmental Science & Technology",
@@ -1736,7 +1896,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Vehicle Control & Safety Systems",
@@ -1747,7 +1908,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FME+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 385 Internal combustion engine",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     }
    ]
   },
@@ -1769,7 +1931,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Programmable Devices and Smart Meters",
@@ -1780,7 +1943,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 216",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electronics Fundamentals (1)",
@@ -1791,7 +1955,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Photo voltaic Electronics (2)",
@@ -1802,7 +1967,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE421",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Measurements & Instrumentation (1)",
@@ -1813,7 +1979,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Machines (1)",
@@ -1824,7 +1991,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 232",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Machines (2)",
@@ -1835,7 +2003,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 321",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power Electronics (1)",
@@ -1846,7 +2015,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EC335",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power Electronics (2)",
@@ -1857,7 +2027,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 421",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electrical Drives",
@@ -1868,7 +2039,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 423",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Electric & Magnetic Fields (1)",
@@ -1879,7 +2051,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 223 224 & EE231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Energy Utilization",
@@ -1890,7 +2063,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 442 EG 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "High Voltage Engineering",
@@ -1901,7 +2075,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power Systems Protection",
@@ -1912,7 +2087,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Energy Resources & Conversion",
@@ -1923,7 +2099,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power System Analysis(1)",
@@ -1934,7 +2111,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 232 & EE 331",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Power System Analysis(2)",
@@ -1945,7 +2123,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG311",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Fluid Mechanics",
@@ -1956,7 +2135,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 231",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Fundamentals of Photovoltaics",
@@ -1967,7 +2147,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 422 & EE 423",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Energy Environment Aspects",
@@ -1978,7 +2159,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG211",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Solar Thermal Energy",
@@ -1989,7 +2171,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME431",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Combustion Engines",
@@ -2000,7 +2183,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME431",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Energy Efficiency",
@@ -2011,7 +2195,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Wind Energy (2)",
@@ -2022,7 +2207,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 521 & EE 423",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Wind Energy (1)",
@@ -2033,7 +2219,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 431 & EG 362",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Thermodynamics",
@@ -2044,7 +2231,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 114",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Bio Energy",
@@ -2055,7 +2243,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 211",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Control Application of Energy Systems",
@@ -2066,7 +2255,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE418",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Renewable Energy Network Interface",
@@ -2077,7 +2267,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE412",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Water Desalination",
@@ -2088,7 +2279,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 431",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Advanced PV Module System",
@@ -2099,7 +2291,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 412",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Green building",
@@ -2110,7 +2303,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 412",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Selected Topics in Renewable Energy",
@@ -2121,7 +2315,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 211EG 412 & EG 514",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Energy Economics and Planning",
@@ -2132,7 +2327,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 521 & ME 355",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Photo voltaic Electronics",
@@ -2143,7 +2339,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EE 421 Power Electronics (1)",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Programmable devices & smart meters",
@@ -2154,18 +2351,22 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 216 Digital Logic Design",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Project (2)",
-     "code": "EG502",
+     "code": "EC501",
      "credits": null,
      "source_kind": "own",
      "term_scope": null,
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 501 Senior Project (1)",
-     "source_page": null
+     "source_page": null,
+     "printed_code": "EC501",
+     "derived_code_removed": "EG502",
+     "code_note": "الكود اتصحح من المصدر (كان EG502) — المطابقة بعنوان المقرر"
     },
     {
      "title": "Fuel planning & alternative fuels",
@@ -2176,7 +2377,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 211 Energy Resources & Conversion",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "basics of radiation protection",
@@ -2187,7 +2389,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 211 Energy Resources & Conversion",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Nuclear Fuel Cycle",
@@ -2198,7 +2401,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FEG+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "EG 532 Introduction to Nuclear Engineering",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     }
    ]
   },
@@ -2220,7 +2424,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History of Architecture & Technology",
@@ -2231,7 +2436,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Visual Studies 2 - Theory of Colors",
@@ -2242,7 +2448,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History of Architecture",
@@ -2253,7 +2460,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Introduction to Programing",
@@ -2264,7 +2472,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CC 111",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Drawing",
@@ -2275,7 +2484,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 151",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Visual Studies 3 Shade & Persp.",
@@ -2286,7 +2496,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 151",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History & Theory of Architecture",
@@ -2297,7 +2508,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Building Technology (AR251)",
@@ -2308,7 +2520,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Computer Aided Drafting",
@@ -2319,7 +2532,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "ME 151",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History & Theory of Arch. (AR233)",
@@ -2330,7 +2544,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Building Technology (AR252)",
@@ -2341,7 +2556,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 251",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "3D Modeling",
@@ -2352,7 +2568,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 251",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Theory of Structures",
@@ -2363,7 +2580,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 141",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History & Theory of Arch. (AR334)",
@@ -2374,7 +2592,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 131",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Building Technology (AR352)",
@@ -2385,7 +2604,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 252",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Surveying",
@@ -2396,7 +2616,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "BA 123",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Building Materials",
@@ -2407,7 +2628,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CB 240",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Design (AR313)",
@@ -2418,7 +2640,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "History & Theory of Arch. (AR335)",
@@ -2429,7 +2652,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 334",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Environmental Studies (AR362)",
@@ -2440,7 +2664,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Reinf. Conc.& Metallic Structures",
@@ -2451,7 +2676,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CB 350",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Design (AR414)",
@@ -2462,7 +2688,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 313",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Int. to City & Regional Planning",
@@ -2473,7 +2700,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": null,
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Execution Design (AR455)",
@@ -2484,7 +2712,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 354",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Environmental Studies (AR464)",
@@ -2495,7 +2724,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 362",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Soil Mechanics & Foundations",
@@ -2506,7 +2736,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "CB 351",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Interior Design (AR416)",
@@ -2517,7 +2748,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 312",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Design (AR415)",
@@ -2528,7 +2760,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 414",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Introduction to Urban Design",
@@ -2539,7 +2772,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 441",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Intro to Management, Practice & Law",
@@ -2550,7 +2784,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 455",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Design (AR516)",
@@ -2561,7 +2796,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 415",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Introduction to Site Planning & Housing",
@@ -2572,7 +2808,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 442",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Landscape Architecture",
@@ -2583,7 +2820,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 313",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Execution Design (AR557)",
@@ -2594,7 +2832,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 456",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Project Management & Scheduling",
@@ -2605,7 +2844,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 444",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Architectural Design Graduation Project",
@@ -2616,7 +2856,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 516",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Professional Practice (AR541)",
@@ -2627,7 +2868,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 444",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Regulations & Law",
@@ -2638,7 +2880,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 444",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Interior Design (AR512)",
@@ -2649,7 +2892,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 415",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Interior Landscape Architecture",
@@ -2660,7 +2904,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 415",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Furniture Details",
@@ -2671,7 +2916,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 456",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Professional Practice (AR561)",
@@ -2682,7 +2928,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 444",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     },
     {
      "title": "Environmental Design",
@@ -2693,7 +2940,8 @@
      "term_evidence": "المنهج مقسّم على سيمسترات في المصدر؛ الترم مش مربوط بكل مقرر.",
      "source": "https://aast.edu/openfiles/opencmsfiles/pdf_retreive_cms_open.php?disp_unit=419%2FAR+Curriculum+and+Brief+Description.pdf",
      "prerequisite": "AR 415",
-     "source_page": null
+     "source_page": null,
+     "code_note": "الكود مش مؤكد من المصدر (مفيش سطر مطابق بعنوان المقرر) — محتاج مراجعة يدوية"
     }
    ]
   }

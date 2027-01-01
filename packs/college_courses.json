@@ -955,15 +955,6 @@
      "sha": "359323bd7e8a8b24a446e4792a709d1b6b3b8bffc5821aedfa0008fbe5c517e4"
     },
     {
-     "college": "physical_education",
-     "college_name": "كلية التربية الرياضية",
-     "file": "packs/college_courses_sohag_physical_education.json",
-     "departments": 4,
-     "courses": 112,
-     "size": 75381,
-     "sha": "619392ece415a8617abd481000ae40c6326e47d02da63df038daf2124e53e1d0"
-    },
-    {
      "college": "technology_education",
      "college_name": "كلية التكنولوجيا والتعليم الصناعي",
      "file": "packs/college_courses_sohag_technology_education.json",
@@ -1827,8 +1818,8 @@
      "file": "packs/college_courses_sinai_pharmacy.json",
      "departments": 2,
      "courses": 123,
-     "size": 65372,
-     "sha": "34b42e87058a8308a60761cc4d0337aad7904ae2b6ff84f596d8a987c2cd6ad0"
+     "size": 95997,
+     "sha": "23404c557d7ecf58dee1b72824e771afd9c675d297c328b1610a8f0ca519296e"
     },
     {
      "college": "computers",
@@ -2092,15 +2083,6 @@
      "sha": "b21b7cb0f11e723d7bd9fad01ab331ea8283c66d90c92871dfb3eb097a9677ff"
     },
     {
-     "college": "engineering",
-     "college_name": "كلية الهندسة",
-     "file": "packs/college_courses_horus_engineering.json",
-     "departments": 4,
-     "courses": 199,
-     "size": 89927,
-     "sha": "b3b22aa0fa54f33cd56d93ba3e0f48dc5a452c2f38b2e0b6aacaa5e7ed4a32bc"
-    },
-    {
      "college": "business_administration",
      "college_name": "كلية إدارة الأعمال",
      "file": "packs/college_courses_horus_business_administration.json",
@@ -2265,8 +2247,8 @@
      "file": "packs/college_courses_pua_engineering.json",
      "departments": 5,
      "courses": 167,
-     "size": 85676,
-     "sha": "803d4daad1adf7891b178839dfec8c7e387f19ea2c3a269f5c8b04f088675c3d"
+     "size": 104675,
+     "sha": "778ea0e8a66d0b1efff2a77788a77627fa3f827313f384db03503589c25a05bb"
     },
     {
      "college": "languages_translation",
@@ -2322,8 +2304,8 @@
      "file": "packs/college_courses_sphinx_pharmacy.json",
      "departments": 1,
      "courses": 88,
-     "size": 65292,
-     "sha": "8d80f846e33aa5a498861a63443edd3495bc5f5e53b55b8c89e9edfca485b52f"
+     "size": 90262,
+     "sha": "0cb9c2bd831b9c3e8194810e8530399cd075d83eeee268c216709ced099896df"
     }
    ]
   },
@@ -3459,8 +3441,8 @@
      "file": "packs/college_courses_aast_engineering.json",
      "departments": 4,
      "courses": 240,
-     "size": 121131,
-     "sha": "826e6599540853b08655ceec0efcf096fabde340f5113150a25e484e81898ec9"
+     "size": 157391,
+     "sha": "0d080e311bfc3970427061c93fd5f680859a9f1f079422df8c95249dd3846665"
     },
     {
      "college": "computing",
@@ -3718,6 +3700,32 @@
      "sha": "30b18658fdfd38762021533599a2aabcc3b8453353f1678ab852925aac706c8b"
     }
    ]
+  }
+ ],
+ "retired_colleges": [
+  {
+   "college": "physical_education",
+   "college_name": "كلية التربية الرياضية",
+   "file": "packs/college_courses_sohag_physical_education.json",
+   "departments": 4,
+   "courses": 112,
+   "size": 75806,
+   "sha": "e58446eb2621fdb05ffb11f74df62e8ad1fe7bd1476b13933f8331135887150e",
+   "status": "retired",
+   "retired_on": "2027-01-01",
+   "reason": "استُبدل بملف مصحّح؛ الملف متسجّل هنا ولسه موجود في الريبو."
+  },
+  {
+   "college": "engineering",
+   "college_name": "كلية الهندسة",
+   "file": "packs/college_courses_horus_engineering.json",
+   "departments": 4,
+   "courses": 199,
+   "size": 89927,
+   "sha": "b3b22aa0fa54f33cd56d93ba3e0f48dc5a452c2f38b2e0b6aacaa5e7ed4a32bc",
+   "status": "retired",
+   "retired_on": "2027-01-01",
+   "reason": "استُبدل بملف مصحّح؛ الملف متسجّل هنا ولسه موجود في الريبو."
   }
  ]
 }
